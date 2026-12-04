@@ -143,16 +143,16 @@
 
 ### B11 — Habilidades sociales
 
-- 🚧 [B11-C01 · Autocontrol](01-learning-path/B11/README.md)
-- 🚧 [B11-C02 · Empatía](01-learning-path/B11/README.md)
-- 🚧 [B11-C03 · Resiliencia](01-learning-path/B11/README.md)
-- 🚧 [B11-C04 · Tolerancia a la presión](01-learning-path/B11/README.md)
-- 🚧 [B11-C05 · Frustración](01-learning-path/B11/README.md)
-- 🚧 [B11-C06 · Asertividad](01-learning-path/B11/README.md)
-- 🚧 [B11-C07 · Adaptación](01-learning-path/B11/README.md)
-- 🚧 [B11-C08 · Colaboración](01-learning-path/B11/README.md)
-- 🚧 [B11-C09 · Límites](01-learning-path/B11/README.md)
-- 🚧 [B11-C10 · Reflexión](01-learning-path/B11/README.md)
+- ✅ [B11-C01 · Autocontrol](01-learning-path/B11/B11-C01.md)
+- ✅ [B11-C02 · Empatía](01-learning-path/B11/B11-C02.md)
+- ✅ [B11-C03 · Resiliencia](01-learning-path/B11/B11-C03.md)
+- ✅ [B11-C04 · Tolerancia a la presión](01-learning-path/B11/B11-C04.md)
+- ✅ [B11-C05 · Frustración](01-learning-path/B11/B11-C05.md)
+- ✅ [B11-C06 · Asertividad](01-learning-path/B11/B11-C06.md)
+- ✅ [B11-C07 · Adaptación](01-learning-path/B11/B11-C07.md)
+- ✅ [B11-C08 · Colaboración](01-learning-path/B11/B11-C08.md)
+- ✅ [B11-C09 · Límites](01-learning-path/B11/B11-C09.md)
+- ✅ [B11-C10 · Reflexión](01-learning-path/B11/B11-C10.md)
 
 ### B12 — Entrevistas remotas y accesibles
 
