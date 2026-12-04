@@ -331,16 +331,16 @@
 
 ### B25 — Incorporación y primeros 90 días
 
-- 🚧 [B25-C01 · Antes del primer día](01-learning-path/B25/README.md)
-- 🚧 [B25-C02 · Expectativas con la jefatura](01-learning-path/B25/README.md)
-- 🚧 [B25-C03 · Mapa de personas y sistemas](01-learning-path/B25/README.md)
-- 🚧 [B25-C04 · Aprender el dominio](01-learning-path/B25/README.md)
-- 🚧 [B25-C05 · Primeras contribuciones](01-learning-path/B25/README.md)
-- 🚧 [B25-C06 · Pedir ayuda](01-learning-path/B25/README.md)
-- 🚧 [B25-C07 · Retroalimentación](01-learning-path/B25/README.md)
-- 🚧 [B25-C08 · Errores tempranos](01-learning-path/B25/README.md)
-- 🚧 [B25-C09 · Señales de desajuste](01-learning-path/B25/README.md)
-- 🚧 [B25-C10 · Revisión de 90 días](01-learning-path/B25/README.md)
+- ✅ [B25-C01 · Antes del primer día](01-learning-path/B25/B25-C01.md)
+- ✅ [B25-C02 · Expectativas con la jefatura](01-learning-path/B25/B25-C02.md)
+- ✅ [B25-C03 · Mapa de personas y sistemas](01-learning-path/B25/B25-C03.md)
+- ✅ [B25-C04 · Aprender el dominio](01-learning-path/B25/B25-C04.md)
+- ✅ [B25-C05 · Primeras contribuciones](01-learning-path/B25/B25-C05.md)
+- ✅ [B25-C06 · Pedir ayuda](01-learning-path/B25/B25-C06.md)
+- ✅ [B25-C07 · Retroalimentación](01-learning-path/B25/B25-C07.md)
+- ✅ [B25-C08 · Errores tempranos](01-learning-path/B25/B25-C08.md)
+- ✅ [B25-C09 · Señales de desajuste](01-learning-path/B25/B25-C09.md)
+- ✅ [B25-C10 · Revisión de 90 días](01-learning-path/B25/B25-C10.md)
 
 ### B26 — Transiciones de carrera
 

@@ -11,7 +11,7 @@
 
 [![Versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Malla](https://img.shields.io/badge/malla-263%20clases-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-243-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-253-2e8b57?style=for-the-badge)](STATUS.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
@@ -36,7 +36,7 @@
 > Material formativo. No es asesoría legal ni una herramienta para decidir contrataciones, y no concede certificación. Los ejemplos son ficticios.
 
 > [!NOTE]
-> **En construcción.** Desarrollados: B01, B02, B03, B04, B05, B06, B07, B08, B09, B10, B11, B12, B13, B14, B15, B16, B17, B18, B19, B20, B21, B22, B23, B24 (243 clases, 1,016,314 palabras). El resto es itinerario: tema y objetivo, sin desarrollo todavía.
+> **En construcción.** Desarrollados: B01, B02, B03, B04, B05, B06, B07, B08, B09, B10, B11, B12, B13, B14, B15, B16, B17, B18, B19, B20, B21, B22, B23, B24, B25 (253 clases, 1,057,253 palabras). El resto es itinerario: tema y objetivo, sin desarrollo todavía.
 
 ## Qué sí y qué no
 | Sí | No |
