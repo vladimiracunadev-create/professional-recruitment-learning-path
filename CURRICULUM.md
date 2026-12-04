@@ -35,16 +35,16 @@
 
 ### B03 — Competencias
 
-- 🚧 [B03-C01 · Definición de competencia](01-learning-path/B03/README.md)
-- 🚧 [B03-C02 · Competencias técnicas](01-learning-path/B03/README.md)
-- 🚧 [B03-C03 · Competencias conductuales](01-learning-path/B03/README.md)
-- 🚧 [B03-C04 · Indicadores observables](01-learning-path/B03/README.md)
-- 🚧 [B03-C05 · Niveles de dominio](01-learning-path/B03/README.md)
-- 🚧 [B03-C06 · Diccionario](01-learning-path/B03/README.md)
-- 🚧 [B03-C07 · Evidencias](01-learning-path/B03/README.md)
-- 🚧 [B03-C08 · Brechas](01-learning-path/B03/README.md)
-- 🚧 [B03-C09 · Rúbricas](01-learning-path/B03/README.md)
-- 🚧 [B03-C10 · Mapa del cargo](01-learning-path/B03/README.md)
+- ✅ [B03-C01 · Definición de competencia](01-learning-path/B03/B03-C01.md)
+- ✅ [B03-C02 · Competencias técnicas](01-learning-path/B03/B03-C02.md)
+- ✅ [B03-C03 · Competencias conductuales](01-learning-path/B03/B03-C03.md)
+- ✅ [B03-C04 · Indicadores observables](01-learning-path/B03/B03-C04.md)
+- ✅ [B03-C05 · Niveles de dominio](01-learning-path/B03/B03-C05.md)
+- ✅ [B03-C06 · Diccionario](01-learning-path/B03/B03-C06.md)
+- ✅ [B03-C07 · Evidencias](01-learning-path/B03/B03-C07.md)
+- ✅ [B03-C08 · Brechas](01-learning-path/B03/B03-C08.md)
+- ✅ [B03-C09 · Rúbricas](01-learning-path/B03/B03-C09.md)
+- ✅ [B03-C10 · Mapa del cargo](01-learning-path/B03/B03-C10.md)
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 
