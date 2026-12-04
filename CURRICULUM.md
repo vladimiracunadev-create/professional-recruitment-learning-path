@@ -238,16 +238,16 @@
 
 ### B18 — Sector privado
 
-- 🚧 [B18-C01 · Investigación de empresa](01-learning-path/B18/README.md)
-- 🚧 [B18-C02 · Modelo de negocio](01-learning-path/B18/README.md)
-- 🚧 [B18-C03 · Cultura](01-learning-path/B18/README.md)
-- 🚧 [B18-C04 · Reclutador](01-learning-path/B18/README.md)
-- 🚧 [B18-C05 · Jefatura técnica](01-learning-path/B18/README.md)
-- 🚧 [B18-C06 · Prueba de trabajo](01-learning-path/B18/README.md)
-- 🚧 [B18-C07 · Referencias](01-learning-path/B18/README.md)
-- 🚧 [B18-C08 · Oferta](01-learning-path/B18/README.md)
-- 🚧 [B18-C09 · Negociación salarial](01-learning-path/B18/README.md)
-- 🚧 [B18-C10 · Onboarding](01-learning-path/B18/README.md)
+- ✅ [B18-C01 · Investigación de empresa](01-learning-path/B18/B18-C01.md)
+- ✅ [B18-C02 · Modelo de negocio](01-learning-path/B18/B18-C02.md)
+- ✅ [B18-C03 · Cultura](01-learning-path/B18/B18-C03.md)
+- ✅ [B18-C04 · Reclutador](01-learning-path/B18/B18-C04.md)
+- ✅ [B18-C05 · Jefatura técnica](01-learning-path/B18/B18-C05.md)
+- ✅ [B18-C06 · Prueba de trabajo](01-learning-path/B18/B18-C06.md)
+- ✅ [B18-C07 · Referencias](01-learning-path/B18/B18-C07.md)
+- ✅ [B18-C08 · Oferta](01-learning-path/B18/B18-C08.md)
+- ✅ [B18-C09 · Negociación salarial](01-learning-path/B18/B18-C09.md)
+- ✅ [B18-C10 · Onboarding](01-learning-path/B18/B18-C10.md)
 
 ### B19 — Derechos, ética e integridad
 
