@@ -25,7 +25,7 @@
 |---|---|---|
 | [B08](B08/README.md) | Entrevistas | ✅ desarrollado |
 | [B09](B09/README.md) | Métodos de respuesta | ✅ desarrollado |
-| [B10](B10/README.md) | Comunicación | 🚧 itinerario |
+| [B10](B10/README.md) | Comunicación | ✅ desarrollado |
 | [B11](B11/README.md) | Habilidades sociales | 🚧 itinerario |
 | [B12](B12/README.md) | Entrevistas remotas y accesibles | 🚧 itinerario |
 

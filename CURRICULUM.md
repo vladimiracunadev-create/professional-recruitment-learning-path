@@ -130,16 +130,16 @@
 
 ### B10 — Comunicación
 
-- 🚧 [B10-C01 · Síntesis](01-learning-path/B10/README.md)
-- 🚧 [B10-C02 · Lenguaje claro](01-learning-path/B10/README.md)
-- 🚧 [B10-C03 · Comunicación no verbal](01-learning-path/B10/README.md)
-- 🚧 [B10-C04 · Pausas](01-learning-path/B10/README.md)
-- 🚧 [B10-C05 · Respuesta de 30 segundos](01-learning-path/B10/README.md)
-- 🚧 [B10-C06 · Respuesta de 60 segundos](01-learning-path/B10/README.md)
-- 🚧 [B10-C07 · Respuesta de 90 segundos](01-learning-path/B10/README.md)
-- 🚧 [B10-C08 · Explicación técnica](01-learning-path/B10/README.md)
-- 🚧 [B10-C09 · Escucha de repreguntas](01-learning-path/B10/README.md)
-- 🚧 [B10-C10 · Retroalimentación](01-learning-path/B10/README.md)
+- ✅ [B10-C01 · Síntesis](01-learning-path/B10/B10-C01.md)
+- ✅ [B10-C02 · Lenguaje claro](01-learning-path/B10/B10-C02.md)
+- ✅ [B10-C03 · Comunicación no verbal](01-learning-path/B10/B10-C03.md)
+- ✅ [B10-C04 · Pausas](01-learning-path/B10/B10-C04.md)
+- ✅ [B10-C05 · Respuesta de 30 segundos](01-learning-path/B10/B10-C05.md)
+- ✅ [B10-C06 · Respuesta de 60 segundos](01-learning-path/B10/B10-C06.md)
+- ✅ [B10-C07 · Respuesta de 90 segundos](01-learning-path/B10/B10-C07.md)
+- ✅ [B10-C08 · Explicación técnica](01-learning-path/B10/B10-C08.md)
+- ✅ [B10-C09 · Escucha de repreguntas](01-learning-path/B10/B10-C09.md)
+- ✅ [B10-C10 · Retroalimentación](01-learning-path/B10/B10-C10.md)
 
 ### B11 — Habilidades sociales
 

@@ -1,53 +1,18 @@
 # B10 — Comunicación
 
-Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B10-C01 — Síntesis
-**Objetivo:** comprender y aplicar síntesis en un proceso de selección.
-**Práctica:** analizar un ejemplo de síntesis, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+| Clase | Tema |
+|---|---|
+| [B10-C01](B10-C01.md) | Síntesis |
+| [B10-C02](B10-C02.md) | Lenguaje claro |
+| [B10-C03](B10-C03.md) | Comunicación no verbal |
+| [B10-C04](B10-C04.md) | Pausas |
+| [B10-C05](B10-C05.md) | Respuesta de 30 segundos |
+| [B10-C06](B10-C06.md) | Respuesta de 60 segundos |
+| [B10-C07](B10-C07.md) | Respuesta de 90 segundos |
+| [B10-C08](B10-C08.md) | Explicación técnica |
+| [B10-C09](B10-C09.md) | Escucha de repreguntas |
+| [B10-C10](B10-C10.md) | Retroalimentación |
 
-## B10-C02 — Lenguaje claro
-**Objetivo:** comprender y aplicar lenguaje claro en un proceso de selección.
-**Práctica:** analizar un ejemplo de lenguaje claro, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C03 — Comunicación no verbal
-**Objetivo:** comprender y aplicar comunicación no verbal en un proceso de selección.
-**Práctica:** analizar un ejemplo de comunicación no verbal, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C04 — Pausas
-**Objetivo:** comprender y aplicar pausas en un proceso de selección.
-**Práctica:** analizar un ejemplo de pausas, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C05 — Respuesta de 30 segundos
-**Objetivo:** comprender y aplicar respuesta de 30 segundos en un proceso de selección.
-**Práctica:** analizar un ejemplo de respuesta de 30 segundos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C06 — Respuesta de 60 segundos
-**Objetivo:** comprender y aplicar respuesta de 60 segundos en un proceso de selección.
-**Práctica:** analizar un ejemplo de respuesta de 60 segundos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C07 — Respuesta de 90 segundos
-**Objetivo:** comprender y aplicar respuesta de 90 segundos en un proceso de selección.
-**Práctica:** analizar un ejemplo de respuesta de 90 segundos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C08 — Explicación técnica
-**Objetivo:** comprender y aplicar explicación técnica en un proceso de selección.
-**Práctica:** analizar un ejemplo de explicación técnica, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C09 — Escucha de repreguntas
-**Objetivo:** comprender y aplicar escucha de repreguntas en un proceso de selección.
-**Práctica:** analizar un ejemplo de escucha de repreguntas, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B10-C10 — Retroalimentación
-**Objetivo:** comprender y aplicar retroalimentación en un proceso de selección.
-**Práctica:** analizar un ejemplo de retroalimentación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+[← Malla](../README.md)
