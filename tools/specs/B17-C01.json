@@ -1,1 +1,22 @@
-{"titulo": "Cuatro preguntas del marco", "forma": "flow", "items": [["Organismo", "Qué institución es y qué estatuto la rige"], ["Vínculo", "Planta, contrata, honorarios o Código del Trabajo"], ["Vía de ingreso", "Concurso, proceso de selección, ADP u otra"], ["Control", "Quién decide, qué queda escrito y dónde reclamar"]]}
+{
+ "titulo": "De queja a problema",
+ "forma": "funnel",
+ "items": [
+  [
+   "Síntoma",
+   "Lo que alguien reclama, en sus palabras"
+  ],
+  [
+   "Brecha",
+   "Lo actual frente a lo esperado, con medida"
+  ],
+  [
+   "Alcance",
+   "Dónde, cuándo, a quién y qué queda fuera"
+  ],
+  [
+   "Enunciado",
+   "Frase verificable y sin solución incluida"
+  ]
+ ]
+}

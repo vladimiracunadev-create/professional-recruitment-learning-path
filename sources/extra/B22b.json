@@ -1,7 +1,6 @@
 {
-  "b22b_landiskoch1977": {"cita": "Landis, J. R., & Koch, G. G. (1977). The measurement of observer agreement for categorical data. Biometrics, 33(1), 159–174.", "url": "https://doi.org/10.2307/2529310"},
-  "b22b_cohen1968": {"cita": "Cohen, J. (1968). Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit. Psychological Bulletin, 70(4), 213–220.", "url": "https://doi.org/10.1037/h0026256"},
-  "b22b_fleiss1971": {"cita": "Fleiss, J. L. (1971). Measuring nominal scale agreement among many raters. Psychological Bulletin, 76(5), 378–382.", "url": "https://doi.org/10.1037/h0031619"},
-  "b22b_feinstein1990": {"cita": "Feinstein, A. R., & Cicchetti, D. V. (1990). High agreement but low kappa: I. The problems of two paradoxes. Journal of Clinical Epidemiology, 43(6), 543–549.", "url": "https://doi.org/10.1016/0895-4356(90)90158-l"},
-  "b22b_asher1974": {"cita": "Asher, J. J., & Sciarrino, J. A. (1974). Realistic work sample tests: A review. Personnel Psychology, 27(4), 519–533.", "url": "https://doi.org/10.1111/j.1744-6570.1974.tb01173.x"}
+  "b19b_dfl4": {"cita": "Chile. DFL 4 de 2022 (Economía), texto refundido de la Ley 19.039 de Propiedad Industrial, arts. 86 a 88 (secreto comercial). BCN LeyChile. Consultado el 04-12-2026.", "url": "https://www.bcn.cl/leychile/navegar?idNorma=1179684"},
+  "b19b_dt541": {"cita": "Dirección del Trabajo (Chile). Dictamen ORD. N° 541/24, de 11-08-2025, sobre no discriminación, datos personales y ofertas de empleo. Consultado el 04-12-2026.", "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-128171.html"},
+  "b19b_dt3840": {"cita": "Dirección del Trabajo (Chile). Dictamen ORD. N° 3840/194, de 18-11-2002, sobre exigencia de certificado de antecedentes. Consultado el 04-12-2026.", "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-63542.html"},
+  "b19b_dt3448": {"cita": "Dirección del Trabajo (Chile). Dictamen ORD. N° 3448/168, de 12-09-2001, sobre certificados de Dicom para postular a un empleo. Consultado el 04-12-2026.", "url": "https://dt.gob.cl/legislacion/1624/w3-article-62738.html"}
 }

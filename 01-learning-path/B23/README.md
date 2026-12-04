@@ -1,18 +1,12 @@
-# B23 — Simulación y mejora
+# B23 — Inclusión y trayectorias diversas
 
-**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
+**Estado: en construcción** · 0 de 4 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
 
-| Clase | Tema |
-|---|---|
-| [B23-C01](B23-C01.md) | Diagnóstico |
-| [B23-C02](B23-C02.md) | Simulación breve |
-| [B23-C03](B23-C03.md) | Simulación conductual |
-| [B23-C04](B23-C04.md) | Simulación técnica |
-| [B23-C05](B23-C05.md) | Simulación pública |
-| [B23-C06](B23-C06.md) | Repreguntas |
-| [B23-C07](B23-C07.md) | Panel |
-| [B23-C08](B23-C08.md) | Autoevaluación |
-| [B23-C09](B23-C09.md) | Plan de mejora |
-| [B23-C10](B23-C10.md) | Proyecto final |
+| Clase | Tema | Estado |
+|---|---|---|
+| B23-C01 | Inclusión laboral por cuota: Ley 21.015 y reforma. Obligación, cálculo y vías de cumplimiento. | 🚧 |
+| B23-C02 | Edad en la selección, de jóvenes a mayores. Reemplazar estereotipos de edad por evidencia. | 🚧 |
+| B23-C03 | Identidad de género, orientación sexual y pueblos originarios. Trato, datos y filtros indebidos. | 🚧 |
+| B23-C04 | Adolescentes y primer ingreso protegido. Qué puede ofrecerse y exigirse a menores de 18. | 🚧 |
 
 [← Malla](../README.md)

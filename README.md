@@ -2,7 +2,7 @@
 
 # 🎯 Professional Recruitment Learning Path
 
-## **263 clases desarrolladas · 26 bloques · 6 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
+## **391 clases en 32 bloques · 8 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
 
 **Programa abierto en español para comprender la selección de personas, reunir evidencia propia,
 comunicarla, demostrarla, decidir e ingresar con honestidad.**
@@ -10,7 +10,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![CI](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml)
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
-[![Malla](https://img.shields.io/badge/malla-263%20clases%20·%2026%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
+[![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
 [![Desarrolladas](https://img.shields.io/badge/desarrolladas-263-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **Completo.** 263 clases desarrolladas, 1.098.985 palabras. Falta la [revisión experta](docs/REVISION_PENDIENTE.md).
+> **En construcción.** 263 de 391 clases desarrolladas (1.099.022 palabras); 1 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -44,8 +44,9 @@ DECIDIR → NEGOCIAR → INCORPORARSE → EVOLUCIONAR**.
 
 ```mermaid
 flowchart LR
-  E1[1 · Comprender el sistema] --> E2[2 · Ordenar evidencia] --> E3[3 · Responder y comunicar]
-  E3 --> E4[4 · Demostrar] --> E5[5 · Contextos y derechos] --> E6[6 · Decidir y evolucionar]
+  E1[1 · Comprender] --> E2[2 · Ordenar evidencia] --> E3[3 · Comunicar] --> E4[4 · Demostrar]
+  E4 --> E5[5 · Contextos y derechos] --> E6[6 · Decidir y evolucionar]
+  E6 --> E7[7 · Diseñar y conducir] --> E8[8 · Integrar y mejorar]
 ```
 
 Cada clase tiene al menos 3.000 palabras y las mismas secciones:
@@ -71,12 +72,12 @@ El programa no depende de un autor, una empresa ni un portal de empleo:
 | uso de pruebas | [International Test Commission](https://www.intestcom.org/page/16) | B13 |
 | accesibilidad | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | B12 |
 | discapacidad en el trabajo | [OIT](https://www.ilo.org/resource/managing-disability-workplace) | B12 |
-| gestión de riesgos | [ISO 31000](https://www.iso.org/standard/65694.html) | B16 |
-| IA responsable | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | B21 |
-| trabajo en Chile | [Código del Trabajo](https://www.bcn.cl/leychile/navegar?idNorma=207436) | B19, B24, B25, B26 |
-| no discriminación | [Ley 20.609](https://www.bcn.cl/leychile/navegar?idLey=20609) | B19 |
-| datos personales | [Ley 19.628](https://www.bcn.cl/leychile/navegar?idLey=19628) y [Ley 21.719](https://www.bcn.cl/leychile/navegar?idNorma=1209272) | B19, B21 |
-| empleo público | [Estatuto Administrativo](https://www.bcn.cl/leychile/navegar?idNorma=236392) y [reglamento de concursos](https://www.bcn.cl/leychile/navegar?idNorma=229098) | B17 |
+| gestión de riesgos | [ISO 31000](https://www.iso.org/standard/65694.html) | B17 |
+| IA responsable | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | B30 |
+| trabajo en Chile | [Código del Trabajo](https://www.bcn.cl/leychile/navegar?idNorma=207436) | B22, B24, B25, B26 |
+| no discriminación | [Ley 20.609](https://www.bcn.cl/leychile/navegar?idLey=20609) | B22 |
+| datos personales | [Ley 19.628](https://www.bcn.cl/leychile/navegar?idLey=19628) y [Ley 21.719](https://www.bcn.cl/leychile/navegar?idNorma=1209272) | B22, B30 |
+| empleo público | [Estatuto Administrativo](https://www.bcn.cl/leychile/navegar?idNorma=236392) y [reglamento de concursos](https://www.bcn.cl/leychile/navegar?idNorma=229098) | B18 |
 
 > Las referencias orientan y respaldan; no se reproduce el texto protegido de normas ni artículos.
 > Las normas cambian: confirma siempre la versión vigente.
@@ -93,67 +94,83 @@ Las fuentes se guardan como datos auditables, no como bibliografía decorativa. 
 Los datos bibliográficos se consultaron principalmente en Crossref. Una fuente asignada **no demuestra**
 que cada afirmación esté sustentada por ella: esa revisión está pendiente.
 
-## 🗂️ Los 26 bloques, numerados de B01 a B26
+## 🗂️ Los 32 bloques, numerados de B01 a B32
 
-La numeración sigue el orden de estudio, sin saltos entre etapas.
+La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque tiene el tamaño que pide su materia.
 
 ### Etapa 1 · Comprender el sistema
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B01](01-learning-path/B01/README.md) | Fundamentos del reclutamiento | [C01](01-learning-path/B01/B01-C01.md)–[C13](01-learning-path/B01/B01-C13.md) · 13 | proceso, perfil, fuentes, entrevista, decisión y equidad |
-| [B02](01-learning-path/B02/README.md) | Psicología laboral | [C01](01-learning-path/B02/B02-C01.md)–[C10](01-learning-path/B02/B02-C10.md) · 10 | conducta, medición, motivación y límites de la psicología aplicada |
-| [B03](01-learning-path/B03/README.md) | Competencias | [C01](01-learning-path/B03/B03-C01.md)–[C10](01-learning-path/B03/B03-C10.md) · 10 | modelar competencias y observarlas con evidencia |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B01](01-learning-path/B01/README.md) | Fundamentos del proceso de selección | 13 de 15 | proceso, perfil, fuentes, entrevista, decisión y equidad |
+| [B02](01-learning-path/B02/README.md) | Psicología laboral | 10 de 11 | conducta, medición, motivación y límites de la psicología aplicada |
+| [B03](01-learning-path/B03/README.md) | Competencias | 10 de 12 | modelar competencias y observarlas con evidencia |
 
 ### Etapa 2 · Conocerse y ordenar evidencia
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B04](01-learning-path/B04/README.md) | Autoconocimiento | [C01](01-learning-path/B04/B04-C01.md)–[C10](01-learning-path/B04/B04-C10.md) · 10 | fortalezas, brechas, valores y preferencias |
-| [B05](01-learning-path/B05/README.md) | Experiencias profesionales | [C01](01-learning-path/B05/B05-C01.md)–[C10](01-learning-path/B05/B05-C10.md) · 10 | convertir la trayectoria en episodios verificables |
-| [B06](01-learning-path/B06/README.md) | CV y marca | [C01](01-learning-path/B06/B06-C01.md)–[C10](01-learning-path/B06/B06-C10.md) · 10 | currículum, perfil profesional y portafolio |
-| [B07](01-learning-path/B07/README.md) | Estrategia de búsqueda de empleo | [C01](01-learning-path/B07/B07-C01.md)–[C10](01-learning-path/B07/B07-C10.md) · 10 | foco, mercado, priorización, seguimiento y fraudes |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B04](01-learning-path/B04/README.md) | Autoconocimiento | 10 de 10 | fortalezas, brechas, valores y preferencias |
+| [B05](01-learning-path/B05/README.md) | Experiencias profesionales y evidencia | 10 de 12 | convertir la trayectoria en episodios verificables |
+| [B06](01-learning-path/B06/README.md) | CV y marca profesional | 10 de 11 | currículum, perfil profesional y portafolio |
+| [B07](01-learning-path/B07/README.md) | Estrategia de búsqueda de empleo | 10 de 14 | foco, mercado, priorización, seguimiento y fraudes |
 
 ### Etapa 3 · Responder y comunicar
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B08](01-learning-path/B08/README.md) | Entrevistas | [C01](01-learning-path/B08/B08-C01.md)–[C10](01-learning-path/B08/B08-C10.md) · 10 | formatos, preparación y desarrollo de la entrevista |
-| [B09](01-learning-path/B09/README.md) | Métodos de respuesta | [C01](01-learning-path/B09/B09-C01.md)–[C10](01-learning-path/B09/B09-C10.md) · 10 | estructuras de respuesta y cuándo usar cada una |
-| [B10](01-learning-path/B10/README.md) | Comunicación | [C01](01-learning-path/B10/B10-C01.md)–[C10](01-learning-path/B10/B10-C10.md) · 10 | claridad, escucha, voz y presentación |
-| [B11](01-learning-path/B11/README.md) | Habilidades sociales | [C01](01-learning-path/B11/B11-C01.md)–[C10](01-learning-path/B11/B11-C10.md) · 10 | autocontrol, empatía, asertividad y límites |
-| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | [C01](01-learning-path/B12/B12-C01.md)–[C10](01-learning-path/B12/B12-C10.md) · 10 | cámara, teléfono, video asíncrono y accesibilidad |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B08](01-learning-path/B08/README.md) | Formatos de entrevista | 9 de 10 | formatos, preparación y desarrollo de la entrevista |
+| [B09](01-learning-path/B09/README.md) | Métodos de respuesta | 10 de 12 | estructuras de respuesta y cuándo usar cada una |
+| [B10](01-learning-path/B10/README.md) | Comunicación | 10 de 14 | claridad, escucha, voz y presentación |
+| [B11](01-learning-path/B11/README.md) | Habilidades sociales y autorregulación | 10 de 14 | autocontrol, empatía, asertividad y límites |
+| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | 10 de 14 | cámara, teléfono, video asíncrono y accesibilidad |
 
 ### Etapa 4 · Demostrar en evaluaciones
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | [C01](01-learning-path/B13/B13-C01.md)–[C10](01-learning-path/B13/B13-C10.md) · 10 | psicometría, instrumentos y derechos ante evaluaciones |
-| [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | [C01](01-learning-path/B14/B14-C01.md)–[C10](01-learning-path/B14/B14-C10.md) · 10 | resolver, probar, documentar y defender una tarea |
-| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [C01](01-learning-path/B15/B15-C01.md)–[C10](01-learning-path/B15/B15-C10.md) · 10 | programación, datos, arquitectura, seguridad e IA |
-| [B16](01-learning-path/B16/README.md) | Casos prácticos | [C01](01-learning-path/B16/B16-C01.md)–[C10](01-learning-path/B16/B16-C10.md) · 10 | del problema a la decisión, con un caso conductor |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | 10 de 19 | psicometría, instrumentos y derechos ante evaluaciones |
+| [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | 10 de 13 | resolver, probar, documentar y defender una tarea |
+| [B15](01-learning-path/B15/README.md) | Entrevistas TI | 10 de 17 | programación, datos, arquitectura, seguridad e IA |
+| [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | 0 de 8 | preparar la evaluación según la familia ocupacional |
+| [B17](01-learning-path/B17/README.md) | Casos prácticos | 10 de 13 | del problema a la decisión, con un caso conductor |
 
 ### Etapa 5 · Contextos y derechos
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B17](01-learning-path/B17/README.md) | Estado chileno | [C01](01-learning-path/B17/B17-C01.md)–[C10](01-learning-path/B17/B17-C10.md) · 10 | concursos públicos, bases, comisión y probidad |
-| [B18](01-learning-path/B18/README.md) | Sector privado | [C01](01-learning-path/B18/B18-C01.md)–[C10](01-learning-path/B18/B18-C10.md) · 10 | empresa, interlocutores, referencias, oferta |
-| [B19](01-learning-path/B19/README.md) | Derechos, ética e integridad | [C01](01-learning-path/B19/B19-C01.md)–[C10](01-learning-path/B19/B19-C10.md) · 10 | antidiscriminación, datos, veracidad y reclamos |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | 10 de 13 | concursos públicos, bases, comisión y probidad |
+| [B19](01-learning-path/B19/README.md) | Empleo público: regímenes especiales | 0 de 7 | particularidades de municipios, salud, educación y empresas públicas |
+| [B20](01-learning-path/B20/README.md) | Sector privado y tipos de organización | 10 de 13 | empresa, interlocutores, referencias, oferta |
+| [B21](01-learning-path/B21/README.md) | Contratos y trabajo no estándar | 0 de 4 | contextos distintos del empleo dependiente en una empresa |
+| [B22](01-learning-path/B22/README.md) | Derechos, ética e integridad | 10 de 14 | antidiscriminación, datos, veracidad y reclamos |
+| [B23](01-learning-path/B23/README.md) | Inclusión y trayectorias diversas | 0 de 4 | derechos de grupos y situaciones con reglas propias |
 
 ### Etapa 6 · Decidir, ingresar y evolucionar
 
-| Bloque | Tema | Clases | Foco |
-|---:|---|---|---|
-| [B20](01-learning-path/B20/README.md) | Liderazgo y conflictos | [C01](01-learning-path/B20/B20-C01.md)–[C10](01-learning-path/B20/B20-C10.md) · 10 | delegación, desacuerdos, feedback y responsabilidad |
-| [B21](01-learning-path/B21/README.md) | IA y selección | [C01](01-learning-path/B21/B21-C01.md)–[C10](01-learning-path/B21/B21-C10.md) · 10 | usar IA con verificación, privacidad y control humano |
-| [B22](01-learning-path/B22/README.md) | Diseño de selección | [C01](01-learning-path/B22/B22-C01.md)–[C10](01-learning-path/B22/B22-C10.md) · 10 | diseñar un proceso consistente, equitativo y auditable |
-| [B23](01-learning-path/B23/README.md) | Simulación y mejora | [C01](01-learning-path/B23/B23-C01.md)–[C10](01-learning-path/B23/B23-C10.md) · 10 | guiones de práctica, rúbricas y plan de mejora |
-| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | [C01](01-learning-path/B24/B24-C01.md)–[C10](01-learning-path/B24/B24-C10.md) · 10 | compensación, rangos, concesiones y oferta escrita |
-| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | [C01](01-learning-path/B25/B25-C01.md)–[C10](01-learning-path/B25/B25-C10.md) · 10 | expectativas, primeras contribuciones y revisión |
-| [B26](01-learning-path/B26/README.md) | Transiciones de carrera | [C01](01-learning-path/B26/B26-C01.md)–[C10](01-learning-path/B26/B26-C10.md) · 10 | primer empleo, cambio de área, pausas y evolución |
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | 10 de 16 | compensación, rangos, concesiones y oferta escrita |
+| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | 10 de 14 | expectativas, primeras contribuciones y revisión |
+| [B26](01-learning-path/B26/README.md) | Transiciones de carrera | 10 de 18 | primer empleo, cambio de área, pausas y evolución |
+| [B27](01-learning-path/B27/README.md) | Liderazgo y conflictos | 10 de 11 | delegación, desacuerdos, feedback y responsabilidad |
 
-➡️ [Abrir el índice plano con enlaces a las 263 clases](CURRICULUM.md).
+### Etapa 7 · Diseñar y conducir la selección
+
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B28](01-learning-path/B28/README.md) | Atracción y gestión del reclutamiento | 0 de 8 | decidir qué seleccionar y por qué antes de diseñar |
+| [B29](01-learning-path/B29/README.md) | Diseño de selección | 10 de 16 | diseñar un proceso consistente, equitativo y auditable |
+| [B30](01-learning-path/B30/README.md) | IA y selección | 10 de 14 | usar IA con verificación, privacidad y control humano |
+| [B31](01-learning-path/B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | 0 de 7 | conducir el proceso y responder por él |
+
+### Etapa 8 · Integrar y mejorar
+
+| Bloque | Tema | Desarrolladas | Foco |
+|---:|---|---:|---|
+| [B32](01-learning-path/B32/README.md) | Simulación y mejora | 11 de 13 | guiones de práctica, rúbricas y plan de mejora |
+
+➡️ [Abrir el índice plano con las 391 clases](CURRICULUM.md).
 
 ## 🧪 Práctica y material de apoyo
 
@@ -194,7 +211,7 @@ Se genera desde este repositorio en cada cambio de `main`.
 2. Sigue las etapas; una ruta abreviada no elimina los fundamentos.
 3. Haz la práctica de cada clase con **tu** evidencia, guardada fuera del repositorio público.
 4. Compara tu entrega con la rúbrica y abre las fuentes: leer no sustituye practicar.
-5. Ensaya con el simulador y con [B23](01-learning-path/B23/README.md).
+5. Ensaya con el simulador y con [B32](01-learning-path/B32/README.md).
 6. Antes de usar una regla o una cifra en una decisión real, confírmala en su fuente oficial.
 
 ```bash
@@ -209,10 +226,10 @@ Reutilizan las mismas clases y cambian el orden de interés. No son cursos separ
 |---|---|---|
 | 🌱 **Busco mi primer empleo** | [B04](01-learning-path/B04/README.md) · [B05](01-learning-path/B05/README.md) · [B06](01-learning-path/B06/README.md) · [B07](01-learning-path/B07/README.md) · [B08](01-learning-path/B08/README.md) · [B09](01-learning-path/B09/README.md) · [B26](01-learning-path/B26/README.md) | un currículum y cinco episodios propios contados con evidencia |
 | 🔁 **Cambio de área o regreso al trabajo** | [B03](01-learning-path/B03/README.md) · [B04](01-learning-path/B04/README.md) · [B05](01-learning-path/B05/README.md) · [B07](01-learning-path/B07/README.md) · [B26](01-learning-path/B26/README.md) | una matriz de competencias transferibles y un plan de transición |
-| 💻 **Postulo a cargos TI** | [B09](01-learning-path/B09/README.md) · [B14](01-learning-path/B14/README.md) · [B15](01-learning-path/B15/README.md) · [B16](01-learning-path/B16/README.md) · [B21](01-learning-path/B21/README.md) · [B23](01-learning-path/B23/README.md) | una tarea técnica reproducible y su defensa oral |
-| 🏛️ **Concurso del Estado chileno** | [B08](01-learning-path/B08/README.md) · [B09](01-learning-path/B09/README.md) · [B13](01-learning-path/B13/README.md) · [B17](01-learning-path/B17/README.md) · [B19](01-learning-path/B19/README.md) · [B23](01-learning-path/B23/README.md) | una matriz requisito–documento–evidencia de unas bases reales, guardada en privado |
-| 🧭 **Aspiro a liderar** | [B10](01-learning-path/B10/README.md) · [B11](01-learning-path/B11/README.md) · [B20](01-learning-path/B20/README.md) · [B24](01-learning-path/B24/README.md) · [B25](01-learning-path/B25/README.md) | tres decisiones difíciles narradas con responsabilidad propia |
-| 🔎 **Selecciono o entrevisto personas** | [B01](01-learning-path/B01/README.md) · [B02](01-learning-path/B02/README.md) · [B03](01-learning-path/B03/README.md) · [B13](01-learning-path/B13/README.md) · [B19](01-learning-path/B19/README.md) · [B22](01-learning-path/B22/README.md) | una pauta estructurada con anclajes, registro de decisión y auditoría |
+| 💻 **Postulo a cargos TI** | [B09](01-learning-path/B09/README.md) · [B14](01-learning-path/B14/README.md) · [B15](01-learning-path/B15/README.md) · [B17](01-learning-path/B17/README.md) · [B30](01-learning-path/B30/README.md) · [B32](01-learning-path/B32/README.md) | una tarea técnica reproducible y su defensa oral |
+| 🏛️ **Concurso del Estado chileno** | [B08](01-learning-path/B08/README.md) · [B09](01-learning-path/B09/README.md) · [B13](01-learning-path/B13/README.md) · [B18](01-learning-path/B18/README.md) · [B22](01-learning-path/B22/README.md) · [B32](01-learning-path/B32/README.md) | una matriz requisito–documento–evidencia de unas bases reales, guardada en privado |
+| 🧭 **Aspiro a liderar** | [B10](01-learning-path/B10/README.md) · [B11](01-learning-path/B11/README.md) · [B27](01-learning-path/B27/README.md) · [B24](01-learning-path/B24/README.md) · [B25](01-learning-path/B25/README.md) | tres decisiones difíciles narradas con responsabilidad propia |
+| 🔎 **Selecciono o entrevisto personas** | [B01](01-learning-path/B01/README.md) · [B02](01-learning-path/B02/README.md) · [B03](01-learning-path/B03/README.md) · [B13](01-learning-path/B13/README.md) · [B22](01-learning-path/B22/README.md) · [B29](01-learning-path/B29/README.md) | una pauta estructurada con anclajes, registro de decisión y auditoría |
 
 <details>
 <summary>Clases por donde empezar — 🌱 Busco mi primer empleo</summary>
@@ -230,8 +247,8 @@ Reutilizan las mismas clases y cambian el orden de interés. No son cursos separ
 
 - [B03-C01 · Definición de competencia](01-learning-path/B03/B03-C01.md)
 - [B07-C01 · Objetivo profesional](01-learning-path/B07/B07-C01.md)
-- [B26-C02 · Cambio de área](01-learning-path/B26/B26-C02.md)
-- [B26-C03 · Pausas laborales](01-learning-path/B26/B26-C03.md)
+- [B26-C05 · Cambio de área](01-learning-path/B26/B26-C05.md)
+- [B26-C07 · Pausas laborales](01-learning-path/B26/B26-C07.md)
 
 </details>
 
@@ -239,29 +256,29 @@ Reutilizan las mismas clases y cambian el orden de interés. No son cursos separ
 <summary>Clases por donde empezar — 💻 Postulo a cargos TI</summary>
 
 - [B14-C01 · Lectura del enunciado](01-learning-path/B14/B14-C01.md)
-- [B14-C09 · Defensa oral](01-learning-path/B14/B14-C09.md)
+- [B14-C12 · Defensa oral](01-learning-path/B14/B14-C12.md)
 - [B15-C01 · Programación](01-learning-path/B15/B15-C01.md)
-- [B15-C08 · Diseño de sistemas](01-learning-path/B15/B15-C08.md)
-- [B23-C04 · Simulación técnica](01-learning-path/B23/B23-C04.md)
+- [B15-C09 · Diseño de sistemas](01-learning-path/B15/B15-C09.md)
+- [B32-C05 · Simulación técnica](01-learning-path/B32/B32-C05.md)
 
 </details>
 
 <details>
 <summary>Clases por donde empezar — 🏛️ Concurso del Estado chileno</summary>
 
-- [B17-C03 · Bases concursales](01-learning-path/B17/B17-C03.md)
-- [B17-C04 · Admisibilidad](01-learning-path/B17/B17-C04.md)
-- [B17-C07 · Entrevista por competencias](01-learning-path/B17/B17-C07.md)
-- [B23-C05 · Simulación pública](01-learning-path/B23/B23-C05.md)
+- [B18-C03 · Bases concursales](01-learning-path/B18/B18-C03.md)
+- [B18-C04 · Admisibilidad](01-learning-path/B18/B18-C04.md)
+- [B18-C07 · Entrevista por competencias](01-learning-path/B18/B18-C07.md)
+- [B32-C06 · Simulación pública](01-learning-path/B32/B32-C06.md)
 
 </details>
 
 <details>
 <summary>Clases por donde empezar — 🧭 Aspiro a liderar</summary>
 
-- [B20-C01 · Liderazgo](01-learning-path/B20/B20-C01.md)
-- [B20-C09 · Decisiones difíciles](01-learning-path/B20/B20-C09.md)
-- [B24-C04 · Piso, objetivo y alternativa](01-learning-path/B24/B24-C04.md)
+- [B27-C01 · Liderazgo](01-learning-path/B27/B27-C01.md)
+- [B27-C10 · Decisiones difíciles](01-learning-path/B27/B27-C10.md)
+- [B24-C08 · Piso, objetivo y alternativa](01-learning-path/B24/B24-C08.md)
 - [B25-C02 · Expectativas con la jefatura](01-learning-path/B25/B25-C02.md)
 
 </details>
@@ -270,9 +287,9 @@ Reutilizan las mismas clases y cambian el orden de interés. No son cursos separ
 <summary>Clases por donde empezar — 🔎 Selecciono o entrevisto personas</summary>
 
 - [B01-C01 · El ciclo de selección](01-learning-path/B01/B01-C01.md)
-- [B22-C01 · Análisis de cargo](01-learning-path/B22/B22-C01.md)
-- [B22-C04 · Anclajes conductuales](01-learning-path/B22/B22-C04.md)
-- [B22-C10 · Auditoría del proceso de selección](01-learning-path/B22/B22-C10.md)
+- [B29-C01 · Análisis de cargo](01-learning-path/B29/B29-C01.md)
+- [B29-C06 · Anclajes conductuales](01-learning-path/B29/B29-C06.md)
+- [B29-C16 · Auditoría del proceso de selección](01-learning-path/B29/B29-C16.md)
 
 </details>
 
@@ -289,7 +306,7 @@ Cada push y cada pull request a `main` ejecutan tres comprobaciones:
 
 | Comprobación | Qué exige |
 |---|---|
-| [pruebas](15-tests/) | simulador, banco de preguntas, 263 clases y numeración consecutiva |
+| [pruebas](15-tests/) | simulador, banco de preguntas, malla de 391 clases y numeración consecutiva |
 | `tools/build.py --check` | índices, fuentes y navegación sincronizados |
 | `tools/validate.py` | secciones obligatorias, 3.000 palabras, diagrama, fuentes, enlaces y patrones de datos personales |
 
@@ -306,9 +323,9 @@ La CI comprueba estructura, **no exactitud**.
 
 | Superficie | Evidencia verificable |
 |---|---|
-| arquitectura | 6 etapas, 26 bloques y 263 identificadores únicos |
-| clases | 263 desarrolladas (B01–B26) |
-| diagramas | un SVG por clase |
+| arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
+| clases | 263 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
 | portal | generado y desplegado por CI |
@@ -319,7 +336,7 @@ Las cifras actualizadas están en [STATUS.md](STATUS.md).
 ## 🧱 Estructura del repositorio
 
 ```text
-01-learning-path/            malla, 26 bloques, clases y diagramas
+01-learning-path/            malla, 32 bloques, clases y diagramas
 02-competency-framework/     diccionario de competencias
 03-interview-methodologies/  estructuras de respuesta
 04-professional-cases/       plantilla de casos
@@ -347,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 263 clases en 26 bloques;
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (263 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

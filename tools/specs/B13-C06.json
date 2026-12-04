@@ -1,1 +1,26 @@
-{"titulo": "De dónde viene la inconsistencia", "forma": "matrix", "items": [["Momento", "La misma persona en dos ocasiones: estabilidad"], ["Preguntas", "Partes de un mismo instrumento: consistencia interna"], ["Evaluador", "Dos juicios independientes sobre la misma respuesta"], ["Versión", "Formas distintas que deberían ser intercambiables"]]}
+{
+ "titulo": "Un retrato, varias ventanas",
+ "forma": "matrix",
+ "items": [
+  [
+   "Autoinforme",
+   "Cómo la persona se describe"
+  ],
+  [
+   "Observadores",
+   "Lo que otros alcanzaron a ver"
+  ],
+  [
+   "Ejercicio",
+   "Lo que hizo en condiciones comunes"
+  ],
+  [
+   "Entrevista",
+   "Lo que recuerda y relata con ejemplos"
+  ]
+ ],
+ "ejes": [
+  "Quién informa",
+  "Tipo de evidencia"
+ ]
+}

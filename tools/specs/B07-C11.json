@@ -1,0 +1,22 @@
+{
+ "titulo": "Verificar antes de entregar",
+ "forma": "flow",
+ "items": [
+  [
+   "Pausar",
+   "No entregar nada bajo urgencia."
+  ],
+  [
+   "Verificar",
+   "Comprobar por canales que tú eliges."
+  ],
+  [
+   "Minimizar",
+   "Dar solo lo que la etapa requiere."
+  ],
+  [
+   "Decidir",
+   "Continuar, preguntar, detener o reportar."
+  ]
+ ]
+}

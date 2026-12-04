@@ -1,0 +1,5670 @@
+{
+ "version": 2,
+ "resumen": {
+  "clases": 391,
+  "bloques": 32,
+  "etapas": 8,
+  "actuales": 263,
+  "por_accion": {
+   "mantener": 180,
+   "nueva": 128,
+   "ampliar": 81,
+   "mover": 2
+  },
+  "fuente_pendiente": 42
+ },
+ "etapas": [
+  {
+   "numero": 1,
+   "titulo": "Comprender el sistema",
+   "bloques": [
+    {
+     "id": "B01",
+     "titulo": "Fundamentos del proceso de selección",
+     "bloque_anterior": "B01",
+     "clases": [
+      {
+       "id": "B01-C01",
+       "titulo": "El ciclo de selección",
+       "aporte": "Mapa completo del proceso y de quién produce cada documento",
+       "depende_de": [],
+       "origen": [
+        "B01-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Circuito de necesidad a incorporación con el artefacto que sale de cada etapa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C02",
+       "titulo": "Quién interviene: empleador, consultora, servicios transitorios y portal",
+       "aporte": "Distinguir quién contrata, decide, trata datos y paga",
+       "depende_de": [
+        "B01-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de actores contra cuatro responsabilidades",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C03",
+       "titulo": "Análisis de puesto",
+       "aporte": "Obtener tareas y condiciones reales antes de pedir atributos",
+       "depende_de": [
+        "B01-C01"
+       ],
+       "origen": [
+        "B01-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Embudo de fuentes (observación, entrevista, registros) a lista de tareas ponderadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C04",
+       "titulo": "Perfil de cargo",
+       "aporte": "Redactar el perfil como documento acordado y versionado",
+       "depende_de": [
+        "B01-C03"
+       ],
+       "origen": [
+        "B01-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ficha de perfil con cada línea enlazada a una tarea",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C05",
+       "titulo": "Requisitos excluyentes",
+       "aporte": "Someter cada requisito a la prueba de indispensable, deseable o entrenable",
+       "depende_de": [
+        "B01-C04"
+       ],
+       "origen": [
+        "B01-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tamiz de tres mallas por el que caen los requisitos de un cargo ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C06",
+       "titulo": "Fuentes de candidatos y búsqueda de vacantes",
+       "aporte": "Dueña del mapa de canales y su medición, para ambos lados",
+       "depende_de": [
+        "B01-C04"
+       ],
+       "origen": [
+        "B01-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cobertura de canales sobre la población objetivo y a quién no llegan",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C07",
+       "titulo": "Preselección: del aviso a la lista corta",
+       "aporte": "Aplicar criterios iguales y registrar descartes en un caso pequeño",
+       "depende_de": [
+        "B01-C05"
+       ],
+       "origen": [
+        "B01-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tabla de candidaturas con columnas por criterio y motivo de salida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C08",
+       "titulo": "La entrevista inicial",
+       "aporte": "Propósito y límites del primer contacto, remitiendo renta y formato remoto",
+       "depende_de": [
+        "B01-C07"
+       ],
+       "origen": [
+        "B01-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Guion de 20 minutos en franjas con lo que se deja para después",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C09",
+       "titulo": "Etapas eliminatorias",
+       "aporte": "Distinguir filtro de compensación y su efecto en el resultado",
+       "depende_de": [
+        "B01-C07"
+       ],
+       "origen": [
+        "B01-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos rutas paralelas (corte frente a promedio) que eligen personas distintas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C10",
+       "titulo": "Decisión de selección",
+       "aporte": "Integrar evidencias, excepciones y registro; los sesgos quedan en psicología",
+       "depende_de": [
+        "B01-C09"
+       ],
+       "origen": [
+        "B01-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Balanza de evidencias con acta y excepción visible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C11",
+       "titulo": "Seguimiento del proceso",
+       "aporte": "Avisos, plazos y devolución desde quien conduce el proceso",
+       "depende_de": [
+        "B01-C10"
+       ],
+       "origen": [
+        "B01-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Calendario de hitos con el mensaje de cada estado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C12",
+       "titulo": "Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada",
+       "aporte": "Decidir y comunicar interrupciones sin bajar criterios en silencio",
+       "depende_de": [
+        "B01-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de eventos que alteran un proceso y la comunicación debida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C13",
+       "titulo": "Validez y fiabilidad: la pregunta previa",
+       "aporte": "Introducción conceptual sin cálculo para juzgar cualquier evaluación",
+       "depende_de": [
+        "B01-C01"
+       ],
+       "origen": [
+        "B01-C11"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dianas que separan agrupación de disparos y distancia al centro",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C14",
+       "titulo": "Equidad, accesibilidad y datos personales en el proceso",
+       "aporte": "Auditar un proceso básico etapa por etapa",
+       "depende_de": [
+        "B01-C10"
+       ],
+       "origen": [
+        "B01-C12"
+       ],
+       "accion": "mantener",
+       "diagrama": "Embudo con tasas de paso por grupo y puntos de barrera",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B01-C15",
+       "titulo": "Oferta, negociación e incorporación: cerrar el ciclo",
+       "aporte": "Vista panorámica del cierre, con enlaces a las clases dueñas del detalle",
+       "depende_de": [
+        "B01-C10"
+       ],
+       "origen": [
+        "B01-C13"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Secuencia oferta, aceptación, contrato y primer día con responsables",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B02",
+     "titulo": "Psicología laboral",
+     "bloque_anterior": "B02",
+     "clases": [
+      {
+       "id": "B02-C01",
+       "titulo": "Conducta laboral",
+       "aporte": "Distinguir conducta observada de interpretación y contexto",
+       "depende_de": [
+        "B01-C01"
+       ],
+       "origen": [
+        "B02-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Escena ficticia en capas: situación, acción, consecuencia, inferencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C02",
+       "titulo": "El desempeño como criterio: qué se intenta predecir",
+       "aporte": "Definir tarea, desempeño contextual y contraproducente con contaminantes",
+       "depende_de": [
+        "B02-C01",
+        "B01-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Conjuntos superpuestos entre criterio real, medido y contaminación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C03",
+       "titulo": "Motivación",
+       "aporte": "Marcos de motivación y qué no se puede inferir en una entrevista",
+       "depende_de": [
+        "B02-C01"
+       ],
+       "origen": [
+        "B02-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de condiciones del puesto que sostienen o erosionan la motivación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C04",
+       "titulo": "Personalidad y límites",
+       "aporte": "El rasgo como concepto; los instrumentos quedan en psicometría",
+       "depende_de": [
+        "B02-C01"
+       ],
+       "origen": [
+        "B02-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Conducta de dos personas a través de tres situaciones",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C05",
+       "titulo": "Cultura organizacional",
+       "aporte": "Qué es cultura y cómo se observa desde dentro",
+       "depende_de": [
+        "B02-C01"
+       ],
+       "origen": [
+        "B02-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Capas de artefactos, normas declaradas y supuestos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C06",
+       "titulo": "Clima laboral",
+       "aporte": "Percepciones medibles, justicia y satisfacción, distintas de cultura",
+       "depende_de": [
+        "B02-C05"
+       ],
+       "origen": [
+        "B02-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Lectura de una encuesta por equipo con tasa de respuesta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C07",
+       "titulo": "Ajuste persona puesto",
+       "aporte": "Tipos de ajuste y riesgo de confundirlo con afinidad",
+       "depende_de": [
+        "B02-C05",
+        "B01-C04"
+       ],
+       "origen": [
+        "B02-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos ejes de ajuste (tareas y organización) con zona de sesgo por parecido",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C08",
+       "titulo": "Sesgos de evaluación",
+       "aporte": "Reconocer errores de juicio y contramedidas verificables",
+       "depende_de": [
+        "B02-C01"
+       ],
+       "origen": [
+        "B02-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Línea de una entrevista marcando dónde entra cada sesgo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C09",
+       "titulo": "Validez: construir un argumento",
+       "aporte": "Lógica del argumento de validez para inferencias sobre conducta",
+       "depende_de": [
+        "B01-C13",
+        "B02-C02"
+       ],
+       "origen": [
+        "B02-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cadena de inferencias desde la conducta observada hasta la decisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C10",
+       "titulo": "Fiabilidad: de dónde viene el error",
+       "aporte": "Fuentes de inconsistencia en observadores, ocasiones e ítems",
+       "depende_de": [
+        "B01-C13"
+       ],
+       "origen": [
+        "B02-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Descomposición de una puntuación en señal y fuentes de error",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B02-C11",
+       "titulo": "Ética profesional",
+       "aporte": "Principios y conflictos de interés de quien evalúa",
+       "depende_de": [
+        "B02-C08"
+       ],
+       "origen": [
+        "B02-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Triángulo de deberes hacia candidatura, organización y profesión",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B03",
+     "titulo": "Competencias",
+     "bloque_anterior": "B03",
+     "clases": [
+      {
+       "id": "B03-C01",
+       "titulo": "Definición de competencia",
+       "aporte": "Definición operativa frente a rasgo, tarea y conocimiento",
+       "depende_de": [
+        "B01-C04",
+        "B02-C01"
+       ],
+       "origen": [
+        "B03-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Anatomía de una competencia: conocimiento, acción, contexto, resultado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C02",
+       "titulo": "Competencias técnicas",
+       "aporte": "Especificarlas por tareas y estándar",
+       "depende_de": [
+        "B03-C01"
+       ],
+       "origen": [
+        "B03-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Descomposición de una tarea ficticia en operaciones comprobables",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C03",
+       "titulo": "Competencias conductuales",
+       "aporte": "Describir conducta sin juicios de carácter",
+       "depende_de": [
+        "B03-C01",
+        "B02-C01"
+       ],
+       "origen": [
+        "B03-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Columna de adjetivos que se transforman en conductas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C04",
+       "titulo": "Competencias básicas y digitales: el piso que se da por supuesto",
+       "aporte": "Describir exigencias de lectura, cálculo y uso digital proporcionadas",
+       "depende_de": [
+        "B03-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Pirámide de tareas básicas ocultas en un cargo operativo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C05",
+       "titulo": "Indicadores observables",
+       "aporte": "Redactar indicadores que dos personas puedan registrar",
+       "depende_de": [
+        "B03-C03"
+       ],
+       "origen": [
+        "B03-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos observadores marcando el mismo indicador y su desacuerdo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C06",
+       "titulo": "Niveles de dominio",
+       "aporte": "Definir qué cambia entre niveles: autonomía, complejidad, alcance",
+       "depende_de": [
+        "B03-C05"
+       ],
+       "origen": [
+        "B03-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Escalera con las dimensiones que crecen en cada peldaño",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C07",
+       "titulo": "Rúbricas",
+       "aporte": "Construir y probar el instrumento de puntuación sobre esos niveles",
+       "depende_de": [
+        "B03-C06"
+       ],
+       "origen": [
+        "B03-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Rúbrica en uso con descriptores y registro de evidencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C08",
+       "titulo": "Diccionario de competencias",
+       "aporte": "Gobernar definiciones, fronteras y versiones",
+       "depende_de": [
+        "B03-C06"
+       ],
+       "origen": [
+        "B03-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Entrada de diccionario con lo que incluye, excluye y su historial",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C09",
+       "titulo": "Evidencias",
+       "aporte": "Elegir qué prueba cada afirmación y con qué fuerza",
+       "depende_de": [
+        "B03-C05"
+       ],
+       "origen": [
+        "B03-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Matriz competencia por fuente con celdas vacías",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C10",
+       "titulo": "Brechas",
+       "aporte": "Estimar distancia entre perfil y evidencia y planificar cierre",
+       "depende_de": [
+        "B03-C06",
+        "B03-C09"
+       ],
+       "origen": [
+        "B03-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Barras de nivel requerido y demostrado con plan sobre la diferencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C11",
+       "titulo": "Potencial y capacidad de aprender",
+       "aporte": "Separar dominio actual de evidencia de aprendizaje",
+       "depende_de": [
+        "B03-C10",
+        "B02-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dos curvas de aprendizaje con distinto punto de partida y pendiente",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C12",
+       "titulo": "Mapa del cargo",
+       "aporte": "Seleccionar y relacionar pocas competencias para un cargo",
+       "depende_de": [
+        "B03-C08",
+        "B03-C10"
+       ],
+       "origen": [
+        "B03-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa radial del cargo ficticio con pesos",
+       "fuente_pendiente": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Conocerse y ordenar evidencia",
+   "bloques": [
+    {
+     "id": "B04",
+     "titulo": "Autoconocimiento",
+     "bloque_anterior": "B04",
+     "clases": [
+      {
+       "id": "B04-C01",
+       "titulo": "Historia profesional",
+       "aporte": "Reconstruir la trayectoria como materia prima",
+       "depende_de": [
+        "B03-C01"
+       ],
+       "origen": [
+        "B04-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Río de etapas con afluentes de estudio, trabajo y vida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C02",
+       "titulo": "Inventario de habilidades",
+       "aporte": "Listar habilidades con respaldo y vigencia",
+       "depende_de": [
+        "B04-C01",
+        "B03-C09"
+       ],
+       "origen": [
+        "B04-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Estantería de habilidades ordenada por evidencia disponible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C03",
+       "titulo": "Valores",
+       "aporte": "Priorizar valores y traducirlos en criterios de elección",
+       "depende_de": [
+        "B04-C01"
+       ],
+       "origen": [
+        "B04-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Círculo de valores en tensión con elecciones forzadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C04",
+       "titulo": "Intereses",
+       "aporte": "Explorar intereses sin confundirlos con capacidad",
+       "depende_de": [
+        "B04-C01"
+       ],
+       "origen": [
+        "B04-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Hexágono de intereses con perfil ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C05",
+       "titulo": "Fortalezas",
+       "aporte": "Contrastar una fortaleza con resultados y reconocer su exceso",
+       "depende_de": [
+        "B04-C02",
+        "B03-C05"
+       ],
+       "origen": [
+        "B04-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Curva de una fortaleza que rinde menos al sobreusarse",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C06",
+       "titulo": "Debilidades",
+       "aporte": "Elegir una limitación real y un plan comprobable",
+       "depende_de": [
+        "B04-C05"
+       ],
+       "origen": [
+        "B04-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Matriz de impacto en el cargo y posibilidad de cambio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C07",
+       "titulo": "Logros: encontrarlos",
+       "aporte": "Descubrir logros no evidentes en la propia historia; la medición queda en B05",
+       "depende_de": [
+        "B04-C01"
+       ],
+       "origen": [
+        "B04-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Red de preguntas de exploración sobre un año de trabajo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C08",
+       "titulo": "Errores: el inventario personal",
+       "aporte": "Seleccionar qué errores son narrables y qué se aprendió; el relato queda en B05",
+       "depende_de": [
+        "B04-C01"
+       ],
+       "origen": [
+        "B04-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Filtro de errores por gravedad, aprendizaje y confidencialidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C09",
+       "titulo": "Objetivos",
+       "aporte": "Fijar objetivos de desarrollo con criterio de revisión",
+       "depende_de": [
+        "B04-C03",
+        "B04-C04",
+        "B04-C05"
+       ],
+       "origen": [
+        "B04-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Árbol de objetivo a hitos con condiciones de salida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B04-C10",
+       "titulo": "Presentación personal",
+       "aporte": "Síntesis inicial adaptada a un destinatario",
+       "depende_de": [
+        "B04-C09"
+       ],
+       "origen": [
+        "B04-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tres tarjetas del mismo perfil para tres audiencias",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B05",
+     "titulo": "Experiencias profesionales y evidencia",
+     "bloque_anterior": "B05",
+     "clases": [
+      {
+       "id": "B05-C01",
+       "titulo": "Línea temporal",
+       "aporte": "Ordenar episodios con fechas, rol y huecos",
+       "depende_de": [
+        "B04-C01"
+       ],
+       "origen": [
+        "B05-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cronología con solapes y vacíos marcados",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C02",
+       "titulo": "Incidentes críticos",
+       "aporte": "Fichar un episodio con nivel de respaldo",
+       "depende_de": [
+        "B05-C01",
+        "B03-C09"
+       ],
+       "origen": [
+        "B05-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Ficha ampliada de un incidente con marcas de respaldo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C03",
+       "titulo": "Casos de éxito",
+       "aporte": "Construir el caso completo: situación, decisiones y aporte propio",
+       "depende_de": [
+        "B05-C02",
+        "B04-C07"
+       ],
+       "origen": [
+        "B05-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Reparto de contribuciones de un equipo ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C04",
+       "titulo": "Casos de error",
+       "aporte": "Documentar el caso: contención, causa y reparación",
+       "depende_de": [
+        "B05-C02",
+        "B04-C08"
+       ],
+       "origen": [
+        "B05-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Bucle error, contención, causa, cambio verificado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C05",
+       "titulo": "Conflictos",
+       "aporte": "Describir posiciones e intereses sin villanos",
+       "depende_de": [
+        "B05-C02"
+       ],
+       "origen": [
+        "B05-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Icebergs de dos partes con posiciones visibles e intereses",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C06",
+       "titulo": "Coordinación",
+       "aporte": "Mostrar el aporte en trabajo interdependiente",
+       "depende_de": [
+        "B05-C02"
+       ],
+       "origen": [
+        "B05-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Red de dependencias con el nodo propio resaltado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C07",
+       "titulo": "Resultados medibles",
+       "aporte": "Dueña de línea base, métrica y atribución",
+       "depende_de": [
+        "B05-C03"
+       ],
+       "origen": [
+        "B05-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Cascada de línea base a resultado separando efectos externos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C08",
+       "titulo": "Evidencia documental",
+       "aporte": "Respaldar afirmaciones y su cadena de custodia",
+       "depende_de": [
+        "B05-C07"
+       ],
+       "origen": [
+        "B05-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Árbol afirmación, documento, quién puede verificarlo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C09",
+       "titulo": "Anonimización",
+       "aporte": "Publicar sin exponer a terceros",
+       "depende_de": [
+        "B05-C08"
+       ],
+       "origen": [
+        "B05-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Documento ficticio antes y después con riesgo residual",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C10",
+       "titulo": "Portafolio de evidencia profesional",
+       "aporte": "Curar piezas de cualquier oficio ligadas a competencias",
+       "depende_de": [
+        "B05-C09"
+       ],
+       "origen": [
+        "B05-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Índice de portafolio donde cada pieza apunta a una competencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C11",
+       "titulo": "Certificaciones, licencias y habilitaciones",
+       "aporte": "Distinguir habilitación legal, competencia certificada y curso; verificar vigencia",
+       "depende_de": [
+        "B04-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tres puertas de acreditación con emisor y vigencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B05-C12",
+       "titulo": "Experiencia informal o de plataforma como evidencia",
+       "aporte": "Fichas verificables cuando no hubo jefatura ni contrato",
+       "depende_de": [
+        "B05-C02",
+        "B05-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cadena de rastros de un encargo hasta una ficha",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B06",
+     "titulo": "CV y marca profesional",
+     "bloque_anterior": "B06",
+     "clases": [
+      {
+       "id": "B06-C01",
+       "titulo": "CV por cargo",
+       "aporte": "Un CV ficticio completo construido contra un aviso",
+       "depende_de": [
+        "B05-C07",
+        "B01-C04"
+       ],
+       "origen": [
+        "B06-C01"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Plano de la página enlazado a requisitos del aviso",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C02",
+       "titulo": "Logros en el CV",
+       "aporte": "Comprimir un episodio en una viñeta sin falsear",
+       "depende_de": [
+        "B06-C01"
+       ],
+       "origen": [
+        "B06-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Transformación en cuatro pasos de párrafo a viñeta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C03",
+       "titulo": "CV breve para oficios, turnos y poca experiencia formal",
+       "aporte": "Producir ficha de una página, formulario u oral",
+       "depende_de": [
+        "B06-C01",
+        "B05-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ficha con habilitaciones, equipos, turnos y ejemplo verificable",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C04",
+       "titulo": "Palabras clave",
+       "aporte": "Extraer y usar vocabulario del cargo con honestidad",
+       "depende_de": [
+        "B06-C01"
+       ],
+       "origen": [
+        "B06-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cruce de términos del aviso y del CV",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C05",
+       "titulo": "Sistemas de seguimiento de postulaciones (ATS)",
+       "aporte": "Qué hace el sistema y qué mitos no sostener",
+       "depende_de": [
+        "B06-C04"
+       ],
+       "origen": [
+        "B06-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Flujo de un archivo por extracción, búsqueda y revisión humana",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C06",
+       "titulo": "LinkedIn",
+       "aporte": "Perfil coherente con el CV y visibilidad controlada",
+       "depende_de": [
+        "B06-C01"
+       ],
+       "origen": [
+        "B06-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Capas de visibilidad de un perfil por audiencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C07",
+       "titulo": "Portafolio en línea para postular",
+       "aporte": "Publicar y enlazar el portafolio para un lector con poco tiempo",
+       "depende_de": [
+        "B05-C10",
+        "B06-C06"
+       ],
+       "origen": [
+        "B06-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Recorrido de lectura de dos minutos por el sitio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C08",
+       "titulo": "Carta",
+       "aporte": "Argumentar el ajuste en un texto de postulación",
+       "depende_de": [
+        "B06-C01"
+       ],
+       "origen": [
+        "B06-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Carta anotada: problema, evidencia, petición",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C09",
+       "titulo": "Correo de seguimiento",
+       "aporte": "Mensajes del postulante según momento; el proceso queda en B01",
+       "depende_de": [
+        "B06-C08",
+        "B01-C11"
+       ],
+       "origen": [
+        "B06-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Hilo de correos con propósito y espera de cada uno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C10",
+       "titulo": "Elegir y preparar referentes",
+       "aporte": "Lado del postulante antes de la consulta",
+       "depende_de": [
+        "B05-C02"
+       ],
+       "origen": [
+        "B06-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de referentes según el episodio que confirman",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B06-C11",
+       "titulo": "Privacidad de la identidad profesional",
+       "aporte": "Controlar datos expuestos en documentos y redes",
+       "depende_de": [
+        "B06-C06"
+       ],
+       "origen": [
+        "B06-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Semáforo de datos según etapa en que se entregan",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B07",
+     "titulo": "Estrategia de búsqueda de empleo",
+     "bloque_anterior": "B07",
+     "clases": [
+      {
+       "id": "B07-C01",
+       "titulo": "Objetivo profesional de búsqueda",
+       "aporte": "Foco con criterios de entrada y salida para esta búsqueda",
+       "depende_de": [
+        "B04-C09"
+       ],
+       "origen": [
+        "B07-C01"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Compuerta de entrada y salida del foco",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C02",
+       "titulo": "Mercado y demanda",
+       "aporte": "Muestrear avisos fechados para contrastar el foco",
+       "depende_de": [
+        "B07-C01"
+       ],
+       "origen": [
+        "B07-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Frecuencia de requisitos en una muestra fechada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C03",
+       "titulo": "Propuesta de valor",
+       "aporte": "Conectar evidencia con problemas del empleador",
+       "depende_de": [
+        "B07-C02",
+        "B05-C07"
+       ],
+       "origen": [
+        "B07-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Puente entre problemas del aviso y evidencias propias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C04",
+       "titulo": "Priorización de vacantes",
+       "aporte": "Decidir dónde invertir tiempo sin probabilidades inventadas",
+       "depende_de": [
+        "B07-C02"
+       ],
+       "origen": [
+        "B07-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Cuadrante de ajuste y costo con descartes",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C05",
+       "titulo": "Redes de contacto",
+       "aporte": "Pedir información sin presionar ni inflar vínculos",
+       "depende_de": [
+        "B07-C03"
+       ],
+       "origen": [
+        "B07-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Grafo de vínculos con el hecho que los sostiene",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C06",
+       "titulo": "Postulación espontánea y ferias laborales",
+       "aporte": "Contacto sin vacante con petición concreta y salida",
+       "depende_de": [
+        "B07-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Guion de acercamiento con bifurcación sí, no, silencio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C07",
+       "titulo": "Intermediación pública: BNE, OMIL y seguro de cesantía",
+       "aporte": "Usar servicios públicos y verificar su relación con beneficios",
+       "depende_de": [
+        "B07-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido de inscripción a oferta derivada y beneficio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C08",
+       "titulo": "Sistema de seguimiento",
+       "aporte": "Registrar estados, fechas y próximas acciones propias",
+       "depende_de": [
+        "B07-C04"
+       ],
+       "origen": [
+        "B07-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tablero de estados con fechas de próxima acción",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C09",
+       "titulo": "Métricas del embudo",
+       "aporte": "Leer tasas con pocos casos",
+       "depende_de": [
+        "B07-C08"
+       ],
+       "origen": [
+        "B07-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Embudo con intervalos amplios",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C10",
+       "titulo": "Energía y rechazo",
+       "aporte": "Ritmo sostenible y apoyo",
+       "depende_de": [
+        "B07-C08"
+       ],
+       "origen": [
+        "B07-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo semanal de esfuerzo, descanso y revisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C11",
+       "titulo": "Fraudes laborales",
+       "aporte": "Verificar una oferta antes de entregar datos o dinero",
+       "depende_de": [
+        "B07-C05"
+       ],
+       "origen": [
+        "B07-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Verificación en compuertas con señales de alerta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C12",
+       "titulo": "Revisión de estrategia",
+       "aporte": "Decidir qué mantener, cambiar o abandonar",
+       "depende_de": [
+        "B07-C09",
+        "B07-C10"
+       ],
+       "origen": [
+        "B07-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Árbol de decisión periódico a partir de lo observado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B07-C13",
+       "titulo": "Buscar trabajo estando empleado",
+       "aporte": "Plan de discreción sin engañar",
+       "depende_de": [
+        "B07-C08",
+        "B06-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cortafuegos entre empleo actual y búsqueda",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B07-C14",
+       "titulo": "Procesos en paralelo: plazos y ofertas simultáneas",
+       "aporte": "Coordinar decisiones, pedir plazo y retirarse",
+       "depende_de": [
+        "B07-C08",
+        "B01-C15"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cronograma de tres procesos con fecha de decisión forzada",
+       "fuente_pendiente": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Responder y comunicar",
+   "bloques": [
+    {
+     "id": "B08",
+     "titulo": "Formatos de entrevista",
+     "bloque_anterior": "B08",
+     "clases": [
+      {
+       "id": "B08-C01",
+       "titulo": "Entrevista estructurada",
+       "aporte": "Preguntas iguales, anclas y puntuación independiente",
+       "depende_de": [
+        "B03-C07",
+        "B01-C08"
+       ],
+       "origen": [
+        "B08-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Rejilla de preguntas por candidaturas y evaluador",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C02",
+       "titulo": "Entrevista semiestructurada",
+       "aporte": "Núcleo común con sondeo planificado: cuándo conviene",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B08-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Tronco fijo con ramas permitidas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C03",
+       "titulo": "Entrevista no estructurada",
+       "aporte": "Evidencia de sus riesgos y qué hacer si te toca una",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B08-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Dos conversaciones que divergen y no se pueden comparar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C04",
+       "titulo": "Entrevista conductual",
+       "aporte": "Indagar conducta pasada como formato",
+       "depende_de": [
+        "B08-C01",
+        "B05-C02"
+       ],
+       "origen": [
+        "B08-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Embudo de sondeo desde el episodio a las acciones propias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C05",
+       "titulo": "Entrevista situacional",
+       "aporte": "Plantear dilemas futuros con claves previas",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B08-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dilema ramificado con puntuación anticipada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C06",
+       "titulo": "Panel",
+       "aporte": "Diseñar roles, turnos e independencia",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B08-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mesa vista desde arriba con roles y secuencia de turnos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C07",
+       "titulo": "Entrevista presencial y visita al lugar de trabajo",
+       "aporte": "Planificar llegada, accesibilidad, seguridad y observación",
+       "depende_de": [
+        "B01-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Plano de recorrido de la puerta a la salida con puntos de control",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C08",
+       "titulo": "Escucha activa",
+       "aporte": "Registrar y confirmar lo oído en ambos roles",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B08-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Ciclo oír, anotar, parafrasear, confirmar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C09",
+       "titulo": "Repreguntas: cómo formularlas",
+       "aporte": "Dueña del sondeo neutro desde quien entrevista",
+       "depende_de": [
+        "B08-C04",
+        "B08-C08"
+       ],
+       "origen": [
+        "B08-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Árbol de repreguntas neutras frente a inductivas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C10",
+       "titulo": "Cierre",
+       "aporte": "Preguntas finales y próximos pasos",
+       "depende_de": [
+        "B08-C08"
+       ],
+       "origen": [
+        "B08-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Últimos diez minutos en secuencia para ambas partes",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B09",
+     "titulo": "Métodos de respuesta",
+     "bloque_anterior": "B09",
+     "clases": [
+      {
+       "id": "B09-C01",
+       "titulo": "STAR",
+       "aporte": "Estructura base del relato de un episodio",
+       "depende_de": [
+        "B05-C02",
+        "B08-C04"
+       ],
+       "origen": [
+        "B09-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cuatro bloques proporcionados sobre un episodio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C02",
+       "titulo": "STAR-L",
+       "aporte": "Añadir aprendizaje sin sesgo de resultado",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Relato con tramo de decisión revisada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C03",
+       "titulo": "CAR",
+       "aporte": "Variante breve cuando la tarea es evidente",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Compresión de situación y tarea en contexto",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C04",
+       "titulo": "PAR",
+       "aporte": "Variante centrada en un problema técnico u operativo",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Problema, acción y resultado de una falla",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C05",
+       "titulo": "SOAR",
+       "aporte": "Relatos donde pesa el obstáculo",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Trayectoria que rodea una barrera",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C06",
+       "titulo": "SAR",
+       "aporte": "Convención mínima para respuestas muy cortas y sus omisiones",
+       "depende_de": [
+        "B09-C03"
+       ],
+       "origen": [
+        "B09-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Qué información se pierde al quitar cada tramo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C07",
+       "titulo": "PREP",
+       "aporte": "Argumentar opiniones sin episodio",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Columna punto, razón, ejemplo y contraargumento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C08",
+       "titulo": "5W2H",
+       "aporte": "Revisar completitud de un relato con preguntas",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Rueda de siete preguntas sobre un borrador",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C09",
+       "titulo": "Entrevista de incidentes conductuales (BEI)",
+       "aporte": "Cómo responder y analizar la técnica de indagación profunda",
+       "depende_de": [
+        "B08-C04",
+        "B09-C01"
+       ],
+       "origen": [
+        "B09-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Capas de profundidad de un incidente",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C10",
+       "titulo": "Técnica de incidentes críticos (CIT)",
+       "aporte": "Recoger incidentes para estudiar un puesto, no para responder",
+       "depende_de": [
+        "B01-C03",
+        "B05-C02"
+       ],
+       "origen": [
+        "B09-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Agrupación de muchos incidentes en categorías de conducta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C11",
+       "titulo": "Motivación, por qué esta organización, salida y futuro",
+       "aporte": "Responder preguntas sin episodio con hechos y límites",
+       "depende_de": [
+        "B09-C01",
+        "B07-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuatro familias de preguntas con la evidencia que admite cada una",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B09-C12",
+       "titulo": "Cuando no tienes el ejemplo o no puedes contarlo",
+       "aporte": "Caso análogo, hipotético rotulado o reserva",
+       "depende_de": [
+        "B09-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de salidas honestas y cómo puntúa cada una",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B10",
+     "titulo": "Comunicación",
+     "bloque_anterior": "B10",
+     "clases": [
+      {
+       "id": "B10-C01",
+       "titulo": "Síntesis",
+       "aporte": "Jerarquizar un mensaje",
+       "depende_de": [
+        "B09-C01"
+       ],
+       "origen": [
+        "B10-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Pirámide invertida de un episodio ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C02",
+       "titulo": "Lenguaje claro",
+       "aporte": "Reescribir para ser entendido",
+       "depende_de": [
+        "B10-C01"
+       ],
+       "origen": [
+        "B10-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Párrafo antes y después con cada cambio marcado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C03",
+       "titulo": "Comunicación no verbal",
+       "aporte": "Qué puede y qué no puede inferirse",
+       "depende_de": [
+        "B10-C02"
+       ],
+       "origen": [
+        "B10-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Señal observada con varias explicaciones posibles",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C04",
+       "titulo": "Pausas",
+       "aporte": "Usar silencios para pensar y ordenar",
+       "depende_de": [
+        "B10-C02"
+       ],
+       "origen": [
+        "B10-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Onda de audio con pausas y muletillas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C05",
+       "titulo": "Respuesta de 30 segundos",
+       "aporte": "Dar el titular y ofrecer ampliar",
+       "depende_de": [
+        "B10-C01"
+       ],
+       "origen": [
+        "B10-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Una sola idea con puerta a repregunta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C06",
+       "titulo": "Respuesta de 60 segundos",
+       "aporte": "Incluir un episodio completo con un solo giro",
+       "depende_de": [
+        "B10-C05",
+        "B09-C01"
+       ],
+       "origen": [
+        "B10-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Barra de tiempo repartida entre cuatro tramos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C07",
+       "titulo": "Respuesta de 90 segundos",
+       "aporte": "Sostener complejidad: decisión y alternativa descartada",
+       "depende_de": [
+        "B10-C06"
+       ],
+       "origen": [
+        "B10-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Relato con bifurcación y puntos de reenganche",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C08",
+       "titulo": "Explicación técnica",
+       "aporte": "Explicar un concepto cambiando de nivel sin perder exactitud",
+       "depende_de": [
+        "B10-C02"
+       ],
+       "origen": [
+        "B10-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Zoom de tres niveles sobre un concepto",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C09",
+       "titulo": "Comunicación escrita en formularios y chats",
+       "aporte": "Registro, aclaraciones y respuestas escritas durante el proceso",
+       "depende_de": [
+        "B10-C02",
+        "B06-C09"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Conversación de mensajería con correcciones anotadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C10",
+       "titulo": "Presentación oral preparada",
+       "aporte": "Exponer un tema asignado y responder",
+       "depende_de": [
+        "B10-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Guion gráfico de láminas con reloj y preguntas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C11",
+       "titulo": "Explicar a usuarios, pacientes, apoderados o clientes",
+       "aporte": "Verificar comprensión al informar a quien depende de ello",
+       "depende_de": [
+        "B10-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo explicar, pedir que repita, corregir",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C12",
+       "titulo": "Traspaso de turno e información operativa",
+       "aporte": "Entregar estado, pendientes y riesgos con acuse",
+       "depende_de": [
+        "B10-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Relevo con hoja de traspaso y confirmación cruzada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C13",
+       "titulo": "Escucha de repreguntas",
+       "aporte": "Lado de quien responde: entender qué falta y ajustar",
+       "depende_de": [
+        "B08-C09"
+       ],
+       "origen": [
+        "B10-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mapa de tipos de repregunta y qué pide cada una",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C14",
+       "titulo": "Retroalimentación",
+       "aporte": "Pedir y recibir devolución en una conversación",
+       "depende_de": [
+        "B10-C02"
+       ],
+       "origen": [
+        "B10-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mensaje en hecho, efecto, petición y respuesta",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B11",
+     "titulo": "Habilidades sociales y autorregulación",
+     "bloque_anterior": "B11",
+     "clases": [
+      {
+       "id": "B11-C01",
+       "titulo": "Autocontrol",
+       "aporte": "Regular la reacción durante una interacción",
+       "depende_de": [
+        "B02-C01"
+       ],
+       "origen": [
+        "B11-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Curva de activación con puntos de intervención",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C02",
+       "titulo": "Empatía",
+       "aporte": "Comprender sin dar la razón automáticamente",
+       "depende_de": [
+        "B11-C01"
+       ],
+       "origen": [
+        "B11-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos perspectivas con zona verificada y supuesta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C03",
+       "titulo": "Ansiedad ante la evaluación",
+       "aporte": "Plan antes, durante y después y cuándo pedir ayuda",
+       "depende_de": [
+        "B11-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Línea antes, durante, después con acción por momento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C04",
+       "titulo": "Frustración",
+       "aporte": "Manejar la reacción inmediata ante un bloqueo",
+       "depende_de": [
+        "B11-C01"
+       ],
+       "origen": [
+        "B11-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Círculos de control e influencia sobre un bloqueo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C05",
+       "titulo": "Resiliencia",
+       "aporte": "Recuperación sostenida y recursos, sin culpar a la persona",
+       "depende_de": [
+        "B11-C04"
+       ],
+       "origen": [
+        "B11-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Línea de meses con recursos que aceleran la recuperación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C06",
+       "titulo": "Tolerancia a la presión",
+       "aporte": "Distinguir exigencia legítima de riesgo psicosocial",
+       "depende_de": [
+        "B11-C01"
+       ],
+       "origen": [
+        "B11-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Balanza demandas y recursos con umbral de alerta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C07",
+       "titulo": "Asertividad",
+       "aporte": "Pedir y opinar con claridad",
+       "depende_de": [
+        "B11-C02"
+       ],
+       "origen": [
+        "B11-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Gradiente pasivo, asertivo, agresivo sobre una frase",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C08",
+       "titulo": "Límites",
+       "aporte": "Negarse y sostener el no ante insistencia",
+       "depende_de": [
+        "B11-C07"
+       ],
+       "origen": [
+        "B11-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Escalada de insistencia y respuesta en cada paso",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C09",
+       "titulo": "Adaptación",
+       "aporte": "Tipos de adaptación y su evidencia",
+       "depende_de": [
+        "B11-C01"
+       ],
+       "origen": [
+        "B11-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Rosa de dimensiones adaptativas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C10",
+       "titulo": "Colaboración",
+       "aporte": "Acordar y sostener trabajo conjunto",
+       "depende_de": [
+        "B11-C02",
+        "B05-C06"
+       ],
+       "origen": [
+        "B11-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Acuerdo de equipo con compromisos cruzados",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C11",
+       "titulo": "Personas alteradas y reclamos del público",
+       "aporte": "Contener, proteger y derivar según protocolo",
+       "depende_de": [
+        "B11-C08",
+        "B10-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escalera de intensidad con punto de derivación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C12",
+       "titulo": "Integridad cotidiana bajo presión social",
+       "aporte": "Decidir ante encubrir o firmar sin revisar",
+       "depende_de": [
+        "B11-C08",
+        "B02-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dilema con presión, canal y consecuencias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C13",
+       "titulo": "Trabajar con diferencias culturales, generacionales y de idioma",
+       "aporte": "Acordar normas sin atribuir conducta al origen",
+       "depende_de": [
+        "B11-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Norma explícita que reemplaza supuestos distintos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C14",
+       "titulo": "Reflexión",
+       "aporte": "Revisar una interacción propia con datos",
+       "depende_de": [
+        "B11-C05",
+        "B11-C10"
+       ],
+       "origen": [
+        "B11-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de reflexión con evidencia y cambio observable",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B12",
+     "titulo": "Entrevistas remotas y accesibles",
+     "bloque_anterior": "B12",
+     "clases": [
+      {
+       "id": "B12-C01",
+       "titulo": "Preparación técnica",
+       "aporte": "Probar por capas antes de la sesión",
+       "depende_de": [
+        "B08-C01"
+       ],
+       "origen": [
+        "B12-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Capas de conexión, audio y cuenta con prueba de cada una",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C02",
+       "titulo": "Interrupciones y fallas",
+       "aporte": "Recuperar la conversación cuando algo falla en vivo",
+       "depende_de": [
+        "B12-C01"
+       ],
+       "origen": [
+        "B12-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Árbol de recuperación por tipo de falla",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C03",
+       "titulo": "Presencia en cámara",
+       "aporte": "Encuadre, luz y mirada sin actuar",
+       "depende_de": [
+        "B12-C01"
+       ],
+       "origen": [
+        "B12-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Vista de encuadre con errores anotados",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C04",
+       "titulo": "Entrevista remota: diseño y equivalencia",
+       "aporte": "Qué cambia en validez y trato; lado de quien evalúa",
+       "depende_de": [
+        "B08-C01",
+        "B12-C01"
+       ],
+       "origen": [
+        "B08-C07"
+       ],
+       "accion": "mover",
+       "diagrama": "Comparación presencial y remota por variable controlada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C05",
+       "titulo": "Entrevista telefónica",
+       "aporte": "Estructurar sin apoyo visual",
+       "depende_de": [
+        "B10-C06"
+       ],
+       "origen": [
+        "B12-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Línea de audio con señales verbales de turno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C06",
+       "titulo": "Video asíncrono",
+       "aporte": "Responder con límite y criterios visibles",
+       "depende_de": [
+        "B12-C03",
+        "B10-C07"
+       ],
+       "origen": [
+        "B12-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Pantalla de grabación con preparación e intentos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C07",
+       "titulo": "Panel de entrevistadores en línea",
+       "aporte": "Atender y registrar cuando el panel está en pantalla",
+       "depende_de": [
+        "B08-C06",
+        "B12-C03"
+       ],
+       "origen": [
+        "B12-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mosaico de videollamada con registro de quién preguntó",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C08",
+       "titulo": "Pantalla compartida",
+       "aporte": "Mostrar trabajo sin exponer información ajena",
+       "depende_de": [
+        "B12-C01"
+       ],
+       "origen": [
+        "B12-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Escritorio con zonas compartibles y prohibidas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C09",
+       "titulo": "Postular con teléfono, poca conectividad o sin espacio propio",
+       "aporte": "Planificar y pedir alternativa ante brecha digital",
+       "depende_de": [
+        "B12-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol según dispositivo, red y lugar disponible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C10",
+       "titulo": "Ajustes de accesibilidad",
+       "aporte": "Pedir y ofrecer apoyos proporcionales",
+       "depende_de": [
+        "B12-C01",
+        "B01-C14"
+       ],
+       "origen": [
+        "B12-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Matriz barrera por ajuste sin diagnóstico",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C11",
+       "titulo": "Entrevista con intérprete de señas o de lengua",
+       "aporte": "Coordinar roles, turnos y tiempo",
+       "depende_de": [
+        "B12-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Triángulo de conversación con desfase de interpretación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C12",
+       "titulo": "Entrevista en otro idioma",
+       "aporte": "Aclarar y reformular sin intérprete",
+       "depende_de": [
+        "B12-C01"
+       ],
+       "origen": [
+        "B12-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Estrategias de reparación ante una pregunta no entendida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C13",
+       "titulo": "Entrevista híbrida",
+       "aporte": "Moderar para que sala y remotos participen",
+       "depende_de": [
+        "B12-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Plano de sala con micrófonos, cámara y remotos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C14",
+       "titulo": "Evaluaciones en línea supervisadas",
+       "aporte": "Entorno, datos capturados, alternativa e incidentes",
+       "depende_de": [
+        "B12-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Flujo de datos que captura una supervisión remota",
+       "fuente_pendiente": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Demostrar en evaluaciones",
+   "bloques": [
+    {
+     "id": "B13",
+     "titulo": "Evaluaciones psicolaborales",
+     "bloque_anterior": "B13",
+     "clases": [
+      {
+       "id": "B13-C01",
+       "titulo": "Finalidad",
+       "aporte": "Para qué se evalúa y qué decisión alimenta",
+       "depende_de": [
+        "B01-C13",
+        "B03-C01"
+       ],
+       "origen": [
+        "B13-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cadena de pregunta de decisión a instrumento y conclusión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C02",
+       "titulo": "Psicometría",
+       "aporte": "Interpretar puntajes respecto de un grupo normativo",
+       "depende_de": [
+        "B13-C01"
+       ],
+       "origen": [
+        "B13-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Distribución con percentiles de un puntaje ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C03",
+       "titulo": "Fiabilidad de instrumentos",
+       "aporte": "Calcular coeficientes y error de medida de un test",
+       "depende_de": [
+        "B13-C02",
+        "B02-C10"
+       ],
+       "origen": [
+        "B13-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Banda de error alrededor de un puntaje y un corte",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C04",
+       "titulo": "Validez de instrumentos",
+       "aporte": "Evidencia y utilidad de un instrumento concreto",
+       "depende_de": [
+        "B13-C03",
+        "B02-C09"
+       ],
+       "origen": [
+        "B13-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Relación predictor y desempeño con restricción de rango",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C05",
+       "titulo": "Aptitudes",
+       "aporte": "Qué miden las pruebas cognitivas y su impacto",
+       "depende_de": [
+        "B13-C04"
+       ],
+       "origen": [
+        "B13-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Jerarquía de aptitudes con ítems propios",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C06",
+       "titulo": "Personalidad: inventarios",
+       "aporte": "Instrumentos, falseamiento y alcance",
+       "depende_de": [
+        "B13-C04",
+        "B02-C04"
+       ],
+       "origen": [
+        "B13-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Perfil con intervalos y respuesta distorsionada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C07",
+       "titulo": "La entrevista psicolaboral y el informe",
+       "aporte": "Qué conclusiones admite y cómo pedir devolución",
+       "depende_de": [
+        "B13-C04",
+        "B08-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido de un dato de entrevista a la frase del informe",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C08",
+       "titulo": "Técnicas proyectivas y de baja evidencia",
+       "aporte": "Examinar su respaldo y preguntar por su uso",
+       "depende_de": [
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escala de respaldo empírico donde se ubican las técnicas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C09",
+       "titulo": "Pruebas de integridad y conducta contraproducente",
+       "aporte": "Qué miden, límites y derechos",
+       "depende_de": [
+        "B13-C04",
+        "B02-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Prueba abierta y encubierta con falsos positivos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C10",
+       "titulo": "Adaptación de pruebas a otro idioma o país",
+       "aporte": "Por qué traducir no equivale a validar",
+       "depende_de": [
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ruta de adaptación con puntos de sesgo de ítem",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C11",
+       "titulo": "Aptitud física y psicosensométrica",
+       "aporte": "Vincular exigencia del cargo, medición y ajuste",
+       "depende_de": [
+        "B13-C04",
+        "B01-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Exigencias corporales de una tarea y su prueba",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C12",
+       "titulo": "SJT",
+       "aporte": "Pruebas de juicio situacional: formato y claves",
+       "depende_de": [
+        "B08-C05",
+        "B13-C04"
+       ],
+       "origen": [
+        "B13-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ítem con opciones ordenadas por clave de expertos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C13",
+       "titulo": "BARS",
+       "aporte": "Escalas ancladas en conducta como método de construcción en evaluación",
+       "depende_de": [
+        "B03-C07",
+        "B13-C04"
+       ],
+       "origen": [
+        "B13-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Retraducción de incidentes hasta quedar como anclas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C14",
+       "titulo": "Assessment center",
+       "aporte": "Matriz de dimensiones, ejercicios y evaluadores",
+       "depende_de": [
+        "B13-C13",
+        "B03-C05"
+       ],
+       "origen": [
+        "B13-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Matriz ejercicios por dimensiones con observadores",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C15",
+       "titulo": "Entrevista y dinámica grupal, desde ambas sillas",
+       "aporte": "Participar y observar sin premiar solo a quien habla",
+       "depende_de": [
+        "B13-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Sociograma de turnos junto a pauta individual",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C16",
+       "titulo": "Ejercicio de bandeja y análisis escrito",
+       "aporte": "Priorizar solicitudes y justificar por escrito",
+       "depende_de": [
+        "B13-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Bandeja ficticia reordenada con justificación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C17",
+       "titulo": "Juegos de roles de atención, venta y clase demostrativa",
+       "aporte": "Realizar y autoevaluar una simulación interpersonal",
+       "depende_de": [
+        "B13-C14",
+        "B11-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Guion con objetivos ocultos y conductas puntuables",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C18",
+       "titulo": "Evaluaciones gamificadas y con IA",
+       "aporte": "Pedir evidencia de validez y alternativa accesible",
+       "depende_de": [
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Del clic en un juego al puntaje con sus saltos de inferencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C19",
+       "titulo": "Derechos y límites",
+       "aporte": "Consentimiento, informes y datos del evaluado",
+       "depende_de": [
+        "B13-C01"
+       ],
+       "origen": [
+        "B13-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de vida de un informe con derechos por tramo",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B14",
+     "titulo": "Evaluaciones técnicas",
+     "bloque_anterior": "B14",
+     "clases": [
+      {
+       "id": "B14-C01",
+       "titulo": "Lectura del enunciado",
+       "aporte": "Convertir un encargo en requisitos y preguntas",
+       "depende_de": [
+        "B03-C02"
+       ],
+       "origen": [
+        "B14-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Enunciado anotado con verbos, entregables y dudas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C02",
+       "titulo": "Gestión del tiempo",
+       "aporte": "Asignar tiempo y recortar alcance",
+       "depende_de": [
+        "B14-C01"
+       ],
+       "origen": [
+        "B14-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Reloj repartido con puntos de decisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C03",
+       "titulo": "Pruebas de conocimiento sin material",
+       "aporte": "Preparar estudio y responder con penalización",
+       "depende_de": [
+        "B14-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Repaso espaciado y decisión de responder u omitir",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C04",
+       "titulo": "Supuestos",
+       "aporte": "Declararlos, probarlos y ver qué cambia si fallan",
+       "depende_de": [
+        "B14-C01"
+       ],
+       "origen": [
+        "B14-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Árbol de supuestos con consecuencia de cada fallo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C05",
+       "titulo": "Diseño de solución",
+       "aporte": "Comparar opciones antes de construir",
+       "depende_de": [
+        "B14-C04"
+       ],
+       "origen": [
+        "B14-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos bosquejos de solución evaluados por criterio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C06",
+       "titulo": "Pruebas",
+       "aporte": "Comprobar casos normales y límite",
+       "depende_de": [
+        "B14-C05"
+       ],
+       "origen": [
+        "B14-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tabla de particiones y fronteras",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C07",
+       "titulo": "Calidad de datos",
+       "aporte": "Detectar datos defectuosos antes de concluir",
+       "depende_de": [
+        "B14-C01"
+       ],
+       "origen": [
+        "B14-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tubería con controles y registros apartados",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C08",
+       "titulo": "Documentación",
+       "aporte": "Escribir lo que el revisor necesita para entender y decidir",
+       "depende_de": [
+        "B14-C06"
+       ],
+       "origen": [
+        "B14-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Anatomía de un documento de entrega",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C09",
+       "titulo": "Reproducibilidad",
+       "aporte": "Que otra persona obtenga el mismo resultado",
+       "depende_de": [
+        "B14-C08"
+       ],
+       "origen": [
+        "B14-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Camino de una máquina limpia al mismo resultado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C10",
+       "titulo": "Muestras de trabajo administrativas y comerciales",
+       "aporte": "Resolver pruebas de escritorio no informáticas",
+       "depende_de": [
+        "B14-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Encargo de oficina con producto esperado y pauta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C11",
+       "titulo": "Prueba práctica presencial de oficio",
+       "aporte": "Ejecutar con material, seguridad y pauta observable",
+       "depende_de": [
+        "B14-C02",
+        "B05-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Estación de trabajo con puntos de control de seguridad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C12",
+       "titulo": "Defensa oral",
+       "aporte": "Explicar decisiones y límites ante preguntas",
+       "depende_de": [
+        "B14-C09",
+        "B10-C13"
+       ],
+       "origen": [
+        "B14-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de preguntas probables sobre cada decisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C13",
+       "titulo": "Mejora",
+       "aporte": "Usar la devolución para rehacer una entrega",
+       "depende_de": [
+        "B14-C12"
+       ],
+       "origen": [
+        "B14-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos versiones de una entrega con cambios priorizados",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B15",
+     "titulo": "Entrevistas TI",
+     "bloque_anterior": "B15",
+     "clases": [
+      {
+       "id": "B15-C01",
+       "titulo": "Programación",
+       "aporte": "Resolver y explicar código en entrevista",
+       "depende_de": [
+        "B14-C06"
+       ],
+       "origen": [
+        "B15-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Traza de ejecución sobre una función",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C02",
+       "titulo": "Bases de datos",
+       "aporte": "Modelar y consultar; dueña de la sintaxis y las transacciones",
+       "depende_de": [
+        "B15-C01"
+       ],
+       "origen": [
+        "B15-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Esquema entidad-relación con una transacción atómica",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C03",
+       "titulo": "Datos",
+       "aporte": "Métricas, calidad, Simpson y causalidad",
+       "depende_de": [
+        "B15-C02",
+        "B14-C07"
+       ],
+       "origen": [
+        "B15-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Paradoja de Simpson en dos paneles",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C04",
+       "titulo": "Frontend, móvil y accesibilidad web",
+       "aporte": "Explicar render, estado y revisar accesibilidad",
+       "depende_de": [
+        "B15-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de componentes con flujo de estado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C05",
+       "titulo": "QA y pruebas de software",
+       "aporte": "Plan, casos de aceptación e informe de defecto",
+       "depende_de": [
+        "B15-C01",
+        "B14-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo de vida de un defecto",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C06",
+       "titulo": "Redes, sistemas e infraestructura",
+       "aporte": "Diagnosticar por capas",
+       "depende_de": [
+        "B15-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Capas de red con la comprobación de cada una",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C07",
+       "titulo": "Soporte y mesa de ayuda",
+       "aporte": "Diagnosticar con un usuario, priorizar y escalar",
+       "depende_de": [
+        "B15-C06",
+        "B10-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de diagnóstico de un ticket",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C08",
+       "titulo": "Arquitectura",
+       "aporte": "Razonar estructuras y compromisos",
+       "depende_de": [
+        "B15-C02"
+       ],
+       "origen": [
+        "B15-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos arquitecturas con el atributo que sacrifica cada una",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C09",
+       "titulo": "Diseño de sistemas",
+       "aporte": "Estimar capacidad y diseñar bajo carga",
+       "depende_de": [
+        "B15-C08"
+       ],
+       "origen": [
+        "B15-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ruta de una petición con cuellos de botella",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C10",
+       "titulo": "Seguridad",
+       "aporte": "Modelar amenazas y mitigaciones",
+       "depende_de": [
+        "B15-C08"
+       ],
+       "origen": [
+        "B15-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Flujo de datos con fronteras de confianza",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C11",
+       "titulo": "DevOps",
+       "aporte": "Entrega, despliegue y reversión",
+       "depende_de": [
+        "B15-C08"
+       ],
+       "origen": [
+        "B15-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Tubería de integración con compuertas y vuelta atrás",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C12",
+       "titulo": "Incidentes",
+       "aporte": "Responder y revisar sin culpa; dueña del presupuesto de error",
+       "depende_de": [
+        "B15-C11"
+       ],
+       "origen": [
+        "B15-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Línea de un incidente ficticio con roles",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C13",
+       "titulo": "IA",
+       "aporte": "Preguntas sobre sistemas con modelos y su evaluación",
+       "depende_de": [
+        "B15-C03"
+       ],
+       "origen": [
+        "B15-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de evaluación con conjunto de prueba y errores",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C14",
+       "titulo": "Análisis de negocio y funcional",
+       "aporte": "Obtener requisitos y criterios de aceptación",
+       "depende_de": [
+        "B15-C02",
+        "B14-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "De necesidad ambigua a criterio comprobable",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C15",
+       "titulo": "Producto y experiencia de usuario",
+       "aporte": "Justificar problema, métrica y experimento",
+       "depende_de": [
+        "B15-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo hipótesis, prototipo, medición",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C16",
+       "titulo": "Comunicación con negocio",
+       "aporte": "Traducir compromisos técnicos a decisiones de negocio",
+       "depende_de": [
+        "B10-C08",
+        "B15-C08"
+       ],
+       "origen": [
+        "B15-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Tabla de opción técnica, costo, riesgo y decisor",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C17",
+       "titulo": "Liderazgo técnico y entrevista senior",
+       "aporte": "Mostrar influencia, mentoría y decisiones por nivel",
+       "depende_de": [
+        "B15-C09",
+        "B15-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Radios de impacto por nivel de responsabilidad",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B16",
+     "titulo": "Evaluaciones por familia ocupacional",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B16-C01",
+       "titulo": "Salud y cuidado",
+       "aporte": "Casos de cuidado y verificación de registro profesional",
+       "depende_de": [
+        "B14-C11",
+        "B13-C17",
+        "B05-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escena de cuidado con riesgo para terceros",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C02",
+       "titulo": "Educación y trabajo con niñas y niños",
+       "aporte": "Idoneidad y protección en la clase demostrativa",
+       "depende_de": [
+        "B13-C17",
+        "B05-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Secuencia de clase con puntos de resguardo",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C03",
+       "titulo": "Comercio y centros de contacto",
+       "aporte": "Metas, turnos y atención como evidencia",
+       "depende_de": [
+        "B13-C17",
+        "B11-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Interacción de venta con indicadores",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C04",
+       "titulo": "Construcción, minería e industria",
+       "aporte": "Acreditaciones y pruebas de faena",
+       "depende_de": [
+        "B14-C11",
+        "B13-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Permiso de trabajo ficticio con barreras de control",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C05",
+       "titulo": "Administración y finanzas",
+       "aporte": "Conciliación y control interno",
+       "depende_de": [
+        "B14-C10",
+        "B14-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Conciliación de dos registros con diferencias explicadas",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C06",
+       "titulo": "Transporte y logística",
+       "aporte": "Licencias, conducción e inventario",
+       "depende_de": [
+        "B14-C11",
+        "B13-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ruta de despacho con controles y habilitaciones",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C07",
+       "titulo": "Seguridad privada y emergencias",
+       "aporte": "Protocolo y cursos exigidos",
+       "depende_de": [
+        "B14-C11",
+        "B13-C09"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ronda con incidente y escalamiento",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B16-C08",
+       "titulo": "Gastronomía, turismo y agro",
+       "aporte": "Prueba en puesto, temporada e inocuidad",
+       "depende_de": [
+        "B14-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Línea de cocina con puntos críticos",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B17",
+     "titulo": "Casos prácticos",
+     "bloque_anterior": "B16",
+     "clases": [
+      {
+       "id": "B17-C01",
+       "titulo": "Definición del problema",
+       "aporte": "Delimitar antes de resolver",
+       "depende_de": [
+        "B14-C01"
+       ],
+       "origen": [
+        "B16-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Enunciado difuso que se estrecha a pregunta medible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C02",
+       "titulo": "Leer tablas, gráficos e indicadores bajo tiempo",
+       "aporte": "Extraer conclusiones y declarar lo que no se puede afirmar",
+       "depende_de": [
+        "B17-C01",
+        "B14-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Gráfico engañoso con lectura correcta e incorrecta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C03",
+       "titulo": "Estimación con datos incompletos",
+       "aporte": "Estimar en voz alta y verificar orden de magnitud",
+       "depende_de": [
+        "B17-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de factores de una estimación de dotación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C04",
+       "titulo": "Causa raíz",
+       "aporte": "Distinguir síntoma, causa y evidencia",
+       "depende_de": [
+        "B17-C01"
+       ],
+       "origen": [
+        "B16-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Diagrama de causas con ramas descartadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C05",
+       "titulo": "Alternativas",
+       "aporte": "Generar opciones realmente distintas",
+       "depende_de": [
+        "B17-C04"
+       ],
+       "origen": [
+        "B16-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Abanico de opciones incluida no actuar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C06",
+       "titulo": "Restricciones",
+       "aporte": "Separar límites duros y negociables",
+       "depende_de": [
+        "B17-C05"
+       ],
+       "origen": [
+        "B16-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Región factible con límites",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C07",
+       "titulo": "Priorización",
+       "aporte": "Ordenar una cartera de opciones por criterios",
+       "depende_de": [
+        "B17-C06"
+       ],
+       "origen": [
+        "B16-C05"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Carteras comparadas por efecto y esfuerzo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C08",
+       "titulo": "Riesgos",
+       "aporte": "Identificar, valorar y responder riesgos",
+       "depende_de": [
+        "B17-C05"
+       ],
+       "origen": [
+        "B16-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de probabilidad e impacto con disparadores",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C09",
+       "titulo": "Decisión en un caso",
+       "aporte": "Elegir bajo incertidumbre con sensibilidad",
+       "depende_de": [
+        "B17-C07",
+        "B17-C08"
+       ],
+       "origen": [
+        "B16-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Gráfico de sensibilidad donde cambia la elección",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C10",
+       "titulo": "Implementación",
+       "aporte": "Secuenciar con responsables y reversión",
+       "depende_de": [
+        "B17-C09"
+       ],
+       "origen": [
+        "B16-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cronograma con hitos y puntos de retorno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C11",
+       "titulo": "Validación",
+       "aporte": "Comparar contra un contrafactual",
+       "depende_de": [
+        "B17-C10"
+       ],
+       "origen": [
+        "B16-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Diferencia en diferencias entre dos sedes ficticias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C12",
+       "titulo": "Urgencias y seguridad de las personas",
+       "aporte": "Actuar por protocolo y priorizar la vida",
+       "depende_de": [
+        "B17-C09"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Secuencia proteger, avisar, asistir, registrar",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B17-C13",
+       "titulo": "Lecciones",
+       "aporte": "Convertir el caso en aprendizaje y defenderlo ante un caso nuevo",
+       "depende_de": [
+        "B17-C11"
+       ],
+       "origen": [
+        "B16-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Tablero de una página: decisión, resultado y regla aprendida",
+       "fuente_pendiente": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "Contextos y derechos",
+   "bloques": [
+    {
+     "id": "B18",
+     "titulo": "Empleo público en Chile: el concurso",
+     "bloque_anterior": "B17",
+     "clases": [
+      {
+       "id": "B18-C01",
+       "titulo": "Institucionalidad",
+       "aporte": "Marcos, calidades jurídicas y control",
+       "depende_de": [
+        "B01-C01"
+       ],
+       "origen": [
+        "B17-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa jurídico con régimen por tipo de vínculo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C02",
+       "titulo": "Empleos Públicos",
+       "aporte": "Usar el portal y armar la postulación",
+       "depende_de": [
+        "B18-C01"
+       ],
+       "origen": [
+        "B17-C02"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Recorrido ficticio de pantallas hasta el comprobante",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C03",
+       "titulo": "Bases concursales",
+       "aporte": "Leer bases como reglas del concurso",
+       "depende_de": [
+        "B18-C02"
+       ],
+       "origen": [
+        "B17-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Bases anotadas con factores, mínimos y plazos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C04",
+       "titulo": "Admisibilidad",
+       "aporte": "Verificar requisitos e inhabilidades de ingreso",
+       "depende_de": [
+        "B18-C03"
+       ],
+       "origen": [
+        "B17-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Compuertas de admisión con causal de salida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C05",
+       "titulo": "Evaluación curricular",
+       "aporte": "Calcular puntaje por factores",
+       "depende_de": [
+        "B18-C04"
+       ],
+       "origen": [
+        "B17-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tabla de ponderación aplicada a un perfil ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C06",
+       "titulo": "Prueba técnica",
+       "aporte": "Reglas de la etapa y preparación",
+       "depende_de": [
+        "B18-C05",
+        "B14-C03"
+       ],
+       "origen": [
+        "B17-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Etapas sucesivas con puntaje mínimo de paso",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C07",
+       "titulo": "Entrevista por competencias",
+       "aporte": "Particularidades de la entrevista de concurso",
+       "depende_de": [
+        "B18-C06",
+        "B08-C01"
+       ],
+       "origen": [
+        "B17-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Pauta de comisión con puntajes individuales",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C08",
+       "titulo": "Comisión",
+       "aporte": "Integración, quórum, nómina y desierto",
+       "depende_de": [
+        "B18-C07"
+       ],
+       "origen": [
+        "B17-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mesa de comisión y salida hacia terna o desierto",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C09",
+       "titulo": "Probidad",
+       "aporte": "Conflictos de interés y abstención",
+       "depende_de": [
+        "B18-C01",
+        "B02-C11"
+       ],
+       "origen": [
+        "B17-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Casos sobre la línea del deber de abstención",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C10",
+       "titulo": "Seguimiento y reclamos del concurso",
+       "aporte": "Dueña de las vías de impugnación",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [
+        "B17-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Línea de plazos ante cada instancia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C11",
+       "titulo": "Preferencia y ajustes por discapacidad en concursos",
+       "aporte": "Solicitar y aplicar selección preferente",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Desempate preferente en una nómina ficticia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C12",
+       "titulo": "Carrera funcionaria: concursos internos, promoción y contrata",
+       "aporte": "Distinguir ascenso, encasillamiento y concurso interno",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escalafón con las vías de movimiento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C13",
+       "titulo": "Prácticas, honorarios, reemplazos y llamados fuera de concurso",
+       "aporte": "Qué garantías aplican a cada vía",
+       "depende_de": [
+        "B18-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Bifurcación de vías de ingreso con garantías",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B19",
+     "titulo": "Empleo público: regímenes especiales",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B19-C01",
+       "titulo": "Municipalidades",
+       "aporte": "Aplicar el estatuto municipal a un concurso",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Flujo del concurso municipal con alcaldía y comité",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B19-C02",
+       "titulo": "Atención primaria de salud municipal",
+       "aporte": "Categorías y comisión de la Ley 19.378",
+       "depende_de": [
+        "B19-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de categorías y niveles de dotación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B19-C03",
+       "titulo": "Profesionales de los Servicios de Salud",
+       "aporte": "Etapas de carrera de la Ley 19.664",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dos etapas de carrera con sus puertas de ingreso",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B19-C04",
+       "titulo": "Docentes del sector público",
+       "aporte": "Ingreso bajo el Estatuto Docente",
+       "depende_de": [
+        "B19-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ruta docente con tramos y comisión calificadora",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B19-C05",
+       "titulo": "Asistentes de la educación",
+       "aporte": "Reglas propias de la Ley 21.109",
+       "depende_de": [
+        "B19-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Categorías de asistentes con requisito de idoneidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B19-C06",
+       "titulo": "Universidades estatales",
+       "aporte": "Concursos académicos y de colaboración",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dos carriles: académico y no académico",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B19-C07",
+       "titulo": "Fuerzas Armadas, de Orden y Gendarmería",
+       "aporte": "Admisiones con requisitos propios",
+       "depende_de": [
+        "B18-C01",
+        "B13-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Embudo de admisión institucional con pruebas",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B20",
+     "titulo": "Sector privado y tipos de organización",
+     "bloque_anterior": "B18",
+     "clases": [
+      {
+       "id": "B20-C01",
+       "titulo": "Investigación de empresa",
+       "aporte": "Reunir hechos verificables antes de postular",
+       "depende_de": [
+        "B07-C02"
+       ],
+       "origen": [
+        "B18-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Triangulación de fuentes sobre una empresa ficticia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C02",
+       "titulo": "Modelo de negocio",
+       "aporte": "Entender ingresos, costos y dónde aporta el cargo",
+       "depende_de": [
+        "B20-C01"
+       ],
+       "origen": [
+        "B18-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Flujo de valor con el cargo ubicado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C03",
+       "titulo": "Cultura desde fuera",
+       "aporte": "Observar señales sin dar por cierto el discurso",
+       "depende_de": [
+        "B20-C01",
+        "B02-C05"
+       ],
+       "origen": [
+        "B18-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Declarado contra observado con preguntas para la brecha",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C04",
+       "titulo": "Reclutador",
+       "aporte": "Conducir la relación y el consentimiento de envío",
+       "depende_de": [
+        "B01-C02"
+       ],
+       "origen": [
+        "B18-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Triángulo candidatura, reclutador y cliente",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C05",
+       "titulo": "Jefatura técnica",
+       "aporte": "Conversar con quien dirige el trabajo",
+       "depende_de": [
+        "B20-C04"
+       ],
+       "origen": [
+        "B18-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Preguntas de la jefatura agrupadas por preocupación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C06",
+       "titulo": "Prueba de trabajo en el sector privado",
+       "aporte": "Acordar alcance, pago y plazo antes de hacerla",
+       "depende_de": [
+        "B14-C01"
+       ],
+       "origen": [
+        "B18-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Acuerdo de encargo con límites previos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C07",
+       "titulo": "Referencias en el proceso privado",
+       "aporte": "Cuándo se piden, autorización y lado de quien consulta",
+       "depende_de": [
+        "B06-C10"
+       ],
+       "origen": [
+        "B18-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Secuencia autorización, consulta, contraste, respuesta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C08",
+       "titulo": "Postular a pymes y empresas familiares",
+       "aporte": "Aclarar rol, decisor y formalidad",
+       "depende_de": [
+        "B20-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Organigrama informal con vínculos de familia",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B20-C09",
+       "titulo": "Fundaciones, cooperativas y entidades sin fines de lucro",
+       "aporte": "Investigar financiamiento y gobernanza",
+       "depende_de": [
+        "B20-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Fondos por proyecto frente a plazo del cargo",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B20-C10",
+       "titulo": "Selección masiva y de temporada",
+       "aporte": "Diseñar y enfrentar procesos rápidos de volumen",
+       "depende_de": [
+        "B01-C09",
+        "B13-C15"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Un día de proceso con capacidad por estación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C11",
+       "titulo": "Oferta en el sector privado",
+       "aporte": "Recorrido interno de una oferta y condiciones que la retienen",
+       "depende_de": [
+        "B20-C07",
+        "B01-C15"
+       ],
+       "origen": [
+        "B18-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Aprobaciones internas con estados firme y condicionado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C12",
+       "titulo": "Negociación salarial en el sector privado",
+       "aporte": "Restricciones de banda y de quién decide en la empresa",
+       "depende_de": [
+        "B20-C11"
+       ],
+       "origen": [
+        "B18-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mapa de decisores y márgenes por elemento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C13",
+       "titulo": "Onboarding",
+       "aporte": "Diseño de la acogida por la organización y retorno a la selección",
+       "depende_de": [
+        "B20-C11"
+       ],
+       "origen": [
+        "B18-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Plan de acogida con responsables y circuito de retorno",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B21",
+     "titulo": "Contratos y trabajo no estándar",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B21-C01",
+       "titulo": "Tipos de contrato y jornada antes de firmar",
+       "aporte": "Comparar indefinido, plazo, obra, parcial y honorarios",
+       "depende_de": [
+        "B01-C15"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Clasificación de un vínculo por sus hechos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B21-C02",
+       "titulo": "Servicios transitorios y subcontratación",
+       "aporte": "Identificar quién contrata, dirige y responde",
+       "depende_de": [
+        "B21-C01",
+        "B01-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Relaciones triangulares con mando y responsabilidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B21-C03",
+       "titulo": "Trabajo en plataformas digitales (Ley 21.431)",
+       "aporte": "Distinguir modalidades y calcular ingreso neto",
+       "depende_de": [
+        "B21-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cascada de ingreso bruto a neto por viaje ficticio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B21-C04",
+       "titulo": "Reputación algorítmica y desactivación",
+       "aporte": "Registrar evidencia e impugnar",
+       "depende_de": [
+        "B21-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Bucle calificación, asignación, suspensión, apelación",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B22",
+     "titulo": "Derechos, ética e integridad",
+     "bloque_anterior": "B19",
+     "clases": [
+      {
+       "id": "B22-C01",
+       "titulo": "Marco antidiscriminación",
+       "aporte": "Normas vigentes y sus límites",
+       "depende_de": [
+        "B01-C14"
+       ],
+       "origen": [
+        "B19-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de motivos protegidos y normas aplicables",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C02",
+       "titulo": "Datos personales",
+       "aporte": "Finalidad, plazo y derechos del titular",
+       "depende_de": [
+        "B01-C14"
+       ],
+       "origen": [
+        "B19-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de vida de un CV con derechos en cada paso",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C03",
+       "titulo": "Preguntas improcedentes",
+       "aporte": "Reconocer y responder",
+       "depende_de": [
+        "B22-C01"
+       ],
+       "origen": [
+        "B19-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Pregunta dudosa con tres respuestas y sus costos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C04",
+       "titulo": "Veracidad del currículum",
+       "aporte": "Distinguir resumir de inventar",
+       "depende_de": [
+        "B06-C02"
+       ],
+       "origen": [
+        "B19-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Recta de afirmaciones de exacta a falsa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C05",
+       "titulo": "Confidencialidad",
+       "aporte": "Deberes sobre información de empleadores",
+       "depende_de": [
+        "B05-C09"
+       ],
+       "origen": [
+        "B19-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Anillos de información según quién puede conocerla",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C06",
+       "titulo": "Referencias y verificaciones",
+       "aporte": "Alcance legal, pertinencia y corrección de datos",
+       "depende_de": [
+        "B22-C02",
+        "B20-C07"
+       ],
+       "origen": [
+        "B19-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Formulario de consentimiento auditado campo a campo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C07",
+       "titulo": "Consultas obligatorias a registros e inhabilidades",
+       "aporte": "Cuándo debe consultarse y con qué efecto",
+       "depende_de": [
+        "B22-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de cargo por registro exigible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C08",
+       "titulo": "Exámenes de salud y condiciones previas al ingreso",
+       "aporte": "Qué puede pedirse, quién paga y qué pasa si falla",
+       "depende_de": [
+        "B22-C02",
+        "B13-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Compuertas previas al ingreso con consentimiento y custodia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C09",
+       "titulo": "Propiedad de las tareas",
+       "aporte": "Acordar uso de entregables",
+       "depende_de": [
+        "B20-C06"
+       ],
+       "origen": [
+        "B19-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Entregable con derechos de uso delimitados",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C10",
+       "titulo": "Uso de IA al postular",
+       "aporte": "Declarar apoyo, seguir reglas y poder defender",
+       "depende_de": [
+        "B14-C09"
+       ],
+       "origen": [
+        "B19-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Semáforo de usos según la regla de la etapa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C11",
+       "titulo": "Quién paga el reclutamiento: cobros y deudas condicionadas",
+       "aporte": "Identificar cobros encubiertos y alternativas",
+       "depende_de": [
+        "B01-C02",
+        "B07-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Flujo de dinero entre actores con cobros indebidos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C12",
+       "titulo": "Acoso y violencia durante la selección",
+       "aporte": "Reconocer, registrar y elegir canal antes de ser contratado",
+       "depende_de": [
+        "B22-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Canales según momento y relación, con vacíos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C13",
+       "titulo": "Canales de reclamo",
+       "aporte": "Dueña de vías y plazos fuera del concurso público",
+       "depende_de": [
+        "B22-C01",
+        "B22-C02"
+       ],
+       "origen": [
+        "B19-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Árbol de hecho a instancia, prueba y plazo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B22-C14",
+       "titulo": "Dilemas éticos",
+       "aporte": "Integrar las normas anteriores en casos con respuestas defendibles distintas",
+       "depende_de": [
+        "B22-C13",
+        "B02-C11"
+       ],
+       "origen": [
+        "B19-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Dilema con partes afectadas y dos decisiones comparadas",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B23",
+     "titulo": "Inclusión y trayectorias diversas",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B23-C01",
+       "titulo": "Inclusión laboral por cuota: Ley 21.015 y reforma",
+       "aporte": "Obligación, cálculo y vías de cumplimiento",
+       "depende_de": [
+        "B22-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cálculo de cuota sobre una dotación ficticia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B23-C02",
+       "titulo": "Edad en la selección, de jóvenes a mayores",
+       "aporte": "Reemplazar estereotipos de edad por evidencia",
+       "depende_de": [
+        "B22-C01",
+        "B02-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Supuestos por edad frente a evidencia requerida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B23-C03",
+       "titulo": "Identidad de género, orientación sexual y pueblos originarios",
+       "aporte": "Trato, datos y filtros indebidos",
+       "depende_de": [
+        "B22-C01",
+        "B22-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido del proceso marcando exposición no consentida",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B23-C04",
+       "titulo": "Adolescentes y primer ingreso protegido",
+       "aporte": "Qué puede ofrecerse y exigirse a menores de 18",
+       "depende_de": [
+        "B21-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tramos de edad con tareas y horarios permitidos",
+       "fuente_pendiente": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Decidir, ingresar y evolucionar",
+   "bloques": [
+    {
+     "id": "B24",
+     "titulo": "Remuneración y negociación",
+     "bloque_anterior": "B24",
+     "clases": [
+      {
+       "id": "B24-C01",
+       "titulo": "Componentes de la compensación",
+       "aporte": "Distinguir fijo, variable y beneficios",
+       "depende_de": [
+        "B01-C15"
+       ],
+       "origen": [
+        "B24-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Torre apilada de una oferta por componente",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C02",
+       "titulo": "Bruto y líquido",
+       "aporte": "Estimar con reglas vigentes citadas",
+       "depende_de": [
+        "B24-C01"
+       ],
+       "origen": [
+        "B24-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cascada de descuentos con fecha de la regla",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C03",
+       "titulo": "Comisiones, turnos, faena y propinas",
+       "aporte": "Escenarios de ingreso variable",
+       "depende_de": [
+        "B24-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tres escenarios mensuales con piso y techo",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B24-C04",
+       "titulo": "Beneficios de cuidado y cambios normativos",
+       "aporte": "Valorar sala cuna y jornada verificando vigencia",
+       "depende_de": [
+        "B24-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Estado de una norma desde proyecto a publicación",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B24-C05",
+       "titulo": "Investigación de rangos",
+       "aporte": "Triangular fuentes fechadas",
+       "depende_de": [
+        "B24-C01",
+        "B20-C01"
+       ],
+       "origen": [
+        "B24-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Rangos superpuestos de tres fuentes con fecha",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C06",
+       "titulo": "Pretensión de renta e historial salarial",
+       "aporte": "Responder o preguntar sin anclar en el sueldo previo",
+       "depende_de": [
+        "B24-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Anclaje por historial frente a banda del cargo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C07",
+       "titulo": "Brecha salarial y bandas",
+       "aporte": "Construir bandas y revisar ofertas desde el empleador",
+       "depende_de": [
+        "B24-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dispersión de sueldos sobre bandas con casos sin explicación",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B24-C08",
+       "titulo": "Piso, objetivo y alternativa",
+       "aporte": "Fijar límites separando dinero y condiciones",
+       "depende_de": [
+        "B24-C05"
+       ],
+       "origen": [
+        "B24-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Zona de acuerdo con alternativa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C09",
+       "titulo": "Preguntar y anclar",
+       "aporte": "Abrir la conversación con un rango justificado",
+       "depende_de": [
+        "B24-C08"
+       ],
+       "origen": [
+        "B24-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Dos anclas y sus rangos de respuesta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C10",
+       "titulo": "Concesiones",
+       "aporte": "Intercambiar según prioridades",
+       "depende_de": [
+        "B24-C09"
+       ],
+       "origen": [
+        "B24-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Intercambio cruzado de prioridades distintas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C11",
+       "titulo": "Oferta por escrito",
+       "aporte": "Cotejar lo hablado y lo escrito",
+       "depende_de": [
+        "B24-C10",
+        "B21-C01"
+       ],
+       "origen": [
+        "B24-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cotejo en dos columnas con discrepancias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C12",
+       "titulo": "Contraofertas",
+       "aporte": "Evaluar la contraoferta del empleador actual y la propia",
+       "depende_de": [
+        "B24-C11"
+       ],
+       "origen": [
+        "B24-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Árbol de respuestas con efectos a un año",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C13",
+       "titulo": "Declinar",
+       "aporte": "Cerrar una negativa sin dañar la relación",
+       "depende_de": [
+        "B24-C11"
+       ],
+       "origen": [
+        "B24-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mensaje de declinación con canal y momento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C14",
+       "titulo": "Pedir revisión salarial en el empleo actual",
+       "aporte": "Preparar el caso interno y la respuesta negativa",
+       "depende_de": [
+        "B24-C08",
+        "B05-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo salarial anual con evidencias acumuladas",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B24-C15",
+       "titulo": "Fijar tarifa como independiente",
+       "aporte": "Calcular mínimo con costos y tiempos sin encargo",
+       "depende_de": [
+        "B24-C02",
+        "B05-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tarifa por bloques sobre horas facturables",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B24-C16",
+       "titulo": "Simulación de negociación",
+       "aporte": "Ensayar concesiones con fichas privadas",
+       "depende_de": [
+        "B24-C12",
+        "B24-C13"
+       ],
+       "origen": [
+        "B24-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Fichas de dos partes con información asimétrica",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B25",
+     "titulo": "Incorporación y primeros 90 días",
+     "bloque_anterior": "B25",
+     "clases": [
+      {
+       "id": "B25-C01",
+       "titulo": "Antes del primer día",
+       "aporte": "Preparar documentos, logística y dudas",
+       "depende_de": [
+        "B01-C15"
+       ],
+       "origen": [
+        "B25-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cuenta regresiva de la semana previa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C02",
+       "titulo": "Expectativas con la jefatura",
+       "aporte": "Acordar resultados y frecuencia de revisión",
+       "depende_de": [
+        "B25-C01"
+       ],
+       "origen": [
+        "B25-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Acuerdo en dos columnas con fecha de revisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C03",
+       "titulo": "Inducción de seguridad y derecho a saber",
+       "aporte": "Exigir información de riesgos antes de operar",
+       "depende_de": [
+        "B25-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Peligro, medida y verificación del primer día",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B25-C04",
+       "titulo": "Mapa de personas y sistemas",
+       "aporte": "Entender dependencias antes de proponer",
+       "depende_de": [
+        "B25-C02"
+       ],
+       "origen": [
+        "B25-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Red de personas y sistemas con flujos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C05",
+       "titulo": "Aprender el dominio",
+       "aporte": "Construir glosario, preguntas y decisiones",
+       "depende_de": [
+        "B25-C04"
+       ],
+       "origen": [
+        "B25-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa conceptual que crece por semanas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C06",
+       "titulo": "Pedir ayuda",
+       "aporte": "Plantear dudas con contexto e intentos",
+       "depende_de": [
+        "B25-C05"
+       ],
+       "origen": [
+        "B25-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Consulta antes y después, con umbral de tiempo atascado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C07",
+       "titulo": "Primeras contribuciones",
+       "aporte": "Elegir mejoras pequeñas y reversibles",
+       "depende_de": [
+        "B25-C05"
+       ],
+       "origen": [
+        "B25-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cuadrante de valor y reversibilidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C08",
+       "titulo": "Retroalimentación siendo nuevo",
+       "aporte": "Solicitarla y convertirla en acciones",
+       "depende_de": [
+        "B25-C02",
+        "B10-C14"
+       ],
+       "origen": [
+        "B25-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo quincenal de pedir, acordar, mostrar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C09",
+       "titulo": "Errores tempranos",
+       "aporte": "Informar, contener y aprender",
+       "depende_de": [
+        "B25-C07",
+        "B05-C04"
+       ],
+       "origen": [
+        "B25-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Primeras horas tras un error",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C10",
+       "titulo": "Incorporarse con ajustes: discapacidad, neurodivergencia o cuidado",
+       "aporte": "Acordar apoyos con seguimiento",
+       "depende_de": [
+        "B25-C02",
+        "B12-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Plan de ajuste con prueba y revisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C11",
+       "titulo": "Ingresar a turnos, terreno o puesto operativo",
+       "aporte": "Adaptar el plan a relevos y supervisión directa",
+       "depende_de": [
+        "B25-C02",
+        "B10-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Calendario de turnos con hitos de habilitación",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B25-C12",
+       "titulo": "Señales de desajuste",
+       "aporte": "Distinguir adaptación de problema estructural",
+       "depende_de": [
+        "B25-C08"
+       ],
+       "origen": [
+        "B25-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tendencias de señales con umbrales",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C13",
+       "titulo": "Revisión de 90 días",
+       "aporte": "Presentar evidencia y siguiente plan",
+       "depende_de": [
+        "B25-C12"
+       ],
+       "origen": [
+        "B25-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Informe de una página: acordado y logrado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C14",
+       "titulo": "Salir bien: renuncia, entrega y finiquito",
+       "aporte": "Salida voluntaria sin perder derechos",
+       "depende_de": [
+        "B21-C01",
+        "B10-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuenta regresiva de salida con documentos",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B26",
+     "titulo": "Transiciones de carrera",
+     "bloque_anterior": "B26",
+     "clases": [
+      {
+       "id": "B26-C01",
+       "titulo": "Primer empleo",
+       "aporte": "Mostrar evidencia sin historial",
+       "depende_de": [
+        "B05-C10",
+        "B06-C01"
+       ],
+       "origen": [
+        "B26-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Fuentes de evidencia de un perfil sin empleo previo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C02",
+       "titulo": "Práctica profesional y de liceo técnico",
+       "aporte": "Postular, acordar objetivos y evaluar",
+       "depende_de": [
+        "B26-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Triángulo estudiante, centro y organización",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C03",
+       "titulo": "Estudiar y trabajar",
+       "aporte": "Negociar horarios y presentar disponibilidad",
+       "depende_de": [
+        "B26-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Semana superpuesta de clases y turnos",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C04",
+       "titulo": "Programas de capacitación y reconversión no tecnológica",
+       "aporte": "Elegir programa con evidencia de colocación",
+       "depende_de": [
+        "B07-C07",
+        "B05-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "De matrícula a colocación en un programa ficticio",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C05",
+       "titulo": "Cambio de área",
+       "aporte": "Traducir competencias transferibles",
+       "depende_de": [
+        "B03-C10",
+        "B05-C10"
+       ],
+       "origen": [
+        "B26-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Tabla de traducción entre dos oficios con brechas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C06",
+       "titulo": "Reconversión tecnológica",
+       "aporte": "Construir una pieza técnica verificable para el nuevo rol",
+       "depende_de": [
+        "B26-C05",
+        "B14-C09"
+       ],
+       "origen": [
+        "B26-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Del problema pequeño al repositorio comprobable",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C07",
+       "titulo": "Pausas laborales",
+       "aporte": "Explicar una pausa, incluida cuidado o salud, sin datos de más",
+       "depende_de": [
+        "B09-C01",
+        "B22-C03"
+       ],
+       "origen": [
+        "B26-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Línea de vida con pausa y qué se cuenta a quién",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C08",
+       "titulo": "Trayectoria senior",
+       "aporte": "Seleccionar evidencia pertinente al nivel",
+       "depende_de": [
+        "B05-C10"
+       ],
+       "origen": [
+        "B26-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Filtro de veinte años a cinco evidencias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C09",
+       "titulo": "Trabajo independiente",
+       "aporte": "Presentar encargos y resultados",
+       "depende_de": [
+        "B21-C01",
+        "B05-C12"
+       ],
+       "origen": [
+        "B26-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de un encargo desde propuesta a cobro",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C10",
+       "titulo": "Retorno tras un despido",
+       "aporte": "Narrar hechos y revisar documentos",
+       "depende_de": [
+        "B05-C04",
+        "B25-C14"
+       ],
+       "origen": [
+        "B26-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Versión documental y versión narrada del mismo hecho",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C11",
+       "titulo": "Búsqueda prolongada y sin ingresos",
+       "aporte": "Rehacer estrategia con presupuesto, apoyo y trabajo puente",
+       "depende_de": [
+        "B07-C12",
+        "B07-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Pista financiera con umbrales de decisión",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C12",
+       "titulo": "Promoción interna",
+       "aporte": "Demostrar preparación para otro nivel",
+       "depende_de": [
+        "B03-C11",
+        "B25-C13"
+       ],
+       "origen": [
+        "B26-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Brecha entre rol actual y meta con evidencias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C13",
+       "titulo": "Trabajo internacional",
+       "aporte": "Verificar requisitos y condiciones oficiales",
+       "depende_de": [
+        "B07-C02",
+        "B24-C02"
+       ],
+       "origen": [
+        "B26-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ruta de visa, título e impuestos con dependencias",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C14",
+       "titulo": "Personas extranjeras en Chile: habilitación y títulos",
+       "aporte": "Permiso, reconocimiento de estudios y trato desde ambas sillas",
+       "depende_de": [
+        "B05-C11",
+        "B22-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ruta documental de residencia a habilitación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C15",
+       "titulo": "Postular con discapacidad",
+       "aporte": "Decidir qué contar, pedir ajustes y usar la cuota",
+       "depende_de": [
+        "B12-C10",
+        "B23-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de revelar o no en cada etapa",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B26-C16",
+       "titulo": "Reinserción tras una condena",
+       "aporte": "Antecedentes, relato proporcional y pertinencia",
+       "depende_de": [
+        "B22-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Relación entre delito, tiempo y cargo",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C17",
+       "titulo": "Trabajar cerca de la jubilación o después",
+       "aporte": "Comparar modalidades y efectos previsionales",
+       "depende_de": [
+        "B23-C02",
+        "B24-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tres modalidades comparadas en ingreso y pensión",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B26-C18",
+       "titulo": "Plan de evolución",
+       "aporte": "Revisión trimestral de metas y evidencia",
+       "depende_de": [
+        "B04-C09",
+        "B25-C13"
+       ],
+       "origen": [
+        "B26-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Rueda trimestral de metas",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B27",
+     "titulo": "Liderazgo y conflictos",
+     "bloque_anterior": "B20",
+     "clases": [
+      {
+       "id": "B27-C01",
+       "titulo": "Liderazgo",
+       "aporte": "Conductas de liderazgo observables",
+       "depende_de": [
+        "B11-C10"
+       ],
+       "origen": [
+        "B20-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Continuo de conductas según situación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C02",
+       "titulo": "Delegación",
+       "aporte": "Transferir resultados, autoridad y control",
+       "depende_de": [
+        "B27-C01"
+       ],
+       "origen": [
+        "B20-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Niveles de delegación según riesgo y experiencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C03",
+       "titulo": "Priorización del trabajo de un equipo",
+       "aporte": "Una sola cola y reglas de orden acordadas",
+       "depende_de": [
+        "B27-C02"
+       ],
+       "origen": [
+        "B20-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Cola única con trabajo en curso limitado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C04",
+       "titulo": "Negociación en el trabajo",
+       "aporte": "Acordar recursos y plazos entre áreas, no sueldos",
+       "depende_de": [
+        "B11-C07",
+        "B27-C01"
+       ],
+       "origen": [
+        "B20-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Intereses cruzados de dos áreas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C05",
+       "titulo": "Desacuerdos",
+       "aporte": "Discrepar y cerrar sin romper la relación",
+       "depende_de": [
+        "B27-C04",
+        "B05-C05"
+       ],
+       "origen": [
+        "B20-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Escalera desde el hecho hasta la conclusión de cada parte",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C06",
+       "titulo": "Mediar un conflicto entre terceros",
+       "aporte": "Facilitar sin decidir por las partes",
+       "depende_de": [
+        "B27-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Fases de la sesión y posición de quien media",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B27-C07",
+       "titulo": "Escalamiento",
+       "aporte": "Cuándo y cómo subir un problema",
+       "depende_de": [
+        "B27-C03"
+       ],
+       "origen": [
+        "B20-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Escalera con disparadores y paquete de información",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C08",
+       "titulo": "Feedback y bajo desempeño",
+       "aporte": "Gestionar desempeño con plan y plazos",
+       "depende_de": [
+        "B10-C14",
+        "B02-C02"
+       ],
+       "origen": [
+        "B20-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Plan de mejora con revisiones y salidas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C09",
+       "titulo": "Cambio organizacional",
+       "aporte": "Conducir un cambio leyendo la resistencia",
+       "depende_de": [
+        "B27-C01"
+       ],
+       "origen": [
+        "B20-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Mapa de afectados y pérdida percibida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C10",
+       "titulo": "Decisiones difíciles",
+       "aporte": "Decidir con costos para alguien",
+       "depende_de": [
+        "B27-C07",
+        "B02-C11"
+       ],
+       "origen": [
+        "B20-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Matriz de afectados y reversibilidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C11",
+       "titulo": "Responsabilidad",
+       "aporte": "Responder por lo decidido y reparar",
+       "depende_de": [
+        "B27-C10"
+       ],
+       "origen": [
+        "B20-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Reparto de responsabilidad entre rol, sistema y persona",
+       "fuente_pendiente": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "Diseñar y conducir la selección",
+   "bloques": [
+    {
+     "id": "B28",
+     "titulo": "Atracción y gestión del reclutamiento",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B28-C01",
+       "titulo": "Solicitud de contratación y acuerdo con la jefatura",
+       "aporte": "Decidir si abrir la vacante, con presupuesto y criterios",
+       "depende_de": [
+        "B01-C03",
+        "B27-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol contratar, rediseñar o redistribuir",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C02",
+       "titulo": "El aviso y la propuesta de empleo",
+       "aporte": "Redactar aviso claro, accesible y no discriminatorio",
+       "depende_de": [
+        "B28-C01",
+        "B01-C06",
+        "B22-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Aviso ficticio anotado bloque por bloque",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C03",
+       "titulo": "Búsqueda activa de candidaturas",
+       "aporte": "Operadores, registro de origen y contacto respetuoso",
+       "depende_de": [
+        "B01-C06",
+        "B22-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Consulta con operadores y lo que incluye o excluye",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C04",
+       "titulo": "Experiencia de las candidaturas y rechazo",
+       "aporte": "Diseñar hitos y mensajes y medir abandono",
+       "depende_de": [
+        "B28-C02",
+        "B01-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido de la candidatura con puntos de abandono",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C05",
+       "titulo": "Selección interna, movilidad y sucesión",
+       "aporte": "Concurso interno, confidencialidad y devolución a quien no queda",
+       "depende_de": [
+        "B28-C01",
+        "B27-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Rutas de movimiento interno con riesgos de favoritismo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C06",
+       "titulo": "Base de talentos y recontratación",
+       "aporte": "Consentimiento, vigencia, reevaluación y borrado",
+       "depende_de": [
+        "B22-C02",
+        "B28-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Reloj de caducidad de un registro",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B28-C07",
+       "titulo": "Encargar una búsqueda a terceros",
+       "aporte": "Contratar consultora u OMIL con criterios y garantías",
+       "depende_de": [
+        "B28-C01",
+        "B22-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Hoja de encargo con entregables y prohibiciones",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B28-C08",
+       "titulo": "Medir reclutamiento y calidad de contratación",
+       "aporte": "Plazo, costo, fuente y calidad con sus trampas",
+       "depende_de": [
+        "B28-C04",
+        "B02-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cinco indicadores con sus denominadores",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B29",
+     "titulo": "Diseño de selección",
+     "bloque_anterior": "B22",
+     "clases": [
+      {
+       "id": "B29-C01",
+       "titulo": "Análisis de cargo para diseñar la selección",
+       "aporte": "Del análisis a especificaciones de evaluación",
+       "depende_de": [
+        "B01-C03",
+        "B28-C01"
+       ],
+       "origen": [
+        "B22-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Trazabilidad tarea, requisito, evaluación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C02",
+       "titulo": "Matriz de competencias",
+       "aporte": "Asignar competencias a etapas",
+       "depende_de": [
+        "B29-C01",
+        "B03-C12"
+       ],
+       "origen": [
+        "B22-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Matriz competencia por etapa sin duplicaciones",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C03",
+       "titulo": "Preselección a escala y preguntas excluyentes",
+       "aporte": "Filtros verificables y revisión de falsos negativos",
+       "depende_de": [
+        "B29-C02",
+        "B01-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de confusión del filtro con muestra revisada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C04",
+       "titulo": "Elegir y combinar métodos",
+       "aporte": "Batería según validez, costo, impacto y reacción",
+       "depende_de": [
+        "B29-C02",
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Métodos dispersos por validez y costo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C05",
+       "titulo": "Banco de preguntas",
+       "aporte": "Redactar y probar preguntas",
+       "depende_de": [
+        "B29-C02",
+        "B08-C01"
+       ],
+       "origen": [
+        "B22-C03"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ficha de pregunta con seguimiento y versión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C06",
+       "titulo": "Anclajes conductuales",
+       "aporte": "Calibrar anclas para un proceso concreto",
+       "depende_de": [
+        "B29-C05",
+        "B13-C13"
+       ],
+       "origen": [
+        "B22-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Respuestas de muestra calibradas sobre la escala",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C07",
+       "titulo": "Prueba de trabajo: diseñarla",
+       "aporte": "Construir y pilotar la muestra de trabajo",
+       "depende_de": [
+        "B29-C02",
+        "B14-C01"
+       ],
+       "origen": [
+        "B22-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Pilotaje con tiempos y ajustes del encargo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C08",
+       "titulo": "Puntos de corte, ponderación y empates",
+       "aporte": "Fijar la integración antes de ver resultados",
+       "depende_de": [
+        "B29-C04",
+        "B29-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Sensibilidad del orden de mérito a los pesos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C09",
+       "titulo": "Ajustes razonables desde el diseño",
+       "aporte": "Ofrecer, tramitar y registrar en cada etapa",
+       "depende_de": [
+        "B29-C04",
+        "B12-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Solicitud de ajuste con información mínima",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C10",
+       "titulo": "Entrevistadores",
+       "aporte": "Habilitar y seguir a quien puntúa",
+       "depende_de": [
+        "B29-C06",
+        "B02-C08"
+       ],
+       "origen": [
+        "B22-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ruta de habilitación con práctica supervisada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C11",
+       "titulo": "Consistencia",
+       "aporte": "Medir acuerdo entre evaluadores con proporción",
+       "depende_de": [
+        "B29-C10",
+        "B13-C03"
+       ],
+       "origen": [
+        "B22-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Acuerdo observado frente a esperado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C12",
+       "titulo": "Decidir en comité: desacuerdo y recomendados",
+       "aporte": "Regla previa y conflictos declarados",
+       "depende_de": [
+        "B29-C08",
+        "B29-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Reunión de integración con orden de intervención",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C13",
+       "titulo": "Equidad",
+       "aporte": "Analizar impacto adverso y reducir barreras",
+       "depende_de": [
+        "B29-C08"
+       ],
+       "origen": [
+        "B22-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Razones de selección con intervalo en grupos ficticios",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C14",
+       "titulo": "Registro de decisiones",
+       "aporte": "Dejar un acta reconstruible",
+       "depende_de": [
+        "B29-C12"
+       ],
+       "origen": [
+        "B22-C09"
+       ],
+       "accion": "mantener",
+       "diagrama": "Expediente con la cadena de decisiones",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C15",
+       "titulo": "Validar con pocos casos",
+       "aporte": "Sostener un proceso sin muestra grande",
+       "depende_de": [
+        "B29-C14",
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Fuentes de evidencia según tamaño disponible",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C16",
+       "titulo": "Auditoría",
+       "aporte": "Muestrear trazabilidad y priorizar hallazgos",
+       "depende_de": [
+        "B29-C13",
+        "B29-C14"
+       ],
+       "origen": [
+        "B22-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ficha de hallazgo del criterio a la acción",
+       "fuente_pendiente": false
+      }
+     ]
+    },
+    {
+     "id": "B30",
+     "titulo": "IA y selección",
+     "bloque_anterior": "B21",
+     "clases": [
+      {
+       "id": "B30-C01",
+       "titulo": "IA como apoyo",
+       "aporte": "Decidir qué tareas delegar",
+       "depende_de": [
+        "B22-C10"
+       ],
+       "origen": [
+        "B21-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Reparto de tareas por riesgo y verificabilidad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C02",
+       "titulo": "Prompts",
+       "aporte": "Redactar y probar instrucciones",
+       "depende_de": [
+        "B30-C01"
+       ],
+       "origen": [
+        "B21-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Anatomía de una instrucción y su resultado",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C03",
+       "titulo": "Verificación",
+       "aporte": "Procedimiento para comprobar una salida",
+       "depende_de": [
+        "B30-C02"
+       ],
+       "origen": [
+        "B21-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Rastreo de cada frase hasta su fuente",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C04",
+       "titulo": "Alucinaciones",
+       "aporte": "Por qué ocurren, tipos y dónde son más probables",
+       "depende_de": [
+        "B30-C03"
+       ],
+       "origen": [
+        "B21-C04"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Taxonomía de invenciones según tipo de pedido",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C05",
+       "titulo": "Privacidad al usar IA",
+       "aporte": "Minimizar los datos enviados",
+       "depende_de": [
+        "B30-C01",
+        "B22-C02"
+       ],
+       "origen": [
+        "B21-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Frontera de datos antes del envío",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C06",
+       "titulo": "Sesgos de la IA",
+       "aporte": "Probar diferencias por grupo",
+       "depende_de": [
+        "B30-C01",
+        "B29-C13"
+       ],
+       "origen": [
+        "B21-C06"
+       ],
+       "accion": "mantener",
+       "diagrama": "Prueba contrafactual con pares de perfiles",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C07",
+       "titulo": "Transparencia",
+       "aporte": "Informar y explicar decisiones asistidas",
+       "depende_de": [
+        "B30-C06"
+       ],
+       "origen": [
+        "B21-C07"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Aviso de uso con ocho respuestas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C08",
+       "titulo": "Simulación con IA",
+       "aporte": "Conducir un ensayo de entrevista con un asistente",
+       "depende_de": [
+        "B30-C02",
+        "B30-C05"
+       ],
+       "origen": [
+        "B21-C08"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Bucle de ronda, revisión y ajuste de dificultad",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C09",
+       "titulo": "Evaluación pedagógica",
+       "aporte": "Comprobar si se aprendió sin la asistencia",
+       "depende_de": [
+        "B30-C08"
+       ],
+       "origen": [
+        "B21-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Desempeño con y sin apoyo en el tiempo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C10",
+       "titulo": "Control humano",
+       "aporte": "Revisión que pueda cambiar el resultado",
+       "depende_de": [
+        "B30-C06",
+        "B29-C14"
+       ],
+       "origen": [
+        "B21-C10"
+       ],
+       "accion": "mantener",
+       "diagrama": "Bucle de revisión con autoridad de anular",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C11",
+       "titulo": "Postular ante filtros y entrevistadores automáticos",
+       "aporte": "Saber qué se puntúa y pedir alternativa humana",
+       "depende_de": [
+        "B30-C07",
+        "B12-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Camino de una respuesta por transcripción y puntuación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C12",
+       "titulo": "Evaluar a un proveedor de herramientas de selección",
+       "aporte": "Preguntas de validez, datos, auditoría y salida",
+       "depende_de": [
+        "B30-C10",
+        "B13-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Debida diligencia con evidencias exigidas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C13",
+       "titulo": "Candidaturas sintéticas y suplantación",
+       "aporte": "Verificación proporcional e igual para todos",
+       "depende_de": [
+        "B30-C10",
+        "B29-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Controles de identidad por etapa y su carga",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B30-C14",
+       "titulo": "Agentes que postulan y avalancha de candidaturas",
+       "aporte": "Límites a la automatización en ambos lados",
+       "depende_de": [
+        "B30-C10",
+        "B29-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Bucle de volumen entre agentes y filtros",
+       "fuente_pendiente": true
+      }
+     ]
+    },
+    {
+     "id": "B31",
+     "titulo": "Organizaciones pequeñas y ciclo posterior a la contratación",
+     "bloque_anterior": null,
+     "clases": [
+      {
+       "id": "B31-C01",
+       "titulo": "Contratar a la primera persona",
+       "aporte": "Modalidad, costo total y obligaciones",
+       "depende_de": [
+        "B28-C01",
+        "B21-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Desglose del costo total de una contratación",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B31-C02",
+       "titulo": "Proceso mínimo defendible sin área de personas",
+       "aporte": "Aviso, filtro, entrevista y prueba en pocas horas",
+       "depende_de": [
+        "B29-C04",
+        "B28-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Proceso de una semana con presupuesto de horas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B31-C03",
+       "titulo": "Familia, conocidos y referidos en la pyme",
+       "aporte": "Mismo criterio y vínculos declarados",
+       "depende_de": [
+        "B31-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Red de vínculos con quien debe abstenerse",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B31-C04",
+       "titulo": "Cierre del período inicial: decidir continuidad",
+       "aporte": "Decisión con evidencia sobre quien ingresó",
+       "depende_de": [
+        "B29-C14",
+        "B20-C13",
+        "B25-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Evidencia acumulada contra criterios del proceso",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B31-C05",
+       "titulo": "Corregir una contratación fallida",
+       "aporte": "Separar falla de inducción, cargo o selección",
+       "depende_de": [
+        "B31-C04",
+        "B27-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Diagnóstico diferencial de tres causas",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B31-C06",
+       "titulo": "Retención y entrevista de salida",
+       "aporte": "Obtener causas y devolverlas al diseño",
+       "depende_de": [
+        "B20-C13",
+        "B28-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Permanencia por cohorte",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B31-C07",
+       "titulo": "Desvinculación digna y reducción de personal",
+       "aporte": "Comunicar y apoyar dentro de la ley",
+       "depende_de": [
+        "B27-C11",
+        "B25-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Secuencia de comunicación con apoyos",
+       "fuente_pendiente": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "Integrar y mejorar",
+   "bloques": [
+    {
+     "id": "B32",
+     "titulo": "Simulación y mejora",
+     "bloque_anterior": "B23",
+     "clases": [
+      {
+       "id": "B32-C01",
+       "titulo": "Diagnóstico",
+       "aporte": "Medir el punto de partida",
+       "depende_de": [
+        "B11-C14",
+        "B09-C01"
+       ],
+       "origen": [
+        "B23-C01"
+       ],
+       "accion": "mantener",
+       "diagrama": "Radar inicial con evidencia por eje",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C02",
+       "titulo": "Simulación breve",
+       "aporte": "Hoja común de roles, reloj y devolución",
+       "depende_de": [
+        "B32-C01"
+       ],
+       "origen": [
+        "B23-C02"
+       ],
+       "accion": "mantener",
+       "diagrama": "Ciclo de ensayo de quince minutos",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C03",
+       "titulo": "Simulación conductual",
+       "aporte": "Ensayar una entrevista conductual completa",
+       "depende_de": [
+        "B32-C02",
+        "B09-C09"
+       ],
+       "origen": [
+        "B23-C03"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Guion de ronda con puntuación por competencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C04",
+       "titulo": "Simulación de repreguntas",
+       "aporte": "Aislar y entrenar el sondeo en ambos roles",
+       "depende_de": [
+        "B32-C03",
+        "B10-C13"
+       ],
+       "origen": [
+        "B23-C06"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Árbol ensayado con presión graduada",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C05",
+       "titulo": "Simulación técnica",
+       "aporte": "Ensayar resolución en voz alta",
+       "depende_de": [
+        "B32-C02",
+        "B14-C12"
+       ],
+       "origen": [
+        "B23-C04"
+       ],
+       "accion": "mantener",
+       "diagrama": "Sesión cronometrada con pistas graduadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C06",
+       "titulo": "Simulación pública",
+       "aporte": "Ensayar etapas, puntajes y acta de concurso",
+       "depende_de": [
+        "B32-C02",
+        "B18-C08"
+       ],
+       "origen": [
+        "B23-C05"
+       ],
+       "accion": "mantener",
+       "diagrama": "Sala de concurso con documentos en circulación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C07",
+       "titulo": "Simulación de panel",
+       "aporte": "Practicar panel y calibrar puntajes",
+       "depende_de": [
+        "B32-C03",
+        "B29-C11"
+       ],
+       "origen": [
+        "B23-C07"
+       ],
+       "accion": "mantener",
+       "diagrama": "Puntajes individuales antes y después de deliberar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C08",
+       "titulo": "Simulación de ejercicios grupales y de bandeja",
+       "aporte": "Practicar conductas en ejercicios situacionales",
+       "depende_de": [
+        "B32-C02",
+        "B13-C15",
+        "B13-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Rotación de observadores y participantes",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C09",
+       "titulo": "Simulación de atención y oficio",
+       "aporte": "Demostración presencial con seguridad",
+       "depende_de": [
+        "B32-C02",
+        "B13-C17",
+        "B14-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Circuito de estaciones con lista de control",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C10",
+       "titulo": "Simulación remota",
+       "aporte": "Ensayo evaluado en condiciones remotas",
+       "depende_de": [
+        "B32-C02",
+        "B12-C06"
+       ],
+       "origen": [
+        "B12-C10"
+       ],
+       "accion": "mover",
+       "diagrama": "Montaje de ensayo con fallas inyectadas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C11",
+       "titulo": "Autoevaluación",
+       "aporte": "Contrastar juicio propio con observadores",
+       "depende_de": [
+        "B32-C03"
+       ],
+       "origen": [
+        "B23-C08"
+       ],
+       "accion": "mantener",
+       "diagrama": "Puntaje propio contra ajeno por criterio",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C12",
+       "titulo": "Plan de mejora",
+       "aporte": "Convertir resultados en práctica programada",
+       "depende_de": [
+        "B32-C11"
+       ],
+       "origen": [
+        "B23-C09"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Plan si-entonces con monitoreo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C13",
+       "titulo": "Proyecto final",
+       "aporte": "Recorrer un proceso ficticio completo desde ambos lados",
+       "depende_de": [
+        "B32-C12",
+        "B29-C16",
+        "B24-C16"
+       ],
+       "origen": [
+        "B23-C10"
+       ],
+       "accion": "ampliar",
+       "diagrama": "Mapa que enlaza los entregables de las etapas",
+       "fuente_pendiente": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

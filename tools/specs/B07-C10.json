@@ -1,26 +1,22 @@
 {
- "titulo": "Revisar la estrategia",
- "forma": "flow",
+ "titulo": "Ciclo de energía",
+ "forma": "cycle",
  "items": [
   [
-   "Evidencia",
-   "Reunir lo planificado, hecho y observado."
+   "Capacidad",
+   "Contar las horas reales y reservar margen."
   ],
   [
-   "Ejecución",
-   "Confirmar que el plan se cumplió."
+   "Ritmo",
+   "Repartir bloques y días libres."
   ],
   [
-   "Diagnóstico",
-   "Separar estrategia y contexto."
-  ],
-  [
-   "Decisión",
-   "Mantener, cambiar, probar o abandonar."
+   "Apoyo",
+   "Pedir ayuda concreta y saber cuándo derivar."
   ],
   [
    "Revisión",
-   "Fijar regla y fecha."
+   "Ajustar la carga según lo observado."
   ]
  ]
 }

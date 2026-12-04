@@ -1,22 +1,22 @@
 {
- "titulo": "Ciclo de un incidente",
- "forma": "cycle",
+ "titulo": "De pedido vago a diseño",
+ "forma": "funnel",
  "items": [
   [
-   "Detectar",
-   "Confirmar la señal y medir el impacto"
+   "Aclarar",
+   "Funciones, calidad, restricciones y exclusiones"
   ],
   [
-   "Estabilizar",
-   "Mitigar con acciones reversibles"
+   "Estimar",
+   "Tráfico, datos y concurrencia con supuestos"
   ],
   [
-   "Recuperar",
-   "Verificar el servicio y los datos"
+   "Diseñar simple",
+   "Lo mínimo que cumple los requisitos"
   ],
   [
-   "Aprender",
-   "Revisar sin culpas y asignar acciones"
+   "Tensionar",
+   "Cuellos de botella, fallas y compromisos"
   ]
  ]
 }

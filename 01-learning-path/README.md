@@ -1,59 +1,75 @@
 # Malla curricular
 
-26 bloques · 263 clases ordenadas en 6 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
+32 bloques · 391 clases ordenadas en 8 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
 
 ## Etapa 1 · Comprender el sistema
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B01](B01/README.md) | Fundamentos del reclutamiento | ✅ desarrollado |
-| [B02](B02/README.md) | Psicología laboral | ✅ desarrollado |
-| [B03](B03/README.md) | Competencias | ✅ desarrollado |
+| [B01](B01/README.md) | Fundamentos del proceso de selección | 🟡 parcial |
+| [B02](B02/README.md) | Psicología laboral | 🟡 parcial |
+| [B03](B03/README.md) | Competencias | 🟡 parcial |
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 
 | Bloque | Tema | Estado |
 |---|---|---|
 | [B04](B04/README.md) | Autoconocimiento | ✅ desarrollado |
-| [B05](B05/README.md) | Experiencias profesionales | ✅ desarrollado |
-| [B06](B06/README.md) | CV y marca | ✅ desarrollado |
-| [B07](B07/README.md) | Estrategia de búsqueda de empleo | ✅ desarrollado |
+| [B05](B05/README.md) | Experiencias profesionales y evidencia | 🟡 parcial |
+| [B06](B06/README.md) | CV y marca profesional | 🟡 parcial |
+| [B07](B07/README.md) | Estrategia de búsqueda de empleo | 🟡 parcial |
 
 ## Etapa 3 · Responder y comunicar
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B08](B08/README.md) | Entrevistas | ✅ desarrollado |
-| [B09](B09/README.md) | Métodos de respuesta | ✅ desarrollado |
-| [B10](B10/README.md) | Comunicación | ✅ desarrollado |
-| [B11](B11/README.md) | Habilidades sociales | ✅ desarrollado |
-| [B12](B12/README.md) | Entrevistas remotas y accesibles | ✅ desarrollado |
+| [B08](B08/README.md) | Formatos de entrevista | 🟡 parcial |
+| [B09](B09/README.md) | Métodos de respuesta | 🟡 parcial |
+| [B10](B10/README.md) | Comunicación | 🟡 parcial |
+| [B11](B11/README.md) | Habilidades sociales y autorregulación | 🟡 parcial |
+| [B12](B12/README.md) | Entrevistas remotas y accesibles | 🟡 parcial |
 
 ## Etapa 4 · Demostrar en evaluaciones
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B13](B13/README.md) | Evaluaciones psicolaborales | ✅ desarrollado |
-| [B14](B14/README.md) | Evaluaciones técnicas | ✅ desarrollado |
-| [B15](B15/README.md) | Entrevistas TI | ✅ desarrollado |
-| [B16](B16/README.md) | Casos prácticos | ✅ desarrollado |
+| [B13](B13/README.md) | Evaluaciones psicolaborales | 🟡 parcial |
+| [B14](B14/README.md) | Evaluaciones técnicas | 🟡 parcial |
+| [B15](B15/README.md) | Entrevistas TI | 🟡 parcial |
+| [B16](B16/README.md) | Evaluaciones por familia ocupacional | 🚧 itinerario |
+| [B17](B17/README.md) | Casos prácticos | 🟡 parcial |
 
 ## Etapa 5 · Contextos y derechos
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B17](B17/README.md) | Estado chileno | ✅ desarrollado |
-| [B18](B18/README.md) | Sector privado | ✅ desarrollado |
-| [B19](B19/README.md) | Derechos, ética e integridad | ✅ desarrollado |
+| [B18](B18/README.md) | Empleo público en Chile: el concurso | 🟡 parcial |
+| [B19](B19/README.md) | Empleo público: regímenes especiales | 🚧 itinerario |
+| [B20](B20/README.md) | Sector privado y tipos de organización | 🟡 parcial |
+| [B21](B21/README.md) | Contratos y trabajo no estándar | 🚧 itinerario |
+| [B22](B22/README.md) | Derechos, ética e integridad | 🟡 parcial |
+| [B23](B23/README.md) | Inclusión y trayectorias diversas | 🚧 itinerario |
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B20](B20/README.md) | Liderazgo y conflictos | ✅ desarrollado |
-| [B21](B21/README.md) | IA y selección | ✅ desarrollado |
-| [B22](B22/README.md) | Diseño de selección | ✅ desarrollado |
-| [B23](B23/README.md) | Simulación y mejora | ✅ desarrollado |
-| [B24](B24/README.md) | Remuneración y negociación | ✅ desarrollado |
-| [B25](B25/README.md) | Incorporación y primeros 90 días | ✅ desarrollado |
-| [B26](B26/README.md) | Transiciones de carrera | ✅ desarrollado |
+| [B24](B24/README.md) | Remuneración y negociación | 🟡 parcial |
+| [B25](B25/README.md) | Incorporación y primeros 90 días | 🟡 parcial |
+| [B26](B26/README.md) | Transiciones de carrera | 🟡 parcial |
+| [B27](B27/README.md) | Liderazgo y conflictos | 🟡 parcial |
+
+## Etapa 7 · Diseñar y conducir la selección
+
+| Bloque | Tema | Estado |
+|---|---|---|
+| [B28](B28/README.md) | Atracción y gestión del reclutamiento | 🚧 itinerario |
+| [B29](B29/README.md) | Diseño de selección | 🟡 parcial |
+| [B30](B30/README.md) | IA y selección | 🟡 parcial |
+| [B31](B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | 🚧 itinerario |
+
+## Etapa 8 · Integrar y mejorar
+
+| Bloque | Tema | Estado |
+|---|---|---|
+| [B32](B32/README.md) | Simulación y mejora | 🟡 parcial |

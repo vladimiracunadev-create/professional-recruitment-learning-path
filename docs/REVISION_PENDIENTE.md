@@ -4,7 +4,7 @@ El curso está redactado completo, pero **no está revisado por especialistas**.
 
 ## Estado de las normas
 
-El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirmaciones legales y previsionales de B13, B17, B19, B21, B24, B25 y B26 (BCN LeyChile, Dirección del Trabajo, SII, superintendencias, EUR-Lex y govinfo). Se leyeron las disposiciones citadas, no cada norma completa, y lo hizo un asistente de IA: **no equivale a revisión jurídica**.
+El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirmaciones legales y previsionales de B13, B18, B22, B30, B24, B25 y B26 (BCN LeyChile, Dirección del Trabajo, SII, superintendencias, EUR-Lex y govinfo). Se leyeron las disposiciones citadas, no cada norma completa, y lo hizo un asistente de IA: **no equivale a revisión jurídica**.
 
 ## En todo el curso
 
@@ -15,12 +15,12 @@ El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirm
 
 | Bloque | Qué falta confirmar | Quién conviene que lo revise |
 |---|---|---|
-| B17 | Ley 18.883 (texto no leído), dictámenes y jurisprudencia; la correspondencia entre los artículos 154 y 160 del Estatuto Administrativo se sostiene por contenido, sin tabla oficial | Especialista en derecho administrativo |
-| B19 | Tutela laboral para postulantes fuera de las ofertas de trabajo (sin revisar jurisprudencia) y alcance del artículo 87 del DFL 4 de propiedad industrial | Especialista en derecho laboral y propiedad intelectual |
-| B21 | Interpretación de los artículos del reglamento europeo de IA aplicados a casos | Especialista en protección de datos |
-| B24 | Cifras del INE (B24-C03) y vigencia de topes, comisiones e ingreso mínimo desde enero de 2027 | Especialista en remuneraciones |
+| B18 | Ley 18.883 (texto no leído), dictámenes y jurisprudencia; la correspondencia entre los artículos 154 y 160 del Estatuto Administrativo se sostiene por contenido, sin tabla oficial | Especialista en derecho administrativo |
+| B22 | Tutela laboral para postulantes fuera de las ofertas de trabajo (sin revisar jurisprudencia) y alcance del artículo 87 del DFL 4 de propiedad industrial | Especialista en derecho laboral y propiedad intelectual |
+| B30 | Interpretación de los artículos del reglamento europeo de IA aplicados a casos | Especialista en protección de datos |
+| B24 | Cifras del INE (B24-C05) y vigencia de topes, comisiones e ingreso mínimo desde enero de 2027 | Especialista en remuneraciones |
 | B25 | Páginas de la Dirección del Trabajo leídas en resumen o antiguas | Especialista en derecho laboral |
-| B26 | Retenciones y cotizaciones de trabajo independiente (SII y Ley 21.133) en B26-C06 | Contador |
+| B26 | Retenciones y cotizaciones de trabajo independiente (SII y Ley 21.133) en B26-C09 | Contador |
 
 ## Cómo registrar una revisión
 

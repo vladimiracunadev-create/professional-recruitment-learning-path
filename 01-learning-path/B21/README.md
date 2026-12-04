@@ -1,18 +1,12 @@
-# B21 — IA y selección
+# B21 — Contratos y trabajo no estándar
 
-**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
+**Estado: en construcción** · 0 de 4 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
 
-| Clase | Tema |
-|---|---|
-| [B21-C01](B21-C01.md) | IA como apoyo |
-| [B21-C02](B21-C02.md) | Prompts |
-| [B21-C03](B21-C03.md) | Verificación |
-| [B21-C04](B21-C04.md) | Alucinaciones |
-| [B21-C05](B21-C05.md) | Privacidad |
-| [B21-C06](B21-C06.md) | Sesgos |
-| [B21-C07](B21-C07.md) | Transparencia |
-| [B21-C08](B21-C08.md) | Simulación |
-| [B21-C09](B21-C09.md) | Evaluación pedagógica |
-| [B21-C10](B21-C10.md) | Control humano |
+| Clase | Tema | Estado |
+|---|---|---|
+| B21-C01 | Tipos de contrato y jornada antes de firmar. Comparar indefinido, plazo, obra, parcial y honorarios. | 🚧 |
+| B21-C02 | Servicios transitorios y subcontratación. Identificar quién contrata, dirige y responde. | 🚧 |
+| B21-C03 | Trabajo en plataformas digitales (Ley 21.431). Distinguir modalidades y calcular ingreso neto. | 🚧 |
+| B21-C04 | Reputación algorítmica y desactivación. Registrar evidencia e impugnar. | 🚧 |
 
 [← Malla](../README.md)

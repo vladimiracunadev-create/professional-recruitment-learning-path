@@ -1,1 +1,26 @@
-{"titulo": "Prueba defendible", "forma": "flow", "items": [["Temario", "Contenidos ligados a las funciones del cargo"], ["Pauta", "Respuestas esperadas y puntos antes de aplicar"], ["Aplicación", "Condiciones iguales y ajustes declarados"], ["Corrección", "Por código, sin nombre cuando sea factible"], ["Corte y acta", "Puntaje mínimo, resultado y fundamento"]]}
+{
+ "titulo": "Mapa de límites",
+ "forma": "matrix",
+ "items": [
+  [
+   "Verificar",
+   "Parece fija, pero falta confirmar su origen"
+  ],
+  [
+   "Respetar",
+   "Fija y confirmada: define lo posible"
+  ],
+  [
+   "Explorar",
+   "Parece flexible: falta saber su costo"
+  ],
+  [
+   "Negociar",
+   "Flexible y confirmada: se mueve a un precio"
+  ]
+ ],
+ "ejes": [
+  "Evidencia",
+  "Rigidez"
+ ]
+}

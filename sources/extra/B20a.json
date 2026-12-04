@@ -1,54 +1,12 @@
 {
-  "b20a_yukl2002": {
-    "cita": "Yukl, G., Gordon, A., Taber, T. (2002). A Hierarchical Taxonomy of Leadership Behavior: Integrating a Half Century of Behavior Research. Journal of Leadership & Organizational Studies, 9(1), 15-32.",
-    "url": "https://doi.org/10.1177/107179190200900102"
-  },
-  "b20a_judge2004": {
-    "cita": "Judge, T. A., Piccolo, R. F. (2004). Transformational and Transactional Leadership: A Meta-Analytic Test of Their Relative Validity. Journal of Applied Psychology, 89(5), 755-768.",
-    "url": "https://doi.org/10.1037/0021-9010.89.5.755"
-  },
-  "b20a_judge2004cs": {
-    "cita": "Judge, T. A., Piccolo, R. F., Ilies, R. (2004). The Forgotten Ones? The Validity of Consideration and Initiating Structure in Leadership Research. Journal of Applied Psychology, 89(1), 36-51.",
-    "url": "https://doi.org/10.1037/0021-9010.89.1.36"
-  },
-  "b20a_day2014": {
-    "cita": "Day, D. V., Fleenor, J. W., Atwater, L. E., Sturm, R. E., McKee, R. A. (2014). Advances in leader and leadership development: A review of 25 years of research and theory. The Leadership Quarterly, 25(1), 63-82.",
-    "url": "https://doi.org/10.1016/j.leaqua.2013.11.004"
-  },
-  "b20a_leana1986": {
-    "cita": "Leana, C. R. (1986). Predictors and consequences of delegation. Academy of Management Journal, 29(4), 754-774.",
-    "url": "https://doi.org/10.2307/255943"
-  },
-  "b20a_yuklfu1999": {
-    "cita": "Yukl, G., Fu, P. P. (1999). Determinants of delegation and consultation by managers. Journal of Organizational Behavior, 20(2), 219-232.",
-    "url": "https://doi.org/10.1002/(sici)1099-1379(199903)20:2%3C219::aid-job922%3E3.0.co;2-8"
-  },
-  "b20a_chenaryee2007": {
-    "cita": "Chen, Z. X., & Aryee, S. (2007). Delegation and employee work outcomes: An examination of the cultural context of mediating processes in China. Academy of Management Journal, 50(1), 226-238.",
-    "url": "https://doi.org/10.5465/amj.2007.24162389"
-  },
-  "b20a_thompson2010": {
-    "cita": "Thompson, L. L., Wang, J., Gunia, B. C. (2010). Negotiation. Annual Review of Psychology, 61(1), 491-515.",
-    "url": "https://doi.org/10.1146/annurev.psych.093008.100458"
-  },
-  "b20a_dedreu2000": {
-    "cita": "De Dreu, C. K. W., Weingart, L. R., Kwon, S. (2000). Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories. Journal of Personality and Social Psychology, 78(5), 889-905.",
-    "url": "https://doi.org/10.1037/0022-3514.78.5.889"
-  },
-  "b20a_curhan2006": {
-    "cita": "Curhan, J. R., Elfenbein, H. A., Xu, H. (2006). What do people value when they negotiate? Mapping the domain of subjective value in negotiation. Journal of Personality and Social Psychology, 91(3), 493-512.",
-    "url": "https://doi.org/10.1037/0022-3514.91.3.493"
-  },
-  "b20a_schulzhardt2006": {
-    "cita": "Schulz-Hardt, S., Brodbeck, F. C., Mojzisch, A., Kerschreiter, R., Frey, D. (2006). Group decision making in hidden profile situations: Dissent as a facilitator for decision quality. Journal of Personality and Social Psychology, 91(6), 1080-1093.",
-    "url": "https://doi.org/10.1037/0022-3514.91.6.1080"
-  },
-  "b20a_detertburris2007": {
-    "cita": "Detert, J. R., Burris, E. R. (2007). Leadership Behavior and Employee Voice: Is the Door Really Open? Academy of Management Journal, 50(4), 869-884.",
-    "url": "https://doi.org/10.5465/amj.2007.26279183"
-  },
-  "b20a_detertedmondson2011": {
-    "cita": "Detert, J. R., Edmondson, A. C. (2011). Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work. Academy of Management Journal, 54(3), 461-488.",
-    "url": "https://doi.org/10.5465/amj.2011.61967925"
-  }
+  "teece2010": {"cita": "Teece, D. J. (2010). Business models, business strategy and innovation. Long Range Planning, 43(2–3), 172–194.", "url": "https://doi.org/10.1016/j.lrp.2009.07.003"},
+  "zott2011": {"cita": "Zott, C., Amit, R., & Massa, L. (2011). The business model: Recent developments and future research. Journal of Management, 37(4), 1019–1042.", "url": "https://doi.org/10.1177/0149206311406265"},
+  "cableyu2006": {"cita": "Cable, D. M., & Yu, K. Y. T. (2006). Managing job seekers' organizational image beliefs: The role of media richness and media credibility. Journal of Applied Psychology, 91(4), 828–840.", "url": "https://doi.org/10.1037/0021-9010.91.4.828"},
+  "lievenshighhouse2003": {"cita": "Lievens, F., & Highhouse, S. (2003). The relation of instrumental and symbolic attributes to a company's attractiveness as an employer. Personnel Psychology, 56(1), 75–102.", "url": "https://doi.org/10.1111/j.1744-6570.2003.tb00144.x"},
+  "oreilly1991": {"cita": "O'Reilly, C. A., Chatman, J., & Caldwell, D. F. (1991). People and organizational culture: A profile comparison approach to assessing person-organization fit. Academy of Management Journal, 34(3), 487–516.", "url": "https://doi.org/10.2307/256404"},
+  "hartnell2011": {"cita": "Hartnell, C. A., Ou, A. Y., & Kinicki, A. (2011). Organizational culture and organizational effectiveness: A meta-analytic investigation of the competing values framework's theoretical suppositions. Journal of Applied Psychology, 96(4), 677–694.", "url": "https://doi.org/10.1037/a0021987"},
+  "uggerslev2012": {"cita": "Uggerslev, K. L., Fassina, N. E., & Kraichy, D. (2012). Recruiting through the stages: A meta-analytic test of predictors of applicant attraction at different stages of the recruiting process. Personnel Psychology, 65(3), 597–660.", "url": "https://doi.org/10.1111/j.1744-6570.2012.01254.x"},
+  "earnest2011": {"cita": "Earnest, D. R., Allen, D. G., & Landis, R. S. (2011). Mechanisms linking realistic job previews with turnover: A meta-analytic path analysis. Personnel Psychology, 64(4), 865–897.", "url": "https://doi.org/10.1111/j.1744-6570.2011.01230.x"},
+  "b18a_cmf": {"cita": "Comisión para el Mercado Financiero (Chile). Sitio oficial; registros e información pública de entidades fiscalizadas (consultar vigencia en el sitio).", "url": "https://www.cmfchile.cl"},
+  "b18a_sii": {"cita": "Servicio de Impuestos Internos (Chile). Sitio oficial; consultas públicas sobre contribuyentes (consultar condiciones en el sitio).", "url": "https://www.sii.cl"}
 }

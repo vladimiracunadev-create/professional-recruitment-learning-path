@@ -16,7 +16,7 @@ class CurriculumTest(unittest.TestCase):
         import sys; sys.path.insert(0,str(root/"tools"))
         import build; self.build=build
     def test_totals(self):
-        rows,_=self.build.curriculum(); self.assertEqual(len(rows),263)
+        rows,_=self.build.curriculum(); self.assertEqual(len(rows),391)
     def test_stages_cover_all_blocks(self):
         rows,_=self.build.curriculum()
         staged=[b for _,blocks in self.build.STAGES for b in blocks]
@@ -25,7 +25,13 @@ class CurriculumTest(unittest.TestCase):
     def test_blocks_are_consecutive_by_stage(self):
         """La numeración sigue el orden de las etapas, sin saltos."""
         staged=[int(b[1:]) for _,blocks in self.build.STAGES for b in blocks]
-        self.assertEqual(staged,list(range(1,27)))
+        self.assertEqual(staged,list(range(1,33)))
+
+
+    def test_written_classes_belong_to_curriculum(self):
+        rows,_=self.build.curriculum()
+        written={p.stem for p in (root/"01-learning-path").glob("B*/B*-C*.md")}
+        self.assertEqual(written-set(rows),set())
 
 
 class DecisionCaseTest(unittest.TestCase):

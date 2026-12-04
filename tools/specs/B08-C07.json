@@ -1,1 +1,0 @@
-{"titulo": "Medio y diálogo", "forma": "matrix", "items": [["Teléfono", "Hay diálogo en vivo y no hay imagen"], ["Videollamada", "Hay diálogo en vivo y hay imagen"], ["Escrito o audio", "Sin diálogo en vivo y sin imagen"], ["Video grabado", "Sin diálogo en vivo y con imagen"]], "ejes": ["Imagen: no / sí", "Diálogo: en vivo / diferido"]}

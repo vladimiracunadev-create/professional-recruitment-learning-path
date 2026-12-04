@@ -1,1 +1,26 @@
-{"titulo": "Del documento al punto", "forma": "flow", "items": [["Regla", "Las bases fijan factor, tabla y puntaje mínimo"], ["Respaldo", "Cada antecedente se acredita como piden las bases"], ["Puntaje", "La tabla se aplica igual a cada carpeta"], ["Corte", "Se compara con el mínimo de la etapa"], ["Acta", "Queda el fundamento de cada asignación"]]}
+{
+ "titulo": "Generar y filtrar",
+ "forma": "flow",
+ "items": [
+  [
+   "Objetivo",
+   "Qué brecha debe cerrar toda alternativa"
+  ],
+  [
+   "Idear solo",
+   "Cada persona propone antes de conversar"
+  ],
+  [
+   "Combinar",
+   "Agrupar, mezclar y completar ideas"
+  ],
+  [
+   "Describir",
+   "Mecanismo, costo, plazo y supuestos"
+  ],
+  [
+   "Filtrar",
+   "Quitar lo que no ataca la brecha"
+  ]
+ ]
+}

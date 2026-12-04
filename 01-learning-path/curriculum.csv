@@ -1,74 +1,99 @@
 ﻿id,bloque,clase
-B01-C01,Fundamentos del reclutamiento,Ciclo de selección
-B01-C02,Fundamentos del reclutamiento,Análisis de puesto
-B01-C03,Fundamentos del reclutamiento,Perfil de cargo
-B01-C04,Fundamentos del reclutamiento,Requisitos excluyentes
-B01-C05,Fundamentos del reclutamiento,Fuentes de candidatos
-B01-C06,Fundamentos del reclutamiento,Preselección
-B01-C07,Fundamentos del reclutamiento,Entrevista inicial
-B01-C08,Fundamentos del reclutamiento,Etapas eliminatorias
-B01-C09,Fundamentos del reclutamiento,Decisión y oferta
-B01-C10,Fundamentos del reclutamiento,Seguimiento
+B01-C01,Fundamentos del proceso de selección,El ciclo de selección
+B01-C02,Fundamentos del proceso de selección,"Quién interviene: empleador, consultora, servicios transitorios y portal"
+B01-C03,Fundamentos del proceso de selección,Análisis de puesto
+B01-C04,Fundamentos del proceso de selección,Perfil de cargo
+B01-C05,Fundamentos del proceso de selección,Requisitos excluyentes
+B01-C06,Fundamentos del proceso de selección,Fuentes de candidatos y búsqueda de vacantes
+B01-C07,Fundamentos del proceso de selección,Preselección: del aviso a la lista corta
+B01-C08,Fundamentos del proceso de selección,La entrevista inicial
+B01-C09,Fundamentos del proceso de selección,Etapas eliminatorias
+B01-C10,Fundamentos del proceso de selección,Decisión de selección
+B01-C11,Fundamentos del proceso de selección,Seguimiento del proceso
+B01-C12,Fundamentos del proceso de selección,"Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada"
+B01-C13,Fundamentos del proceso de selección,Validez y fiabilidad: la pregunta previa
+B01-C14,Fundamentos del proceso de selección,"Equidad, accesibilidad y datos personales en el proceso"
+B01-C15,Fundamentos del proceso de selección,"Oferta, negociación e incorporación: cerrar el ciclo"
 B02-C01,Psicología laboral,Conducta laboral
-B02-C02,Psicología laboral,Motivación
-B02-C03,Psicología laboral,Personalidad y límites
-B02-C04,Psicología laboral,Cultura organizacional
-B02-C05,Psicología laboral,Clima laboral
-B02-C06,Psicología laboral,Ajuste persona puesto
-B02-C07,Psicología laboral,Sesgos de evaluación
-B02-C08,Psicología laboral,Validez
-B02-C09,Psicología laboral,Fiabilidad
-B02-C10,Psicología laboral,Ética profesional
+B02-C02,Psicología laboral,El desempeño como criterio: qué se intenta predecir
+B02-C03,Psicología laboral,Motivación
+B02-C04,Psicología laboral,Personalidad y límites
+B02-C05,Psicología laboral,Cultura organizacional
+B02-C06,Psicología laboral,Clima laboral
+B02-C07,Psicología laboral,Ajuste persona puesto
+B02-C08,Psicología laboral,Sesgos de evaluación
+B02-C09,Psicología laboral,Validez: construir un argumento
+B02-C10,Psicología laboral,Fiabilidad: de dónde viene el error
+B02-C11,Psicología laboral,Ética profesional
 B03-C01,Competencias,Definición de competencia
 B03-C02,Competencias,Competencias técnicas
 B03-C03,Competencias,Competencias conductuales
-B03-C04,Competencias,Indicadores observables
-B03-C05,Competencias,Niveles de dominio
-B03-C06,Competencias,Diccionario
-B03-C07,Competencias,Evidencias
-B03-C08,Competencias,Brechas
-B03-C09,Competencias,Rúbricas
-B03-C10,Competencias,Mapa del cargo
+B03-C04,Competencias,Competencias básicas y digitales: el piso que se da por supuesto
+B03-C05,Competencias,Indicadores observables
+B03-C06,Competencias,Niveles de dominio
+B03-C07,Competencias,Rúbricas
+B03-C08,Competencias,Diccionario de competencias
+B03-C09,Competencias,Evidencias
+B03-C10,Competencias,Brechas
+B03-C11,Competencias,Potencial y capacidad de aprender
+B03-C12,Competencias,Mapa del cargo
 B04-C01,Autoconocimiento,Historia profesional
 B04-C02,Autoconocimiento,Inventario de habilidades
 B04-C03,Autoconocimiento,Valores
 B04-C04,Autoconocimiento,Intereses
 B04-C05,Autoconocimiento,Fortalezas
 B04-C06,Autoconocimiento,Debilidades
-B04-C07,Autoconocimiento,Logros
-B04-C08,Autoconocimiento,Errores
+B04-C07,Autoconocimiento,Logros: encontrarlos
+B04-C08,Autoconocimiento,Errores: el inventario personal
 B04-C09,Autoconocimiento,Objetivos
 B04-C10,Autoconocimiento,Presentación personal
-B05-C01,Experiencias profesionales,Línea temporal
-B05-C02,Experiencias profesionales,Incidentes críticos
-B05-C03,Experiencias profesionales,Casos de éxito
-B05-C04,Experiencias profesionales,Casos de error
-B05-C05,Experiencias profesionales,Conflictos
-B05-C06,Experiencias profesionales,Coordinación
-B05-C07,Experiencias profesionales,Resultados medibles
-B05-C08,Experiencias profesionales,Evidencia documental
-B05-C09,Experiencias profesionales,Anonimización
-B05-C10,Experiencias profesionales,Portafolio
-B06-C01,CV y marca,CV por cargo
-B06-C02,CV y marca,Logros
-B06-C03,CV y marca,Palabras clave
-B06-C04,CV y marca,ATS
-B06-C05,CV y marca,LinkedIn
-B06-C06,CV y marca,Portafolio
-B06-C07,CV y marca,Carta
-B06-C08,CV y marca,Correo de seguimiento
-B06-C09,CV y marca,Referencias
-B06-C10,CV y marca,Privacidad
-B08-C01,Entrevistas,Entrevista estructurada
-B08-C02,Entrevistas,Semiestructurada
-B08-C03,Entrevistas,No estructurada
-B08-C04,Entrevistas,Conductual
-B08-C05,Entrevistas,Situacional
-B08-C06,Entrevistas,Panel
-B08-C07,Entrevistas,Entrevista remota
-B08-C08,Entrevistas,Repreguntas
-B08-C09,Entrevistas,Escucha activa
-B08-C10,Entrevistas,Cierre
+B05-C01,Experiencias profesionales y evidencia,Línea temporal
+B05-C02,Experiencias profesionales y evidencia,Incidentes críticos
+B05-C03,Experiencias profesionales y evidencia,Casos de éxito
+B05-C04,Experiencias profesionales y evidencia,Casos de error
+B05-C05,Experiencias profesionales y evidencia,Conflictos
+B05-C06,Experiencias profesionales y evidencia,Coordinación
+B05-C07,Experiencias profesionales y evidencia,Resultados medibles
+B05-C08,Experiencias profesionales y evidencia,Evidencia documental
+B05-C09,Experiencias profesionales y evidencia,Anonimización
+B05-C10,Experiencias profesionales y evidencia,Portafolio de evidencia profesional
+B05-C11,Experiencias profesionales y evidencia,"Certificaciones, licencias y habilitaciones"
+B05-C12,Experiencias profesionales y evidencia,Experiencia informal o de plataforma como evidencia
+B06-C01,CV y marca profesional,CV por cargo
+B06-C02,CV y marca profesional,Logros en el CV
+B06-C03,CV y marca profesional,"CV breve para oficios, turnos y poca experiencia formal"
+B06-C04,CV y marca profesional,Palabras clave
+B06-C05,CV y marca profesional,Sistemas de seguimiento de postulaciones (ATS)
+B06-C06,CV y marca profesional,LinkedIn
+B06-C07,CV y marca profesional,Portafolio en línea para postular
+B06-C08,CV y marca profesional,Carta
+B06-C09,CV y marca profesional,Correo de seguimiento
+B06-C10,CV y marca profesional,Elegir y preparar referentes
+B06-C11,CV y marca profesional,Privacidad de la identidad profesional
+B07-C01,Estrategia de búsqueda de empleo,Objetivo profesional de búsqueda
+B07-C02,Estrategia de búsqueda de empleo,Mercado y demanda
+B07-C03,Estrategia de búsqueda de empleo,Propuesta de valor
+B07-C04,Estrategia de búsqueda de empleo,Priorización de vacantes
+B07-C05,Estrategia de búsqueda de empleo,Redes de contacto
+B07-C06,Estrategia de búsqueda de empleo,Postulación espontánea y ferias laborales
+B07-C07,Estrategia de búsqueda de empleo,"Intermediación pública: BNE, OMIL y seguro de cesantía"
+B07-C08,Estrategia de búsqueda de empleo,Sistema de seguimiento
+B07-C09,Estrategia de búsqueda de empleo,Métricas del embudo
+B07-C10,Estrategia de búsqueda de empleo,Energía y rechazo
+B07-C11,Estrategia de búsqueda de empleo,Fraudes laborales
+B07-C12,Estrategia de búsqueda de empleo,Revisión de estrategia
+B07-C13,Estrategia de búsqueda de empleo,Buscar trabajo estando empleado
+B07-C14,Estrategia de búsqueda de empleo,Procesos en paralelo: plazos y ofertas simultáneas
+B08-C01,Formatos de entrevista,Entrevista estructurada
+B08-C02,Formatos de entrevista,Entrevista semiestructurada
+B08-C03,Formatos de entrevista,Entrevista no estructurada
+B08-C04,Formatos de entrevista,Entrevista conductual
+B08-C05,Formatos de entrevista,Entrevista situacional
+B08-C06,Formatos de entrevista,Panel
+B08-C07,Formatos de entrevista,Entrevista presencial y visita al lugar de trabajo
+B08-C08,Formatos de entrevista,Escucha activa
+B08-C09,Formatos de entrevista,Repreguntas: cómo formularlas
+B08-C10,Formatos de entrevista,Cierre
 B09-C01,Métodos de respuesta,STAR
 B09-C02,Métodos de respuesta,STAR-L
 B09-C03,Métodos de respuesta,CAR
@@ -77,8 +102,10 @@ B09-C05,Métodos de respuesta,SOAR
 B09-C06,Métodos de respuesta,SAR
 B09-C07,Métodos de respuesta,PREP
 B09-C08,Métodos de respuesta,5W2H
-B09-C09,Métodos de respuesta,BEI
-B09-C10,Métodos de respuesta,CIT
+B09-C09,Métodos de respuesta,Entrevista de incidentes conductuales (BEI)
+B09-C10,Métodos de respuesta,Técnica de incidentes críticos (CIT)
+B09-C11,Métodos de respuesta,"Motivación, por qué esta organización, salida y futuro"
+B09-C12,Métodos de respuesta,Cuando no tienes el ejemplo o no puedes contarlo
 B10-C01,Comunicación,Síntesis
 B10-C02,Comunicación,Lenguaje claro
 B10-C03,Comunicación,Comunicación no verbal
@@ -87,115 +114,279 @@ B10-C05,Comunicación,Respuesta de 30 segundos
 B10-C06,Comunicación,Respuesta de 60 segundos
 B10-C07,Comunicación,Respuesta de 90 segundos
 B10-C08,Comunicación,Explicación técnica
-B10-C09,Comunicación,Escucha de repreguntas
-B10-C10,Comunicación,Retroalimentación
-B11-C01,Habilidades sociales,Autocontrol
-B11-C02,Habilidades sociales,Empatía
-B11-C03,Habilidades sociales,Resiliencia
-B11-C04,Habilidades sociales,Tolerancia a la presión
-B11-C05,Habilidades sociales,Frustración
-B11-C06,Habilidades sociales,Asertividad
-B11-C07,Habilidades sociales,Adaptación
-B11-C08,Habilidades sociales,Colaboración
-B11-C09,Habilidades sociales,Límites
-B11-C10,Habilidades sociales,Reflexión
+B10-C09,Comunicación,Comunicación escrita en formularios y chats
+B10-C10,Comunicación,Presentación oral preparada
+B10-C11,Comunicación,"Explicar a usuarios, pacientes, apoderados o clientes"
+B10-C12,Comunicación,Traspaso de turno e información operativa
+B10-C13,Comunicación,Escucha de repreguntas
+B10-C14,Comunicación,Retroalimentación
+B11-C01,Habilidades sociales y autorregulación,Autocontrol
+B11-C02,Habilidades sociales y autorregulación,Empatía
+B11-C03,Habilidades sociales y autorregulación,Ansiedad ante la evaluación
+B11-C04,Habilidades sociales y autorregulación,Frustración
+B11-C05,Habilidades sociales y autorregulación,Resiliencia
+B11-C06,Habilidades sociales y autorregulación,Tolerancia a la presión
+B11-C07,Habilidades sociales y autorregulación,Asertividad
+B11-C08,Habilidades sociales y autorregulación,Límites
+B11-C09,Habilidades sociales y autorregulación,Adaptación
+B11-C10,Habilidades sociales y autorregulación,Colaboración
+B11-C11,Habilidades sociales y autorregulación,Personas alteradas y reclamos del público
+B11-C12,Habilidades sociales y autorregulación,Integridad cotidiana bajo presión social
+B11-C13,Habilidades sociales y autorregulación,"Trabajar con diferencias culturales, generacionales y de idioma"
+B11-C14,Habilidades sociales y autorregulación,Reflexión
+B12-C01,Entrevistas remotas y accesibles,Preparación técnica
+B12-C02,Entrevistas remotas y accesibles,Interrupciones y fallas
+B12-C03,Entrevistas remotas y accesibles,Presencia en cámara
+B12-C04,Entrevistas remotas y accesibles,Entrevista remota: diseño y equivalencia
+B12-C05,Entrevistas remotas y accesibles,Entrevista telefónica
+B12-C06,Entrevistas remotas y accesibles,Video asíncrono
+B12-C07,Entrevistas remotas y accesibles,Panel de entrevistadores en línea
+B12-C08,Entrevistas remotas y accesibles,Pantalla compartida
+B12-C09,Entrevistas remotas y accesibles,"Postular con teléfono, poca conectividad o sin espacio propio"
+B12-C10,Entrevistas remotas y accesibles,Ajustes de accesibilidad
+B12-C11,Entrevistas remotas y accesibles,Entrevista con intérprete de señas o de lengua
+B12-C12,Entrevistas remotas y accesibles,Entrevista en otro idioma
+B12-C13,Entrevistas remotas y accesibles,Entrevista híbrida
+B12-C14,Entrevistas remotas y accesibles,Evaluaciones en línea supervisadas
 B13-C01,Evaluaciones psicolaborales,Finalidad
 B13-C02,Evaluaciones psicolaborales,Psicometría
-B13-C03,Evaluaciones psicolaborales,Aptitudes
-B13-C04,Evaluaciones psicolaborales,Personalidad
-B13-C05,Evaluaciones psicolaborales,Validez de instrumentos
-B13-C06,Evaluaciones psicolaborales,Fiabilidad
-B13-C07,Evaluaciones psicolaborales,SJT
-B13-C08,Evaluaciones psicolaborales,Assessment center
-B13-C09,Evaluaciones psicolaborales,BARS
-B13-C10,Evaluaciones psicolaborales,Derechos y límites
+B13-C03,Evaluaciones psicolaborales,Fiabilidad de instrumentos
+B13-C04,Evaluaciones psicolaborales,Validez de instrumentos
+B13-C05,Evaluaciones psicolaborales,Aptitudes
+B13-C06,Evaluaciones psicolaborales,Personalidad: inventarios
+B13-C07,Evaluaciones psicolaborales,La entrevista psicolaboral y el informe
+B13-C08,Evaluaciones psicolaborales,Técnicas proyectivas y de baja evidencia
+B13-C09,Evaluaciones psicolaborales,Pruebas de integridad y conducta contraproducente
+B13-C10,Evaluaciones psicolaborales,Adaptación de pruebas a otro idioma o país
+B13-C11,Evaluaciones psicolaborales,Aptitud física y psicosensométrica
+B13-C12,Evaluaciones psicolaborales,SJT
+B13-C13,Evaluaciones psicolaborales,BARS
+B13-C14,Evaluaciones psicolaborales,Assessment center
+B13-C15,Evaluaciones psicolaborales,"Entrevista y dinámica grupal, desde ambas sillas"
+B13-C16,Evaluaciones psicolaborales,Ejercicio de bandeja y análisis escrito
+B13-C17,Evaluaciones psicolaborales,"Juegos de roles de atención, venta y clase demostrativa"
+B13-C18,Evaluaciones psicolaborales,Evaluaciones gamificadas y con IA
+B13-C19,Evaluaciones psicolaborales,Derechos y límites
 B14-C01,Evaluaciones técnicas,Lectura del enunciado
 B14-C02,Evaluaciones técnicas,Gestión del tiempo
-B14-C03,Evaluaciones técnicas,Supuestos
-B14-C04,Evaluaciones técnicas,Diseño de solución
-B14-C05,Evaluaciones técnicas,Pruebas
-B14-C06,Evaluaciones técnicas,Calidad de datos
-B14-C07,Evaluaciones técnicas,Documentación
-B14-C08,Evaluaciones técnicas,Reproducibilidad
-B14-C09,Evaluaciones técnicas,Defensa oral
-B14-C10,Evaluaciones técnicas,Mejora
+B14-C03,Evaluaciones técnicas,Pruebas de conocimiento sin material
+B14-C04,Evaluaciones técnicas,Supuestos
+B14-C05,Evaluaciones técnicas,Diseño de solución
+B14-C06,Evaluaciones técnicas,Pruebas
+B14-C07,Evaluaciones técnicas,Calidad de datos
+B14-C08,Evaluaciones técnicas,Documentación
+B14-C09,Evaluaciones técnicas,Reproducibilidad
+B14-C10,Evaluaciones técnicas,Muestras de trabajo administrativas y comerciales
+B14-C11,Evaluaciones técnicas,Prueba práctica presencial de oficio
+B14-C12,Evaluaciones técnicas,Defensa oral
+B14-C13,Evaluaciones técnicas,Mejora
 B15-C01,Entrevistas TI,Programación
 B15-C02,Entrevistas TI,Bases de datos
-B15-C03,Entrevistas TI,Arquitectura
-B15-C04,Entrevistas TI,Seguridad
-B15-C05,Entrevistas TI,DevOps
-B15-C06,Entrevistas TI,Datos
-B15-C07,Entrevistas TI,IA
-B15-C08,Entrevistas TI,Diseño de sistemas
-B15-C09,Entrevistas TI,Incidentes
-B15-C10,Entrevistas TI,Comunicación con negocio
-B16-C01,Casos prácticos,Definición del problema
-B16-C02,Casos prácticos,Causa raíz
-B16-C03,Casos prácticos,Alternativas
-B16-C04,Casos prácticos,Restricciones
-B16-C05,Casos prácticos,Priorización
-B16-C06,Casos prácticos,Riesgos
-B16-C07,Casos prácticos,Decisión
-B16-C08,Casos prácticos,Implementación
-B16-C09,Casos prácticos,Validación
-B16-C10,Casos prácticos,Lecciones
-B17-C01,Estado chileno,Institucionalidad
-B17-C02,Estado chileno,Empleos Públicos
-B17-C03,Estado chileno,Bases concursales
-B17-C04,Estado chileno,Admisibilidad
-B17-C05,Estado chileno,Evaluación curricular
-B17-C06,Estado chileno,Prueba técnica
-B17-C07,Estado chileno,Entrevista por competencias
-B17-C08,Estado chileno,Comisión
-B17-C09,Estado chileno,Probidad
-B17-C10,Estado chileno,Seguimiento
-B18-C01,Sector privado,Investigación de empresa
-B18-C02,Sector privado,Modelo de negocio
-B18-C03,Sector privado,Cultura
-B18-C04,Sector privado,Reclutador
-B18-C05,Sector privado,Jefatura técnica
-B18-C06,Sector privado,Prueba de trabajo
-B18-C07,Sector privado,Referencias
-B18-C08,Sector privado,Oferta
-B18-C09,Sector privado,Negociación salarial
-B18-C10,Sector privado,Onboarding
-B20-C01,Liderazgo y conflictos,Liderazgo
-B20-C02,Liderazgo y conflictos,Delegación
-B20-C03,Liderazgo y conflictos,Negociación
-B20-C04,Liderazgo y conflictos,Desacuerdos
-B20-C05,Liderazgo y conflictos,Escalamiento
-B20-C06,Liderazgo y conflictos,Priorización
-B20-C07,Liderazgo y conflictos,Feedback
-B20-C08,Liderazgo y conflictos,Cambio organizacional
-B20-C09,Liderazgo y conflictos,Decisiones difíciles
-B20-C10,Liderazgo y conflictos,Responsabilidad
-B21-C01,IA y selección,IA como apoyo
-B21-C02,IA y selección,Prompts
-B21-C03,IA y selección,Verificación
-B21-C04,IA y selección,Alucinaciones
-B21-C05,IA y selección,Privacidad
-B21-C06,IA y selección,Sesgos
-B21-C07,IA y selección,Transparencia
-B21-C08,IA y selección,Simulación
-B21-C09,IA y selección,Evaluación pedagógica
-B21-C10,IA y selección,Control humano
-B22-C01,Diseño de selección,Análisis de cargo
-B22-C02,Diseño de selección,Matriz de competencias
-B22-C03,Diseño de selección,Banco de preguntas
-B22-C04,Diseño de selección,Anclajes conductuales
-B22-C05,Diseño de selección,Entrevistadores
-B22-C06,Diseño de selección,Consistencia
-B22-C07,Diseño de selección,Prueba de trabajo
-B22-C08,Diseño de selección,Equidad
-B22-C09,Diseño de selección,Registro de decisiones
-B22-C10,Diseño de selección,Auditoría
-B23-C01,Simulación y mejora,Diagnóstico
-B23-C02,Simulación y mejora,Simulación breve
-B23-C03,Simulación y mejora,Simulación conductual
-B23-C04,Simulación y mejora,Simulación técnica
-B23-C05,Simulación y mejora,Simulación pública
-B23-C06,Simulación y mejora,Repreguntas
-B23-C07,Simulación y mejora,Panel
-B23-C08,Simulación y mejora,Autoevaluación
-B23-C09,Simulación y mejora,Plan de mejora
-B23-C10,Simulación y mejora,Proyecto final
+B15-C03,Entrevistas TI,Datos
+B15-C04,Entrevistas TI,"Frontend, móvil y accesibilidad web"
+B15-C05,Entrevistas TI,QA y pruebas de software
+B15-C06,Entrevistas TI,"Redes, sistemas e infraestructura"
+B15-C07,Entrevistas TI,Soporte y mesa de ayuda
+B15-C08,Entrevistas TI,Arquitectura
+B15-C09,Entrevistas TI,Diseño de sistemas
+B15-C10,Entrevistas TI,Seguridad
+B15-C11,Entrevistas TI,DevOps
+B15-C12,Entrevistas TI,Incidentes
+B15-C13,Entrevistas TI,IA
+B15-C14,Entrevistas TI,Análisis de negocio y funcional
+B15-C15,Entrevistas TI,Producto y experiencia de usuario
+B15-C16,Entrevistas TI,Comunicación con negocio
+B15-C17,Entrevistas TI,Liderazgo técnico y entrevista senior
+B16-C01,Evaluaciones por familia ocupacional,Salud y cuidado
+B16-C02,Evaluaciones por familia ocupacional,Educación y trabajo con niñas y niños
+B16-C03,Evaluaciones por familia ocupacional,Comercio y centros de contacto
+B16-C04,Evaluaciones por familia ocupacional,"Construcción, minería e industria"
+B16-C05,Evaluaciones por familia ocupacional,Administración y finanzas
+B16-C06,Evaluaciones por familia ocupacional,Transporte y logística
+B16-C07,Evaluaciones por familia ocupacional,Seguridad privada y emergencias
+B16-C08,Evaluaciones por familia ocupacional,"Gastronomía, turismo y agro"
+B17-C01,Casos prácticos,Definición del problema
+B17-C02,Casos prácticos,"Leer tablas, gráficos e indicadores bajo tiempo"
+B17-C03,Casos prácticos,Estimación con datos incompletos
+B17-C04,Casos prácticos,Causa raíz
+B17-C05,Casos prácticos,Alternativas
+B17-C06,Casos prácticos,Restricciones
+B17-C07,Casos prácticos,Priorización
+B17-C08,Casos prácticos,Riesgos
+B17-C09,Casos prácticos,Decisión en un caso
+B17-C10,Casos prácticos,Implementación
+B17-C11,Casos prácticos,Validación
+B17-C12,Casos prácticos,Urgencias y seguridad de las personas
+B17-C13,Casos prácticos,Lecciones
+B18-C01,Empleo público en Chile: el concurso,Institucionalidad
+B18-C02,Empleo público en Chile: el concurso,Empleos Públicos
+B18-C03,Empleo público en Chile: el concurso,Bases concursales
+B18-C04,Empleo público en Chile: el concurso,Admisibilidad
+B18-C05,Empleo público en Chile: el concurso,Evaluación curricular
+B18-C06,Empleo público en Chile: el concurso,Prueba técnica
+B18-C07,Empleo público en Chile: el concurso,Entrevista por competencias
+B18-C08,Empleo público en Chile: el concurso,Comisión
+B18-C09,Empleo público en Chile: el concurso,Probidad
+B18-C10,Empleo público en Chile: el concurso,Seguimiento y reclamos del concurso
+B18-C11,Empleo público en Chile: el concurso,Preferencia y ajustes por discapacidad en concursos
+B18-C12,Empleo público en Chile: el concurso,"Carrera funcionaria: concursos internos, promoción y contrata"
+B18-C13,Empleo público en Chile: el concurso,"Prácticas, honorarios, reemplazos y llamados fuera de concurso"
+B19-C01,Empleo público: regímenes especiales,Municipalidades
+B19-C02,Empleo público: regímenes especiales,Atención primaria de salud municipal
+B19-C03,Empleo público: regímenes especiales,Profesionales de los Servicios de Salud
+B19-C04,Empleo público: regímenes especiales,Docentes del sector público
+B19-C05,Empleo público: regímenes especiales,Asistentes de la educación
+B19-C06,Empleo público: regímenes especiales,Universidades estatales
+B19-C07,Empleo público: regímenes especiales,"Fuerzas Armadas, de Orden y Gendarmería"
+B20-C01,Sector privado y tipos de organización,Investigación de empresa
+B20-C02,Sector privado y tipos de organización,Modelo de negocio
+B20-C03,Sector privado y tipos de organización,Cultura desde fuera
+B20-C04,Sector privado y tipos de organización,Reclutador
+B20-C05,Sector privado y tipos de organización,Jefatura técnica
+B20-C06,Sector privado y tipos de organización,Prueba de trabajo en el sector privado
+B20-C07,Sector privado y tipos de organización,Referencias en el proceso privado
+B20-C08,Sector privado y tipos de organización,Postular a pymes y empresas familiares
+B20-C09,Sector privado y tipos de organización,"Fundaciones, cooperativas y entidades sin fines de lucro"
+B20-C10,Sector privado y tipos de organización,Selección masiva y de temporada
+B20-C11,Sector privado y tipos de organización,Oferta en el sector privado
+B20-C12,Sector privado y tipos de organización,Negociación salarial en el sector privado
+B20-C13,Sector privado y tipos de organización,Onboarding
+B21-C01,Contratos y trabajo no estándar,Tipos de contrato y jornada antes de firmar
+B21-C02,Contratos y trabajo no estándar,Servicios transitorios y subcontratación
+B21-C03,Contratos y trabajo no estándar,Trabajo en plataformas digitales (Ley 21.431)
+B21-C04,Contratos y trabajo no estándar,Reputación algorítmica y desactivación
+B22-C01,"Derechos, ética e integridad",Marco antidiscriminación
+B22-C02,"Derechos, ética e integridad",Datos personales
+B22-C03,"Derechos, ética e integridad",Preguntas improcedentes
+B22-C04,"Derechos, ética e integridad",Veracidad del currículum
+B22-C05,"Derechos, ética e integridad",Confidencialidad
+B22-C06,"Derechos, ética e integridad",Referencias y verificaciones
+B22-C07,"Derechos, ética e integridad",Consultas obligatorias a registros e inhabilidades
+B22-C08,"Derechos, ética e integridad",Exámenes de salud y condiciones previas al ingreso
+B22-C09,"Derechos, ética e integridad",Propiedad de las tareas
+B22-C10,"Derechos, ética e integridad",Uso de IA al postular
+B22-C11,"Derechos, ética e integridad",Quién paga el reclutamiento: cobros y deudas condicionadas
+B22-C12,"Derechos, ética e integridad",Acoso y violencia durante la selección
+B22-C13,"Derechos, ética e integridad",Canales de reclamo
+B22-C14,"Derechos, ética e integridad",Dilemas éticos
+B23-C01,Inclusión y trayectorias diversas,Inclusión laboral por cuota: Ley 21.015 y reforma
+B23-C02,Inclusión y trayectorias diversas,"Edad en la selección, de jóvenes a mayores"
+B23-C03,Inclusión y trayectorias diversas,"Identidad de género, orientación sexual y pueblos originarios"
+B23-C04,Inclusión y trayectorias diversas,Adolescentes y primer ingreso protegido
+B24-C01,Remuneración y negociación,Componentes de la compensación
+B24-C02,Remuneración y negociación,Bruto y líquido
+B24-C03,Remuneración y negociación,"Comisiones, turnos, faena y propinas"
+B24-C04,Remuneración y negociación,Beneficios de cuidado y cambios normativos
+B24-C05,Remuneración y negociación,Investigación de rangos
+B24-C06,Remuneración y negociación,Pretensión de renta e historial salarial
+B24-C07,Remuneración y negociación,Brecha salarial y bandas
+B24-C08,Remuneración y negociación,"Piso, objetivo y alternativa"
+B24-C09,Remuneración y negociación,Preguntar y anclar
+B24-C10,Remuneración y negociación,Concesiones
+B24-C11,Remuneración y negociación,Oferta por escrito
+B24-C12,Remuneración y negociación,Contraofertas
+B24-C13,Remuneración y negociación,Declinar
+B24-C14,Remuneración y negociación,Pedir revisión salarial en el empleo actual
+B24-C15,Remuneración y negociación,Fijar tarifa como independiente
+B24-C16,Remuneración y negociación,Simulación de negociación
+B25-C01,Incorporación y primeros 90 días,Antes del primer día
+B25-C02,Incorporación y primeros 90 días,Expectativas con la jefatura
+B25-C03,Incorporación y primeros 90 días,Inducción de seguridad y derecho a saber
+B25-C04,Incorporación y primeros 90 días,Mapa de personas y sistemas
+B25-C05,Incorporación y primeros 90 días,Aprender el dominio
+B25-C06,Incorporación y primeros 90 días,Pedir ayuda
+B25-C07,Incorporación y primeros 90 días,Primeras contribuciones
+B25-C08,Incorporación y primeros 90 días,Retroalimentación siendo nuevo
+B25-C09,Incorporación y primeros 90 días,Errores tempranos
+B25-C10,Incorporación y primeros 90 días,"Incorporarse con ajustes: discapacidad, neurodivergencia o cuidado"
+B25-C11,Incorporación y primeros 90 días,"Ingresar a turnos, terreno o puesto operativo"
+B25-C12,Incorporación y primeros 90 días,Señales de desajuste
+B25-C13,Incorporación y primeros 90 días,Revisión de 90 días
+B25-C14,Incorporación y primeros 90 días,"Salir bien: renuncia, entrega y finiquito"
+B26-C01,Transiciones de carrera,Primer empleo
+B26-C02,Transiciones de carrera,Práctica profesional y de liceo técnico
+B26-C03,Transiciones de carrera,Estudiar y trabajar
+B26-C04,Transiciones de carrera,Programas de capacitación y reconversión no tecnológica
+B26-C05,Transiciones de carrera,Cambio de área
+B26-C06,Transiciones de carrera,Reconversión tecnológica
+B26-C07,Transiciones de carrera,Pausas laborales
+B26-C08,Transiciones de carrera,Trayectoria senior
+B26-C09,Transiciones de carrera,Trabajo independiente
+B26-C10,Transiciones de carrera,Retorno tras un despido
+B26-C11,Transiciones de carrera,Búsqueda prolongada y sin ingresos
+B26-C12,Transiciones de carrera,Promoción interna
+B26-C13,Transiciones de carrera,Trabajo internacional
+B26-C14,Transiciones de carrera,Personas extranjeras en Chile: habilitación y títulos
+B26-C15,Transiciones de carrera,Postular con discapacidad
+B26-C16,Transiciones de carrera,Reinserción tras una condena
+B26-C17,Transiciones de carrera,Trabajar cerca de la jubilación o después
+B26-C18,Transiciones de carrera,Plan de evolución
+B27-C01,Liderazgo y conflictos,Liderazgo
+B27-C02,Liderazgo y conflictos,Delegación
+B27-C03,Liderazgo y conflictos,Priorización del trabajo de un equipo
+B27-C04,Liderazgo y conflictos,Negociación en el trabajo
+B27-C05,Liderazgo y conflictos,Desacuerdos
+B27-C06,Liderazgo y conflictos,Mediar un conflicto entre terceros
+B27-C07,Liderazgo y conflictos,Escalamiento
+B27-C08,Liderazgo y conflictos,Feedback y bajo desempeño
+B27-C09,Liderazgo y conflictos,Cambio organizacional
+B27-C10,Liderazgo y conflictos,Decisiones difíciles
+B27-C11,Liderazgo y conflictos,Responsabilidad
+B28-C01,Atracción y gestión del reclutamiento,Solicitud de contratación y acuerdo con la jefatura
+B28-C02,Atracción y gestión del reclutamiento,El aviso y la propuesta de empleo
+B28-C03,Atracción y gestión del reclutamiento,Búsqueda activa de candidaturas
+B28-C04,Atracción y gestión del reclutamiento,Experiencia de las candidaturas y rechazo
+B28-C05,Atracción y gestión del reclutamiento,"Selección interna, movilidad y sucesión"
+B28-C06,Atracción y gestión del reclutamiento,Base de talentos y recontratación
+B28-C07,Atracción y gestión del reclutamiento,Encargar una búsqueda a terceros
+B28-C08,Atracción y gestión del reclutamiento,Medir reclutamiento y calidad de contratación
+B29-C01,Diseño de selección,Análisis de cargo para diseñar la selección
+B29-C02,Diseño de selección,Matriz de competencias
+B29-C03,Diseño de selección,Preselección a escala y preguntas excluyentes
+B29-C04,Diseño de selección,Elegir y combinar métodos
+B29-C05,Diseño de selección,Banco de preguntas
+B29-C06,Diseño de selección,Anclajes conductuales
+B29-C07,Diseño de selección,Prueba de trabajo: diseñarla
+B29-C08,Diseño de selección,"Puntos de corte, ponderación y empates"
+B29-C09,Diseño de selección,Ajustes razonables desde el diseño
+B29-C10,Diseño de selección,Entrevistadores
+B29-C11,Diseño de selección,Consistencia
+B29-C12,Diseño de selección,Decidir en comité: desacuerdo y recomendados
+B29-C13,Diseño de selección,Equidad
+B29-C14,Diseño de selección,Registro de decisiones
+B29-C15,Diseño de selección,Validar con pocos casos
+B29-C16,Diseño de selección,Auditoría
+B30-C01,IA y selección,IA como apoyo
+B30-C02,IA y selección,Prompts
+B30-C03,IA y selección,Verificación
+B30-C04,IA y selección,Alucinaciones
+B30-C05,IA y selección,Privacidad al usar IA
+B30-C06,IA y selección,Sesgos de la IA
+B30-C07,IA y selección,Transparencia
+B30-C08,IA y selección,Simulación con IA
+B30-C09,IA y selección,Evaluación pedagógica
+B30-C10,IA y selección,Control humano
+B30-C11,IA y selección,Postular ante filtros y entrevistadores automáticos
+B30-C12,IA y selección,Evaluar a un proveedor de herramientas de selección
+B30-C13,IA y selección,Candidaturas sintéticas y suplantación
+B30-C14,IA y selección,Agentes que postulan y avalancha de candidaturas
+B31-C01,Organizaciones pequeñas y ciclo posterior a la contratación,Contratar a la primera persona
+B31-C02,Organizaciones pequeñas y ciclo posterior a la contratación,Proceso mínimo defendible sin área de personas
+B31-C03,Organizaciones pequeñas y ciclo posterior a la contratación,"Familia, conocidos y referidos en la pyme"
+B31-C04,Organizaciones pequeñas y ciclo posterior a la contratación,Cierre del período inicial: decidir continuidad
+B31-C05,Organizaciones pequeñas y ciclo posterior a la contratación,Corregir una contratación fallida
+B31-C06,Organizaciones pequeñas y ciclo posterior a la contratación,Retención y entrevista de salida
+B31-C07,Organizaciones pequeñas y ciclo posterior a la contratación,Desvinculación digna y reducción de personal
+B32-C01,Simulación y mejora,Diagnóstico
+B32-C02,Simulación y mejora,Simulación breve
+B32-C03,Simulación y mejora,Simulación conductual
+B32-C04,Simulación y mejora,Simulación de repreguntas
+B32-C05,Simulación y mejora,Simulación técnica
+B32-C06,Simulación y mejora,Simulación pública
+B32-C07,Simulación y mejora,Simulación de panel
+B32-C08,Simulación y mejora,Simulación de ejercicios grupales y de bandeja
+B32-C09,Simulación y mejora,Simulación de atención y oficio
+B32-C10,Simulación y mejora,Simulación remota
+B32-C11,Simulación y mejora,Autoevaluación
+B32-C12,Simulación y mejora,Plan de mejora
+B32-C13,Simulación y mejora,Proyecto final

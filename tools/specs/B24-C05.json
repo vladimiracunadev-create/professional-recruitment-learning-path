@@ -1,1 +1,22 @@
-{"titulo": "De la pregunta al ancla", "forma": "flow", "items": [["Preguntar", "Rango, base y reglas antes de dar cifras"], ["Fundamentar", "Cargo, evidencia y referencias con fecha"], ["Proponer", "Cifra o rango cuyo extremo bajo aceptarías"], ["Escuchar", "Silencio, reformulación y siguiente pregunta"], ["Ajustar", "Revisar con información nueva, no con presión"]]}
+{
+ "titulo": "Triangular un rango",
+ "forma": "funnel",
+ "items": [
+  [
+   "Definir el cargo",
+   "Funciones, nivel, lugar y jornada"
+  ],
+  [
+   "Reunir fuentes",
+   "Al menos tres de distinto origen"
+  ],
+  [
+   "Homologar",
+   "Misma base, periodo y fecha"
+  ],
+  [
+   "Rango fechado",
+   "Tramo, confianza y vacíos declarados"
+  ]
+ ]
+}
