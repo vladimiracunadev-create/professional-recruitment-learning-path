@@ -6,7 +6,7 @@ Generado por `tools/build.py`. No editar a mano.
 |---|---|
 | Bloques en la malla | 26 |
 | Clases en la malla | 263 |
-| Clases desarrolladas | 153 |
-| Clases pendientes | 110 |
-| Palabras en clases desarrolladas | 643750 |
-| Fuentes registradas | 404 |
+| Clases desarrolladas | 163 |
+| Clases pendientes | 100 |
+| Palabras en clases desarrolladas | 685931 |
+| Fuentes registradas | 426 |

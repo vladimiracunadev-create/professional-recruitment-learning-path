@@ -36,7 +36,7 @@
 | [B13](B13/README.md) | Evaluaciones psicolaborales | ✅ desarrollado |
 | [B14](B14/README.md) | Evaluaciones técnicas | ✅ desarrollado |
 | [B15](B15/README.md) | Entrevistas TI | ✅ desarrollado |
-| [B16](B16/README.md) | Casos prácticos | 🚧 itinerario |
+| [B16](B16/README.md) | Casos prácticos | ✅ desarrollado |
 
 ## Etapa 5 · Contextos y derechos
 

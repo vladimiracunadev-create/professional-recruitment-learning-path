@@ -210,16 +210,16 @@
 
 ### B16 — Casos prácticos
 
-- 🚧 [B16-C01 · Definición del problema](01-learning-path/B16/README.md)
-- 🚧 [B16-C02 · Causa raíz](01-learning-path/B16/README.md)
-- 🚧 [B16-C03 · Alternativas](01-learning-path/B16/README.md)
-- 🚧 [B16-C04 · Restricciones](01-learning-path/B16/README.md)
-- 🚧 [B16-C05 · Priorización](01-learning-path/B16/README.md)
-- 🚧 [B16-C06 · Riesgos](01-learning-path/B16/README.md)
-- 🚧 [B16-C07 · Decisión](01-learning-path/B16/README.md)
-- 🚧 [B16-C08 · Implementación](01-learning-path/B16/README.md)
-- 🚧 [B16-C09 · Validación](01-learning-path/B16/README.md)
-- 🚧 [B16-C10 · Lecciones](01-learning-path/B16/README.md)
+- ✅ [B16-C01 · Definición del problema](01-learning-path/B16/B16-C01.md)
+- ✅ [B16-C02 · Causa raíz](01-learning-path/B16/B16-C02.md)
+- ✅ [B16-C03 · Alternativas](01-learning-path/B16/B16-C03.md)
+- ✅ [B16-C04 · Restricciones](01-learning-path/B16/B16-C04.md)
+- ✅ [B16-C05 · Priorización](01-learning-path/B16/B16-C05.md)
+- ✅ [B16-C06 · Riesgos](01-learning-path/B16/B16-C06.md)
+- ✅ [B16-C07 · Decisión](01-learning-path/B16/B16-C07.md)
+- ✅ [B16-C08 · Implementación](01-learning-path/B16/B16-C08.md)
+- ✅ [B16-C09 · Validación](01-learning-path/B16/B16-C09.md)
+- ✅ [B16-C10 · Lecciones](01-learning-path/B16/B16-C10.md)
 
 ## Etapa 5 · Contextos y derechos
 

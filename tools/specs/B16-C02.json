@@ -1,0 +1,22 @@
+{
+ "titulo": "Causas con evidencia",
+ "forma": "cycle",
+ "items": [
+  [
+   "Hipótesis",
+   "Proponer varias explicaciones posibles"
+  ],
+  [
+   "Predicción",
+   "Decir qué se vería si fuera cierta"
+  ],
+  [
+   "Contraste",
+   "Mirar datos que puedan desmentirla"
+  ],
+  [
+   "Ajuste",
+   "Mantener, corregir o descartar"
+  ]
+ ]
+}
