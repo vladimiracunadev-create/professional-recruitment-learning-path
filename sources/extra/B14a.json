@@ -1,0 +1,14 @@
+{
+  "rfc2119": {"cita": "Bradner, S. (1997). RFC 2119: Key words for use in RFCs to Indicate Requirement Levels. IETF.", "url": "https://www.rfc-editor.org/rfc/rfc2119"},
+  "femmer2017": {"cita": "Femmer, H., Méndez Fernández, D., Wagner, S., & Eder, S. (2017). Rapid quality assurance with Requirements Smells. Journal of Systems and Software, 123, 190–213.", "url": "https://doi.org/10.1016/j.jss.2016.02.047"},
+  "nuseibeh2000": {"cita": "Nuseibeh, B., & Easterbrook, S. (2000). Requirements engineering: A roadmap. Proceedings of the Conference on The Future of Software Engineering, 35–46.", "url": "https://doi.org/10.1145/336512.336523"},
+  "buehler1994": {"cita": "Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the planning fallacy: Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381.", "url": "https://doi.org/10.1037/0022-3514.67.3.366"},
+  "jorgensen2004": {"cita": "Jørgensen, M. (2004). A review of studies on expert estimation of software development effort. Journal of Systems and Software, 70(1–2), 37–60.", "url": "https://doi.org/10.1016/S0164-1212(02)00156-5"},
+  "dewar2002": {"cita": "Dewar, J. A. (2002). Assumption-Based Planning: A Tool for Reducing Avoidable Surprises. Cambridge University Press.", "url": "https://doi.org/10.1017/CBO9780511606472"},
+  "simon1973": {"cita": "Simon, H. A. (1973). The structure of ill structured problems. Artificial Intelligence, 4(3–4), 181–201.", "url": "https://doi.org/10.1016/0004-3702(73)90011-8"},
+  "tversky1974": {"cita": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124–1131.", "url": "https://doi.org/10.1126/science.185.4157.1124"},
+  "parnas1972": {"cita": "Parnas, D. L. (1972). On the criteria to be used in decomposing systems into modules. Communications of the ACM, 15(12), 1053–1058.", "url": "https://doi.org/10.1145/361598.361623"},
+  "py_dataclasses": {"cita": "Python Software Foundation. dataclasses — Data Classes. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/dataclasses.html"},
+  "py_datetime": {"cita": "Python Software Foundation. datetime — Basic date and time types. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/datetime.html"},
+  "py_csv": {"cita": "Python Software Foundation. csv — CSV File Reading and Writing. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/csv.html"}
+}

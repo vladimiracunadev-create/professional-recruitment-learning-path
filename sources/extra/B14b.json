@@ -1,0 +1,18 @@
+{
+  "barr2015": {"cita": "Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., & Yoo, S. (2015). The oracle problem in software testing: A survey. IEEE Transactions on Software Engineering, 41(5), 507–525.", "url": "https://doi.org/10.1109/TSE.2014.2372785"},
+  "inozemtseva2014": {"cita": "Inozemtseva, L., & Holmes, R. (2014). Coverage is not strongly correlated with test suite effectiveness. Proceedings of the 36th International Conference on Software Engineering, 435–445.", "url": "https://doi.org/10.1145/2568225.2568271"},
+  "claessen2000": {"cita": "Claessen, K., & Hughes, J. (2000). QuickCheck: A lightweight tool for random testing of Haskell programs. Proceedings of the Fifth ACM SIGPLAN International Conference on Functional Programming, 268–279.", "url": "https://doi.org/10.1145/351240.351266"},
+  "py_unittest": {"cita": "Python Software Foundation. unittest — Unit testing framework. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/unittest.html"},
+  "pytest_docs": {"cita": "pytest. Documentación oficial.", "url": "https://docs.pytest.org/en/stable/"},
+  "wang1996": {"cita": "Wang, R. Y., & Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. Journal of Management Information Systems, 12(4), 5–33.", "url": "https://doi.org/10.1080/07421222.1996.11518099"},
+  "pipino2002": {"cita": "Pipino, L. L., Lee, Y. W., & Wang, R. Y. (2002). Data quality assessment. Communications of the ACM, 45(4), 211–218.", "url": "https://doi.org/10.1145/505248.506010"},
+  "wickham2014": {"cita": "Wickham, H. (2014). Tidy data. Journal of Statistical Software, 59(10).", "url": "https://doi.org/10.18637/jss.v059.i10"},
+  "broman2018": {"cita": "Broman, K. W., & Woo, K. H. (2018). Data organization in spreadsheets. The American Statistician, 72(1), 2–10.", "url": "https://doi.org/10.1080/00031305.2017.1375989"},
+  "py_csv": {"cita": "Python Software Foundation. csv — CSV file reading and writing. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/csv.html"},
+  "aghajani2019": {"cita": "Aghajani, E., Nagy, C., Vega-Márquez, O. L., Linares-Vásquez, M., Moreno, L., Bavota, G., & Lanza, M. (2019). Software documentation issues unveiled. Proceedings of the 41st International Conference on Software Engineering, 1199–1210.", "url": "https://doi.org/10.1109/ICSE.2019.00122"},
+  "lee2018": {"cita": "Lee, B. D. (2018). Ten simple rules for documenting scientific software. PLOS Computational Biology, 14(12), e1006561.", "url": "https://doi.org/10.1371/journal.pcbi.1006561"},
+  "wilson2017gep": {"cita": "Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in scientific computing. PLOS Computational Biology, 13(6), e1005510.", "url": "https://doi.org/10.1371/journal.pcbi.1005510"},
+  "gebru2021": {"cita": "Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86–92.", "url": "https://doi.org/10.1145/3458723"},
+  "pep257": {"cita": "Goodger, D., & van Rossum, G. PEP 257 — Docstring conventions. Python Enhancement Proposals.", "url": "https://peps.python.org/pep-0257/"},
+  "py_doctest": {"cita": "Python Software Foundation. doctest — Test interactive Python examples. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/doctest.html"}
+}

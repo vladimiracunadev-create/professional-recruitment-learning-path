@@ -184,16 +184,16 @@
 
 ### B14 — Evaluaciones técnicas
 
-- 🚧 [B14-C01 · Lectura del enunciado](01-learning-path/B14/README.md)
-- 🚧 [B14-C02 · Gestión del tiempo](01-learning-path/B14/README.md)
-- 🚧 [B14-C03 · Supuestos](01-learning-path/B14/README.md)
-- 🚧 [B14-C04 · Diseño de solución](01-learning-path/B14/README.md)
-- 🚧 [B14-C05 · Pruebas](01-learning-path/B14/README.md)
-- 🚧 [B14-C06 · Calidad de datos](01-learning-path/B14/README.md)
-- 🚧 [B14-C07 · Documentación](01-learning-path/B14/README.md)
-- 🚧 [B14-C08 · Reproducibilidad](01-learning-path/B14/README.md)
-- 🚧 [B14-C09 · Defensa oral](01-learning-path/B14/README.md)
-- 🚧 [B14-C10 · Mejora](01-learning-path/B14/README.md)
+- ✅ [B14-C01 · Lectura del enunciado](01-learning-path/B14/B14-C01.md)
+- ✅ [B14-C02 · Gestión del tiempo](01-learning-path/B14/B14-C02.md)
+- ✅ [B14-C03 · Supuestos](01-learning-path/B14/B14-C03.md)
+- ✅ [B14-C04 · Diseño de solución](01-learning-path/B14/B14-C04.md)
+- ✅ [B14-C05 · Pruebas](01-learning-path/B14/B14-C05.md)
+- ✅ [B14-C06 · Calidad de datos](01-learning-path/B14/B14-C06.md)
+- ✅ [B14-C07 · Documentación](01-learning-path/B14/B14-C07.md)
+- ✅ [B14-C08 · Reproducibilidad](01-learning-path/B14/B14-C08.md)
+- ✅ [B14-C09 · Defensa oral](01-learning-path/B14/B14-C09.md)
+- ✅ [B14-C10 · Mejora](01-learning-path/B14/B14-C10.md)
 
 ### B15 — Entrevistas TI
 

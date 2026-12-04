@@ -1,0 +1,1 @@
+{"titulo": "Escalera de reproducibilidad", "forma": "stairs", "items": [["Instrucciones", "Un comando y los requisitos declarados"], ["Entorno", "Versión de Python y dependencias fijadas"], ["Datos y azar", "Entrada identificada y semilla explícita"], ["Verificación", "Pruebas y ejecución desde una copia limpia"]]}

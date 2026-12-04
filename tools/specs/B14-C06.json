@@ -1,0 +1,1 @@
+{"titulo": "Ruta de un dato", "forma": "flow", "items": [["Conservar", "El original queda intacto y se trabaja sobre copia"], ["Perfilar", "Contar filas, vacíos, formatos y repetidos"], ["Aplicar reglas", "Cada regla declara qué acepta y por qué"], ["Decidir", "Corregir, apartar o preguntar, con registro"], ["Informar", "Conciliar entradas y salidas y su efecto"]]}
