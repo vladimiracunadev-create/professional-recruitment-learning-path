@@ -104,16 +104,16 @@
 
 ### B05 — Entrevistas
 
-- 🚧 [B05-C01 · Entrevista estructurada](01-learning-path/B05/README.md)
-- 🚧 [B05-C02 · Semiestructurada](01-learning-path/B05/README.md)
-- 🚧 [B05-C03 · No estructurada](01-learning-path/B05/README.md)
-- 🚧 [B05-C04 · Conductual](01-learning-path/B05/README.md)
-- 🚧 [B05-C05 · Situacional](01-learning-path/B05/README.md)
-- 🚧 [B05-C06 · Panel](01-learning-path/B05/README.md)
-- 🚧 [B05-C07 · Entrevista remota](01-learning-path/B05/README.md)
-- 🚧 [B05-C08 · Repreguntas](01-learning-path/B05/README.md)
-- 🚧 [B05-C09 · Escucha activa](01-learning-path/B05/README.md)
-- 🚧 [B05-C10 · Cierre](01-learning-path/B05/README.md)
+- ✅ [B05-C01 · Entrevista estructurada](01-learning-path/B05/B05-C01.md)
+- ✅ [B05-C02 · Semiestructurada](01-learning-path/B05/B05-C02.md)
+- ✅ [B05-C03 · No estructurada](01-learning-path/B05/B05-C03.md)
+- ✅ [B05-C04 · Conductual](01-learning-path/B05/B05-C04.md)
+- ✅ [B05-C05 · Situacional](01-learning-path/B05/B05-C05.md)
+- ✅ [B05-C06 · Panel](01-learning-path/B05/B05-C06.md)
+- ✅ [B05-C07 · Entrevista remota](01-learning-path/B05/B05-C07.md)
+- ✅ [B05-C08 · Repreguntas](01-learning-path/B05/B05-C08.md)
+- ✅ [B05-C09 · Escucha activa](01-learning-path/B05/B05-C09.md)
+- ✅ [B05-C10 · Cierre](01-learning-path/B05/B05-C10.md)
 
 ### B06 — Métodos de respuesta
 
