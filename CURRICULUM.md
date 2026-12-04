@@ -156,16 +156,16 @@
 
 ### B12 — Entrevistas remotas y accesibles
 
-- 🚧 [B12-C01 · Preparación técnica](01-learning-path/B12/README.md)
-- 🚧 [B12-C02 · Presencia en cámara](01-learning-path/B12/README.md)
-- 🚧 [B12-C03 · Entrevista telefónica](01-learning-path/B12/README.md)
-- 🚧 [B12-C04 · Video asíncrono](01-learning-path/B12/README.md)
-- 🚧 [B12-C05 · Panel de entrevistadores](01-learning-path/B12/README.md)
-- 🚧 [B12-C06 · Pantalla compartida](01-learning-path/B12/README.md)
-- 🚧 [B12-C07 · Ajustes de accesibilidad](01-learning-path/B12/README.md)
-- 🚧 [B12-C08 · Entrevista en otro idioma](01-learning-path/B12/README.md)
-- 🚧 [B12-C09 · Interrupciones y fallas](01-learning-path/B12/README.md)
-- 🚧 [B12-C10 · Simulación remota](01-learning-path/B12/README.md)
+- ✅ [B12-C01 · Preparación técnica](01-learning-path/B12/B12-C01.md)
+- ✅ [B12-C02 · Presencia en cámara](01-learning-path/B12/B12-C02.md)
+- ✅ [B12-C03 · Entrevista telefónica](01-learning-path/B12/B12-C03.md)
+- ✅ [B12-C04 · Video asíncrono](01-learning-path/B12/B12-C04.md)
+- ✅ [B12-C05 · Panel de entrevistadores](01-learning-path/B12/B12-C05.md)
+- ✅ [B12-C06 · Pantalla compartida](01-learning-path/B12/B12-C06.md)
+- ✅ [B12-C07 · Ajustes de accesibilidad](01-learning-path/B12/B12-C07.md)
+- ✅ [B12-C08 · Entrevista en otro idioma](01-learning-path/B12/B12-C08.md)
+- ✅ [B12-C09 · Interrupciones y fallas](01-learning-path/B12/B12-C09.md)
+- ✅ [B12-C10 · Simulación remota](01-learning-path/B12/B12-C10.md)
 
 ## Etapa 4 · Demostrar en evaluaciones
 

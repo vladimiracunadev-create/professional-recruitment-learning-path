@@ -27,7 +27,7 @@
 | [B09](B09/README.md) | Métodos de respuesta | ✅ desarrollado |
 | [B10](B10/README.md) | Comunicación | ✅ desarrollado |
 | [B11](B11/README.md) | Habilidades sociales | ✅ desarrollado |
-| [B12](B12/README.md) | Entrevistas remotas y accesibles | 🚧 itinerario |
+| [B12](B12/README.md) | Entrevistas remotas y accesibles | ✅ desarrollado |
 
 ## Etapa 4 · Demostrar en evaluaciones
 

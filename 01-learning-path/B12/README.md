@@ -1,35 +1,18 @@
 # B12 — Entrevistas remotas y accesibles
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B12-C01 — Preparación técnica
-**Objetivo:** Probar conexión, audio y plan de respaldo.
-
-## B12-C02 — Presencia en cámara
-**Objetivo:** Comunicar con claridad sin actuar un personaje.
-
-## B12-C03 — Entrevista telefónica
-**Objetivo:** Estructurar respuestas sin apoyo visual.
-
-## B12-C04 — Video asíncrono
-**Objetivo:** Responder con límite de tiempo y criterios visibles.
-
-## B12-C05 — Panel de entrevistadores
-**Objetivo:** Distribuir la atención y registrar preguntas.
-
-## B12-C06 — Pantalla compartida
-**Objetivo:** Mostrar trabajo sin exponer información ajena.
-
-## B12-C07 — Ajustes de accesibilidad
-**Objetivo:** Solicitar y ofrecer apoyos proporcionales.
-
-## B12-C08 — Entrevista en otro idioma
-**Objetivo:** Pedir aclaraciones y reformular con precisión.
-
-## B12-C09 — Interrupciones y fallas
-**Objetivo:** Recuperar la conversación con calma.
-
-## B12-C10 — Simulación remota
-**Objetivo:** Integrar y autoevaluar con una rúbrica.
+| Clase | Tema |
+|---|---|
+| [B12-C01](B12-C01.md) | Preparación técnica |
+| [B12-C02](B12-C02.md) | Presencia en cámara |
+| [B12-C03](B12-C03.md) | Entrevista telefónica |
+| [B12-C04](B12-C04.md) | Video asíncrono |
+| [B12-C05](B12-C05.md) | Panel de entrevistadores |
+| [B12-C06](B12-C06.md) | Pantalla compartida |
+| [B12-C07](B12-C07.md) | Ajustes de accesibilidad |
+| [B12-C08](B12-C08.md) | Entrevista en otro idioma |
+| [B12-C09](B12-C09.md) | Interrupciones y fallas |
+| [B12-C10](B12-C10.md) | Simulación remota |
 
 [← Malla](../README.md)
