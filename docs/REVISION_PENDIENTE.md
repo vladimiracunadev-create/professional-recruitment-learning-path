@@ -2,22 +2,25 @@
 
 El curso está redactado completo, pero **no está revisado por especialistas**. Esta lista reúne lo que falta comprobar. No uses una cifra, un plazo ni una regla legal sin confirmarla en su fuente oficial vigente.
 
+## Estado de las normas
+
+El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirmaciones legales y previsionales de B13, B17, B19, B21, B24, B25 y B26 (BCN LeyChile, Dirección del Trabajo, SII, superintendencias, EUR-Lex y govinfo). Se leyeron las disposiciones citadas, no cada norma completa, y lo hizo un asistente de IA: **no equivale a revisión jurídica**.
+
 ## En todo el curso
 
 - Se comprobaron datos bibliográficos (principalmente en Crossref), no el texto completo de las obras. Lo que cada clase atribuye a un estudio se redactó en buena parte de memoria y debe contrastarse.
-- Parte de las normas se leyó mediante resúmenes automáticos de páginas oficiales, no en su letra completa.
-- Las normas, valores y plazos se consultaron en diciembre de 2026 y pueden cambiar.
+- Las normas, valores y plazos pueden cambiar después de la fecha de consulta.
 
-## Puntos concretos
+## Puntos abiertos
 
-| Bloque | Qué confirmar | Quién conviene que lo revise |
+| Bloque | Qué falta confirmar | Quién conviene que lo revise |
 |---|---|---|
-| B17 | Reglamento de concursos (DS 69, leído en versión de 2004), correspondencia entre los artículos 154 y 160 del Estatuto Administrativo y estados del portal Empleos Públicos | Especialista en derecho administrativo |
-| B19 | Alcance de la tutela laboral para postulantes, plazo de conservación de currículos, efectos legales de falsear un currículum, plazo del recurso de protección y aplicación del artículo 8 de la Ley 17.336 a pruebas de selección | Especialista en derecho laboral y propiedad intelectual |
-| B21 | Artículos 5.1.f, 14 y 86 del reglamento europeo de IA y tratamiento de decisiones automatizadas en la Ley 21.719 | Especialista en protección de datos |
-| B24 | Cálculo de líquido de B24-C02: tope en pesos según UF, comisión de AFP ficticia, rebaja de salud e ingreso mínimo vigente desde 2027 | Especialista en remuneraciones |
-| B25 | Normas tomadas de páginas de la Dirección del Trabajo, alguna antigua (casa particular, 2011) | Especialista en derecho laboral |
-| B26 | Artículos 162, 168 y 177 del Código del Trabajo en su texto de BCN y mención de la Ley 20.609 | Especialista en derecho laboral |
+| B17 | Ley 18.883 (texto no leído), dictámenes y jurisprudencia; la correspondencia entre los artículos 154 y 160 del Estatuto Administrativo se sostiene por contenido, sin tabla oficial | Especialista en derecho administrativo |
+| B19 | Tutela laboral para postulantes fuera de las ofertas de trabajo (sin revisar jurisprudencia) y alcance del artículo 87 del DFL 4 de propiedad industrial | Especialista en derecho laboral y propiedad intelectual |
+| B21 | Interpretación de los artículos del reglamento europeo de IA aplicados a casos | Especialista en protección de datos |
+| B24 | Cifras del INE (B24-C03) y vigencia de topes, comisiones e ingreso mínimo desde enero de 2027 | Especialista en remuneraciones |
+| B25 | Páginas de la Dirección del Trabajo leídas en resumen o antiguas | Especialista en derecho laboral |
+| B26 | Retenciones y cotizaciones de trabajo independiente (SII y Ley 21.133) en B26-C06 | Contador |
 
 ## Cómo registrar una revisión
 
