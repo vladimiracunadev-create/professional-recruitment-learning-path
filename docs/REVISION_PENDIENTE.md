@@ -34,3 +34,12 @@ Corrige la clase, anota la fecha y la fuente consultada, y quita aquí el punto 
 | B03-C04 | La Ley 20.422 se menciona solo por su materia: no se pudo cargar su texto. |
 | B03-C11 | Sus fuentes se leyeron solo en resumen. |
 
+## Clases nuevas de B05 a B07
+| Clase | Pendiente |
+|---|---|
+| B05-C11, B06-C03 | Las páginas de registros y licencias se leyeron resumidas. La Ley 20.267 se leyó en una copia de febrero de 2025: confirmar cambios posteriores. |
+| B05-C12 | Sigue con fuente pendiente: no se halló un método validado para documentar trabajo informal; el que presenta la clase es propuesta propia. |
+| B07-C06 | Sin evidencia verificada sobre la eficacia de la postulación espontánea. |
+| B07-C07 | La Dirección del Trabajo indica 12 cotizaciones para el Fondo Solidario; la ley, la AFC y la Superintendencia indican 10. Los porcentajes de 50 % provienen solo de una noticia de 2021. No se leyó el reglamento sobre causas justificadas. Revisar la versión de la Ley 19.728 que rige desde abril de 2027. |
+| B07-C13, B07-C14 | Varias fuentes solo en resumen; sin revisión de jurisprudencia. No hay evidencia sobre qué estrategia de discreción o de extensión de plazo funciona mejor. |
+

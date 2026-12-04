@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ficha de una página con habilitaciones, equipos, turnos y ejemplo verificable, reutilizada en hoja, formulario y relato oral</title>
+<rect width="900" height="600" fill="#fff"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Ficha breve de una página (ficticia)</text>
+<rect x="150" y="55" width="600" height="520" rx="4" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="175" y="88" text-anchor="start" font-size="15" font-weight="700" fill="#1f2328">Deyanira R. · comuna ficticia · medio de contacto</text>
+<text x="175" y="112" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Busco: apoyo de bodega y despacho, turno de tarde</text>
+<rect x="175" y="130" width="550" height="96" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="195" y="157" text-anchor="start" font-size="14" font-weight="700" fill="#1f6feb">HABILITACIONES</text>
+<text x="195" y="184" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Sin licencia de maquinaria</text>
+<text x="195" y="207" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Curso de apilador aprobado, 2025</text>
+<rect x="20" y="158" width="110" height="40" rx="8" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="75" y="183" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Puede</text>
+<path d="M130 178 H175" stroke="#1f6feb" stroke-width="2"/>
+<rect x="175" y="240" width="550" height="96" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="195" y="267" text-anchor="start" font-size="14" font-weight="700" fill="#1a7f5a">EQUIPOS Y TAREAS</text>
+<text x="195" y="294" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Transpaleta manual y lector de códigos: sola</text>
+<text x="195" y="317" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Apilador eléctrico: con apoyo</text>
+<rect x="20" y="268" width="110" height="40" rx="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/>
+<text x="75" y="293" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Ha usado</text>
+<path d="M130 288 H175" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="175" y="350" width="550" height="96" rx="8" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/>
+<text x="195" y="377" text-anchor="start" font-size="14" font-weight="700" fill="#b35900">TURNOS</text>
+<text x="195" y="404" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Lunes a viernes 14:00 a 22:00; sábado alterno</text>
+<text x="195" y="427" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Inicio posible: 15/12/2026</text>
+<rect x="20" y="378" width="110" height="40" rx="8" fill="#b35900" stroke="#b35900" stroke-width="2"/>
+<text x="75" y="403" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Cuándo</text>
+<path d="M130 398 H175" stroke="#b35900" stroke-width="2"/>
+<rect x="175" y="460" width="550" height="96" rx="8" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/>
+<text x="195" y="487" text-anchor="start" font-size="14" font-weight="700" fill="#6e40c9">EJEMPLO VERIFICABLE</text>
+<text x="195" y="514" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Rotuló y contó cajas en una campaña de alimentos</text>
+<text x="195" y="537" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Comprobación: coordinación, a pedido</text>
+<rect x="20" y="488" width="110" height="40" rx="8" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/>
+<text x="75" y="513" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Muéstrame</text>
+<path d="M130 508 H175" stroke="#6e40c9" stroke-width="2"/>
+<rect x="770" y="200" width="110" height="230" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="825" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Mismos</text>
+<text x="825" y="246" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">hechos en</text>
+<rect x="782" y="268" width="86" height="34" rx="8" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="825" y="290" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Hoja</text>
+<rect x="782" y="318" width="86" height="34" rx="8" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="825" y="340" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Formulario</text>
+<rect x="782" y="368" width="86" height="34" rx="8" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="825" y="390" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Oral</text>
+<path d="M750 315 H770" stroke="#57606a" stroke-width="2"/>
+</svg>

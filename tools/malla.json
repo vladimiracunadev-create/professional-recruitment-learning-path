@@ -1244,7 +1244,7 @@
        "origen": [],
        "accion": "nueva",
        "diagrama": "Cortafuegos entre empleo actual y búsqueda",
-       "fuente_pendiente": true
+       "fuente_pendiente": false
       },
       {
        "id": "B07-C14",
@@ -1257,7 +1257,7 @@
        "origen": [],
        "accion": "nueva",
        "diagrama": "Cronograma de tres procesos con fecha de decisión forzada",
-       "fuente_pendiente": true
+       "fuente_pendiente": false
       }
      ]
     }

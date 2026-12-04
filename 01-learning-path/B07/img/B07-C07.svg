@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Recorrido desde la inscripción en la Bolsa Nacional de Empleo hasta la oferta derivada y su relación con el beneficio del Fondo de Cesantía Solidario</title>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="560" fill="#fff"/>
+<text x="20" y="30" font-size="14" font-weight="700" fill="#1f2328">Carril de empleo (abierto a quien busca trabajo)</text>
+<g fill="#eef4ff" stroke="#1f6feb" stroke-width="1.5">
+<rect x="20" y="46" width="190" height="94" rx="8"/>
+<rect x="243" y="46" width="190" height="94" rx="8"/>
+<rect x="466" y="46" width="190" height="94" rx="8"/>
+<rect x="689" y="46" width="190" height="94" rx="8"/>
+</g>
+<g text-anchor="middle" fill="#1f2328" font-size="13">
+<text x="115" y="72" font-weight="700">1. Cuenta en bne.cl</text>
+<text x="115" y="96">Activar y completar</text>
+<text x="115" y="116">perfil y currículum</text>
+<text x="338" y="72" font-weight="700">2. Apoyo de la OMIL</text>
+<text x="338" y="96">Inscripción, orientación</text>
+<text x="338" y="116">y talleres</text>
+<text x="561" y="72" font-weight="700">3. Oferta o derivación</text>
+<text x="561" y="96">Invitación, entrevista</text>
+<text x="561" y="116">o capacitación</text>
+<text x="784" y="72" font-weight="700">4. Respuesta registrada</text>
+<text x="784" y="96">Postular, asistir o</text>
+<text x="784" y="116">explicar por qué no</text>
+</g>
+<g stroke="#57606a" stroke-width="2" fill="none">
+<path d="M210 93H241" marker-end="url(#g)"/>
+<path d="M433 93H464" marker-end="url(#g)"/>
+<path d="M656 93H687" marker-end="url(#g)"/>
+<path d="M784 140V196H450V232" marker-end="url(#g)"/>
+</g>
+<text x="798" y="186" font-size="12" fill="#57606a">se registra</text>
+<rect x="250" y="234" width="400" height="76" rx="8" fill="#fff4e0" stroke="#b35900" stroke-width="2"/>
+<g text-anchor="middle" fill="#1f2328" font-size="13">
+<text x="450" y="258" font-weight="700">¿Recibes pagos con cargo al Fondo Solidario?</text>
+<text x="450" y="280">Lo determina la AFC según los requisitos legales,</text>
+<text x="450" y="298">no el solo hecho de tener cuenta en la BNE</text>
+</g>
+<g stroke="#57606a" stroke-width="2" fill="none">
+<path d="M250 272H160V364" marker-end="url(#g)"/>
+<path d="M650 272H740V364" marker-end="url(#g)"/>
+</g>
+<g font-size="13" font-weight="700" fill="#1f2328"><text x="185" y="262">No</text><text x="700" y="262">Sí</text></g>
+<rect x="20" y="366" width="300" height="110" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<rect x="560" y="366" width="320" height="110" rx="8" fill="#e6f4ec" stroke="#1a7f5a" stroke-width="2"/>
+<g text-anchor="middle" fill="#1f2328" font-size="13">
+<text x="170" y="392" font-weight="700">Uso como servicio de empleo</text>
+<text x="170" y="418">Buscar, postular y pedir orientación.</text>
+<text x="170" y="440">Confirma en la AFC si algo de tu</text>
+<text x="170" y="462">caso depende de la BNE.</text>
+<text x="720" y="392" font-weight="700">Obligaciones de búsqueda (art. 28)</text>
+<text x="720" y="418">Inscripción, postulaciones, entrevistas,</text>
+<text x="720" y="440">ofertas y capacitación. Incumplir sin causa</text>
+<text x="720" y="462">justificada puede cesar el beneficio.</text>
+</g>
+<text x="450" y="520" text-anchor="middle" font-size="13" fill="#1f2328">En cada paso guarda fecha, canal y comprobante. Un nuevo empleo termina el derecho.</text>
+<text x="450" y="542" text-anchor="middle" font-size="12" fill="#57606a">Esquema didáctico, consultado el 04-12-2026; no reemplaza el texto oficial ni la respuesta de la AFC.</text>
+</svg>

@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-268-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-275-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 268 de 391 clases desarrolladas (1.124.397 palabras); 4 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **En construcción.** 275 de 391 clases desarrolladas (1.159.114 palabras); 7 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -111,9 +111,9 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
 | [B04](01-learning-path/B04/README.md) | Autoconocimiento | 10 de 10 | fortalezas, brechas, valores y preferencias |
-| [B05](01-learning-path/B05/README.md) | Experiencias profesionales y evidencia | 10 de 12 | convertir la trayectoria en episodios verificables |
-| [B06](01-learning-path/B06/README.md) | CV y marca profesional | 10 de 11 | currículum, perfil profesional y portafolio |
-| [B07](01-learning-path/B07/README.md) | Estrategia de búsqueda de empleo | 10 de 14 | foco, mercado, priorización, seguimiento y fraudes |
+| [B05](01-learning-path/B05/README.md) | Experiencias profesionales y evidencia | 12 de 12 | convertir la trayectoria en episodios verificables |
+| [B06](01-learning-path/B06/README.md) | CV y marca profesional | 11 de 11 | currículum, perfil profesional y portafolio |
+| [B07](01-learning-path/B07/README.md) | Estrategia de búsqueda de empleo | 14 de 14 | foco, mercado, priorización, seguimiento y fraudes |
 
 ### Etapa 3 · Responder y comunicar
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 268 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 275 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (268 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (275 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

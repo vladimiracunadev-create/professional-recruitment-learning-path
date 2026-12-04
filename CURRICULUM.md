@@ -78,14 +78,14 @@
 - ✅ [B05-C08 · Evidencia documental](01-learning-path/B05/B05-C08.md)
 - ✅ [B05-C09 · Anonimización](01-learning-path/B05/B05-C09.md)
 - ✅ [B05-C10 · Portafolio de evidencia profesional](01-learning-path/B05/B05-C10.md)
-- 🚧 [B05-C11 · Certificaciones, licencias y habilitaciones](01-learning-path/B05/README.md)
-- 🚧 [B05-C12 · Experiencia informal o de plataforma como evidencia](01-learning-path/B05/README.md)
+- ✅ [B05-C11 · Certificaciones, licencias y habilitaciones](01-learning-path/B05/B05-C11.md)
+- ✅ [B05-C12 · Experiencia informal o de plataforma como evidencia](01-learning-path/B05/B05-C12.md)
 
 ### B06 — CV y marca profesional
 
 - ✅ [B06-C01 · CV por cargo](01-learning-path/B06/B06-C01.md)
 - ✅ [B06-C02 · Logros en el CV](01-learning-path/B06/B06-C02.md)
-- 🚧 [B06-C03 · CV breve para oficios, turnos y poca experiencia formal](01-learning-path/B06/README.md)
+- ✅ [B06-C03 · CV breve para oficios, turnos y poca experiencia formal](01-learning-path/B06/B06-C03.md)
 - ✅ [B06-C04 · Palabras clave](01-learning-path/B06/B06-C04.md)
 - ✅ [B06-C05 · Sistemas de seguimiento de postulaciones (ATS)](01-learning-path/B06/B06-C05.md)
 - ✅ [B06-C06 · LinkedIn](01-learning-path/B06/B06-C06.md)
@@ -102,15 +102,15 @@
 - ✅ [B07-C03 · Propuesta de valor](01-learning-path/B07/B07-C03.md)
 - ✅ [B07-C04 · Priorización de vacantes](01-learning-path/B07/B07-C04.md)
 - ✅ [B07-C05 · Redes de contacto](01-learning-path/B07/B07-C05.md)
-- 🚧 [B07-C06 · Postulación espontánea y ferias laborales](01-learning-path/B07/README.md)
-- 🚧 [B07-C07 · Intermediación pública: BNE, OMIL y seguro de cesantía](01-learning-path/B07/README.md)
+- ✅ [B07-C06 · Postulación espontánea y ferias laborales](01-learning-path/B07/B07-C06.md)
+- ✅ [B07-C07 · Intermediación pública: BNE, OMIL y seguro de cesantía](01-learning-path/B07/B07-C07.md)
 - ✅ [B07-C08 · Sistema de seguimiento](01-learning-path/B07/B07-C08.md)
 - ✅ [B07-C09 · Métricas del embudo](01-learning-path/B07/B07-C09.md)
 - ✅ [B07-C10 · Energía y rechazo](01-learning-path/B07/B07-C10.md)
 - ✅ [B07-C11 · Fraudes laborales](01-learning-path/B07/B07-C11.md)
 - ✅ [B07-C12 · Revisión de estrategia](01-learning-path/B07/B07-C12.md)
-- 🚧 [B07-C13 · Buscar trabajo estando empleado](01-learning-path/B07/README.md)
-- 🚧 [B07-C14 · Procesos en paralelo: plazos y ofertas simultáneas](01-learning-path/B07/README.md)
+- ✅ [B07-C13 · Buscar trabajo estando empleado](01-learning-path/B07/B07-C13.md)
+- ✅ [B07-C14 · Procesos en paralelo: plazos y ofertas simultáneas](01-learning-path/B07/B07-C14.md)
 
 ## Etapa 3 · Responder y comunicar
 
