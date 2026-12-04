@@ -4,7 +4,7 @@ Se aplica junto con el [estándar pedagógico](PEDAGOGICAL_STANDARD.md). Modelo 
 
 ## Archivos por clase
 1. `01-learning-path/BNN/BNN-CNN.md`
-2. `tools/specs/BNN-CNN.json` (diagrama)
+2. `01-learning-path/BNN/img/BNN-CNN.svg` (diagrama propio)
 3. Fuentes nuevas en `sources/extra/<tanda>.json`: `{"clave": {"cita": "...", "url": "..."}}`
 
 ## Estructura exacta de la clase
@@ -27,5 +27,7 @@ No escribas la sección Fuentes, la navegación ni la imagen: se generan. Mínim
 - Casos y datos inventados van rotulados como ficticios. Sin datos personales. No reproduzcas tests ni claves.
 
 ## Diagrama
-`{"titulo": "...", "forma": "flow|funnel|matrix|stairs|cycle", "items": [["Título corto", "Detalle de una frase"]], "ejes": ["horizontal", "vertical"]}`
-`flow`, `funnel` y `stairs` admiten 3–5 elementos; `matrix` y `cycle`, exactamente 4; `ejes` solo en `matrix`. Títulos de hasta 18 caracteres y detalles de hasta 70.
+Las clases nuevas llevan un SVG escrito a mano en `01-learning-path/BNN/img/BNN-CNN.svg`, sin archivo en `tools/specs`.
+Dibuja lo que describe el campo `diagrama` de [la malla](../tools/malla.json): la forma sale del contenido, no de una plantilla.
+Requisitos: `viewBox` de 900 de ancho, `<title>` descriptivo, fondo blanco, texto de 12 px o más que no se salga de su caja ni se superponga.
+Los diagramas anteriores definidos en `tools/specs` se reemplazarán de la misma manera.

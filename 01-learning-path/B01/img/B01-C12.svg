@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Árbol de eventos que alteran un proceso de selección y la comunicación debida en cada caso</title>
+<rect width="900" height="500" fill="#fff"/>
+<rect x="300" y="16" width="300" height="44" rx="6" fill="#24292f" stroke="#24292f"/>
+<text x="450" y="43" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Algo altera el proceso: ¿qué cambió?</text>
+<path d="M450 60 V78 H150 V96" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="30" y="96" width="240" height="40" rx="6" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="150" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">La necesidad o el dinero</text>
+<path d="M450 60 V78 H450 V96" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="330" y="96" width="240" height="40" rx="6" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="450" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">No resulta nadie elegible</text>
+<path d="M450 60 V78 H750 V96" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="630" y="96" width="240" height="40" rx="6" fill="#ddf4ff" stroke="#54aeff"/>
+<text x="750" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Cae una oferta o ingreso</text>
+<path d="M150 136 V156 H78 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="10" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="78" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Congelamiento</text>
+<text x="78" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Hay intención de</text>
+<text x="78" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">volver a mirar</text>
+<path d="M78 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="10" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="78" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Pausa, causa y</text>
+<text x="78" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">fecha de revisión;</text>
+<text x="78" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">no pedir que esperen</text>
+<path d="M150 136 V156 H224 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="156" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="224" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Cancelación</text>
+<text x="224" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">La vacante ya</text>
+<text x="224" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">no se cubrirá</text>
+<path d="M224 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="156" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="224" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Cierre a todos;</text>
+<text x="224" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">no es un juicio</text>
+<text x="224" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">sobre la persona</text>
+<path d="M450 136 V156 H376 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="308" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="376" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Desierto</text>
+<text x="376" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Nadie alcanza</text>
+<text x="376" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">el mínimo</text>
+<path d="M376 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="308" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="376" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Sin contratación;</text>
+<text x="376" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">criterios evaluados,</text>
+<text x="376" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">sin inventar elegido</text>
+<path d="M450 136 V156 H524 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="456" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="524" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Reapertura</text>
+<text x="524" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Se busca de nuevo;</text>
+<text x="524" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">¿cambió algo?</text>
+<path d="M524 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="456" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="524" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Qué cambió, qué</text>
+<text x="524" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">se conserva y a</text>
+<text x="524" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">quién se reinvita</text>
+<path d="M750 136 V156 H676 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="608" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="676" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Oferta retirada</text>
+<text x="676" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">La organización</text>
+<text x="676" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">la deja sin efecto</text>
+<path d="M676 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="608" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="676" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Consultar antes;</text>
+<text x="676" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">avisar pronto, con</text>
+<text x="676" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">causa y por escrito</text>
+<path d="M750 136 V156 H822 V176" fill="none" stroke="#57606a" stroke-width="1.5"/>
+<rect x="754" y="176" width="136" height="96" rx="6" fill="#f6f8fa" stroke="#8c959f"/>
+<text x="822" y="199" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Desistimiento</text>
+<text x="822" y="229" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">La persona no</text>
+<text x="822" y="247" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">ingresa</text>
+<path d="M822 272 V318" stroke="#57606a" stroke-width="1.5"/>
+<rect x="754" y="318" width="136" height="88" rx="6" fill="#dafbe1" stroke="#4ac26b"/>
+<text x="822" y="344" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Confirmar; informar</text>
+<text x="822" y="366" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">a la reserva solo</text>
+<text x="822" y="388" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">si cumplía</text>
+<rect x="20" y="430" width="860" height="52" rx="6" fill="#fff8c5" stroke="#d4a72c"/>
+<text x="450" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">En todas las ramas: registrar hecho, quién decide, afectados y datos antes de avisar.</text>
+<text x="450" y="472" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">Si cambia un criterio: nueva versión, motivo desde las tareas y misma regla para todas las personas afectadas.</text>
+</svg>

@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-263-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-268-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 263 de 391 clases desarrolladas (1.099.022 palabras); 1 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **En construcción.** 268 de 391 clases desarrolladas (1.124.397 palabras); 4 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -102,9 +102,9 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B01](01-learning-path/B01/README.md) | Fundamentos del proceso de selección | 13 de 15 | proceso, perfil, fuentes, entrevista, decisión y equidad |
-| [B02](01-learning-path/B02/README.md) | Psicología laboral | 10 de 11 | conducta, medición, motivación y límites de la psicología aplicada |
-| [B03](01-learning-path/B03/README.md) | Competencias | 10 de 12 | modelar competencias y observarlas con evidencia |
+| [B01](01-learning-path/B01/README.md) | Fundamentos del proceso de selección | 15 de 15 | proceso, perfil, fuentes, entrevista, decisión y equidad |
+| [B02](01-learning-path/B02/README.md) | Psicología laboral | 11 de 11 | conducta, medición, motivación y límites de la psicología aplicada |
+| [B03](01-learning-path/B03/README.md) | Competencias | 12 de 12 | modelar competencias y observarlas con evidencia |
 
 ### Etapa 2 · Conocerse y ordenar evidencia
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 263 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 268 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (263 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (268 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

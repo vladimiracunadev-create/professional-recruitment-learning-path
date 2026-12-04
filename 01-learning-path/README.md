@@ -6,9 +6,9 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B01](B01/README.md) | Fundamentos del proceso de selección | 🟡 parcial |
-| [B02](B02/README.md) | Psicología laboral | 🟡 parcial |
-| [B03](B03/README.md) | Competencias | 🟡 parcial |
+| [B01](B01/README.md) | Fundamentos del proceso de selección | ✅ desarrollado |
+| [B02](B02/README.md) | Psicología laboral | ✅ desarrollado |
+| [B03](B03/README.md) | Competencias | ✅ desarrollado |
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 

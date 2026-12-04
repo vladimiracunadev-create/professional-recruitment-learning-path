@@ -153,6 +153,13 @@ def outputs():
     if len(developed) == len(rows):
         note = (f"> **Completo.** {len(developed)} clases desarrolladas, {miles} palabras. "
                 "Falta la [revisión experta](docs/REVISION_PENDIENTE.md).")
+    readme = re.sub(r"\d+ ya desarrolladas", f"{len(developed)} ya desarrolladas", readme)
+    readme = re.sub(r"\d+ de \d+ desarrolladas;", f"{len(developed)} de {len(rows)} desarrolladas;", readme)
+    for block in names:
+        ids = [cid for cid in rows if cid.startswith(block + "-")]
+        count = sum(cid in written for cid in ids)
+        readme = re.sub(rf"(?m)^(\| \[{block}\]\([^)]*\) \|[^|]*\| )\d+ de \d+( \|)",
+                        rf"\g<1>{count} de {len(ids)}\g<2>", readme)
     out[ROOT / "README.md"] = re.sub(r"> \*\*(En construcción|Completo)\.\*\*.*", note, readme)
     return out
 

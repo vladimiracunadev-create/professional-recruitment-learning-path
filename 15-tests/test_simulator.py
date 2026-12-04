@@ -34,6 +34,16 @@ class CurriculumTest(unittest.TestCase):
         self.assertEqual(written-set(rows),set())
 
 
+    def test_diagrams_are_valid_and_distinct(self):
+        from xml.dom import minidom
+        seen={}
+        for path in (root/"01-learning-path").glob("B*/img/*.svg"):
+            data=path.read_text(encoding="utf-8")
+            minidom.parseString(data.encode("utf-8"))
+            self.assertNotIn(data,seen,f"{path.name} repite {seen.get(data)}")
+            seen[data]=path.name
+
+
 class DecisionCaseTest(unittest.TestCase):
     """La opción correcta no debe adivinarse por su letra."""
     # Reconoce solo respuestas explícitas; las condicionales con otro formato no cuentan.

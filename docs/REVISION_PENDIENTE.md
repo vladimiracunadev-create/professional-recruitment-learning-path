@@ -25,3 +25,12 @@ El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirm
 ## Cómo registrar una revisión
 
 Corrige la clase, anota la fecha y la fuente consultada, y quita aquí el punto resuelto.
+
+## Clases nuevas de B01 a B03
+| Clase | Pendiente |
+|---|---|
+| B01-C02, B01-C12 | Cotejar con el texto literal los arts. 183-F a 183-AB del Código del Trabajo (se leyeron mediante un extractor que resume); no se revisó jurisprudencia ni dictámenes, incluida la alerta sobre ofertas aceptadas sin firma. |
+| B02-C02 | Varias fuentes se leyeron solo en resumen; las lecturas web llegaron procesadas por un modelo intermedio. |
+| B03-C04 | La Ley 20.422 se menciona solo por su materia: no se pudo cargar su texto. |
+| B03-C11 | Sus fuentes se leyeron solo en resumen. |
+

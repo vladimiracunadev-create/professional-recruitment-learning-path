@@ -7,7 +7,7 @@
 ### B01 — Fundamentos del proceso de selección
 
 - ✅ [B01-C01 · El ciclo de selección](01-learning-path/B01/B01-C01.md)
-- 🚧 [B01-C02 · Quién interviene: empleador, consultora, servicios transitorios y portal](01-learning-path/B01/README.md)
+- ✅ [B01-C02 · Quién interviene: empleador, consultora, servicios transitorios y portal](01-learning-path/B01/B01-C02.md)
 - ✅ [B01-C03 · Análisis de puesto](01-learning-path/B01/B01-C03.md)
 - ✅ [B01-C04 · Perfil de cargo](01-learning-path/B01/B01-C04.md)
 - ✅ [B01-C05 · Requisitos excluyentes](01-learning-path/B01/B01-C05.md)
@@ -17,7 +17,7 @@
 - ✅ [B01-C09 · Etapas eliminatorias](01-learning-path/B01/B01-C09.md)
 - ✅ [B01-C10 · Decisión de selección](01-learning-path/B01/B01-C10.md)
 - ✅ [B01-C11 · Seguimiento del proceso](01-learning-path/B01/B01-C11.md)
-- 🚧 [B01-C12 · Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada](01-learning-path/B01/README.md)
+- ✅ [B01-C12 · Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada](01-learning-path/B01/B01-C12.md)
 - ✅ [B01-C13 · Validez y fiabilidad: la pregunta previa](01-learning-path/B01/B01-C13.md)
 - ✅ [B01-C14 · Equidad, accesibilidad y datos personales en el proceso](01-learning-path/B01/B01-C14.md)
 - ✅ [B01-C15 · Oferta, negociación e incorporación: cerrar el ciclo](01-learning-path/B01/B01-C15.md)
@@ -25,7 +25,7 @@
 ### B02 — Psicología laboral
 
 - ✅ [B02-C01 · Conducta laboral](01-learning-path/B02/B02-C01.md)
-- 🚧 [B02-C02 · El desempeño como criterio: qué se intenta predecir](01-learning-path/B02/README.md)
+- ✅ [B02-C02 · El desempeño como criterio: qué se intenta predecir](01-learning-path/B02/B02-C02.md)
 - ✅ [B02-C03 · Motivación](01-learning-path/B02/B02-C03.md)
 - ✅ [B02-C04 · Personalidad y límites](01-learning-path/B02/B02-C04.md)
 - ✅ [B02-C05 · Cultura organizacional](01-learning-path/B02/B02-C05.md)
@@ -41,14 +41,14 @@
 - ✅ [B03-C01 · Definición de competencia](01-learning-path/B03/B03-C01.md)
 - ✅ [B03-C02 · Competencias técnicas](01-learning-path/B03/B03-C02.md)
 - ✅ [B03-C03 · Competencias conductuales](01-learning-path/B03/B03-C03.md)
-- 🚧 [B03-C04 · Competencias básicas y digitales: el piso que se da por supuesto](01-learning-path/B03/README.md)
+- ✅ [B03-C04 · Competencias básicas y digitales: el piso que se da por supuesto](01-learning-path/B03/B03-C04.md)
 - ✅ [B03-C05 · Indicadores observables](01-learning-path/B03/B03-C05.md)
 - ✅ [B03-C06 · Niveles de dominio](01-learning-path/B03/B03-C06.md)
 - ✅ [B03-C07 · Rúbricas](01-learning-path/B03/B03-C07.md)
 - ✅ [B03-C08 · Diccionario de competencias](01-learning-path/B03/B03-C08.md)
 - ✅ [B03-C09 · Evidencias](01-learning-path/B03/B03-C09.md)
 - ✅ [B03-C10 · Brechas](01-learning-path/B03/B03-C10.md)
-- 🚧 [B03-C11 · Potencial y capacidad de aprender](01-learning-path/B03/README.md)
+- ✅ [B03-C11 · Potencial y capacidad de aprender](01-learning-path/B03/B03-C11.md)
 - ✅ [B03-C12 · Mapa del cargo](01-learning-path/B03/B03-C12.md)
 
 ## Etapa 2 · Conocerse y ordenar evidencia

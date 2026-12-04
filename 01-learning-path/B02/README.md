@@ -1,11 +1,11 @@
 # B02 — Psicología laboral
 
-**Estado: en construcción** · 10 de 11 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
+**Estado: desarrollado** · 11 clases, de lo básico a lo avanzado.
 
 | Clase | Tema | Estado |
 |---|---|---|
 | [B02-C01](B02-C01.md) | Conducta laboral | ✅ |
-| B02-C02 | El desempeño como criterio: qué se intenta predecir. Definir tarea, desempeño contextual y contraproducente con contaminantes. | 🚧 |
+| [B02-C02](B02-C02.md) | El desempeño como criterio: qué se intenta predecir | ✅ |
 | [B02-C03](B02-C03.md) | Motivación | ✅ |
 | [B02-C04](B02-C04.md) | Personalidad y límites | ✅ |
 | [B02-C05](B02-C05.md) | Cultura organizacional | ✅ |

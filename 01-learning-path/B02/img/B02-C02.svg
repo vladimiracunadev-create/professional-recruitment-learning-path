@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Conjuntos superpuestos: criterio real, criterio medido, deficiencia, relevancia y contaminación (ejemplo ficticio de biblioteca)</title>
+<rect width="900" height="600" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Lo que importa y lo que se mide</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" fill="#57606a">Ejemplo ficticio: mesón de una biblioteca; indicador: préstamos registrados</text>
+<circle cx="340" cy="305" r="215" fill="#1f6feb" fill-opacity="0.10" stroke="#1f6feb" stroke-width="2.5"/>
+<circle cx="560" cy="305" r="215" fill="#b35900" fill-opacity="0.10" stroke="#b35900" stroke-width="2.5" stroke-dasharray="9 5"/>
+<text x="235" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#1f6feb">Criterio real (conceptual)</text>
+<text x="665" y="83" text-anchor="middle" font-size="15" font-weight="700" fill="#8a4500">Criterio medido</text>
+<g text-anchor="middle" font-size="13" fill="#1f2328">
+<text x="235" y="225" font-size="16" font-weight="700">Deficiencia</text>
+<text x="235" y="247">importa y no se ve</text>
+<text x="235" y="291">Explicar plazos</text>
+<text x="235" y="313">Apartar reservas</text>
+<text x="235" y="335">Orientar a colegas</text>
+<text x="235" y="357">Respetar controles</text>
+<text x="450" y="225" font-size="16" font-weight="700">Relevancia</text>
+<text x="450" y="247">importa y se ve</text>
+<text x="450" y="302">Préstamos bien</text>
+<text x="450" y="320">hechos por la</text>
+<text x="450" y="338">propia persona</text>
+<text x="665" y="225" font-size="16" font-weight="700">Contaminación</text>
+<text x="665" y="247">se ve y no corresponde</text>
+<text x="665" y="291">Turno con más público</text>
+<text x="665" y="313">Registro por un colega</text>
+<text x="665" y="335">Campaña escolar</text>
+<text x="665" y="357">Azar del periodo</text>
+</g>
+<rect x="60" y="536" width="780" height="50" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="450" y="556" text-anchor="middle" font-size="13" fill="#1f2328">Antes de usar el número: ¿qué importante falta? ¿qué ajeno entra?</text>
+<text x="450" y="576" text-anchor="middle" font-size="12" fill="#57606a">Las áreas son un esquema; su tamaño no representa cantidades medidas.</text>
+</svg>
