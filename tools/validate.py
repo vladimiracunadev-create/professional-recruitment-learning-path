@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from build import MARK, ROOT, load_json
+from build import MARK, ROOT, bibliography
 
 SECTIONS = ["Propósito", "Resultados de aprendizaje", "Antes de empezar", "Conceptos centrales",
             "Modelo mental", "Desarrollo", "Ejemplo trabajado", "Práctica y entregable",
@@ -34,7 +34,7 @@ def broken_links(path):
 
 
 def main():
-    sources = load_json("sources/bibliography.json")["fuentes"]
+    sources = bibliography()["fuentes"]
     problems = []
     classes = sorted((ROOT / "01-learning-path").glob("B*/B*-C*.md"))
     for path in classes:

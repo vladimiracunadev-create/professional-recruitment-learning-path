@@ -22,16 +22,16 @@
 
 ### B02 — Psicología laboral
 
-- 🚧 [B02-C01 · Conducta laboral](01-learning-path/B02/README.md)
-- 🚧 [B02-C02 · Motivación](01-learning-path/B02/README.md)
-- 🚧 [B02-C03 · Personalidad y límites](01-learning-path/B02/README.md)
-- 🚧 [B02-C04 · Cultura organizacional](01-learning-path/B02/README.md)
-- 🚧 [B02-C05 · Clima laboral](01-learning-path/B02/README.md)
-- 🚧 [B02-C06 · Ajuste persona puesto](01-learning-path/B02/README.md)
-- 🚧 [B02-C07 · Sesgos de evaluación](01-learning-path/B02/README.md)
-- 🚧 [B02-C08 · Validez](01-learning-path/B02/README.md)
-- 🚧 [B02-C09 · Fiabilidad](01-learning-path/B02/README.md)
-- 🚧 [B02-C10 · Ética profesional](01-learning-path/B02/README.md)
+- ✅ [B02-C01 · Conducta laboral](01-learning-path/B02/B02-C01.md)
+- ✅ [B02-C02 · Motivación](01-learning-path/B02/B02-C02.md)
+- ✅ [B02-C03 · Personalidad y límites](01-learning-path/B02/B02-C03.md)
+- ✅ [B02-C04 · Cultura organizacional](01-learning-path/B02/B02-C04.md)
+- ✅ [B02-C05 · Clima laboral](01-learning-path/B02/B02-C05.md)
+- ✅ [B02-C06 · Ajuste persona puesto](01-learning-path/B02/B02-C06.md)
+- ✅ [B02-C07 · Sesgos de evaluación](01-learning-path/B02/B02-C07.md)
+- ✅ [B02-C08 · Validez](01-learning-path/B02/B02-C08.md)
+- ✅ [B02-C09 · Fiabilidad](01-learning-path/B02/B02-C09.md)
+- ✅ [B02-C10 · Ética profesional](01-learning-path/B02/B02-C10.md)
 
 ### B03 — Competencias
 

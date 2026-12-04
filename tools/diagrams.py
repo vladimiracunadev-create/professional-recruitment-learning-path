@@ -3,6 +3,7 @@
 Cada especificación elige la forma que corresponde a la idea: flujo, embudo, matriz,
 escalera, barras o ciclo. Uso: uv run python tools/diagrams.py
 """
+import json
 import textwrap
 from html import escape
 from pathlib import Path
@@ -163,8 +164,29 @@ def render(title, shape, *args):
             f'{text(W / 2, 34, title, 20, width=70, bold=True)}{body}</svg>\n')
 
 
+SHAPES = {"flow": flow, "funnel": funnel, "matrix": matrix, "stairs": stairs, "cycle": cycle}
+
+
+def from_files():
+    """Lee tools/specs/<clase>.json: {"titulo", "forma", "items": [[título, detalle], ...], "ejes"?}."""
+    for path in sorted((Path(__file__).parent / "specs").glob("*.json")):
+        spec = json.loads(path.read_text(encoding="utf-8"))
+        shape, items = spec["forma"], [tuple(i) for i in spec["items"]]
+        limits = {"flow": (3, 5), "funnel": (3, 5), "matrix": (4, 4), "stairs": (3, 5), "cycle": (4, 4)}
+        low, high = limits[shape]
+        if not low <= len(items) <= high:
+            raise ValueError(f"{path.name}: {shape} admite de {low} a {high} elementos")
+        args = (items, tuple(spec["ejes"])) if shape == "matrix" and spec.get("ejes") else (items,)
+        out = path.stem.split("-")[0]
+        yield path.stem, out, render(spec["titulo"], SHAPES[shape], *args)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    for cid, block, svg in from_files():
+        folder = OUT.parents[1] / block / "img"
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{cid}.svg").write_text(svg, encoding="utf-8", newline=chr(10))
     for cid, (title, shape, *args) in SPECS.items():
         (OUT / f"{cid}.svg").write_text(render(title, shape, *args), encoding="utf-8", newline="\n")
     print(f"{len(SPECS)} diagramas")

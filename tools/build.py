@@ -28,6 +28,15 @@ def load_json(name):
     return json.loads((ROOT / name).read_text(encoding="utf-8"))
 
 
+def bibliography():
+    """Registro base más los archivos de sources/extra (uno por tanda de autoría)."""
+    data = load_json("sources/bibliography.json")
+    for extra in sorted((ROOT / "sources" / "extra").glob("*.json")):
+        for key, value in json.loads(extra.read_text(encoding="utf-8")).items():
+            data["fuentes"].setdefault(key, value)
+    return data
+
+
 def curriculum():
     """Malla base (CSV) más la ampliación declarada en expansion.json."""
     text = (PATH / "curriculum.csv").read_text(encoding="utf-8-sig")
@@ -63,7 +72,7 @@ def render_class(path, previous, following, sources):
 def outputs():
     """Devuelve {ruta: contenido} de todo lo generado."""
     rows, extra = curriculum()
-    sources = load_json("sources/bibliography.json")
+    sources = bibliography()
     out = {}
     developed = sorted(PATH.glob("B*/B*-C*.md"))
     for block_dir in sorted({p.parent for p in developed}):
@@ -79,7 +88,7 @@ def outputs():
         out[block_dir / "README.md"] = "\n".join(index + ["", "[← Malla](../README.md)", ""])
 
     for block, data in extra.items():
-        if data["desde"] != 1:
+        if data["desde"] != 1 or (PATH / block / f"{block}-C01.md").exists():
             continue
         lines = [f"# {block} — {data['titulo']}", "",
                  "**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.", ""]
@@ -129,6 +138,14 @@ def outputs():
                "| Id | Referencia | Enlace |", "|---|---|---|"]
     catalog += [f"| `{k}` | {v['cita']} | [abrir]({v['url']}) |" for k, v in sorted(sources["fuentes"].items())]
     out[ROOT / "SOURCES.md"] = "\n".join(catalog + [""])
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    readme = re.sub(r"desarrolladas-\d+-", f"desarrolladas-{len(developed)}-", readme)
+    blocks = ", ".join(sorted(done))
+    note = (f"> **En construcción.** Desarrollados: {blocks} ({len(developed)} clases, {words:,} palabras). "
+            "El resto es itinerario: tema y objetivo, sin desarrollo todavía.").replace(",", ",")
+    if len(developed) == len(rows):
+        note = f"> **Completo.** {len(developed)} clases desarrolladas, {words:,} palabras."
+    out[ROOT / "README.md"] = re.sub(r"> \*\*(En construcción|Completo)\.\*\*.*", note, readme)
     return out
 
 

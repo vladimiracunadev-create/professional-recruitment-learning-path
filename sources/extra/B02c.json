@@ -1,0 +1,14 @@
+{
+ "standards2014": {"cita": "American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). Standards for Educational and Psychological Testing.", "url": "https://www.testingstandards.net/"},
+ "apa_codigo": {"cita": "American Psychological Association. Ethical Principles of Psychologists and Code of Conduct.", "url": "https://www.apa.org/ethics/code"},
+ "cronbach1955": {"cita": "Cronbach, L. J., & Meehl, P. E. (1955). Construct validity in psychological tests. Psychological Bulletin, 52(4), 281–302.", "url": "https://doi.org/10.1037/h0040957"},
+ "cronbach1951": {"cita": "Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334.", "url": "https://doi.org/10.1007/BF02310555"},
+ "cortina1993": {"cita": "Cortina, J. M. (1993). What is coefficient alpha? An examination of theory and applications. Journal of Applied Psychology, 78(1), 98–104.", "url": "https://doi.org/10.1037/0021-9010.78.1.98"},
+ "messick1995": {"cita": "Messick, S. (1995). Validity of psychological assessment. American Psychologist, 50(9), 741–749.", "url": "https://doi.org/10.1037/0003-066X.50.9.741"},
+ "campbell1959": {"cita": "Campbell, D. T., & Fiske, D. W. (1959). Convergent and discriminant validation by the multitrait-multimethod matrix. Psychological Bulletin, 56(2), 81–105.", "url": "https://doi.org/10.1037/h0046016"},
+ "taylor1939": {"cita": "Taylor, H. C., & Russell, J. T. (1939). The relationship of validity coefficients to the practical effectiveness of tests in selection: Discussion and tables. Journal of Applied Psychology, 23(5), 565–578.", "url": "https://doi.org/10.1037/h0057079"},
+ "ployhart2008": {"cita": "Ployhart, R. E., & Holtz, B. C. (2008). The diversity–validity dilemma. Personnel Psychology, 61(1), 153–172.", "url": "https://doi.org/10.1111/j.1744-6570.2008.00109.x"},
+ "spearman1904": {"cita": "Spearman, C. (1904). The proof and measurement of association between two things. The American Journal of Psychology, 15(1), 72–101.", "url": "https://doi.org/10.2307/1412159"},
+ "schmitt1996": {"cita": "Schmitt, N. (1996). Uses and abuses of coefficient alpha. Psychological Assessment, 8(4), 350–353.", "url": "https://doi.org/10.1037/1040-3590.8.4.350"},
+ "shrout1979": {"cita": "Shrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86(2), 420–428.", "url": "https://doi.org/10.1037/0033-2909.86.2.420"}
+}

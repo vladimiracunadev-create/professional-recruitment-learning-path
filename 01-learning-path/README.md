@@ -7,7 +7,7 @@
 | Bloque | Tema | Estado |
 |---|---|---|
 | [B01](B01/README.md) | Fundamentos del reclutamiento | ✅ desarrollado |
-| [B02](B02/README.md) | Psicología laboral | 🚧 itinerario |
+| [B02](B02/README.md) | Psicología laboral | ✅ desarrollado |
 | [B03](B03/README.md) | Competencias | 🚧 itinerario |
 
 ## Etapa 2 · Conocerse y ordenar evidencia

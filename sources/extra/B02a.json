@@ -1,0 +1,38 @@
+{
+ "ajzen1991": {
+  "cita": "Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179–211.",
+  "url": "https://doi.org/10.1016/0749-5978(91)90020-T"
+ },
+ "bandura1977": {
+  "cita": "Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review, 84(2), 191–215.",
+  "url": "https://doi.org/10.1037/0033-295X.84.2.191"
+ },
+ "ryandeci2000": {
+  "cita": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78.",
+  "url": "https://doi.org/10.1037/0003-066X.55.1.68"
+ },
+ "lockelatham2002": {
+  "cita": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. American Psychologist, 57(9), 705–717.",
+  "url": "https://doi.org/10.1037/0003-066X.57.9.705"
+ },
+ "hackman1976": {
+  "cita": "Hackman, J. R., & Oldham, G. R. (1976). Motivation through the design of work: Test of a theory. Organizational Behavior and Human Performance, 16(2), 250–279.",
+  "url": "https://doi.org/10.1016/0030-5073(76)90016-7"
+ },
+ "barrick1991": {
+  "cita": "Barrick, M. R., & Mount, M. K. (1991). The Big Five personality dimensions and job performance: A meta-analysis. Personnel Psychology, 44(1), 1–26.",
+  "url": "https://doi.org/10.1111/j.1744-6570.1991.tb00688.x"
+ },
+ "morgeson2007": {
+  "cita": "Morgeson, F. P., Campion, M. A., Dipboye, R. L., Hollenbeck, J. R., Murphy, K., & Schmitt, N. (2007). Reconsidering the use of personality tests in personnel selection contexts. Personnel Psychology, 60(3), 683–729.",
+  "url": "https://doi.org/10.1111/j.1744-6570.2007.00089.x"
+ },
+ "barney1986": {
+  "cita": "Barney, J. B. (1986). Organizational culture: Can it be a source of sustained competitive advantage? Academy of Management Review, 11(3), 656–665.",
+  "url": "https://doi.org/10.2307/258317"
+ },
+ "edmondson1999": {
+  "cita": "Edmondson, A. (1999). Psychological safety and learning behavior in work teams. Administrative Science Quarterly, 44(2), 350–383.",
+  "url": "https://doi.org/10.2307/2666999"
+ }
+}
