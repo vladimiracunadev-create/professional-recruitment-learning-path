@@ -117,16 +117,16 @@
 
 ### B06 — Métodos de respuesta
 
-- 🚧 [B06-C01 · STAR](01-learning-path/B06/README.md)
-- 🚧 [B06-C02 · STAR-L](01-learning-path/B06/README.md)
-- 🚧 [B06-C03 · CAR](01-learning-path/B06/README.md)
-- 🚧 [B06-C04 · PAR](01-learning-path/B06/README.md)
-- 🚧 [B06-C05 · SOAR](01-learning-path/B06/README.md)
-- 🚧 [B06-C06 · SAR](01-learning-path/B06/README.md)
-- 🚧 [B06-C07 · PREP](01-learning-path/B06/README.md)
-- 🚧 [B06-C08 · 5W2H](01-learning-path/B06/README.md)
-- 🚧 [B06-C09 · BEI](01-learning-path/B06/README.md)
-- 🚧 [B06-C10 · CIT](01-learning-path/B06/README.md)
+- ✅ [B06-C01 · STAR](01-learning-path/B06/B06-C01.md)
+- ✅ [B06-C02 · STAR-L](01-learning-path/B06/B06-C02.md)
+- ✅ [B06-C03 · CAR](01-learning-path/B06/B06-C03.md)
+- ✅ [B06-C04 · PAR](01-learning-path/B06/B06-C04.md)
+- ✅ [B06-C05 · SOAR](01-learning-path/B06/B06-C05.md)
+- ✅ [B06-C06 · SAR](01-learning-path/B06/B06-C06.md)
+- ✅ [B06-C07 · PREP](01-learning-path/B06/B06-C07.md)
+- ✅ [B06-C08 · 5W2H](01-learning-path/B06/B06-C08.md)
+- ✅ [B06-C09 · BEI](01-learning-path/B06/B06-C09.md)
+- ✅ [B06-C10 · CIT](01-learning-path/B06/B06-C10.md)
 
 ### B08 — Comunicación
 

@@ -20,6 +20,7 @@ No escribas la sección Fuentes, la navegación ni la imagen: se generan. Mínim
 
 ## Veracidad
 - No inventes cifras, hallazgos, citas ni artículos de ley.
+- Usa claves únicas: antes de crear una, búscala en `sources/`; la misma clave no puede apuntar a otra obra.
 - Verifica cada artículo nuevo en `https://api.crossref.org/works/<DOI>` antes de registrarlo. No envíes datos personales en la consulta.
 - Atribuye a una fuente solo lo que sabes con seguridad que dice; lo demás es recomendación propia, sin atribuir.
 - Normas: términos generales, fecha de referencia y remisión al texto oficial. La Ley 21.719 fue diferida al 15-10-2027 por la Ley 21.855.

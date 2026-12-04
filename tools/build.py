@@ -33,7 +33,9 @@ def bibliography():
     data = load_json("sources/bibliography.json")
     for extra in sorted((ROOT / "sources" / "extra").glob("*.json")):
         for key, value in json.loads(extra.read_text(encoding="utf-8")).items():
-            data["fuentes"].setdefault(key, value)
+            known = data["fuentes"].setdefault(key, value)
+            if known["url"].lower() != value["url"].lower():
+                raise ValueError(f"clave de fuente repetida con otra obra: {key} ({extra.name})")
     return data
 
 

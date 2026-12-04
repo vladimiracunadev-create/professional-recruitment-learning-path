@@ -24,7 +24,7 @@
 | Bloque | Tema | Estado |
 |---|---|---|
 | [B05](B05/README.md) | Entrevistas | ✅ desarrollado |
-| [B06](B06/README.md) | Métodos de respuesta | 🚧 itinerario |
+| [B06](B06/README.md) | Métodos de respuesta | ✅ desarrollado |
 | [B08](B08/README.md) | Comunicación | 🚧 itinerario |
 | [B09](B09/README.md) | Habilidades sociales | 🚧 itinerario |
 | [B22](B22/README.md) | Entrevistas remotas y accesibles | 🚧 itinerario |
