@@ -305,16 +305,16 @@
 
 ### B23 — Simulación y mejora
 
-- 🚧 [B23-C01 · Diagnóstico](01-learning-path/B23/README.md)
-- 🚧 [B23-C02 · Simulación breve](01-learning-path/B23/README.md)
-- 🚧 [B23-C03 · Simulación conductual](01-learning-path/B23/README.md)
-- 🚧 [B23-C04 · Simulación técnica](01-learning-path/B23/README.md)
-- 🚧 [B23-C05 · Simulación pública](01-learning-path/B23/README.md)
-- 🚧 [B23-C06 · Repreguntas](01-learning-path/B23/README.md)
-- 🚧 [B23-C07 · Panel](01-learning-path/B23/README.md)
-- 🚧 [B23-C08 · Autoevaluación](01-learning-path/B23/README.md)
-- 🚧 [B23-C09 · Plan de mejora](01-learning-path/B23/README.md)
-- 🚧 [B23-C10 · Proyecto final](01-learning-path/B23/README.md)
+- ✅ [B23-C01 · Diagnóstico](01-learning-path/B23/B23-C01.md)
+- ✅ [B23-C02 · Simulación breve](01-learning-path/B23/B23-C02.md)
+- ✅ [B23-C03 · Simulación conductual](01-learning-path/B23/B23-C03.md)
+- ✅ [B23-C04 · Simulación técnica](01-learning-path/B23/B23-C04.md)
+- ✅ [B23-C05 · Simulación pública](01-learning-path/B23/B23-C05.md)
+- ✅ [B23-C06 · Repreguntas](01-learning-path/B23/B23-C06.md)
+- ✅ [B23-C07 · Panel](01-learning-path/B23/B23-C07.md)
+- ✅ [B23-C08 · Autoevaluación](01-learning-path/B23/B23-C08.md)
+- ✅ [B23-C09 · Plan de mejora](01-learning-path/B23/B23-C09.md)
+- ✅ [B23-C10 · Proyecto final](01-learning-path/B23/B23-C10.md)
 
 ### B24 — Remuneración y negociación
 

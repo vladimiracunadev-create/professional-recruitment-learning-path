@@ -1,53 +1,18 @@
 # B23 — Simulación y mejora
 
-Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B23-C01 — Diagnóstico
-**Objetivo:** comprender y aplicar diagnóstico en un proceso de selección.
-**Práctica:** analizar un ejemplo de diagnóstico, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+| Clase | Tema |
+|---|---|
+| [B23-C01](B23-C01.md) | Diagnóstico |
+| [B23-C02](B23-C02.md) | Simulación breve |
+| [B23-C03](B23-C03.md) | Simulación conductual |
+| [B23-C04](B23-C04.md) | Simulación técnica |
+| [B23-C05](B23-C05.md) | Simulación pública |
+| [B23-C06](B23-C06.md) | Repreguntas |
+| [B23-C07](B23-C07.md) | Panel |
+| [B23-C08](B23-C08.md) | Autoevaluación |
+| [B23-C09](B23-C09.md) | Plan de mejora |
+| [B23-C10](B23-C10.md) | Proyecto final |
 
-## B23-C02 — Simulación breve
-**Objetivo:** comprender y aplicar simulación breve en un proceso de selección.
-**Práctica:** analizar un ejemplo de simulación breve, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C03 — Simulación conductual
-**Objetivo:** comprender y aplicar simulación conductual en un proceso de selección.
-**Práctica:** analizar un ejemplo de simulación conductual, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C04 — Simulación técnica
-**Objetivo:** comprender y aplicar simulación técnica en un proceso de selección.
-**Práctica:** analizar un ejemplo de simulación técnica, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C05 — Simulación pública
-**Objetivo:** comprender y aplicar simulación pública en un proceso de selección.
-**Práctica:** analizar un ejemplo de simulación pública, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C06 — Repreguntas
-**Objetivo:** comprender y aplicar repreguntas en un proceso de selección.
-**Práctica:** analizar un ejemplo de repreguntas, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C07 — Panel
-**Objetivo:** comprender y aplicar panel en un proceso de selección.
-**Práctica:** analizar un ejemplo de panel, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C08 — Autoevaluación
-**Objetivo:** comprender y aplicar autoevaluación en un proceso de selección.
-**Práctica:** analizar un ejemplo de autoevaluación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C09 — Plan de mejora
-**Objetivo:** comprender y aplicar plan de mejora en un proceso de selección.
-**Práctica:** analizar un ejemplo de plan de mejora, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B23-C10 — Proyecto final
-**Objetivo:** comprender y aplicar proyecto final en un proceso de selección.
-**Práctica:** analizar un ejemplo de proyecto final, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+[← Malla](../README.md)
