@@ -292,16 +292,16 @@
 
 ### B22 — Diseño de selección
 
-- 🚧 [B22-C01 · Análisis de cargo](01-learning-path/B22/README.md)
-- 🚧 [B22-C02 · Matriz de competencias](01-learning-path/B22/README.md)
-- 🚧 [B22-C03 · Banco de preguntas](01-learning-path/B22/README.md)
-- 🚧 [B22-C04 · Anclajes conductuales](01-learning-path/B22/README.md)
-- 🚧 [B22-C05 · Entrevistadores](01-learning-path/B22/README.md)
-- 🚧 [B22-C06 · Consistencia](01-learning-path/B22/README.md)
-- 🚧 [B22-C07 · Prueba de trabajo](01-learning-path/B22/README.md)
-- 🚧 [B22-C08 · Equidad](01-learning-path/B22/README.md)
-- 🚧 [B22-C09 · Registro de decisiones](01-learning-path/B22/README.md)
-- 🚧 [B22-C10 · Auditoría](01-learning-path/B22/README.md)
+- ✅ [B22-C01 · Análisis de cargo](01-learning-path/B22/B22-C01.md)
+- ✅ [B22-C02 · Matriz de competencias](01-learning-path/B22/B22-C02.md)
+- ✅ [B22-C03 · Banco de preguntas](01-learning-path/B22/B22-C03.md)
+- ✅ [B22-C04 · Anclajes conductuales](01-learning-path/B22/B22-C04.md)
+- ✅ [B22-C05 · Entrevistadores](01-learning-path/B22/B22-C05.md)
+- ✅ [B22-C06 · Consistencia](01-learning-path/B22/B22-C06.md)
+- ✅ [B22-C07 · Prueba de trabajo](01-learning-path/B22/B22-C07.md)
+- ✅ [B22-C08 · Equidad](01-learning-path/B22/B22-C08.md)
+- ✅ [B22-C09 · Registro de decisiones](01-learning-path/B22/B22-C09.md)
+- ✅ [B22-C10 · Auditoría](01-learning-path/B22/B22-C10.md)
 
 ### B23 — Simulación y mejora
 
