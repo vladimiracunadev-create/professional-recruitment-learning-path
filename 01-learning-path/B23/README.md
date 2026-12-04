@@ -1,35 +1,53 @@
-# B23 — Remuneración y negociación
+# B23 — Simulación y mejora
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B23-C01 — Componentes de la compensación
-**Objetivo:** Distinguir fijo, variable y beneficios.
+## B23-C01 — Diagnóstico
+**Objetivo:** comprender y aplicar diagnóstico en un proceso de selección.
+**Práctica:** analizar un ejemplo de diagnóstico, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C02 — Bruto y líquido
-**Objetivo:** Estimar el líquido citando reglas vigentes.
+## B23-C02 — Simulación breve
+**Objetivo:** comprender y aplicar simulación breve en un proceso de selección.
+**Práctica:** analizar un ejemplo de simulación breve, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C03 — Investigación de rangos
-**Objetivo:** Triangular fuentes y declarar su fecha.
+## B23-C03 — Simulación conductual
+**Objetivo:** comprender y aplicar simulación conductual en un proceso de selección.
+**Práctica:** analizar un ejemplo de simulación conductual, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C04 — Piso, objetivo y alternativa
-**Objetivo:** Fijar límites antes de conversar.
+## B23-C04 — Simulación técnica
+**Objetivo:** comprender y aplicar simulación técnica en un proceso de selección.
+**Práctica:** analizar un ejemplo de simulación técnica, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C05 — Preguntar y anclar
-**Objetivo:** Proponer rangos justificados.
+## B23-C05 — Simulación pública
+**Objetivo:** comprender y aplicar simulación pública en un proceso de selección.
+**Práctica:** analizar un ejemplo de simulación pública, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C06 — Concesiones
-**Objetivo:** Intercambiar condiciones según prioridad.
+## B23-C06 — Repreguntas
+**Objetivo:** comprender y aplicar repreguntas en un proceso de selección.
+**Práctica:** analizar un ejemplo de repreguntas, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C07 — Oferta por escrito
-**Objetivo:** Revisar coherencia entre lo hablado y lo escrito.
+## B23-C07 — Panel
+**Objetivo:** comprender y aplicar panel en un proceso de selección.
+**Práctica:** analizar un ejemplo de panel, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C08 — Contraofertas
-**Objetivo:** Evaluar consecuencias antes de responder.
+## B23-C08 — Autoevaluación
+**Objetivo:** comprender y aplicar autoevaluación en un proceso de selección.
+**Práctica:** analizar un ejemplo de autoevaluación, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C09 — Declinar
-**Objetivo:** Cerrar sin dañar la relación.
+## B23-C09 — Plan de mejora
+**Objetivo:** comprender y aplicar plan de mejora en un proceso de selección.
+**Práctica:** analizar un ejemplo de plan de mejora, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B23-C10 — Simulación de negociación
-**Objetivo:** Practicar y revisar concesiones.
-
-[← Malla](../README.md)
+## B23-C10 — Proyecto final
+**Objetivo:** comprender y aplicar proyecto final en un proceso de selección.
+**Práctica:** analizar un ejemplo de proyecto final, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.

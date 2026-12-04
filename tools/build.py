@@ -16,11 +16,11 @@ PATH = ROOT / "01-learning-path"
 MARK = "<!-- generado: fuentes y navegación -->"
 STAGES = [
     ("1 · Comprender el sistema", ["B01", "B02", "B03"]),
-    ("2 · Conocerse y ordenar evidencia", ["B04", "B07", "B17", "B21"]),
-    ("3 · Responder y comunicar", ["B05", "B06", "B08", "B09", "B22"]),
-    ("4 · Demostrar en evaluaciones", ["B10", "B11", "B12", "B13"]),
-    ("5 · Contextos y derechos", ["B14", "B15", "B25"]),
-    ("6 · Decidir, ingresar y evolucionar", ["B16", "B18", "B19", "B20", "B23", "B24", "B26"]),
+    ("2 · Conocerse y ordenar evidencia", ["B04", "B05", "B06", "B07"]),
+    ("3 · Responder y comunicar", ["B08", "B09", "B10", "B11", "B12"]),
+    ("4 · Demostrar en evaluaciones", ["B13", "B14", "B15", "B16"]),
+    ("5 · Contextos y derechos", ["B17", "B18", "B19"]),
+    ("6 · Decidir, ingresar y evolucionar", ["B20", "B21", "B22", "B23", "B24", "B25", "B26"]),
 ]
 
 

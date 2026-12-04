@@ -39,163 +39,163 @@ B04-C07,Autoconocimiento,Logros
 B04-C08,Autoconocimiento,Errores
 B04-C09,Autoconocimiento,Objetivos
 B04-C10,Autoconocimiento,Presentación personal
-B05-C01,Entrevistas,Entrevista estructurada
-B05-C02,Entrevistas,Semiestructurada
-B05-C03,Entrevistas,No estructurada
-B05-C04,Entrevistas,Conductual
-B05-C05,Entrevistas,Situacional
-B05-C06,Entrevistas,Panel
-B05-C07,Entrevistas,Entrevista remota
-B05-C08,Entrevistas,Repreguntas
-B05-C09,Entrevistas,Escucha activa
-B05-C10,Entrevistas,Cierre
-B06-C01,Métodos de respuesta,STAR
-B06-C02,Métodos de respuesta,STAR-L
-B06-C03,Métodos de respuesta,CAR
-B06-C04,Métodos de respuesta,PAR
-B06-C05,Métodos de respuesta,SOAR
-B06-C06,Métodos de respuesta,SAR
-B06-C07,Métodos de respuesta,PREP
-B06-C08,Métodos de respuesta,5W2H
-B06-C09,Métodos de respuesta,BEI
-B06-C10,Métodos de respuesta,CIT
-B07-C01,Experiencias profesionales,Línea temporal
-B07-C02,Experiencias profesionales,Incidentes críticos
-B07-C03,Experiencias profesionales,Casos de éxito
-B07-C04,Experiencias profesionales,Casos de error
-B07-C05,Experiencias profesionales,Conflictos
-B07-C06,Experiencias profesionales,Coordinación
-B07-C07,Experiencias profesionales,Resultados medibles
-B07-C08,Experiencias profesionales,Evidencia documental
-B07-C09,Experiencias profesionales,Anonimización
-B07-C10,Experiencias profesionales,Portafolio
-B08-C01,Comunicación,Síntesis
-B08-C02,Comunicación,Lenguaje claro
-B08-C03,Comunicación,Comunicación no verbal
-B08-C04,Comunicación,Pausas
-B08-C05,Comunicación,Respuesta de 30 segundos
-B08-C06,Comunicación,Respuesta de 60 segundos
-B08-C07,Comunicación,Respuesta de 90 segundos
-B08-C08,Comunicación,Explicación técnica
-B08-C09,Comunicación,Escucha de repreguntas
-B08-C10,Comunicación,Retroalimentación
-B09-C01,Habilidades sociales,Autocontrol
-B09-C02,Habilidades sociales,Empatía
-B09-C03,Habilidades sociales,Resiliencia
-B09-C04,Habilidades sociales,Tolerancia a la presión
-B09-C05,Habilidades sociales,Frustración
-B09-C06,Habilidades sociales,Asertividad
-B09-C07,Habilidades sociales,Adaptación
-B09-C08,Habilidades sociales,Colaboración
-B09-C09,Habilidades sociales,Límites
-B09-C10,Habilidades sociales,Reflexión
-B10-C01,Evaluaciones psicolaborales,Finalidad
-B10-C02,Evaluaciones psicolaborales,Psicometría
-B10-C03,Evaluaciones psicolaborales,Aptitudes
-B10-C04,Evaluaciones psicolaborales,Personalidad
-B10-C05,Evaluaciones psicolaborales,Validez de instrumentos
-B10-C06,Evaluaciones psicolaborales,Fiabilidad
-B10-C07,Evaluaciones psicolaborales,SJT
-B10-C08,Evaluaciones psicolaborales,Assessment center
-B10-C09,Evaluaciones psicolaborales,BARS
-B10-C10,Evaluaciones psicolaborales,Derechos y límites
-B11-C01,Evaluaciones técnicas,Lectura del enunciado
-B11-C02,Evaluaciones técnicas,Gestión del tiempo
-B11-C03,Evaluaciones técnicas,Supuestos
-B11-C04,Evaluaciones técnicas,Diseño de solución
-B11-C05,Evaluaciones técnicas,Pruebas
-B11-C06,Evaluaciones técnicas,Calidad de datos
-B11-C07,Evaluaciones técnicas,Documentación
-B11-C08,Evaluaciones técnicas,Reproducibilidad
-B11-C09,Evaluaciones técnicas,Defensa oral
-B11-C10,Evaluaciones técnicas,Mejora
-B12-C01,Entrevistas TI,Programación
-B12-C02,Entrevistas TI,Bases de datos
-B12-C03,Entrevistas TI,Arquitectura
-B12-C04,Entrevistas TI,Seguridad
-B12-C05,Entrevistas TI,DevOps
-B12-C06,Entrevistas TI,Datos
-B12-C07,Entrevistas TI,IA
-B12-C08,Entrevistas TI,Diseño de sistemas
-B12-C09,Entrevistas TI,Incidentes
-B12-C10,Entrevistas TI,Comunicación con negocio
-B13-C01,Casos prácticos,Definición del problema
-B13-C02,Casos prácticos,Causa raíz
-B13-C03,Casos prácticos,Alternativas
-B13-C04,Casos prácticos,Restricciones
-B13-C05,Casos prácticos,Priorización
-B13-C06,Casos prácticos,Riesgos
-B13-C07,Casos prácticos,Decisión
-B13-C08,Casos prácticos,Implementación
-B13-C09,Casos prácticos,Validación
-B13-C10,Casos prácticos,Lecciones
-B14-C01,Estado chileno,Institucionalidad
-B14-C02,Estado chileno,Empleos Públicos
-B14-C03,Estado chileno,Bases concursales
-B14-C04,Estado chileno,Admisibilidad
-B14-C05,Estado chileno,Evaluación curricular
-B14-C06,Estado chileno,Prueba técnica
-B14-C07,Estado chileno,Entrevista por competencias
-B14-C08,Estado chileno,Comisión
-B14-C09,Estado chileno,Probidad
-B14-C10,Estado chileno,Seguimiento
-B15-C01,Sector privado,Investigación de empresa
-B15-C02,Sector privado,Modelo de negocio
-B15-C03,Sector privado,Cultura
-B15-C04,Sector privado,Reclutador
-B15-C05,Sector privado,Jefatura técnica
-B15-C06,Sector privado,Prueba de trabajo
-B15-C07,Sector privado,Referencias
-B15-C08,Sector privado,Oferta
-B15-C09,Sector privado,Negociación salarial
-B15-C10,Sector privado,Onboarding
-B16-C01,Liderazgo y conflictos,Liderazgo
-B16-C02,Liderazgo y conflictos,Delegación
-B16-C03,Liderazgo y conflictos,Negociación
-B16-C04,Liderazgo y conflictos,Desacuerdos
-B16-C05,Liderazgo y conflictos,Escalamiento
-B16-C06,Liderazgo y conflictos,Priorización
-B16-C07,Liderazgo y conflictos,Feedback
-B16-C08,Liderazgo y conflictos,Cambio organizacional
-B16-C09,Liderazgo y conflictos,Decisiones difíciles
-B16-C10,Liderazgo y conflictos,Responsabilidad
-B17-C01,CV y marca,CV por cargo
-B17-C02,CV y marca,Logros
-B17-C03,CV y marca,Palabras clave
-B17-C04,CV y marca,ATS
-B17-C05,CV y marca,LinkedIn
-B17-C06,CV y marca,Portafolio
-B17-C07,CV y marca,Carta
-B17-C08,CV y marca,Correo de seguimiento
-B17-C09,CV y marca,Referencias
-B17-C10,CV y marca,Privacidad
-B18-C01,IA y selección,IA como apoyo
-B18-C02,IA y selección,Prompts
-B18-C03,IA y selección,Verificación
-B18-C04,IA y selección,Alucinaciones
-B18-C05,IA y selección,Privacidad
-B18-C06,IA y selección,Sesgos
-B18-C07,IA y selección,Transparencia
-B18-C08,IA y selección,Simulación
-B18-C09,IA y selección,Evaluación pedagógica
-B18-C10,IA y selección,Control humano
-B19-C01,Diseño de selección,Análisis de cargo
-B19-C02,Diseño de selección,Matriz de competencias
-B19-C03,Diseño de selección,Banco de preguntas
-B19-C04,Diseño de selección,Anclajes conductuales
-B19-C05,Diseño de selección,Entrevistadores
-B19-C06,Diseño de selección,Consistencia
-B19-C07,Diseño de selección,Prueba de trabajo
-B19-C08,Diseño de selección,Equidad
-B19-C09,Diseño de selección,Registro de decisiones
-B19-C10,Diseño de selección,Auditoría
-B20-C01,Simulación y mejora,Diagnóstico
-B20-C02,Simulación y mejora,Simulación breve
-B20-C03,Simulación y mejora,Simulación conductual
-B20-C04,Simulación y mejora,Simulación técnica
-B20-C05,Simulación y mejora,Simulación pública
-B20-C06,Simulación y mejora,Repreguntas
-B20-C07,Simulación y mejora,Panel
-B20-C08,Simulación y mejora,Autoevaluación
-B20-C09,Simulación y mejora,Plan de mejora
-B20-C10,Simulación y mejora,Proyecto final
+B05-C01,Experiencias profesionales,Línea temporal
+B05-C02,Experiencias profesionales,Incidentes críticos
+B05-C03,Experiencias profesionales,Casos de éxito
+B05-C04,Experiencias profesionales,Casos de error
+B05-C05,Experiencias profesionales,Conflictos
+B05-C06,Experiencias profesionales,Coordinación
+B05-C07,Experiencias profesionales,Resultados medibles
+B05-C08,Experiencias profesionales,Evidencia documental
+B05-C09,Experiencias profesionales,Anonimización
+B05-C10,Experiencias profesionales,Portafolio
+B06-C01,CV y marca,CV por cargo
+B06-C02,CV y marca,Logros
+B06-C03,CV y marca,Palabras clave
+B06-C04,CV y marca,ATS
+B06-C05,CV y marca,LinkedIn
+B06-C06,CV y marca,Portafolio
+B06-C07,CV y marca,Carta
+B06-C08,CV y marca,Correo de seguimiento
+B06-C09,CV y marca,Referencias
+B06-C10,CV y marca,Privacidad
+B08-C01,Entrevistas,Entrevista estructurada
+B08-C02,Entrevistas,Semiestructurada
+B08-C03,Entrevistas,No estructurada
+B08-C04,Entrevistas,Conductual
+B08-C05,Entrevistas,Situacional
+B08-C06,Entrevistas,Panel
+B08-C07,Entrevistas,Entrevista remota
+B08-C08,Entrevistas,Repreguntas
+B08-C09,Entrevistas,Escucha activa
+B08-C10,Entrevistas,Cierre
+B09-C01,Métodos de respuesta,STAR
+B09-C02,Métodos de respuesta,STAR-L
+B09-C03,Métodos de respuesta,CAR
+B09-C04,Métodos de respuesta,PAR
+B09-C05,Métodos de respuesta,SOAR
+B09-C06,Métodos de respuesta,SAR
+B09-C07,Métodos de respuesta,PREP
+B09-C08,Métodos de respuesta,5W2H
+B09-C09,Métodos de respuesta,BEI
+B09-C10,Métodos de respuesta,CIT
+B10-C01,Comunicación,Síntesis
+B10-C02,Comunicación,Lenguaje claro
+B10-C03,Comunicación,Comunicación no verbal
+B10-C04,Comunicación,Pausas
+B10-C05,Comunicación,Respuesta de 30 segundos
+B10-C06,Comunicación,Respuesta de 60 segundos
+B10-C07,Comunicación,Respuesta de 90 segundos
+B10-C08,Comunicación,Explicación técnica
+B10-C09,Comunicación,Escucha de repreguntas
+B10-C10,Comunicación,Retroalimentación
+B11-C01,Habilidades sociales,Autocontrol
+B11-C02,Habilidades sociales,Empatía
+B11-C03,Habilidades sociales,Resiliencia
+B11-C04,Habilidades sociales,Tolerancia a la presión
+B11-C05,Habilidades sociales,Frustración
+B11-C06,Habilidades sociales,Asertividad
+B11-C07,Habilidades sociales,Adaptación
+B11-C08,Habilidades sociales,Colaboración
+B11-C09,Habilidades sociales,Límites
+B11-C10,Habilidades sociales,Reflexión
+B13-C01,Evaluaciones psicolaborales,Finalidad
+B13-C02,Evaluaciones psicolaborales,Psicometría
+B13-C03,Evaluaciones psicolaborales,Aptitudes
+B13-C04,Evaluaciones psicolaborales,Personalidad
+B13-C05,Evaluaciones psicolaborales,Validez de instrumentos
+B13-C06,Evaluaciones psicolaborales,Fiabilidad
+B13-C07,Evaluaciones psicolaborales,SJT
+B13-C08,Evaluaciones psicolaborales,Assessment center
+B13-C09,Evaluaciones psicolaborales,BARS
+B13-C10,Evaluaciones psicolaborales,Derechos y límites
+B14-C01,Evaluaciones técnicas,Lectura del enunciado
+B14-C02,Evaluaciones técnicas,Gestión del tiempo
+B14-C03,Evaluaciones técnicas,Supuestos
+B14-C04,Evaluaciones técnicas,Diseño de solución
+B14-C05,Evaluaciones técnicas,Pruebas
+B14-C06,Evaluaciones técnicas,Calidad de datos
+B14-C07,Evaluaciones técnicas,Documentación
+B14-C08,Evaluaciones técnicas,Reproducibilidad
+B14-C09,Evaluaciones técnicas,Defensa oral
+B14-C10,Evaluaciones técnicas,Mejora
+B15-C01,Entrevistas TI,Programación
+B15-C02,Entrevistas TI,Bases de datos
+B15-C03,Entrevistas TI,Arquitectura
+B15-C04,Entrevistas TI,Seguridad
+B15-C05,Entrevistas TI,DevOps
+B15-C06,Entrevistas TI,Datos
+B15-C07,Entrevistas TI,IA
+B15-C08,Entrevistas TI,Diseño de sistemas
+B15-C09,Entrevistas TI,Incidentes
+B15-C10,Entrevistas TI,Comunicación con negocio
+B16-C01,Casos prácticos,Definición del problema
+B16-C02,Casos prácticos,Causa raíz
+B16-C03,Casos prácticos,Alternativas
+B16-C04,Casos prácticos,Restricciones
+B16-C05,Casos prácticos,Priorización
+B16-C06,Casos prácticos,Riesgos
+B16-C07,Casos prácticos,Decisión
+B16-C08,Casos prácticos,Implementación
+B16-C09,Casos prácticos,Validación
+B16-C10,Casos prácticos,Lecciones
+B17-C01,Estado chileno,Institucionalidad
+B17-C02,Estado chileno,Empleos Públicos
+B17-C03,Estado chileno,Bases concursales
+B17-C04,Estado chileno,Admisibilidad
+B17-C05,Estado chileno,Evaluación curricular
+B17-C06,Estado chileno,Prueba técnica
+B17-C07,Estado chileno,Entrevista por competencias
+B17-C08,Estado chileno,Comisión
+B17-C09,Estado chileno,Probidad
+B17-C10,Estado chileno,Seguimiento
+B18-C01,Sector privado,Investigación de empresa
+B18-C02,Sector privado,Modelo de negocio
+B18-C03,Sector privado,Cultura
+B18-C04,Sector privado,Reclutador
+B18-C05,Sector privado,Jefatura técnica
+B18-C06,Sector privado,Prueba de trabajo
+B18-C07,Sector privado,Referencias
+B18-C08,Sector privado,Oferta
+B18-C09,Sector privado,Negociación salarial
+B18-C10,Sector privado,Onboarding
+B20-C01,Liderazgo y conflictos,Liderazgo
+B20-C02,Liderazgo y conflictos,Delegación
+B20-C03,Liderazgo y conflictos,Negociación
+B20-C04,Liderazgo y conflictos,Desacuerdos
+B20-C05,Liderazgo y conflictos,Escalamiento
+B20-C06,Liderazgo y conflictos,Priorización
+B20-C07,Liderazgo y conflictos,Feedback
+B20-C08,Liderazgo y conflictos,Cambio organizacional
+B20-C09,Liderazgo y conflictos,Decisiones difíciles
+B20-C10,Liderazgo y conflictos,Responsabilidad
+B21-C01,IA y selección,IA como apoyo
+B21-C02,IA y selección,Prompts
+B21-C03,IA y selección,Verificación
+B21-C04,IA y selección,Alucinaciones
+B21-C05,IA y selección,Privacidad
+B21-C06,IA y selección,Sesgos
+B21-C07,IA y selección,Transparencia
+B21-C08,IA y selección,Simulación
+B21-C09,IA y selección,Evaluación pedagógica
+B21-C10,IA y selección,Control humano
+B22-C01,Diseño de selección,Análisis de cargo
+B22-C02,Diseño de selección,Matriz de competencias
+B22-C03,Diseño de selección,Banco de preguntas
+B22-C04,Diseño de selección,Anclajes conductuales
+B22-C05,Diseño de selección,Entrevistadores
+B22-C06,Diseño de selección,Consistencia
+B22-C07,Diseño de selección,Prueba de trabajo
+B22-C08,Diseño de selección,Equidad
+B22-C09,Diseño de selección,Registro de decisiones
+B22-C10,Diseño de selección,Auditoría
+B23-C01,Simulación y mejora,Diagnóstico
+B23-C02,Simulación y mejora,Simulación breve
+B23-C03,Simulación y mejora,Simulación conductual
+B23-C04,Simulación y mejora,Simulación técnica
+B23-C05,Simulación y mejora,Simulación pública
+B23-C06,Simulación y mejora,Repreguntas
+B23-C07,Simulación y mejora,Panel
+B23-C08,Simulación y mejora,Autoevaluación
+B23-C09,Simulación y mejora,Plan de mejora
+B23-C10,Simulación y mejora,Proyecto final

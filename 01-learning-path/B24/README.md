@@ -1,35 +1,35 @@
-# B24 — Incorporación y primeros 90 días
+# B24 — Remuneración y negociación
 
 **Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
 
-## B24-C01 — Antes del primer día
-**Objetivo:** Preparar documentos y expectativas.
+## B24-C01 — Componentes de la compensación
+**Objetivo:** Distinguir fijo, variable y beneficios.
 
-## B24-C02 — Expectativas con la jefatura
-**Objetivo:** Acordar resultados y frecuencia de revisión.
+## B24-C02 — Bruto y líquido
+**Objetivo:** Estimar el líquido citando reglas vigentes.
 
-## B24-C03 — Mapa de personas y sistemas
-**Objetivo:** Entender dependencias antes de proponer.
+## B24-C03 — Investigación de rangos
+**Objetivo:** Triangular fuentes y declarar su fecha.
 
-## B24-C04 — Aprender el dominio
-**Objetivo:** Registrar preguntas y decisiones.
+## B24-C04 — Piso, objetivo y alternativa
+**Objetivo:** Fijar límites antes de conversar.
 
-## B24-C05 — Primeras contribuciones
-**Objetivo:** Elegir mejoras pequeñas y reversibles.
+## B24-C05 — Preguntar y anclar
+**Objetivo:** Proponer rangos justificados.
 
-## B24-C06 — Pedir ayuda
-**Objetivo:** Plantear dudas con contexto e intentos.
+## B24-C06 — Concesiones
+**Objetivo:** Intercambiar condiciones según prioridad.
 
-## B24-C07 — Retroalimentación
-**Objetivo:** Solicitarla y convertirla en acciones.
+## B24-C07 — Oferta por escrito
+**Objetivo:** Revisar coherencia entre lo hablado y lo escrito.
 
-## B24-C08 — Errores tempranos
-**Objetivo:** Informar, contener y aprender.
+## B24-C08 — Contraofertas
+**Objetivo:** Evaluar consecuencias antes de responder.
 
-## B24-C09 — Señales de desajuste
-**Objetivo:** Distinguir adaptación de problema estructural.
+## B24-C09 — Declinar
+**Objetivo:** Cerrar sin dañar la relación.
 
-## B24-C10 — Revisión de 90 días
-**Objetivo:** Presentar evidencia y siguiente plan.
+## B24-C10 — Simulación de negociación
+**Objetivo:** Practicar y revisar concesiones.
 
 [← Malla](../README.md)

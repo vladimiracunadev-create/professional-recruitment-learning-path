@@ -1,35 +1,53 @@
-# B22 — Entrevistas remotas y accesibles
+# B22 — Diseño de selección
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B22-C01 — Preparación técnica
-**Objetivo:** Probar conexión, audio y plan de respaldo.
+## B22-C01 — Análisis de cargo
+**Objetivo:** comprender y aplicar análisis de cargo en un proceso de selección.
+**Práctica:** analizar un ejemplo de análisis de cargo, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C02 — Presencia en cámara
-**Objetivo:** Comunicar con claridad sin actuar un personaje.
+## B22-C02 — Matriz de competencias
+**Objetivo:** comprender y aplicar matriz de competencias en un proceso de selección.
+**Práctica:** analizar un ejemplo de matriz de competencias, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C03 — Entrevista telefónica
-**Objetivo:** Estructurar respuestas sin apoyo visual.
+## B22-C03 — Banco de preguntas
+**Objetivo:** comprender y aplicar banco de preguntas en un proceso de selección.
+**Práctica:** analizar un ejemplo de banco de preguntas, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C04 — Video asíncrono
-**Objetivo:** Responder con límite de tiempo y criterios visibles.
+## B22-C04 — Anclajes conductuales
+**Objetivo:** comprender y aplicar anclajes conductuales en un proceso de selección.
+**Práctica:** analizar un ejemplo de anclajes conductuales, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C05 — Panel de entrevistadores
-**Objetivo:** Distribuir la atención y registrar preguntas.
+## B22-C05 — Entrevistadores
+**Objetivo:** comprender y aplicar entrevistadores en un proceso de selección.
+**Práctica:** analizar un ejemplo de entrevistadores, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C06 — Pantalla compartida
-**Objetivo:** Mostrar trabajo sin exponer información ajena.
+## B22-C06 — Consistencia
+**Objetivo:** comprender y aplicar consistencia en un proceso de selección.
+**Práctica:** analizar un ejemplo de consistencia, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C07 — Ajustes de accesibilidad
-**Objetivo:** Solicitar y ofrecer apoyos proporcionales.
+## B22-C07 — Prueba de trabajo
+**Objetivo:** comprender y aplicar prueba de trabajo en un proceso de selección.
+**Práctica:** analizar un ejemplo de prueba de trabajo, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C08 — Entrevista en otro idioma
-**Objetivo:** Pedir aclaraciones y reformular con precisión.
+## B22-C08 — Equidad
+**Objetivo:** comprender y aplicar equidad en un proceso de selección.
+**Práctica:** analizar un ejemplo de equidad, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C09 — Interrupciones y fallas
-**Objetivo:** Recuperar la conversación con calma.
+## B22-C09 — Registro de decisiones
+**Objetivo:** comprender y aplicar registro de decisiones en un proceso de selección.
+**Práctica:** analizar un ejemplo de registro de decisiones, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B22-C10 — Simulación remota
-**Objetivo:** Integrar y autoevaluar con una rúbrica.
-
-[← Malla](../README.md)
+## B22-C10 — Auditoría
+**Objetivo:** comprender y aplicar auditoría en un proceso de selección.
+**Práctica:** analizar un ejemplo de auditoría, registrar evidencia y explicar su relevancia para un cargo real.
+**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.

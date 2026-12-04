@@ -1,53 +1,18 @@
-# B09 — Habilidades sociales
+# B09 — Métodos de respuesta
 
-Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B09-C01 — Autocontrol
-**Objetivo:** comprender y aplicar autocontrol en un proceso de selección.
-**Práctica:** analizar un ejemplo de autocontrol, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+| Clase | Tema |
+|---|---|
+| [B09-C01](B09-C01.md) | STAR |
+| [B09-C02](B09-C02.md) | STAR-L |
+| [B09-C03](B09-C03.md) | CAR |
+| [B09-C04](B09-C04.md) | PAR |
+| [B09-C05](B09-C05.md) | SOAR (Situación, obstáculo, acción, resultado) |
+| [B09-C06](B09-C06.md) | SAR (Situación, acción, resultado) |
+| [B09-C07](B09-C07.md) | PREP (Punto, razón, ejemplo, punto) |
+| [B09-C08](B09-C08.md) | 5W2H |
+| [B09-C09](B09-C09.md) | BEI (Behavioral Event Interview) |
+| [B09-C10](B09-C10.md) | CIT (técnica de incidentes críticos) |
 
-## B09-C02 — Empatía
-**Objetivo:** comprender y aplicar empatía en un proceso de selección.
-**Práctica:** analizar un ejemplo de empatía, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C03 — Resiliencia
-**Objetivo:** comprender y aplicar resiliencia en un proceso de selección.
-**Práctica:** analizar un ejemplo de resiliencia, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C04 — Tolerancia a la presión
-**Objetivo:** comprender y aplicar tolerancia a la presión en un proceso de selección.
-**Práctica:** analizar un ejemplo de tolerancia a la presión, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C05 — Frustración
-**Objetivo:** comprender y aplicar frustración en un proceso de selección.
-**Práctica:** analizar un ejemplo de frustración, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C06 — Asertividad
-**Objetivo:** comprender y aplicar asertividad en un proceso de selección.
-**Práctica:** analizar un ejemplo de asertividad, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C07 — Adaptación
-**Objetivo:** comprender y aplicar adaptación en un proceso de selección.
-**Práctica:** analizar un ejemplo de adaptación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C08 — Colaboración
-**Objetivo:** comprender y aplicar colaboración en un proceso de selección.
-**Práctica:** analizar un ejemplo de colaboración, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C09 — Límites
-**Objetivo:** comprender y aplicar límites en un proceso de selección.
-**Práctica:** analizar un ejemplo de límites, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B09-C10 — Reflexión
-**Objetivo:** comprender y aplicar reflexión en un proceso de selección.
-**Práctica:** analizar un ejemplo de reflexión, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+[← Malla](../README.md)

@@ -1,53 +1,53 @@
-# B13 — Casos prácticos
+# B13 — Evaluaciones psicolaborales
 
 Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B13-C01 — Definición del problema
-**Objetivo:** comprender y aplicar definición del problema en un proceso de selección.
-**Práctica:** analizar un ejemplo de definición del problema, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C01 — Finalidad
+**Objetivo:** comprender y aplicar finalidad en un proceso de selección.
+**Práctica:** analizar un ejemplo de finalidad, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C02 — Causa raíz
-**Objetivo:** comprender y aplicar causa raíz en un proceso de selección.
-**Práctica:** analizar un ejemplo de causa raíz, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C02 — Psicometría
+**Objetivo:** comprender y aplicar psicometría en un proceso de selección.
+**Práctica:** analizar un ejemplo de psicometría, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C03 — Alternativas
-**Objetivo:** comprender y aplicar alternativas en un proceso de selección.
-**Práctica:** analizar un ejemplo de alternativas, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C03 — Aptitudes
+**Objetivo:** comprender y aplicar aptitudes en un proceso de selección.
+**Práctica:** analizar un ejemplo de aptitudes, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C04 — Restricciones
-**Objetivo:** comprender y aplicar restricciones en un proceso de selección.
-**Práctica:** analizar un ejemplo de restricciones, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C04 — Personalidad
+**Objetivo:** comprender y aplicar personalidad en un proceso de selección.
+**Práctica:** analizar un ejemplo de personalidad, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C05 — Priorización
-**Objetivo:** comprender y aplicar priorización en un proceso de selección.
-**Práctica:** analizar un ejemplo de priorización, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C05 — Validez de instrumentos
+**Objetivo:** comprender y aplicar validez de instrumentos en un proceso de selección.
+**Práctica:** analizar un ejemplo de validez de instrumentos, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C06 — Riesgos
-**Objetivo:** comprender y aplicar riesgos en un proceso de selección.
-**Práctica:** analizar un ejemplo de riesgos, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C06 — Fiabilidad
+**Objetivo:** comprender y aplicar fiabilidad en un proceso de selección.
+**Práctica:** analizar un ejemplo de fiabilidad, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C07 — Decisión
-**Objetivo:** comprender y aplicar decisión en un proceso de selección.
-**Práctica:** analizar un ejemplo de decisión, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C07 — SJT
+**Objetivo:** comprender y aplicar sjt en un proceso de selección.
+**Práctica:** analizar un ejemplo de sjt, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C08 — Implementación
-**Objetivo:** comprender y aplicar implementación en un proceso de selección.
-**Práctica:** analizar un ejemplo de implementación, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C08 — Assessment center
+**Objetivo:** comprender y aplicar assessment center en un proceso de selección.
+**Práctica:** analizar un ejemplo de assessment center, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C09 — Validación
-**Objetivo:** comprender y aplicar validación en un proceso de selección.
-**Práctica:** analizar un ejemplo de validación, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C09 — BARS
+**Objetivo:** comprender y aplicar bars en un proceso de selección.
+**Práctica:** analizar un ejemplo de bars, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B13-C10 — Lecciones
-**Objetivo:** comprender y aplicar lecciones en un proceso de selección.
-**Práctica:** analizar un ejemplo de lecciones, registrar evidencia y explicar su relevancia para un cargo real.
+## B13-C10 — Derechos y límites
+**Objetivo:** comprender y aplicar derechos y límites en un proceso de selección.
+**Práctica:** analizar un ejemplo de derechos y límites, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.

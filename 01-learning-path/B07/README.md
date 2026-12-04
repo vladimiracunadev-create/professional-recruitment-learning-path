@@ -1,53 +1,35 @@
-# B07 — Experiencias profesionales
+# B07 — Estrategia de búsqueda de empleo
 
-Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
+**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
 
-## B07-C01 — Línea temporal
-**Objetivo:** comprender y aplicar línea temporal en un proceso de selección.
-**Práctica:** analizar un ejemplo de línea temporal, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C01 — Objetivo profesional
+**Objetivo:** Definir un foco con criterios de entrada y salida.
 
-## B07-C02 — Incidentes críticos
-**Objetivo:** comprender y aplicar incidentes críticos en un proceso de selección.
-**Práctica:** analizar un ejemplo de incidentes críticos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C02 — Mercado y demanda
+**Objetivo:** Contrastar el foco con una muestra de avisos fechada.
 
-## B07-C03 — Casos de éxito
-**Objetivo:** comprender y aplicar casos de éxito en un proceso de selección.
-**Práctica:** analizar un ejemplo de casos de éxito, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C03 — Propuesta de valor
+**Objetivo:** Conectar evidencia propia con problemas del empleador.
 
-## B07-C04 — Casos de error
-**Objetivo:** comprender y aplicar casos de error en un proceso de selección.
-**Práctica:** analizar un ejemplo de casos de error, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C04 — Priorización de vacantes
+**Objetivo:** Puntuar ajuste, costo y probabilidad declarando supuestos.
 
-## B07-C05 — Conflictos
-**Objetivo:** comprender y aplicar conflictos en un proceso de selección.
-**Práctica:** analizar un ejemplo de conflictos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C05 — Redes de contacto
+**Objetivo:** Pedir información sin presionar ni exagerar vínculos.
 
-## B07-C06 — Coordinación
-**Objetivo:** comprender y aplicar coordinación en un proceso de selección.
-**Práctica:** analizar un ejemplo de coordinación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C06 — Sistema de seguimiento
+**Objetivo:** Registrar estados, fechas y próximas acciones.
 
-## B07-C07 — Resultados medibles
-**Objetivo:** comprender y aplicar resultados medibles en un proceso de selección.
-**Práctica:** analizar un ejemplo de resultados medibles, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C07 — Métricas del embudo
+**Objetivo:** Leer tasas con pocos casos sin sobreinterpretar.
 
-## B07-C08 — Evidencia documental
-**Objetivo:** comprender y aplicar evidencia documental en un proceso de selección.
-**Práctica:** analizar un ejemplo de evidencia documental, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C08 — Energía y rechazo
+**Objetivo:** Planificar ritmo, apoyo y pausas.
 
-## B07-C09 — Anonimización
-**Objetivo:** comprender y aplicar anonimización en un proceso de selección.
-**Práctica:** analizar un ejemplo de anonimización, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C09 — Fraudes laborales
+**Objetivo:** Verificar una oferta antes de entregar datos.
 
-## B07-C10 — Portafolio
-**Objetivo:** comprender y aplicar portafolio en un proceso de selección.
-**Práctica:** analizar un ejemplo de portafolio, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+## B07-C10 — Revisión de estrategia
+**Objetivo:** Decidir qué mantener, cambiar o abandonar.
+
+[← Malla](../README.md)

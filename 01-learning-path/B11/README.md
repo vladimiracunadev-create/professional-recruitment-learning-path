@@ -1,53 +1,53 @@
-# B11 — Evaluaciones técnicas
+# B11 — Habilidades sociales
 
 Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B11-C01 — Lectura del enunciado
-**Objetivo:** comprender y aplicar lectura del enunciado en un proceso de selección.
-**Práctica:** analizar un ejemplo de lectura del enunciado, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C01 — Autocontrol
+**Objetivo:** comprender y aplicar autocontrol en un proceso de selección.
+**Práctica:** analizar un ejemplo de autocontrol, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C02 — Gestión del tiempo
-**Objetivo:** comprender y aplicar gestión del tiempo en un proceso de selección.
-**Práctica:** analizar un ejemplo de gestión del tiempo, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C02 — Empatía
+**Objetivo:** comprender y aplicar empatía en un proceso de selección.
+**Práctica:** analizar un ejemplo de empatía, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C03 — Supuestos
-**Objetivo:** comprender y aplicar supuestos en un proceso de selección.
-**Práctica:** analizar un ejemplo de supuestos, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C03 — Resiliencia
+**Objetivo:** comprender y aplicar resiliencia en un proceso de selección.
+**Práctica:** analizar un ejemplo de resiliencia, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C04 — Diseño de solución
-**Objetivo:** comprender y aplicar diseño de solución en un proceso de selección.
-**Práctica:** analizar un ejemplo de diseño de solución, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C04 — Tolerancia a la presión
+**Objetivo:** comprender y aplicar tolerancia a la presión en un proceso de selección.
+**Práctica:** analizar un ejemplo de tolerancia a la presión, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C05 — Pruebas
-**Objetivo:** comprender y aplicar pruebas en un proceso de selección.
-**Práctica:** analizar un ejemplo de pruebas, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C05 — Frustración
+**Objetivo:** comprender y aplicar frustración en un proceso de selección.
+**Práctica:** analizar un ejemplo de frustración, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C06 — Calidad de datos
-**Objetivo:** comprender y aplicar calidad de datos en un proceso de selección.
-**Práctica:** analizar un ejemplo de calidad de datos, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C06 — Asertividad
+**Objetivo:** comprender y aplicar asertividad en un proceso de selección.
+**Práctica:** analizar un ejemplo de asertividad, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C07 — Documentación
-**Objetivo:** comprender y aplicar documentación en un proceso de selección.
-**Práctica:** analizar un ejemplo de documentación, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C07 — Adaptación
+**Objetivo:** comprender y aplicar adaptación en un proceso de selección.
+**Práctica:** analizar un ejemplo de adaptación, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C08 — Reproducibilidad
-**Objetivo:** comprender y aplicar reproducibilidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de reproducibilidad, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C08 — Colaboración
+**Objetivo:** comprender y aplicar colaboración en un proceso de selección.
+**Práctica:** analizar un ejemplo de colaboración, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C09 — Defensa oral
-**Objetivo:** comprender y aplicar defensa oral en un proceso de selección.
-**Práctica:** analizar un ejemplo de defensa oral, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C09 — Límites
+**Objetivo:** comprender y aplicar límites en un proceso de selección.
+**Práctica:** analizar un ejemplo de límites, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B11-C10 — Mejora
-**Objetivo:** comprender y aplicar mejora en un proceso de selección.
-**Práctica:** analizar un ejemplo de mejora, registrar evidencia y explicar su relevancia para un cargo real.
+## B11-C10 — Reflexión
+**Objetivo:** comprender y aplicar reflexión en un proceso de selección.
+**Práctica:** analizar un ejemplo de reflexión, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.

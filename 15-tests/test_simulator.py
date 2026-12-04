@@ -20,3 +20,8 @@ class CurriculumTest(unittest.TestCase):
         rows,_=self.build.curriculum()
         staged=[b for _,blocks in self.build.STAGES for b in blocks]
         self.assertEqual(sorted(staged),sorted({i.split("-")[0] for i in rows}))
+
+    def test_blocks_are_consecutive_by_stage(self):
+        """La numeración sigue el orden de las etapas, sin saltos."""
+        staged=[int(b[1:]) for _,blocks in self.build.STAGES for b in blocks]
+        self.assertEqual(staged,list(range(1,27)))

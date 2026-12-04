@@ -15,45 +15,45 @@
 | Bloque | Tema | Estado |
 |---|---|---|
 | [B04](B04/README.md) | Autoconocimiento | ✅ desarrollado |
-| [B07](B07/README.md) | Experiencias profesionales | 🚧 itinerario |
-| [B17](B17/README.md) | CV y marca | 🚧 itinerario |
-| [B21](B21/README.md) | Estrategia de búsqueda de empleo | 🚧 itinerario |
+| [B05](B05/README.md) | Experiencias profesionales | ✅ desarrollado |
+| [B06](B06/README.md) | CV y marca | 🚧 itinerario |
+| [B07](B07/README.md) | Estrategia de búsqueda de empleo | 🚧 itinerario |
 
 ## Etapa 3 · Responder y comunicar
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B05](B05/README.md) | Entrevistas | ✅ desarrollado |
-| [B06](B06/README.md) | Métodos de respuesta | ✅ desarrollado |
-| [B08](B08/README.md) | Comunicación | 🚧 itinerario |
-| [B09](B09/README.md) | Habilidades sociales | 🚧 itinerario |
-| [B22](B22/README.md) | Entrevistas remotas y accesibles | 🚧 itinerario |
+| [B08](B08/README.md) | Entrevistas | ✅ desarrollado |
+| [B09](B09/README.md) | Métodos de respuesta | ✅ desarrollado |
+| [B10](B10/README.md) | Comunicación | 🚧 itinerario |
+| [B11](B11/README.md) | Habilidades sociales | 🚧 itinerario |
+| [B12](B12/README.md) | Entrevistas remotas y accesibles | 🚧 itinerario |
 
 ## Etapa 4 · Demostrar en evaluaciones
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B10](B10/README.md) | Evaluaciones psicolaborales | 🚧 itinerario |
-| [B11](B11/README.md) | Evaluaciones técnicas | 🚧 itinerario |
-| [B12](B12/README.md) | Entrevistas TI | 🚧 itinerario |
-| [B13](B13/README.md) | Casos prácticos | 🚧 itinerario |
+| [B13](B13/README.md) | Evaluaciones psicolaborales | 🚧 itinerario |
+| [B14](B14/README.md) | Evaluaciones técnicas | 🚧 itinerario |
+| [B15](B15/README.md) | Entrevistas TI | 🚧 itinerario |
+| [B16](B16/README.md) | Casos prácticos | 🚧 itinerario |
 
 ## Etapa 5 · Contextos y derechos
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B14](B14/README.md) | Estado chileno | 🚧 itinerario |
-| [B15](B15/README.md) | Sector privado | 🚧 itinerario |
-| [B25](B25/README.md) | Derechos, ética e integridad | 🚧 itinerario |
+| [B17](B17/README.md) | Estado chileno | 🚧 itinerario |
+| [B18](B18/README.md) | Sector privado | 🚧 itinerario |
+| [B19](B19/README.md) | Derechos, ética e integridad | 🚧 itinerario |
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B16](B16/README.md) | Liderazgo y conflictos | 🚧 itinerario |
-| [B18](B18/README.md) | IA y selección | 🚧 itinerario |
-| [B19](B19/README.md) | Diseño de selección | 🚧 itinerario |
-| [B20](B20/README.md) | Simulación y mejora | 🚧 itinerario |
-| [B23](B23/README.md) | Remuneración y negociación | 🚧 itinerario |
-| [B24](B24/README.md) | Incorporación y primeros 90 días | 🚧 itinerario |
+| [B20](B20/README.md) | Liderazgo y conflictos | 🚧 itinerario |
+| [B21](B21/README.md) | IA y selección | 🚧 itinerario |
+| [B22](B22/README.md) | Diseño de selección | 🚧 itinerario |
+| [B23](B23/README.md) | Simulación y mejora | 🚧 itinerario |
+| [B24](B24/README.md) | Remuneración y negociación | 🚧 itinerario |
+| [B25](B25/README.md) | Incorporación y primeros 90 días | 🚧 itinerario |
 | [B26](B26/README.md) | Transiciones de carrera | 🚧 itinerario |

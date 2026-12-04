@@ -1,53 +1,53 @@
-# B18 — IA y selección
+# B18 — Sector privado
 
 Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B18-C01 — IA como apoyo
-**Objetivo:** comprender y aplicar ia como apoyo en un proceso de selección.
-**Práctica:** analizar un ejemplo de ia como apoyo, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C01 — Investigación de empresa
+**Objetivo:** comprender y aplicar investigación de empresa en un proceso de selección.
+**Práctica:** analizar un ejemplo de investigación de empresa, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C02 — Prompts
-**Objetivo:** comprender y aplicar prompts en un proceso de selección.
-**Práctica:** analizar un ejemplo de prompts, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C02 — Modelo de negocio
+**Objetivo:** comprender y aplicar modelo de negocio en un proceso de selección.
+**Práctica:** analizar un ejemplo de modelo de negocio, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C03 — Verificación
-**Objetivo:** comprender y aplicar verificación en un proceso de selección.
-**Práctica:** analizar un ejemplo de verificación, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C03 — Cultura
+**Objetivo:** comprender y aplicar cultura en un proceso de selección.
+**Práctica:** analizar un ejemplo de cultura, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C04 — Alucinaciones
-**Objetivo:** comprender y aplicar alucinaciones en un proceso de selección.
-**Práctica:** analizar un ejemplo de alucinaciones, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C04 — Reclutador
+**Objetivo:** comprender y aplicar reclutador en un proceso de selección.
+**Práctica:** analizar un ejemplo de reclutador, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C05 — Privacidad
-**Objetivo:** comprender y aplicar privacidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de privacidad, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C05 — Jefatura técnica
+**Objetivo:** comprender y aplicar jefatura técnica en un proceso de selección.
+**Práctica:** analizar un ejemplo de jefatura técnica, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C06 — Sesgos
-**Objetivo:** comprender y aplicar sesgos en un proceso de selección.
-**Práctica:** analizar un ejemplo de sesgos, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C06 — Prueba de trabajo
+**Objetivo:** comprender y aplicar prueba de trabajo en un proceso de selección.
+**Práctica:** analizar un ejemplo de prueba de trabajo, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C07 — Transparencia
-**Objetivo:** comprender y aplicar transparencia en un proceso de selección.
-**Práctica:** analizar un ejemplo de transparencia, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C07 — Referencias
+**Objetivo:** comprender y aplicar referencias en un proceso de selección.
+**Práctica:** analizar un ejemplo de referencias, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C08 — Simulación
-**Objetivo:** comprender y aplicar simulación en un proceso de selección.
-**Práctica:** analizar un ejemplo de simulación, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C08 — Oferta
+**Objetivo:** comprender y aplicar oferta en un proceso de selección.
+**Práctica:** analizar un ejemplo de oferta, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C09 — Evaluación pedagógica
-**Objetivo:** comprender y aplicar evaluación pedagógica en un proceso de selección.
-**Práctica:** analizar un ejemplo de evaluación pedagógica, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C09 — Negociación salarial
+**Objetivo:** comprender y aplicar negociación salarial en un proceso de selección.
+**Práctica:** analizar un ejemplo de negociación salarial, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B18-C10 — Control humano
-**Objetivo:** comprender y aplicar control humano en un proceso de selección.
-**Práctica:** analizar un ejemplo de control humano, registrar evidencia y explicar su relevancia para un cargo real.
+## B18-C10 — Onboarding
+**Objetivo:** comprender y aplicar onboarding en un proceso de selección.
+**Práctica:** analizar un ejemplo de onboarding, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.

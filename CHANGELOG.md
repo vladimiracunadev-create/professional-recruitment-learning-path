@@ -1,8 +1,9 @@
 # Cambios
 ## 0.2.0
-- B01 desarrollado: 10 clases originales y 3 nuevas (validez, equidad y datos, oferta e incorporación).
-- Seis bloques nuevos de itinerario (B21–B26).
-- Registro de fuentes, estándar pedagógico, validador, portal y CI.
+- Desarrollo progresivo de bloques con clases de 3.000+ palabras y diagramas SVG.
+- Malla ampliada a 26 bloques.
+- **Renumeración:** los bloques quedan consecutivos según las etapas. Los enlaces anteriores a esta corrección cambiaron.
+- Registro de fuentes, estándar pedagógico, validador, portal, licencias y CI.
 
 ## 0.1.0
 Estructura inicial y simulador de práctica local.

@@ -1,53 +1,53 @@
-# B14 — Estado chileno
+# B14 — Evaluaciones técnicas
 
 Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
 
-## B14-C01 — Institucionalidad
-**Objetivo:** comprender y aplicar institucionalidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de institucionalidad, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C01 — Lectura del enunciado
+**Objetivo:** comprender y aplicar lectura del enunciado en un proceso de selección.
+**Práctica:** analizar un ejemplo de lectura del enunciado, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C02 — Empleos Públicos
-**Objetivo:** comprender y aplicar empleos públicos en un proceso de selección.
-**Práctica:** analizar un ejemplo de empleos públicos, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C02 — Gestión del tiempo
+**Objetivo:** comprender y aplicar gestión del tiempo en un proceso de selección.
+**Práctica:** analizar un ejemplo de gestión del tiempo, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C03 — Bases concursales
-**Objetivo:** comprender y aplicar bases concursales en un proceso de selección.
-**Práctica:** analizar un ejemplo de bases concursales, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C03 — Supuestos
+**Objetivo:** comprender y aplicar supuestos en un proceso de selección.
+**Práctica:** analizar un ejemplo de supuestos, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C04 — Admisibilidad
-**Objetivo:** comprender y aplicar admisibilidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de admisibilidad, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C04 — Diseño de solución
+**Objetivo:** comprender y aplicar diseño de solución en un proceso de selección.
+**Práctica:** analizar un ejemplo de diseño de solución, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C05 — Evaluación curricular
-**Objetivo:** comprender y aplicar evaluación curricular en un proceso de selección.
-**Práctica:** analizar un ejemplo de evaluación curricular, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C05 — Pruebas
+**Objetivo:** comprender y aplicar pruebas en un proceso de selección.
+**Práctica:** analizar un ejemplo de pruebas, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C06 — Prueba técnica
-**Objetivo:** comprender y aplicar prueba técnica en un proceso de selección.
-**Práctica:** analizar un ejemplo de prueba técnica, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C06 — Calidad de datos
+**Objetivo:** comprender y aplicar calidad de datos en un proceso de selección.
+**Práctica:** analizar un ejemplo de calidad de datos, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C07 — Entrevista por competencias
-**Objetivo:** comprender y aplicar entrevista por competencias en un proceso de selección.
-**Práctica:** analizar un ejemplo de entrevista por competencias, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C07 — Documentación
+**Objetivo:** comprender y aplicar documentación en un proceso de selección.
+**Práctica:** analizar un ejemplo de documentación, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C08 — Comisión
-**Objetivo:** comprender y aplicar comisión en un proceso de selección.
-**Práctica:** analizar un ejemplo de comisión, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C08 — Reproducibilidad
+**Objetivo:** comprender y aplicar reproducibilidad en un proceso de selección.
+**Práctica:** analizar un ejemplo de reproducibilidad, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C09 — Probidad
-**Objetivo:** comprender y aplicar probidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de probidad, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C09 — Defensa oral
+**Objetivo:** comprender y aplicar defensa oral en un proceso de selección.
+**Práctica:** analizar un ejemplo de defensa oral, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
 
-## B14-C10 — Seguimiento
-**Objetivo:** comprender y aplicar seguimiento en un proceso de selección.
-**Práctica:** analizar un ejemplo de seguimiento, registrar evidencia y explicar su relevancia para un cargo real.
+## B14-C10 — Mejora
+**Objetivo:** comprender y aplicar mejora en un proceso de selección.
+**Práctica:** analizar un ejemplo de mejora, registrar evidencia y explicar su relevancia para un cargo real.
 **Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
