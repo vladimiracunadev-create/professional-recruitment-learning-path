@@ -225,16 +225,16 @@
 
 ### B17 — Estado chileno
 
-- 🚧 [B17-C01 · Institucionalidad](01-learning-path/B17/README.md)
-- 🚧 [B17-C02 · Empleos Públicos](01-learning-path/B17/README.md)
-- 🚧 [B17-C03 · Bases concursales](01-learning-path/B17/README.md)
-- 🚧 [B17-C04 · Admisibilidad](01-learning-path/B17/README.md)
-- 🚧 [B17-C05 · Evaluación curricular](01-learning-path/B17/README.md)
-- 🚧 [B17-C06 · Prueba técnica](01-learning-path/B17/README.md)
-- 🚧 [B17-C07 · Entrevista por competencias](01-learning-path/B17/README.md)
-- 🚧 [B17-C08 · Comisión](01-learning-path/B17/README.md)
-- 🚧 [B17-C09 · Probidad](01-learning-path/B17/README.md)
-- 🚧 [B17-C10 · Seguimiento](01-learning-path/B17/README.md)
+- ✅ [B17-C01 · Institucionalidad](01-learning-path/B17/B17-C01.md)
+- ✅ [B17-C02 · Empleos Públicos](01-learning-path/B17/B17-C02.md)
+- ✅ [B17-C03 · Bases concursales](01-learning-path/B17/B17-C03.md)
+- ✅ [B17-C04 · Admisibilidad](01-learning-path/B17/B17-C04.md)
+- ✅ [B17-C05 · Evaluación curricular](01-learning-path/B17/B17-C05.md)
+- ✅ [B17-C06 · Prueba técnica](01-learning-path/B17/B17-C06.md)
+- ✅ [B17-C07 · Entrevista por competencias](01-learning-path/B17/B17-C07.md)
+- ✅ [B17-C08 · Comisión](01-learning-path/B17/B17-C08.md)
+- ✅ [B17-C09 · Probidad](01-learning-path/B17/B17-C09.md)
+- ✅ [B17-C10 · Seguimiento](01-learning-path/B17/B17-C10.md)
 
 ### B18 — Sector privado
 

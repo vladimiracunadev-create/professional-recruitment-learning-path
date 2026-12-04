@@ -42,7 +42,7 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B17](B17/README.md) | Estado chileno | 🚧 itinerario |
+| [B17](B17/README.md) | Estado chileno | ✅ desarrollado |
 | [B18](B18/README.md) | Sector privado | 🚧 itinerario |
 | [B19](B19/README.md) | Derechos, ética e integridad | 🚧 itinerario |
 
