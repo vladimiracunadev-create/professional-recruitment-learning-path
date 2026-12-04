@@ -344,13 +344,13 @@
 
 ### B26 — Transiciones de carrera
 
-- 🚧 [B26-C01 · Primer empleo](01-learning-path/B26/README.md)
-- 🚧 [B26-C02 · Cambio de área](01-learning-path/B26/README.md)
-- 🚧 [B26-C03 · Pausas laborales](01-learning-path/B26/README.md)
-- 🚧 [B26-C04 · Reconversión tecnológica](01-learning-path/B26/README.md)
-- 🚧 [B26-C05 · Trayectoria senior](01-learning-path/B26/README.md)
-- 🚧 [B26-C06 · Trabajo independiente](01-learning-path/B26/README.md)
-- 🚧 [B26-C07 · Retorno tras un despido](01-learning-path/B26/README.md)
-- 🚧 [B26-C08 · Promoción interna](01-learning-path/B26/README.md)
-- 🚧 [B26-C09 · Trabajo internacional](01-learning-path/B26/README.md)
-- 🚧 [B26-C10 · Plan de evolución](01-learning-path/B26/README.md)
+- ✅ [B26-C01 · Primer empleo](01-learning-path/B26/B26-C01.md)
+- ✅ [B26-C02 · Cambio de área](01-learning-path/B26/B26-C02.md)
+- ✅ [B26-C03 · Pausas laborales](01-learning-path/B26/B26-C03.md)
+- ✅ [B26-C04 · Reconversión tecnológica](01-learning-path/B26/B26-C04.md)
+- ✅ [B26-C05 · Trayectoria senior](01-learning-path/B26/B26-C05.md)
+- ✅ [B26-C06 · Trabajo independiente](01-learning-path/B26/B26-C06.md)
+- ✅ [B26-C07 · Retorno tras un despido](01-learning-path/B26/B26-C07.md)
+- ✅ [B26-C08 · Promoción interna](01-learning-path/B26/B26-C08.md)
+- ✅ [B26-C09 · Trabajo internacional](01-learning-path/B26/B26-C09.md)
+- ✅ [B26-C10 · Plan de evolución](01-learning-path/B26/B26-C10.md)

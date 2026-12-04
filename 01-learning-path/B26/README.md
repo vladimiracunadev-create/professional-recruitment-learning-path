@@ -1,35 +1,18 @@
 # B26 — Transiciones de carrera
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B26-C01 — Primer empleo
-**Objetivo:** Mostrar evidencia de estudios y proyectos.
-
-## B26-C02 — Cambio de área
-**Objetivo:** Traducir competencias transferibles.
-
-## B26-C03 — Pausas laborales
-**Objetivo:** Explicarlas con honestidad y sin datos de más.
-
-## B26-C04 — Reconversión tecnológica
-**Objetivo:** Diseñar un portafolio verificable.
-
-## B26-C05 — Trayectoria senior
-**Objetivo:** Seleccionar evidencia pertinente.
-
-## B26-C06 — Trabajo independiente
-**Objetivo:** Presentar encargos y resultados.
-
-## B26-C07 — Retorno tras un despido
-**Objetivo:** Narrar hechos y aprendizaje.
-
-## B26-C08 — Promoción interna
-**Objetivo:** Demostrar preparación para otro nivel.
-
-## B26-C09 — Trabajo internacional
-**Objetivo:** Verificar requisitos y condiciones en fuentes oficiales.
-
-## B26-C10 — Plan de evolución
-**Objetivo:** Revisar metas y evidencia cada trimestre.
+| Clase | Tema |
+|---|---|
+| [B26-C01](B26-C01.md) | Primer empleo |
+| [B26-C02](B26-C02.md) | Cambio de área |
+| [B26-C03](B26-C03.md) | Pausas laborales |
+| [B26-C04](B26-C04.md) | Reconversión tecnológica |
+| [B26-C05](B26-C05.md) | Trayectoria senior |
+| [B26-C06](B26-C06.md) | Trabajo independiente |
+| [B26-C07](B26-C07.md) | Retorno tras un despido |
+| [B26-C08](B26-C08.md) | Promoción interna |
+| [B26-C09](B26-C09.md) | Trabajo internacional |
+| [B26-C10](B26-C10.md) | Plan de evolución |
 
 [← Malla](../README.md)
