@@ -1,16 +1,16 @@
 # B16 — Evaluaciones por familia ocupacional
 
-**Estado: en construcción** · 0 de 8 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
+**Estado: desarrollado** · 8 clases, de lo básico a lo avanzado.
 
 | Clase | Tema | Estado |
 |---|---|---|
-| B16-C01 | Salud y cuidado. Casos de cuidado y verificación de registro profesional. | 🚧 |
-| B16-C02 | Educación y trabajo con niñas y niños. Idoneidad y protección en la clase demostrativa. | 🚧 |
-| B16-C03 | Comercio y centros de contacto. Metas, turnos y atención como evidencia. | 🚧 |
-| B16-C04 | Construcción, minería e industria. Acreditaciones y pruebas de faena. | 🚧 |
-| B16-C05 | Administración y finanzas. Conciliación y control interno. | 🚧 |
-| B16-C06 | Transporte y logística. Licencias, conducción e inventario. | 🚧 |
-| B16-C07 | Seguridad privada y emergencias. Protocolo y cursos exigidos. | 🚧 |
-| B16-C08 | Gastronomía, turismo y agro. Prueba en puesto, temporada e inocuidad. | 🚧 |
+| [B16-C01](B16-C01.md) | Salud y cuidado | ✅ |
+| [B16-C02](B16-C02.md) | Educación y trabajo con niñas y niños | ✅ |
+| [B16-C03](B16-C03.md) | Comercio y centros de contacto | ✅ |
+| [B16-C04](B16-C04.md) | Construcción, minería e industria | ✅ |
+| [B16-C05](B16-C05.md) | Administración y finanzas | ✅ |
+| [B16-C06](B16-C06.md) | Transporte y logística | ✅ |
+| [B16-C07](B16-C07.md) | Seguridad privada y emergencias | ✅ |
+| [B16-C08](B16-C08.md) | Gastronomía, turismo y agro | ✅ |
 
 [← Malla](../README.md)

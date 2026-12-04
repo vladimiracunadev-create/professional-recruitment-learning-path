@@ -55,3 +55,15 @@ La mayoría de las fuentes de estas clases se leyó en resumen o procesada por u
 | B11-C11, B11-C12 | El protocolo de la Ley 21.643 se resumió desde extractos; B11-C12 no trata normas chilenas sobre protección a denunciantes. |
 | B12-C09, B12-C11, B12-C13, B12-C14 | Datos y estudios de otros países o contextos educativos; no se verificaron normas chilenas nuevas. |
 
+## Clases nuevas de B13 a B17
+La mayoría de las fuentes se leyó en resumen o procesada por una herramienta intermedia. Las normas necesitan una segunda lectura en su texto oficial.
+
+| Clase | Pendiente |
+|---|---|
+| B13-C07 a B13-C11 | Sin código de ética chileno vigente. B13-C11: confirmar los topes de carga junto con su reglamento; no se revisó el DS 63 ni protocolos de salud ocupacional. |
+| B13-C15 a B13-C18 | La fecha del Reglamento (UE) 2026/1744 se tomó de un considerando; contrastar el artículo modificado. Jacob y colegas se leyó en su versión previa. |
+| B14-C03, B14-C10, B14-C11 | Standards (2014), Panadero y Jonsson (2013) y Broman y Woo (2018) se citan sin haberlos abierto. No se estableció qué cobertura tiene quien rinde una prueba práctica sin contrato. |
+| B15-C04 a B15-C07, B15-C14, B15-C15, B15-C17 | Plantillas, matrices y pautas son propuestas del curso. Completar DOI y año de la fuente de Kohavi. |
+| B16 (todo el bloque) | Vacíos principales: inhabilidades para cuidar personas mayores o con discapacidad; denuncia y jardines infantiles; alcance del art. 38 N° 7 a centros de contacto; trabajo en altura y bloqueo de energías; vigencia y transición de la Ley 21.659; habilitaciones contables; jornada de conductores; Ley 20.423 y Ley 20.564 sin leer. |
+| B17-C12 | Normas leídas en la publicación de SUSESO, no en BCN. Sin números de emergencia ni protocolos propios. |
+

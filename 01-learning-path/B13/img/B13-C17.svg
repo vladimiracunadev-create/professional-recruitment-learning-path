@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Guion de atención y venta ficticio: datos reservados del personaje, conductas que los abren y conductas puntuables</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="430" fill="#fff"/>
+<text x="150" y="30" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="700">Persona evaluada hace</text>
+<text x="450" y="30" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="700">Guion del personaje</text>
+<text x="750" y="30" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="700">Se puntúa</text>
+<rect x="30" y="48" width="240" height="52" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="150" y="79" font-size="13" text-anchor="middle" fill="#1f2328">Pregunta dónde se usará</text>
+<line x1="273" y1="74" x2="327" y2="74" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="330" y="48" width="240" height="52" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="450" y="70" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Dato reservado 1:</text>
+<text x="450" y="89" font-size="13" text-anchor="middle" fill="#1f2328">dormitorio pequeño</text>
+<line x1="573" y1="74" x2="627" y2="74" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="630" y="48" width="240" height="52" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="750" y="79" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Exploración</text>
+<rect x="30" y="114" width="240" height="52" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="150" y="145" font-size="13" text-anchor="middle" fill="#1f2328">Pregunta qué le importa</text>
+<line x1="273" y1="140" x2="327" y2="140" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="330" y="114" width="240" height="52" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="450" y="136" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Dato reservado 2:</text>
+<text x="450" y="155" font-size="13" text-anchor="middle" fill="#1f2328">la cuenta de luz</text>
+<line x1="573" y1="140" x2="627" y2="140" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="630" y="114" width="240" height="52" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="750" y="145" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Exploración</text>
+<rect x="30" y="180" width="240" height="52" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="150" y="211" font-size="13" text-anchor="middle" fill="#1f2328">Responde a la objeción</text>
+<line x1="273" y1="206" x2="327" y2="206" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="330" y="180" width="240" height="52" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="450" y="202" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Disparador:</text>
+<text x="450" y="221" font-size="13" text-anchor="middle" fill="#1f2328">«el grande gasta lo mismo»</text>
+<line x1="573" y1="206" x2="627" y2="206" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="630" y="180" width="240" height="52" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="750" y="211" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Veracidad</text>
+<rect x="30" y="246" width="240" height="52" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="150" y="277" font-size="13" text-anchor="middle" fill="#1f2328">Relaciona y propone</text>
+<line x1="273" y1="272" x2="327" y2="272" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="330" y="246" width="240" height="52" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="450" y="268" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Resistencia:</text>
+<text x="450" y="287" font-size="13" text-anchor="middle" fill="#1f2328">pide razones</text>
+<line x1="573" y1="272" x2="627" y2="272" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="630" y="246" width="240" height="52" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="750" y="277" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Ajuste de la propuesta</text>
+<rect x="30" y="312" width="240" height="52" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="150" y="343" font-size="13" text-anchor="middle" fill="#1f2328">Verifica y propone un paso</text>
+<line x1="273" y1="338" x2="327" y2="338" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="330" y="312" width="240" height="52" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="450" y="334" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Salida:</text>
+<text x="450" y="353" font-size="13" text-anchor="middle" fill="#1f2328">acepta o dice que no</text>
+<line x1="573" y1="338" x2="627" y2="338" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="630" y="312" width="240" height="52" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="750" y="343" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Cierre</text>
+<rect x="30" y="385" width="840" height="32" rx="8" fill="#fff" stroke="#cf222e"/>
+<text x="450" y="406" font-size="13" text-anchor="middle" fill="#1f2328">Falla crítica definida antes: afirmar como cierto lo que la ficha no sostiene. El agrado del personaje no puntúa.</text>
+</svg>

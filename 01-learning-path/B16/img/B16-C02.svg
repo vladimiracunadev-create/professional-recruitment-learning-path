@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" role="img" font-family="system-ui,Segoe UI,sans-serif" fill="#1f2328"><title>Secuencia de una clase demostrativa precedida por la verificación y con puntos de resguardo</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="466" fill="#fff"/><text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700">Primero la puerta, después la clase</text>
+<rect x="30" y="50" width="840" height="66" rx="8" fill="#fff1f0" stroke="#cf222e" stroke-width="2"/>
+<text x="450" y="77" text-anchor="middle" font-size="13" font-weight="700">Puerta previa a contratar: idoneidad exigida y consulta de inhabilidad</text>
+<text x="450" y="100" text-anchor="middle" font-size="13">Sin verificar no se asigna una función con relación directa y habitual con menores</text>
+<path d="M450 116V142H100V166" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="168" width="140" height="108" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="100" y="192" text-anchor="middle" font-size="13" font-weight="700">Acuerdos</text>
+<text x="100" y="213" text-anchor="middle" font-size="13">1 min</text>
+<text x="100" y="242" text-anchor="middle" font-size="13">señal para</text>
+<text x="100" y="262" text-anchor="middle" font-size="13">pedir ayuda</text>
+<path d="M100 276V320" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="30" y="320" width="140" height="66" rx="30" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="100" y="349" text-anchor="middle" font-size="13">¿Puede alguien</text>
+<text x="100" y="369" text-anchor="middle" font-size="13">no hablar?</text>
+<path d="M170 222H203" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="205" y="168" width="140" height="108" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="275" y="192" text-anchor="middle" font-size="13" font-weight="700">Apertura</text>
+<text x="275" y="213" text-anchor="middle" font-size="13">2 min</text>
+<text x="275" y="242" text-anchor="middle" font-size="13">pregunta que</text>
+<text x="275" y="262" text-anchor="middle" font-size="13">activa ideas</text>
+<path d="M275 276V320" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="205" y="320" width="140" height="66" rx="30" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="275" y="349" text-anchor="middle" font-size="13">¿El error es</text>
+<text x="275" y="369" text-anchor="middle" font-size="13">bien recibido?</text>
+<path d="M345 222H378" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="380" y="168" width="140" height="108" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="450" y="192" text-anchor="middle" font-size="13" font-weight="700">Actividad</text>
+<text x="450" y="213" text-anchor="middle" font-size="13">5 min</text>
+<text x="450" y="242" text-anchor="middle" font-size="13">parejas hacen</text>
+<text x="450" y="262" text-anchor="middle" font-size="13">y explican</text>
+<path d="M450 276V320" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="380" y="320" width="140" height="66" rx="30" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="450" y="349" text-anchor="middle" font-size="13">¿Todo ocurre</text>
+<text x="450" y="369" text-anchor="middle" font-size="13">a la vista?</text>
+<path d="M520 222H553" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="555" y="168" width="140" height="108" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="625" y="192" text-anchor="middle" font-size="13" font-weight="700">Comprobación</text>
+<text x="625" y="213" text-anchor="middle" font-size="13">3 min</text>
+<text x="625" y="242" text-anchor="middle" font-size="13">producción</text>
+<text x="625" y="262" text-anchor="middle" font-size="13">pequeña</text>
+<path d="M625 276V320" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="555" y="320" width="140" height="66" rx="30" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="625" y="349" text-anchor="middle" font-size="13">¿Hay otra forma</text>
+<text x="625" y="369" text-anchor="middle" font-size="13">de mostrar?</text>
+<path d="M695 222H728" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="730" y="168" width="140" height="108" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="800" y="192" text-anchor="middle" font-size="13" font-weight="700">Cierre</text>
+<text x="800" y="213" text-anchor="middle" font-size="13">1 min</text>
+<text x="800" y="242" text-anchor="middle" font-size="13">duda o</text>
+<text x="800" y="262" text-anchor="middle" font-size="13">aprendizaje</text>
+<path d="M800 276V320" stroke="#1a7f5a" stroke-width="2"/>
+<rect x="730" y="320" width="140" height="66" rx="30" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="800" y="349" text-anchor="middle" font-size="13">¿Saben qué</text>
+<text x="800" y="369" text-anchor="middle" font-size="13">viene ahora?</text>
+<text x="450" y="304" text-anchor="middle" font-size="13"></text>
+<text x="450" y="418" text-anchor="middle" font-size="13" font-weight="700">En cualquier tramo: si un niño cuenta algo preocupante</text>
+<text x="450" y="443" text-anchor="middle" font-size="13">escuchar sin prometer secreto ni interrogar, anotar sus palabras y avisar según protocolo</text></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Entrega a tiempo ficticia: eje desde 70 frente a eje desde 0, con lectura incorrecta y correcta</title>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Entregas a tiempo por bodega, en % (datos ficticios)</text>
+<text x="235" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#b42318">Gráfico engañoso: el eje parte en 70</text>
+<text x="665" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#1a7f5a">Gráfico claro: el eje parte en 0</text>
+<g stroke="#57606a" stroke-width="1.5" fill="none"><path d="M80 90V330H420"/><path d="M530 90V330H870"/></g>
+<g font-size="12" fill="#57606a" text-anchor="end"><text x="72" y="334">70</text><text x="72" y="214">80</text><text x="72" y="94">90</text><text x="522" y="334">0</text><text x="522" y="214">50</text><text x="522" y="94">100</text></g>
+<rect x="130" y="120" width="90" height="210" fill="#1f6feb"/><rect x="280" y="304.8" width="90" height="25.2" fill="#b35900"/>
+<rect x="580" y="120" width="90" height="210" fill="#1f6feb"/><rect x="730" y="156.96" width="90" height="173.04" fill="#b35900"/>
+<g font-size="13" fill="#1f2328" text-anchor="middle"><text x="175" y="112">87,5 %</text><text x="325" y="296">72,1 %</text><text x="625" y="112">87,5 %</text><text x="775" y="149">72,1 %</text><text x="175" y="350">Norte</text><text x="325" y="350">Sur</text><text x="625" y="350">Norte</text><text x="775" y="350">Sur</text></g>
+<rect x="40" y="370" width="390" height="80" rx="8" fill="#fff" stroke="#b42318" stroke-width="2"/>
+<rect x="470" y="370" width="390" height="80" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<g font-size="13" fill="#1f2328" text-anchor="middle"><text x="235" y="394" font-weight="700">Lectura incorrecta</text><text x="235" y="416">"Norte cumple unas ocho veces más que Sur;</text><text x="235" y="434">el equipo Sur trabaja mal."</text><text x="665" y="394" font-weight="700">Lectura correcta</text><text x="665" y="416">"Hay 15,4 puntos de diferencia en el trimestre;</text><text x="665" y="434">estos datos no muestran la causa."</text></g>
+</svg>

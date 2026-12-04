@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Bandeja ficticia de ocho mensajes en orden de llegada y reordenada con la razón de cada posición</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="500" fill="#fff"/>
+<text x="140" y="30" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="700">Orden de llegada</text>
+<text x="610" y="30" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="700">Orden de acción y razón (ficticio)</text>
+<rect x="30" y="48" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="73" font-size="13" text-anchor="start" fill="#1f2328">1 · Foto para boletín</text>
+<rect x="30" y="102" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="127" font-size="13" text-anchor="start" fill="#1f2328">2 · Secadora del hostal</text>
+<rect x="30" y="156" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="181" font-size="13" text-anchor="start" fill="#1f2328">3 · Técnico llega tarde</text>
+<rect x="30" y="210" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="235" font-size="13" text-anchor="start" fill="#1f2328">4 · Olor a quemado</text>
+<rect x="30" y="264" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="289" font-size="13" text-anchor="start" fill="#1f2328">5 · Panadería, 10:00</text>
+<rect x="30" y="318" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="343" font-size="13" text-anchor="start" fill="#1f2328">6 · Repuesto antes de 12</text>
+<rect x="30" y="372" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="397" font-size="13" text-anchor="start" fill="#1f2328">7 · Aumento</text>
+<rect x="30" y="426" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="44" y="451" font-size="13" text-anchor="start" fill="#1f2328">8 · Planilla, miércoles</text>
+<rect x="430" y="48" width="440" height="58" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="446" y="71" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">1.º  Olor a quemado (4)</text>
+<text x="446" y="92" font-size="13" text-anchor="start" fill="#1f2328">Posible daño a personas: cortar uso y avisar</text>
+<line x1="253" y1="230" x2="427" y2="77" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="430" y="120" width="440" height="58" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="446" y="143" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">2.º  Visita a panadería (3 + 5)</text>
+<text x="446" y="164" font-size="13" text-anchor="start" fill="#1f2328">Cruce: reasignar o llamar antes de 9:30</text>
+<line x1="253" y1="176" x2="427" y2="140" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<line x1="253" y1="284" x2="427" y2="158" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="430" y="192" width="440" height="58" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="446" y="215" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">3.º  Repuesto y hostal (6 + 2)</text>
+<text x="446" y="236" font-size="13" text-anchor="start" fill="#1f2328">Vence a las 12 y hay reunión: aprobar ya</text>
+<line x1="253" y1="338" x2="427" y2="212" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<line x1="253" y1="122" x2="427" y2="230" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="430" y="264" width="440" height="58" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="446" y="287" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">4.º  Planilla (8)</text>
+<text x="446" y="308" font-size="13" text-anchor="start" fill="#1f2328">Plazo posterior: programar el martes</text>
+<line x1="253" y1="446" x2="427" y2="293" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="430" y="336" width="440" height="58" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="446" y="359" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">5.º  Foto (1)</text>
+<text x="446" y="380" font-size="13" text-anchor="start" fill="#1f2328">Urgencia aparente: delegar con hora</text>
+<line x1="253" y1="68" x2="427" y2="365" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="430" y="408" width="440" height="58" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="446" y="431" font-size="14" text-anchor="start" fill="#1f2328" font-weight="700">6.º  Aumento (7)</text>
+<text x="446" y="452" font-size="13" text-anchor="start" fill="#1f2328">Sin autoridad: acusar recibo y elevar</text>
+<line x1="253" y1="392" x2="427" y2="437" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<text x="450" y="490" font-size="13" text-anchor="middle" fill="#1f2328">Cada posición lleva razón; los supuestos y avisos se escriben junto a la acción.</text>
+</svg>

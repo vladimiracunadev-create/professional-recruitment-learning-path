@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-290-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-320-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 290 de 391 clases desarrolladas (1.220.463 palabras); 12 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **En construcción.** 320 de 391 clases desarrolladas (1.342.939 palabras); 17 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -129,11 +129,11 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | 10 de 19 | psicometría, instrumentos y derechos ante evaluaciones |
-| [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | 10 de 13 | resolver, probar, documentar y defender una tarea |
-| [B15](01-learning-path/B15/README.md) | Entrevistas TI | 10 de 17 | programación, datos, arquitectura, seguridad e IA |
-| [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | 0 de 8 | preparar la evaluación según la familia ocupacional |
-| [B17](01-learning-path/B17/README.md) | Casos prácticos | 10 de 13 | del problema a la decisión, con un caso conductor |
+| [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | 19 de 19 | psicometría, instrumentos y derechos ante evaluaciones |
+| [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | 13 de 13 | resolver, probar, documentar y defender una tarea |
+| [B15](01-learning-path/B15/README.md) | Entrevistas TI | 17 de 17 | programación, datos, arquitectura, seguridad e IA |
+| [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | 8 de 8 | preparar la evaluación según la familia ocupacional |
+| [B17](01-learning-path/B17/README.md) | Casos prácticos | 13 de 13 | del problema a la decisión, con un caso conductor |
 
 ### Etapa 5 · Contextos y derechos
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 290 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 320 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (290 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (320 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

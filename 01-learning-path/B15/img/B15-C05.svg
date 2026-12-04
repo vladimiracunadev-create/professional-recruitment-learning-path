@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="14" fill="#1f2328">
+<title>Ciclo de vida de un defecto: nuevo, triage, en corrección, en verificación y cerrado, con retornos y salidas sin corrección</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="400" fill="#fff"/>
+<g fill="#eef4ff" stroke="#1f6feb" stroke-width="2">
+<rect x="20" y="160" width="120" height="60" rx="10"/>
+<rect x="200" y="160" width="120" height="60" rx="10"/>
+<rect x="390" y="160" width="140" height="60" rx="10"/>
+<rect x="600" y="160" width="130" height="60" rx="10"/>
+<rect x="780" y="160" width="100" height="60" rx="10" fill="#e9f7ef" stroke="#1a7f5a"/>
+<rect x="200" y="40" width="120" height="60" rx="10" fill="#fff6e8" stroke="#b35900"/>
+<rect x="150" y="300" width="220" height="70" rx="10" fill="#f6f8fa" stroke="#57606a"/>
+</g>
+<g text-anchor="middle" font-weight="700">
+<text x="80" y="195">Nuevo</text>
+<text x="260" y="195">Triage</text>
+<text x="460" y="195">En corrección</text>
+<text x="665" y="195">En verificación</text>
+<text x="830" y="195">Cerrado</text>
+<text x="260" y="66">Falta</text>
+<text x="260" y="86">información</text>
+<text x="260" y="325">Salida con motivo</text>
+</g>
+<text x="260" y="346" text-anchor="middle" font-size="12">Duplicado · según lo definido</text>
+<text x="260" y="362" text-anchor="middle" font-size="12">no se reproduce · se pospone</text>
+<g stroke="#57606a" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M140 190H200"/>
+<path d="M320 190H390"/>
+<path d="M530 190H600"/>
+<path d="M730 190H780"/>
+<path d="M235 160V100"/>
+<path d="M285 100V160"/>
+<path d="M260 220V300"/>
+<path d="M640 220C640 275 480 275 480 220"/>
+<path d="M830 160C830 60 420 60 310 160"/>
+</g>
+<g font-size="12">
+<text x="225" y="134" text-anchor="end">se pide / se completa</text>
+<text x="360" y="180" text-anchor="middle">confirmado</text>
+<text x="565" y="180" text-anchor="middle">cambio</text>
+<text x="755" y="240" text-anchor="middle">pasa</text>
+<text x="560" y="282" text-anchor="middle">no resuelve: vuelve</text>
+<text x="640" y="62" text-anchor="middle">reaparece: se reabre y vuelve a triage</text>
+</g>
+</svg>

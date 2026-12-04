@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Árbol de componentes: el estado vive en el ancestro común, los datos bajan y los avisos suben</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="b" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b35900"/></marker></defs>
+<rect width="900" height="430" fill="#fff"/>
+<rect x="290" y="30" width="320" height="90" rx="10" fill="#f3effc" stroke="#6e40c9" stroke-width="2"/>
+<text x="450" y="55" text-anchor="middle" font-size="16" font-weight="700">Inventario</text>
+<text x="450" y="80" text-anchor="middle">Estado: texto buscado (único dueño)</text>
+<text x="450" y="102" text-anchor="middle">Derivado: herramientas visibles</text>
+<rect x="30" y="260" width="240" height="80" rx="10" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="150" y="292" text-anchor="middle" font-size="16" font-weight="700">Buscador</text>
+<text x="150" y="318" text-anchor="middle">Muestra el valor recibido</text>
+<rect x="330" y="260" width="240" height="80" rx="10" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="450" y="292" text-anchor="middle" font-size="16" font-weight="700">Contador</text>
+<text x="450" y="318" text-anchor="middle">Anuncia cuántas hay</text>
+<rect x="630" y="260" width="240" height="80" rx="10" fill="#fff" stroke="#57606a" stroke-width="2"/>
+<text x="750" y="292" text-anchor="middle" font-size="16" font-weight="700">Lista</text>
+<text x="750" y="318" text-anchor="middle">Filas con clave estable</text>
+<path d="M330 120L110 260" stroke="#1f6feb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M190 260L390 120" stroke="#b35900" stroke-width="2" stroke-dasharray="7 5" fill="none" marker-end="url(#b)"/>
+<path d="M450 120L450 260" stroke="#1f6feb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M570 120L750 260" stroke="#1f6feb" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="190" y="170" text-anchor="end" fill="#1f6feb">valor</text>
+<text x="315" y="217" fill="#b35900">alCambiar(nuevo)</text>
+<text x="460" y="210" fill="#1f6feb">cantidad</text>
+<text x="685" y="185" fill="#1f6feb">elementos</text>
+<line x1="150" y1="390" x2="200" y2="390" stroke="#1f6feb" stroke-width="2" marker-end="url(#a)"/>
+<text x="210" y="395">Propiedades: los datos bajan</text>
+<line x1="500" y1="390" x2="550" y2="390" stroke="#b35900" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#b)"/>
+<text x="560" y="395">Funciones: los avisos suben</text>
+</svg>

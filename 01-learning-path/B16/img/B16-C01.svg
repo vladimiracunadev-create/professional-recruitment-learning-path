@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img" font-family="system-ui,Segoe UI,sans-serif" fill="#1f2328"><title>Escena de cuidado ficticia con riesgo para la persona atendida y para un tercero</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="510" fill="#fff"/><text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700">Escena ficticia: persona atendida, tercero y entorno</text>
+<rect x="30" y="50" width="840" height="262" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<g stroke="#1f6feb" stroke-width="3" fill="none"><circle cx="130" cy="130" r="18"/><path d="M130 148L145 195L185 198L188 240M135 165L172 175M115 150V205H145M108 205V245"/></g>
+<text x="145" y="272" text-anchor="middle" font-size="13" font-weight="700">Persona atendida</text>
+<text x="145" y="294" text-anchor="middle" font-size="13">intenta ponerse de pie</text>
+<g stroke="#1a7f5a" stroke-width="3" fill="none"><circle cx="330" cy="118" r="18"/><path d="M330 136V195L312 245M330 195L348 245M330 155L295 175M330 155L365 140"/></g>
+<text x="330" y="272" text-anchor="middle" font-size="13" font-weight="700">Quien cuida</text>
+<text x="330" y="294" text-anchor="middle" font-size="13">sola por unos minutos</text>
+<ellipse cx="530" cy="240" rx="62" ry="12" fill="#b6e3ff" stroke="#0969da"/>
+<text x="530" y="272" text-anchor="middle" font-size="13" font-weight="700">Entorno</text>
+<text x="530" y="294" text-anchor="middle" font-size="13">agua en el pasillo</text>
+<g stroke="#b35900" stroke-width="3" fill="none"><circle cx="760" cy="125" r="18"/><path d="M760 143L752 195L735 245M752 195L772 245M757 162L720 175M720 175H695V245M720 175V245"/></g>
+<text x="750" y="272" text-anchor="middle" font-size="13" font-weight="700">Tercero</text>
+<text x="750" y="294" text-anchor="middle" font-size="13">camina hacia el agua</text>
+<path d="M682 222H600" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M290 177H200" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="245" y="105" text-anchor="middle" font-size="13">se acerca</text>
+<path d="M368 118C460 75 640 75 735 112" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="550" y="74" text-anchor="middle" font-size="13">avisa con la voz: «espere, hay agua»</text>
+<text x="450" y="345" text-anchor="middle" font-size="13" font-weight="700">Cuatro tiempos de la respuesta (el protocolo del lugar manda)</text>
+<rect x="30" y="362" width="180" height="92" rx="8" fill="#fff" stroke="#6e40c9" stroke-width="2"/>
+<text x="120" y="389" text-anchor="middle" font-size="13" font-weight="700">1. Proteger</text>
+<text x="120" y="416" text-anchor="middle" font-size="13">lo que no espera,</text>
+<text x="120" y="436" text-anchor="middle" font-size="13">dentro de tu rol</text>
+<path d="M210 408H248" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250" y="362" width="180" height="92" rx="8" fill="#fff" stroke="#6e40c9" stroke-width="2"/>
+<text x="340" y="389" text-anchor="middle" font-size="13" font-weight="700">2. Avisar</text>
+<text x="340" y="416" text-anchor="middle" font-size="13">dónde, qué pasa,</text>
+<text x="340" y="436" text-anchor="middle" font-size="13">qué necesitas</text>
+<path d="M430 408H468" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="470" y="362" width="180" height="92" rx="8" fill="#fff" stroke="#6e40c9" stroke-width="2"/>
+<text x="560" y="389" text-anchor="middle" font-size="13" font-weight="700">3. Registrar</text>
+<text x="560" y="416" text-anchor="middle" font-size="13">hora y hechos,</text>
+<text x="560" y="436" text-anchor="middle" font-size="13">sin etiquetas</text>
+<path d="M650 408H688" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="690" y="362" width="180" height="92" rx="8" fill="#fff" stroke="#6e40c9" stroke-width="2"/>
+<text x="780" y="389" text-anchor="middle" font-size="13" font-weight="700">4. Comprobar</text>
+<text x="780" y="416" text-anchor="middle" font-size="13">quién llegó y</text>
+<text x="780" y="436" text-anchor="middle" font-size="13">qué quedó pendiente</text>
+<text x="450" y="488" text-anchor="middle" font-size="13">Si nadie responde al aviso, se avisa de nuevo y se sube un nivel.</text></svg>

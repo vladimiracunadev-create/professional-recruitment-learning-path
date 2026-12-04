@@ -1,0 +1,22 @@
+{
+ "b15n_react_render": {"cita": "React. Render and commit. Documentación oficial (react.dev). Consultado el 04-12-2026.", "url": "https://react.dev/learn/render-and-commit"},
+ "b15n_react_compartir": {"cita": "React. Sharing state between components. Documentación oficial (react.dev). Consultado el 04-12-2026.", "url": "https://react.dev/learn/sharing-state-between-components"},
+ "b15n_react_conservar": {"cita": "React. Preserving and resetting state. Documentación oficial (react.dev). Consultado el 04-12-2026.", "url": "https://react.dev/learn/preserving-and-resetting-state"},
+ "b15n_android_ciclo": {"cita": "Android Developers. The activity lifecycle. Documentación oficial. Consultado el 04-12-2026.", "url": "https://developer.android.com/guide/components/activities/activity-lifecycle"},
+ "b15n_wai_easy": {"cita": "W3C Web Accessibility Initiative. Easy checks: A first review of web accessibility. Consultado el 04-12-2026.", "url": "https://www.w3.org/WAI/test-evaluate/preliminary/"},
+ "b15n_wai_apg": {"cita": "W3C Web Accessibility Initiative. ARIA Authoring Practices Guide: Read me first. Consultado el 04-12-2026.", "url": "https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/"},
+ "b15n_bettenburg2008": {"cita": "Bettenburg, N., Just, S., Schröter, A., Weiss, C., Premraj, R., & Zimmermann, T. (2008). What makes a good bug report? Proceedings of SIGSOFT '08/FSE-16, 308–318.", "url": "https://doi.org/10.1145/1453101.1453146"},
+ "b15n_mozilla_bugs": {"cita": "Mozilla. Bug writing guidelines. Bugzilla de Mozilla. Consultado el 04-12-2026.", "url": "https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html"},
+ "b15n_bugzilla_campos": {"cita": "Bugzilla. Understanding a bug. Documentación oficial. Consultado el 04-12-2026.", "url": "https://bugzilla.readthedocs.io/en/latest/using/understanding.html"},
+ "b15n_gherkin": {"cita": "Cucumber. Gherkin reference. Documentación oficial. Consultado el 04-12-2026.", "url": "https://cucumber.io/docs/gherkin/reference/"},
+ "b15n_rfc1122": {"cita": "Braden, R. (Ed.) (1989). RFC 1122: Requirements for Internet hosts, communication layers. IETF.", "url": "https://www.rfc-editor.org/rfc/rfc1122"},
+ "b15n_rfc792": {"cita": "Postel, J. (1981). RFC 792: Internet Control Message Protocol. IETF.", "url": "https://www.rfc-editor.org/rfc/rfc792"},
+ "b15n_rfc1034": {"cita": "Mockapetris, P. (1987). RFC 1034: Domain names, concepts and facilities. IETF.", "url": "https://www.rfc-editor.org/rfc/rfc1034"},
+ "b15n_rfc9293": {"cita": "Eddy, W. (Ed.) (2022). RFC 9293: Transmission Control Protocol (TCP). IETF.", "url": "https://www.rfc-editor.org/rfc/rfc9293.html"},
+ "b15n_rfc9110": {"cita": "Fielding, R., Nottingham, M., & Reschke, J. (Eds.) (2022). RFC 9110: HTTP semantics. IETF.", "url": "https://www.rfc-editor.org/rfc/rfc9110.html"},
+ "b15n_ss_man": {"cita": "Linux man-pages. ss(8): another utility to investigate sockets. Consultado el 04-12-2026.", "url": "https://man7.org/linux/man-pages/man8/ss.8.html"},
+ "b15n_kcs_capturar": {"cita": "Consortium for Service Innovation. KCS v6 Practices Guide: Capture knowledge in the moment. Consultado el 04-12-2026.", "url": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/010/010"},
+ "b15n_kcs_buscar": {"cita": "Consortium for Service Innovation. KCS v6 Practices Guide: Search early, search often. Consultado el 04-12-2026.", "url": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/030/010"},
+ "b15n_illinois_incidentes": {"cita": "Illinois Department of Innovation & Technology. Incident management guidelines. Consultado el 04-12-2026.", "url": "https://doit.illinois.gov/services/catalog/imguidelines.html"},
+ "b15n_cisa_aa23320a": {"cita": "Cybersecurity and Infrastructure Security Agency (CISA) y FBI. Scattered Spider (aviso AA23-320A). Consultado el 04-12-2026.", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a"}
+}

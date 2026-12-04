@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 535" role="img" font-family="system-ui,Segoe UI,sans-serif" fill="#1f2328"><title>Permiso de trabajo ficticio como fila de barreras de control entre la persona y el peligro</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="535" fill="#fff"/><text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700">Permiso ficticio: cambiar un rodamiento en una cinta, nivel superior</text>
+<text x="450" y="55" text-anchor="middle" font-size="13">Esquema didáctico, no es un formato de trabajo</text>
+<circle cx="70" cy="210" r="48" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<text x="70" y="215" text-anchor="middle" font-size="13" font-weight="700">Persona</text>
+<rect x="782" y="160" width="96" height="100" rx="8" fill="#fff1f0" stroke="#cf222e" stroke-width="2"/>
+<text x="830" y="215" text-anchor="middle" font-size="13" font-weight="700">Peligro</text>
+<rect x="140" y="80" width="112" height="255" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="196" y="108" text-anchor="middle" font-size="13" font-weight="700">Autorizada</text>
+<text x="196" y="145" text-anchor="middle" font-size="12">identificada</text>
+<text x="196" y="165" text-anchor="middle" font-size="12">e inducida</text>
+<text x="196" y="282" text-anchor="middle" font-size="12" fill="#cf222e">falta un</text>
+<text x="196" y="302" text-anchor="middle" font-size="12" fill="#cf222e">nombre</text>
+<rect x="267" y="80" width="112" height="255" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="323" y="108" text-anchor="middle" font-size="13" font-weight="700">Energía</text>
+<text x="323" y="145" text-anchor="middle" font-size="12">bloqueada y</text>
+<text x="323" y="165" text-anchor="middle" font-size="12">verificada</text>
+<text x="323" y="282" text-anchor="middle" font-size="12" fill="#cf222e">solo dice</text>
+<text x="323" y="302" text-anchor="middle" font-size="12" fill="#cf222e">«detenido»</text>
+<rect x="394" y="80" width="112" height="255" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="450" y="108" text-anchor="middle" font-size="13" font-weight="700">Altura y área</text>
+<text x="450" y="145" text-anchor="middle" font-size="12">caída y objetos</text>
+<text x="450" y="165" text-anchor="middle" font-size="12">sobre terceros</text>
+<text x="450" y="282" text-anchor="middle" font-size="12" fill="#cf222e">sin control</text>
+<text x="450" y="302" text-anchor="middle" font-size="12" fill="#cf222e">descrito</text>
+<rect x="521" y="80" width="112" height="255" rx="8" fill="#fff" stroke="#b35900" stroke-width="2"/>
+<text x="577" y="108" text-anchor="middle" font-size="13" font-weight="700">Equipo</text>
+<text x="577" y="145" text-anchor="middle" font-size="12">protección y</text>
+<text x="577" y="165" text-anchor="middle" font-size="12">herramientas</text>
+<text x="577" y="282" text-anchor="middle" font-size="12" fill="#b35900">listado</text>
+<text x="577" y="302" text-anchor="middle" font-size="12" fill="#b35900">parcial</text>
+<rect x="648" y="80" width="112" height="255" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="704" y="108" text-anchor="middle" font-size="13" font-weight="700">Emergencia</text>
+<text x="704" y="145" text-anchor="middle" font-size="12">a quién, cómo</text>
+<text x="704" y="165" text-anchor="middle" font-size="12">y dónde</text>
+<text x="704" y="282" text-anchor="middle" font-size="12" fill="#cf222e">solo dice</text>
+<text x="704" y="302" text-anchor="middle" font-size="12" fill="#cf222e">«avisar»</text>
+<path d="M118 210H780" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M450 335V366" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="230" y="368" width="440" height="55" rx="8" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/>
+<text x="450" y="401" text-anchor="middle" font-size="13" font-weight="700">¿Todo comprobado por quien autoriza en este turno?</text>
+<path d="M310 423V456" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M590 423V456" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="190" y="458" width="240" height="55" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2"/>
+<text x="310" y="491" text-anchor="middle" font-size="13">No: no se inicia; se devuelve</text>
+<rect x="470" y="458" width="240" height="55" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="590" y="491" text-anchor="middle" font-size="13">Sí: se inicia y se vigila el cambio</text></svg>

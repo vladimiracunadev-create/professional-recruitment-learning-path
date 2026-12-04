@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Cinco tramos del clic a la decisión con un salto de inferencia entre cada uno y la pregunta que lo sostiene</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="380" fill="#fff"/>
+<text x="450" y="30" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="700">Del clic a la decisión: cada flecha es un salto de inferencia</text>
+<rect x="15" y="55" width="138" height="66" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="84" y="82" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Registro</text>
+<text x="84" y="106" font-size="13" text-anchor="middle" fill="#1f2328">toques y tiempos</text>
+<line x1="156" y1="88" x2="195" y2="88" stroke="#57606a" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="198" y="55" width="138" height="66" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="267" y="82" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Característica</text>
+<text x="267" y="106" font-size="13" text-anchor="middle" fill="#1f2328">pausa media</text>
+<line x1="339" y1="88" x2="378" y2="88" stroke="#57606a" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="381" y="55" width="138" height="66" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="450" y="82" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Puntaje</text>
+<text x="450" y="106" font-size="13" text-anchor="middle" fill="#1f2328">índice 0 a 100</text>
+<line x1="522" y1="88" x2="561" y2="88" stroke="#57606a" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="564" y="55" width="138" height="66" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="633" y="82" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Atributo</text>
+<text x="633" y="106" font-size="13" text-anchor="middle" fill="#1f2328">«planificación»</text>
+<line x1="705" y1="88" x2="744" y2="88" stroke="#57606a" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="747" y="55" width="138" height="66" rx="8" fill="#ddf4ff" stroke="#57606a"/>
+<text x="816" y="82" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">Decisión</text>
+<text x="816" y="106" font-size="13" text-anchor="middle" fill="#1f2328">avanza o no</text>
+<line x1="175" y1="96" x2="175" y2="157" stroke="#57606a" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="95" y="160" width="160" height="100" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="175" y="183" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Salto 1</text>
+<text x="175" y="206" font-size="13" text-anchor="middle" fill="#1f2328">¿Por qué calcular</text>
+<text x="175" y="225" font-size="13" text-anchor="middle" fill="#1f2328">esa cifra?</text>
+<text x="175" y="244" font-size="13" text-anchor="middle" fill="#1f2328">¿Y las pausas?</text>
+<line x1="358" y1="96" x2="358" y2="157" stroke="#57606a" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="278" y="160" width="160" height="100" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="358" y="183" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Salto 2</text>
+<text x="358" y="206" font-size="13" text-anchor="middle" fill="#1f2328">¿Qué modelo la</text>
+<text x="358" y="225" font-size="13" text-anchor="middle" fill="#1f2328">combina? ¿Con qué</text>
+<text x="358" y="244" font-size="13" text-anchor="middle" fill="#1f2328">datos se entrenó?</text>
+<line x1="541" y1="96" x2="541" y2="157" stroke="#57606a" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="461" y="160" width="160" height="100" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="541" y="183" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Salto 3</text>
+<text x="541" y="206" font-size="13" text-anchor="middle" fill="#1f2328">¿Qué muestra que</text>
+<text x="541" y="225" font-size="13" text-anchor="middle" fill="#1f2328">representa ese</text>
+<text x="541" y="244" font-size="13" text-anchor="middle" fill="#1f2328">atributo?</text>
+<line x1="724" y1="96" x2="724" y2="157" stroke="#57606a" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="644" y="160" width="160" height="100" rx="8" fill="#fff1c2" stroke="#57606a"/>
+<text x="724" y="183" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Salto 4</text>
+<text x="724" y="206" font-size="13" text-anchor="middle" fill="#1f2328">¿Se relaciona con</text>
+<text x="724" y="225" font-size="13" text-anchor="middle" fill="#1f2328">el trabajo? ¿Por</text>
+<text x="724" y="244" font-size="13" text-anchor="middle" fill="#1f2328">qué ese corte?</text>
+<rect x="15" y="285" width="870" height="34" rx="8" fill="#f6f8fa" stroke="#57606a"/>
+<text x="450" y="307" font-size="13" text-anchor="middle" fill="#1f2328">En todos los tramos: fiabilidad, resultados por grupo y dispositivo, accesibilidad y versión del modelo</text>
+<rect x="15" y="330" width="870" height="34" rx="8" fill="#dafbe1" stroke="#57606a"/>
+<text x="450" y="352" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="700">Vía paralela: alternativa equivalente y persona con autoridad para revisar</text>
+</svg>
