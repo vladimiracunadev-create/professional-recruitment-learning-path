@@ -50,7 +50,7 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B20](B20/README.md) | Liderazgo y conflictos | 🚧 itinerario |
+| [B20](B20/README.md) | Liderazgo y conflictos | ✅ desarrollado |
 | [B21](B21/README.md) | IA y selección | 🚧 itinerario |
 | [B22](B22/README.md) | Diseño de selección | 🚧 itinerario |
 | [B23](B23/README.md) | Simulación y mejora | 🚧 itinerario |

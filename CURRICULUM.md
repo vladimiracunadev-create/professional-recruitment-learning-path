@@ -266,16 +266,16 @@
 
 ### B20 — Liderazgo y conflictos
 
-- 🚧 [B20-C01 · Liderazgo](01-learning-path/B20/README.md)
-- 🚧 [B20-C02 · Delegación](01-learning-path/B20/README.md)
-- 🚧 [B20-C03 · Negociación](01-learning-path/B20/README.md)
-- 🚧 [B20-C04 · Desacuerdos](01-learning-path/B20/README.md)
-- 🚧 [B20-C05 · Escalamiento](01-learning-path/B20/README.md)
-- 🚧 [B20-C06 · Priorización](01-learning-path/B20/README.md)
-- 🚧 [B20-C07 · Feedback](01-learning-path/B20/README.md)
-- 🚧 [B20-C08 · Cambio organizacional](01-learning-path/B20/README.md)
-- 🚧 [B20-C09 · Decisiones difíciles](01-learning-path/B20/README.md)
-- 🚧 [B20-C10 · Responsabilidad](01-learning-path/B20/README.md)
+- ✅ [B20-C01 · Liderazgo](01-learning-path/B20/B20-C01.md)
+- ✅ [B20-C02 · Delegación](01-learning-path/B20/B20-C02.md)
+- ✅ [B20-C03 · Negociación](01-learning-path/B20/B20-C03.md)
+- ✅ [B20-C04 · Desacuerdos](01-learning-path/B20/B20-C04.md)
+- ✅ [B20-C05 · Escalamiento](01-learning-path/B20/B20-C05.md)
+- ✅ [B20-C06 · Priorización](01-learning-path/B20/B20-C06.md)
+- ✅ [B20-C07 · Feedback](01-learning-path/B20/B20-C07.md)
+- ✅ [B20-C08 · Cambio organizacional](01-learning-path/B20/B20-C08.md)
+- ✅ [B20-C09 · Decisiones difíciles](01-learning-path/B20/B20-C09.md)
+- ✅ [B20-C10 · Responsabilidad](01-learning-path/B20/B20-C10.md)
 
 ### B21 — IA y selección
 

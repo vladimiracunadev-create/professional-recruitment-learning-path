@@ -1,53 +1,18 @@
 # B20 — Liderazgo y conflictos
 
-Estado: itinerario inicial; las clases requieren desarrollo adicional salvo los materiales de inicio enlazados.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B20-C01 — Liderazgo
-**Objetivo:** comprender y aplicar liderazgo en un proceso de selección.
-**Práctica:** analizar un ejemplo de liderazgo, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+| Clase | Tema |
+|---|---|
+| [B20-C01](B20-C01.md) | Liderazgo |
+| [B20-C02](B20-C02.md) | Delegación |
+| [B20-C03](B20-C03.md) | Negociación |
+| [B20-C04](B20-C04.md) | Desacuerdos |
+| [B20-C05](B20-C05.md) | Escalamiento |
+| [B20-C06](B20-C06.md) | Priorización |
+| [B20-C07](B20-C07.md) | Feedback |
+| [B20-C08](B20-C08.md) | Cambio organizacional |
+| [B20-C09](B20-C09.md) | Decisiones difíciles |
+| [B20-C10](B20-C10.md) | Responsabilidad |
 
-## B20-C02 — Delegación
-**Objetivo:** comprender y aplicar delegación en un proceso de selección.
-**Práctica:** analizar un ejemplo de delegación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C03 — Negociación
-**Objetivo:** comprender y aplicar negociación en un proceso de selección.
-**Práctica:** analizar un ejemplo de negociación, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C04 — Desacuerdos
-**Objetivo:** comprender y aplicar desacuerdos en un proceso de selección.
-**Práctica:** analizar un ejemplo de desacuerdos, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C05 — Escalamiento
-**Objetivo:** comprender y aplicar escalamiento en un proceso de selección.
-**Práctica:** analizar un ejemplo de escalamiento, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C06 — Priorización
-**Objetivo:** comprender y aplicar priorización en un proceso de selección.
-**Práctica:** analizar un ejemplo de priorización, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C07 — Feedback
-**Objetivo:** comprender y aplicar feedback en un proceso de selección.
-**Práctica:** analizar un ejemplo de feedback, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C08 — Cambio organizacional
-**Objetivo:** comprender y aplicar cambio organizacional en un proceso de selección.
-**Práctica:** analizar un ejemplo de cambio organizacional, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C09 — Decisiones difíciles
-**Objetivo:** comprender y aplicar decisiones difíciles en un proceso de selección.
-**Práctica:** analizar un ejemplo de decisiones difíciles, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
-
-## B20-C10 — Responsabilidad
-**Objetivo:** comprender y aplicar responsabilidad en un proceso de selección.
-**Práctica:** analizar un ejemplo de responsabilidad, registrar evidencia y explicar su relevancia para un cargo real.
-**Entrega:** una respuesta o ficha de trabajo revisable; identificar supuestos y dudas.
+[← Malla](../README.md)
