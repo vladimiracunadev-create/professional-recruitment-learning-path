@@ -1,0 +1,26 @@
+{
+ "titulo": "De pregunta a uso",
+ "forma": "flow",
+ "items": [
+  [
+   "Decisión",
+   "Qué se hará según lo que se observe"
+  ],
+  [
+   "Demandas",
+   "Tareas del puesto exigibles al ingreso"
+  ],
+  [
+   "Evidencia",
+   "Fuente más cercana a la conducta"
+  ],
+  [
+   "Regla",
+   "Cómo pesa y se combina, definido antes"
+  ],
+  [
+   "Uso y revisión",
+   "Quién ve el resultado y cuándo se revisa"
+  ]
+ ]
+}

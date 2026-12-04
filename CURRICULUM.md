@@ -171,16 +171,16 @@
 
 ### B13 — Evaluaciones psicolaborales
 
-- 🚧 [B13-C01 · Finalidad](01-learning-path/B13/README.md)
-- 🚧 [B13-C02 · Psicometría](01-learning-path/B13/README.md)
-- 🚧 [B13-C03 · Aptitudes](01-learning-path/B13/README.md)
-- 🚧 [B13-C04 · Personalidad](01-learning-path/B13/README.md)
-- 🚧 [B13-C05 · Validez de instrumentos](01-learning-path/B13/README.md)
-- 🚧 [B13-C06 · Fiabilidad](01-learning-path/B13/README.md)
-- 🚧 [B13-C07 · SJT](01-learning-path/B13/README.md)
-- 🚧 [B13-C08 · Assessment center](01-learning-path/B13/README.md)
-- 🚧 [B13-C09 · BARS](01-learning-path/B13/README.md)
-- 🚧 [B13-C10 · Derechos y límites](01-learning-path/B13/README.md)
+- ✅ [B13-C01 · Finalidad](01-learning-path/B13/B13-C01.md)
+- ✅ [B13-C02 · Psicometría](01-learning-path/B13/B13-C02.md)
+- ✅ [B13-C03 · Aptitudes](01-learning-path/B13/B13-C03.md)
+- ✅ [B13-C04 · Personalidad](01-learning-path/B13/B13-C04.md)
+- ✅ [B13-C05 · Validez de instrumentos](01-learning-path/B13/B13-C05.md)
+- ✅ [B13-C06 · Fiabilidad](01-learning-path/B13/B13-C06.md)
+- ✅ [B13-C07 · SJT](01-learning-path/B13/B13-C07.md)
+- ✅ [B13-C08 · Assessment center](01-learning-path/B13/B13-C08.md)
+- ✅ [B13-C09 · BARS](01-learning-path/B13/B13-C09.md)
+- ✅ [B13-C10 · Derechos y límites](01-learning-path/B13/B13-C10.md)
 
 ### B14 — Evaluaciones técnicas
 

@@ -1,0 +1,26 @@
+{
+ "titulo": "Cercanía al trabajo",
+ "forma": "stairs",
+ "items": [
+  [
+   "Capacidad general",
+   "Razonar en tareas muy diversas"
+  ],
+  [
+   "Aptitud específica",
+   "Verbal, numérica, espacial u otra"
+  ],
+  [
+   "Conocimiento",
+   "Dominio de contenidos del oficio"
+  ],
+  [
+   "Muestra",
+   "Tarea representativa con pauta"
+  ],
+  [
+   "Desempeño",
+   "Conducta y resultados en el puesto"
+  ]
+ ]
+}
