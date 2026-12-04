@@ -14,7 +14,7 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B04](B04/README.md) | Autoconocimiento | 🚧 itinerario |
+| [B04](B04/README.md) | Autoconocimiento | ✅ desarrollado |
 | [B07](B07/README.md) | Experiencias profesionales | 🚧 itinerario |
 | [B17](B17/README.md) | CV y marca | 🚧 itinerario |
 | [B21](B21/README.md) | Estrategia de búsqueda de empleo | 🚧 itinerario |

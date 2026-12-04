@@ -135,6 +135,9 @@ def outputs():
     catalog = ["# Fuentes", "", f"Registro verificado el {sources['verificado']}. "
                "Los DOI identifican artículos que pueden requerir suscripción. "
                "Las normas se confirman en su texto oficial vigente.", "",
+               "**Estado de la verificación:** se comprobaron datos bibliográficos (principalmente en Crossref). "
+               "No se leyó el texto completo de todas las obras: lo que cada clase atribuye a una fuente "
+               "está pendiente de revisión experta.", "",
                "| Id | Referencia | Enlace |", "|---|---|---|"]
     catalog += [f"| `{k}` | {v['cita']} | [abrir]({v['url']}) |" for k, v in sorted(sources["fuentes"].items())]
     out[ROOT / "SOURCES.md"] = "\n".join(catalog + [""])

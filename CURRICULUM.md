@@ -50,16 +50,16 @@
 
 ### B04 — Autoconocimiento
 
-- 🚧 [B04-C01 · Historia profesional](01-learning-path/B04/README.md)
-- 🚧 [B04-C02 · Inventario de habilidades](01-learning-path/B04/README.md)
-- 🚧 [B04-C03 · Valores](01-learning-path/B04/README.md)
-- 🚧 [B04-C04 · Intereses](01-learning-path/B04/README.md)
-- 🚧 [B04-C05 · Fortalezas](01-learning-path/B04/README.md)
-- 🚧 [B04-C06 · Debilidades](01-learning-path/B04/README.md)
-- 🚧 [B04-C07 · Logros](01-learning-path/B04/README.md)
-- 🚧 [B04-C08 · Errores](01-learning-path/B04/README.md)
-- 🚧 [B04-C09 · Objetivos](01-learning-path/B04/README.md)
-- 🚧 [B04-C10 · Presentación personal](01-learning-path/B04/README.md)
+- ✅ [B04-C01 · Historia profesional](01-learning-path/B04/B04-C01.md)
+- ✅ [B04-C02 · Inventario de habilidades](01-learning-path/B04/B04-C02.md)
+- ✅ [B04-C03 · Valores](01-learning-path/B04/B04-C03.md)
+- ✅ [B04-C04 · Intereses](01-learning-path/B04/B04-C04.md)
+- ✅ [B04-C05 · Fortalezas](01-learning-path/B04/B04-C05.md)
+- ✅ [B04-C06 · Debilidades](01-learning-path/B04/B04-C06.md)
+- ✅ [B04-C07 · Logros](01-learning-path/B04/B04-C07.md)
+- ✅ [B04-C08 · Errores](01-learning-path/B04/B04-C08.md)
+- ✅ [B04-C09 · Objetivos](01-learning-path/B04/B04-C09.md)
+- ✅ [B04-C10 · Presentación personal](01-learning-path/B04/B04-C10.md)
 
 ### B07 — Experiencias profesionales
 
