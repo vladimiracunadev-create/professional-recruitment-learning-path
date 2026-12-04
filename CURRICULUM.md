@@ -89,16 +89,16 @@
 
 ### B07 — Estrategia de búsqueda de empleo
 
-- 🚧 [B07-C01 · Objetivo profesional](01-learning-path/B07/README.md)
-- 🚧 [B07-C02 · Mercado y demanda](01-learning-path/B07/README.md)
-- 🚧 [B07-C03 · Propuesta de valor](01-learning-path/B07/README.md)
-- 🚧 [B07-C04 · Priorización de vacantes](01-learning-path/B07/README.md)
-- 🚧 [B07-C05 · Redes de contacto](01-learning-path/B07/README.md)
-- 🚧 [B07-C06 · Sistema de seguimiento](01-learning-path/B07/README.md)
-- 🚧 [B07-C07 · Métricas del embudo](01-learning-path/B07/README.md)
-- 🚧 [B07-C08 · Energía y rechazo](01-learning-path/B07/README.md)
-- 🚧 [B07-C09 · Fraudes laborales](01-learning-path/B07/README.md)
-- 🚧 [B07-C10 · Revisión de estrategia](01-learning-path/B07/README.md)
+- ✅ [B07-C01 · Objetivo profesional](01-learning-path/B07/B07-C01.md)
+- ✅ [B07-C02 · Mercado y demanda](01-learning-path/B07/B07-C02.md)
+- ✅ [B07-C03 · Propuesta de valor](01-learning-path/B07/B07-C03.md)
+- ✅ [B07-C04 · Priorización de vacantes](01-learning-path/B07/B07-C04.md)
+- ✅ [B07-C05 · Redes de contacto](01-learning-path/B07/B07-C05.md)
+- ✅ [B07-C06 · Sistema de seguimiento](01-learning-path/B07/B07-C06.md)
+- ✅ [B07-C07 · Métricas del embudo](01-learning-path/B07/B07-C07.md)
+- ✅ [B07-C08 · Energía y rechazo](01-learning-path/B07/B07-C08.md)
+- ✅ [B07-C09 · Fraudes laborales](01-learning-path/B07/B07-C09.md)
+- ✅ [B07-C10 · Revisión de estrategia](01-learning-path/B07/B07-C10.md)
 
 ## Etapa 3 · Responder y comunicar
 

@@ -17,7 +17,7 @@
 | [B04](B04/README.md) | Autoconocimiento | ✅ desarrollado |
 | [B05](B05/README.md) | Experiencias profesionales | ✅ desarrollado |
 | [B06](B06/README.md) | CV y marca | ✅ desarrollado |
-| [B07](B07/README.md) | Estrategia de búsqueda de empleo | 🚧 itinerario |
+| [B07](B07/README.md) | Estrategia de búsqueda de empleo | ✅ desarrollado |
 
 ## Etapa 3 · Responder y comunicar
 

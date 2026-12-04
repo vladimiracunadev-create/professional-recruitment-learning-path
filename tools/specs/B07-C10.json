@@ -1,0 +1,26 @@
+{
+ "titulo": "Revisar la estrategia",
+ "forma": "flow",
+ "items": [
+  [
+   "Evidencia",
+   "Reunir lo planificado, hecho y observado."
+  ],
+  [
+   "Ejecución",
+   "Confirmar que el plan se cumplió."
+  ],
+  [
+   "Diagnóstico",
+   "Separar estrategia y contexto."
+  ],
+  [
+   "Decisión",
+   "Mantener, cambiar, probar o abandonar."
+  ],
+  [
+   "Revisión",
+   "Fijar regla y fecha."
+  ]
+ ]
+}

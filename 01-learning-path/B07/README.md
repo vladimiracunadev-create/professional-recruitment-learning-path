@@ -1,35 +1,18 @@
 # B07 — Estrategia de búsqueda de empleo
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B07-C01 — Objetivo profesional
-**Objetivo:** Definir un foco con criterios de entrada y salida.
-
-## B07-C02 — Mercado y demanda
-**Objetivo:** Contrastar el foco con una muestra de avisos fechada.
-
-## B07-C03 — Propuesta de valor
-**Objetivo:** Conectar evidencia propia con problemas del empleador.
-
-## B07-C04 — Priorización de vacantes
-**Objetivo:** Puntuar ajuste, costo y probabilidad declarando supuestos.
-
-## B07-C05 — Redes de contacto
-**Objetivo:** Pedir información sin presionar ni exagerar vínculos.
-
-## B07-C06 — Sistema de seguimiento
-**Objetivo:** Registrar estados, fechas y próximas acciones.
-
-## B07-C07 — Métricas del embudo
-**Objetivo:** Leer tasas con pocos casos sin sobreinterpretar.
-
-## B07-C08 — Energía y rechazo
-**Objetivo:** Planificar ritmo, apoyo y pausas.
-
-## B07-C09 — Fraudes laborales
-**Objetivo:** Verificar una oferta antes de entregar datos.
-
-## B07-C10 — Revisión de estrategia
-**Objetivo:** Decidir qué mantener, cambiar o abandonar.
+| Clase | Tema |
+|---|---|
+| [B07-C01](B07-C01.md) | Objetivo profesional |
+| [B07-C02](B07-C02.md) | Mercado y demanda |
+| [B07-C03](B07-C03.md) | Propuesta de valor |
+| [B07-C04](B07-C04.md) | Priorización de vacantes |
+| [B07-C05](B07-C05.md) | Redes de contacto |
+| [B07-C06](B07-C06.md) | Sistema de seguimiento |
+| [B07-C07](B07-C07.md) | Métricas del embudo |
+| [B07-C08](B07-C08.md) | Energía y rechazo |
+| [B07-C09](B07-C09.md) | Fraudes laborales |
+| [B07-C10](B07-C10.md) | Revisión de estrategia |
 
 [← Malla](../README.md)
