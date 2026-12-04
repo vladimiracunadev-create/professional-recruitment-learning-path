@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-275-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-290-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 275 de 391 clases desarrolladas (1.159.114 palabras); 7 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **En construcción.** 290 de 391 clases desarrolladas (1.220.463 palabras); 12 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -119,11 +119,11 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B08](01-learning-path/B08/README.md) | Formatos de entrevista | 9 de 10 | formatos, preparación y desarrollo de la entrevista |
-| [B09](01-learning-path/B09/README.md) | Métodos de respuesta | 10 de 12 | estructuras de respuesta y cuándo usar cada una |
-| [B10](01-learning-path/B10/README.md) | Comunicación | 10 de 14 | claridad, escucha, voz y presentación |
-| [B11](01-learning-path/B11/README.md) | Habilidades sociales y autorregulación | 10 de 14 | autocontrol, empatía, asertividad y límites |
-| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | 10 de 14 | cámara, teléfono, video asíncrono y accesibilidad |
+| [B08](01-learning-path/B08/README.md) | Formatos de entrevista | 10 de 10 | formatos, preparación y desarrollo de la entrevista |
+| [B09](01-learning-path/B09/README.md) | Métodos de respuesta | 12 de 12 | estructuras de respuesta y cuándo usar cada una |
+| [B10](01-learning-path/B10/README.md) | Comunicación | 14 de 14 | claridad, escucha, voz y presentación |
+| [B11](01-learning-path/B11/README.md) | Habilidades sociales y autorregulación | 14 de 14 | autocontrol, empatía, asertividad y límites |
+| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | 14 de 14 | cámara, teléfono, video asíncrono y accesibilidad |
 
 ### Etapa 4 · Demostrar en evaluaciones
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 275 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 290 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (275 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (290 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

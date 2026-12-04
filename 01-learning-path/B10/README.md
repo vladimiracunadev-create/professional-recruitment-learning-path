@@ -1,6 +1,6 @@
 # B10 — Comunicación
 
-**Estado: en construcción** · 10 de 14 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
+**Estado: desarrollado** · 14 clases, de lo básico a lo avanzado.
 
 | Clase | Tema | Estado |
 |---|---|---|
@@ -12,10 +12,10 @@
 | [B10-C06](B10-C06.md) | Respuesta de 60 segundos | ✅ |
 | [B10-C07](B10-C07.md) | Respuesta de 90 segundos | ✅ |
 | [B10-C08](B10-C08.md) | Explicación técnica | ✅ |
-| B10-C09 | Comunicación escrita en formularios y chats. Registro, aclaraciones y respuestas escritas durante el proceso. | 🚧 |
-| B10-C10 | Presentación oral preparada. Exponer un tema asignado y responder. | 🚧 |
-| B10-C11 | Explicar a usuarios, pacientes, apoderados o clientes. Verificar comprensión al informar a quien depende de ello. | 🚧 |
-| B10-C12 | Traspaso de turno e información operativa. Entregar estado, pendientes y riesgos con acuse. | 🚧 |
+| [B10-C09](B10-C09.md) | Comunicación escrita en formularios y chats | ✅ |
+| [B10-C10](B10-C10.md) | Presentación oral preparada | ✅ |
+| [B10-C11](B10-C11.md) | Explicar a usuarios, pacientes, apoderados o clientes | ✅ |
+| [B10-C12](B10-C12.md) | Traspaso de turno e información operativa | ✅ |
 | [B10-C13](B10-C13.md) | Escucha de repreguntas | ✅ |
 | [B10-C14](B10-C14.md) | Retroalimentación | ✅ |
 

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Árbol de salidas honestas cuando falta el ejemplo o no se puede contar, y cómo puntúa cada una</title>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Árbol de salidas honestas</text>
+<g stroke="#57606a" stroke-width="2" fill="none">
+<path d="M450 98V120H235V142M450 120H665V142"/>
+<path d="M235 194V220H100V280M235 220H280V280"/>
+<path d="M665 194V220H550V280M665 220H780V280"/>
+</g>
+<g fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5">
+<rect x="310" y="50" width="280" height="48" rx="8"/>
+<rect x="115" y="142" width="240" height="52" rx="8"/>
+<rect x="545" y="142" width="240" height="52" rx="8"/>
+</g>
+<g text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">
+<text x="450" y="79">¿Viví un episodio así?</text>
+<text x="235" y="173">Sí: ¿puedo contarlo?</text>
+<text x="665" y="173">No: ¿hay algo análogo?</text>
+</g>
+<g font-size="12" fill="#57606a" text-anchor="middle">
+<text x="100" y="244" dx="48">Sí, entero</text><text x="280" y="244" dx="42">Solo en parte</text>
+<text x="550" y="244" dx="20">Sí</text><text x="780" y="244" dx="20">No</text>
+</g>
+<g fill="#fff" stroke-width="2">
+<rect x="20" y="280" width="160" height="150" rx="8" stroke="#1a7f5a"/>
+<rect x="200" y="280" width="160" height="150" rx="8" stroke="#1f6feb"/>
+<rect x="470" y="280" width="160" height="150" rx="8" stroke="#6e40c9"/>
+<rect x="700" y="280" width="160" height="150" rx="8" stroke="#b35900"/>
+</g>
+<g text-anchor="middle" font-size="14" font-weight="700">
+<text x="100" y="306" fill="#1a7f5a">Relato propio</text>
+<text x="280" y="306" fill="#1f6feb">Relato con reserva</text>
+<text x="550" y="306" fill="#6e40c9">Análogo declarado</text>
+<text x="780" y="306" fill="#b35900">Hipótesis o "no"</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#1f2328">
+<text x="100" y="336">Puntúa con las</text><text x="100" y="353">anclas completas</text>
+<text x="280" y="336">Anclas completas</text><text x="280" y="353">si la conducta</text><text x="280" y="370">se entiende</text>
+<text x="550" y="336">Puntúa la conducta</text><text x="550" y="353">y anota cuánto</text><text x="550" y="370">se aleja del caso</text>
+<text x="780" y="336">Hipótesis: escala</text><text x="780" y="353">aparte de criterio</text><text x="780" y="376">"No": sin evidencia,</text><text x="780" y="393">que no es nota baja</text>
+</g>
+<text x="190" y="456" text-anchor="middle" font-size="12" fill="#57606a">Si no puedes contar nada: pasa a la rama del análogo.</text>
+<rect x="450" y="441" width="430" height="40" rx="8" fill="#fff" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="665" y="466" text-anchor="middle" font-size="13" font-weight="700" fill="#cf222e">Inventar queda fuera del árbol</text>
+</svg>

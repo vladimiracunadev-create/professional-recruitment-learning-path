@@ -1,6 +1,6 @@
 # B09 — Métodos de respuesta
 
-**Estado: en construcción** · 10 de 12 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
+**Estado: desarrollado** · 12 clases, de lo básico a lo avanzado.
 
 | Clase | Tema | Estado |
 |---|---|---|
@@ -14,7 +14,7 @@
 | [B09-C08](B09-C08.md) | 5W2H | ✅ |
 | [B09-C09](B09-C09.md) | BEI (Behavioral Event Interview) | ✅ |
 | [B09-C10](B09-C10.md) | CIT (técnica de incidentes críticos) | ✅ |
-| B09-C11 | Motivación, por qué esta organización, salida y futuro. Responder preguntas sin episodio con hechos y límites. | 🚧 |
-| B09-C12 | Cuando no tienes el ejemplo o no puedes contarlo. Caso análogo, hipotético rotulado o reserva. | 🚧 |
+| [B09-C11](B09-C11.md) | Motivación, por qué esta organización, salida y futuro | ✅ |
+| [B09-C12](B09-C12.md) | Cuando no tienes el ejemplo o no puedes contarlo | ✅ |
 
 [← Malla](../README.md)

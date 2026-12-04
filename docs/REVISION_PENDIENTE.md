@@ -43,3 +43,15 @@ Corrige la clase, anota la fecha y la fuente consultada, y quita aquí el punto 
 | B07-C07 | La Dirección del Trabajo indica 12 cotizaciones para el Fondo Solidario; la ley, la AFC y la Superintendencia indican 10. Los porcentajes de 50 % provienen solo de una noticia de 2021. No se leyó el reglamento sobre causas justificadas. Revisar la versión de la Ley 19.728 que rige desde abril de 2027. |
 | B07-C13, B07-C14 | Varias fuentes solo en resumen; sin revisión de jurisprudencia. No hay evidencia sobre qué estrategia de discreción o de extensión de plazo funciona mejor. |
 
+## Clases nuevas de B08 a B12
+La mayoría de las fuentes de estas clases se leyó en resumen o procesada por una herramienta intermedia, no en texto completo.
+
+| Clase | Pendiente |
+|---|---|
+| B08-C07 | No cita normas de seguridad en visitas ni de cobertura de accidentes; las reglas son criterio propio. La atribución a Campion y colegas (1997) no se reabrió. |
+| B09-C11, B09-C12 | Dos fuentes son sustitutos débiles (un reportaje divulgativo y un documento de trabajo preliminar): reemplazarlas por los artículos originales. B09-C12 no cita normas sobre información reservada. |
+| B10-C09, B10-C11 | Sin evidencia específica sobre chats de selección; no se pudo leer la norma chilena sobre información a pacientes. |
+| B11-C03 | Confirmar la vigencia de la línea *4141 (fuente de 2023). |
+| B11-C11, B11-C12 | El protocolo de la Ley 21.643 se resumió desde extractos; B11-C12 no trata normas chilenas sobre protección a denunciantes. |
+| B12-C09, B12-C11, B12-C13, B12-C14 | Datos y estudios de otros países o contextos educativos; no se verificaron normas chilenas nuevas. |
+

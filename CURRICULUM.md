@@ -122,7 +122,7 @@
 - ✅ [B08-C04 · Entrevista conductual](01-learning-path/B08/B08-C04.md)
 - ✅ [B08-C05 · Entrevista situacional](01-learning-path/B08/B08-C05.md)
 - ✅ [B08-C06 · Panel](01-learning-path/B08/B08-C06.md)
-- 🚧 [B08-C07 · Entrevista presencial y visita al lugar de trabajo](01-learning-path/B08/README.md)
+- ✅ [B08-C07 · Entrevista presencial y visita al lugar de trabajo](01-learning-path/B08/B08-C07.md)
 - ✅ [B08-C08 · Escucha activa](01-learning-path/B08/B08-C08.md)
 - ✅ [B08-C09 · Repreguntas: cómo formularlas](01-learning-path/B08/B08-C09.md)
 - ✅ [B08-C10 · Cierre](01-learning-path/B08/B08-C10.md)
@@ -139,8 +139,8 @@
 - ✅ [B09-C08 · 5W2H](01-learning-path/B09/B09-C08.md)
 - ✅ [B09-C09 · Entrevista de incidentes conductuales (BEI)](01-learning-path/B09/B09-C09.md)
 - ✅ [B09-C10 · Técnica de incidentes críticos (CIT)](01-learning-path/B09/B09-C10.md)
-- 🚧 [B09-C11 · Motivación, por qué esta organización, salida y futuro](01-learning-path/B09/README.md)
-- 🚧 [B09-C12 · Cuando no tienes el ejemplo o no puedes contarlo](01-learning-path/B09/README.md)
+- ✅ [B09-C11 · Motivación, por qué esta organización, salida y futuro](01-learning-path/B09/B09-C11.md)
+- ✅ [B09-C12 · Cuando no tienes el ejemplo o no puedes contarlo](01-learning-path/B09/B09-C12.md)
 
 ### B10 — Comunicación
 
@@ -152,10 +152,10 @@
 - ✅ [B10-C06 · Respuesta de 60 segundos](01-learning-path/B10/B10-C06.md)
 - ✅ [B10-C07 · Respuesta de 90 segundos](01-learning-path/B10/B10-C07.md)
 - ✅ [B10-C08 · Explicación técnica](01-learning-path/B10/B10-C08.md)
-- 🚧 [B10-C09 · Comunicación escrita en formularios y chats](01-learning-path/B10/README.md)
-- 🚧 [B10-C10 · Presentación oral preparada](01-learning-path/B10/README.md)
-- 🚧 [B10-C11 · Explicar a usuarios, pacientes, apoderados o clientes](01-learning-path/B10/README.md)
-- 🚧 [B10-C12 · Traspaso de turno e información operativa](01-learning-path/B10/README.md)
+- ✅ [B10-C09 · Comunicación escrita en formularios y chats](01-learning-path/B10/B10-C09.md)
+- ✅ [B10-C10 · Presentación oral preparada](01-learning-path/B10/B10-C10.md)
+- ✅ [B10-C11 · Explicar a usuarios, pacientes, apoderados o clientes](01-learning-path/B10/B10-C11.md)
+- ✅ [B10-C12 · Traspaso de turno e información operativa](01-learning-path/B10/B10-C12.md)
 - ✅ [B10-C13 · Escucha de repreguntas](01-learning-path/B10/B10-C13.md)
 - ✅ [B10-C14 · Retroalimentación](01-learning-path/B10/B10-C14.md)
 
@@ -163,7 +163,7 @@
 
 - ✅ [B11-C01 · Autocontrol](01-learning-path/B11/B11-C01.md)
 - ✅ [B11-C02 · Empatía](01-learning-path/B11/B11-C02.md)
-- 🚧 [B11-C03 · Ansiedad ante la evaluación](01-learning-path/B11/README.md)
+- ✅ [B11-C03 · Ansiedad ante la evaluación](01-learning-path/B11/B11-C03.md)
 - ✅ [B11-C04 · Frustración](01-learning-path/B11/B11-C04.md)
 - ✅ [B11-C05 · Resiliencia](01-learning-path/B11/B11-C05.md)
 - ✅ [B11-C06 · Tolerancia a la presión](01-learning-path/B11/B11-C06.md)
@@ -171,9 +171,9 @@
 - ✅ [B11-C08 · Límites](01-learning-path/B11/B11-C08.md)
 - ✅ [B11-C09 · Adaptación](01-learning-path/B11/B11-C09.md)
 - ✅ [B11-C10 · Colaboración](01-learning-path/B11/B11-C10.md)
-- 🚧 [B11-C11 · Personas alteradas y reclamos del público](01-learning-path/B11/README.md)
-- 🚧 [B11-C12 · Integridad cotidiana bajo presión social](01-learning-path/B11/README.md)
-- 🚧 [B11-C13 · Trabajar con diferencias culturales, generacionales y de idioma](01-learning-path/B11/README.md)
+- ✅ [B11-C11 · Personas alteradas y reclamos del público](01-learning-path/B11/B11-C11.md)
+- ✅ [B11-C12 · Integridad cotidiana bajo presión social](01-learning-path/B11/B11-C12.md)
+- ✅ [B11-C13 · Trabajar con diferencias culturales, generacionales y de idioma](01-learning-path/B11/B11-C13.md)
 - ✅ [B11-C14 · Reflexión](01-learning-path/B11/B11-C14.md)
 
 ### B12 — Entrevistas remotas y accesibles
@@ -186,12 +186,12 @@
 - ✅ [B12-C06 · Video asíncrono](01-learning-path/B12/B12-C06.md)
 - ✅ [B12-C07 · Panel de entrevistadores en línea](01-learning-path/B12/B12-C07.md)
 - ✅ [B12-C08 · Pantalla compartida](01-learning-path/B12/B12-C08.md)
-- 🚧 [B12-C09 · Postular con teléfono, poca conectividad o sin espacio propio](01-learning-path/B12/README.md)
+- ✅ [B12-C09 · Postular con teléfono, poca conectividad o sin espacio propio](01-learning-path/B12/B12-C09.md)
 - ✅ [B12-C10 · Ajustes de accesibilidad](01-learning-path/B12/B12-C10.md)
-- 🚧 [B12-C11 · Entrevista con intérprete de señas o de lengua](01-learning-path/B12/README.md)
+- ✅ [B12-C11 · Entrevista con intérprete de señas o de lengua](01-learning-path/B12/B12-C11.md)
 - ✅ [B12-C12 · Entrevista en otro idioma](01-learning-path/B12/B12-C12.md)
-- 🚧 [B12-C13 · Entrevista híbrida](01-learning-path/B12/README.md)
-- 🚧 [B12-C14 · Evaluaciones en línea supervisadas](01-learning-path/B12/README.md)
+- ✅ [B12-C13 · Entrevista híbrida](01-learning-path/B12/B12-C13.md)
+- ✅ [B12-C14 · Evaluaciones en línea supervisadas](01-learning-path/B12/B12-C14.md)
 
 ## Etapa 4 · Demostrar en evaluaciones
 

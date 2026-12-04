@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Cuatro familias de preguntas sin episodio, con la evidencia que admite cada una y su límite</title>
+<rect width="900" height="400" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Cuatro familias, cuatro tipos de evidencia</text>
+<g fill="#f6f8fa" stroke-width="2">
+<rect x="20" y="56" width="203" height="320" rx="8" stroke="#1f6feb"/>
+<rect x="239" y="56" width="203" height="320" rx="8" stroke="#6e40c9"/>
+<rect x="458" y="56" width="203" height="320" rx="8" stroke="#b35900"/>
+<rect x="677" y="56" width="203" height="320" rx="8" stroke="#1a7f5a"/>
+</g>
+<g text-anchor="middle" font-size="16" font-weight="700">
+<text x="121" y="86" fill="#1f6feb">El trabajo</text>
+<text x="340" y="86" fill="#6e40c9">La organización</text>
+<text x="559" y="86" fill="#b35900">La salida</text>
+<text x="778" y="86" fill="#1a7f5a">El futuro</text>
+</g>
+<g text-anchor="middle" font-size="13" fill="#1f2328">
+<text x="121" y="116">¿Por qué este cargo?</text>
+<text x="340" y="116">¿Por qué nosotros?</text>
+<text x="559" y="116">¿Por qué dejó o deja?</text>
+<text x="778" y="116">¿Dónde se ve?</text>
+</g>
+<g stroke="#d0d7de"><path d="M36 136H207M255 136H426M474 136H645M693 136H864M36 262H207M255 262H426M474 262H645M693 262H864"/></g>
+<g text-anchor="middle" font-size="12" font-weight="700" fill="#57606a">
+<text x="121" y="160">EVIDENCIA QUE ADMITE</text><text x="340" y="160">EVIDENCIA QUE ADMITE</text><text x="559" y="160">EVIDENCIA QUE ADMITE</text><text x="778" y="160">EVIDENCIA QUE ADMITE</text>
+<text x="121" y="286">LÍMITE QUE SE DECLARA</text><text x="340" y="286">LÍMITE QUE SE DECLARA</text><text x="559" y="286">LÍMITE QUE SE DECLARA</text><text x="778" y="286">LÍMITE QUE SE DECLARA</text>
+</g>
+<g text-anchor="middle" font-size="13" fill="#1f2328">
+<text x="121" y="188">Tareas del aviso</text><text x="121" y="206">unidas a algo que</text><text x="121" y="224">hiciste o buscaste</text>
+<text x="340" y="188">Datos públicos</text><text x="340" y="206">con fuente y</text><text x="340" y="224">conversaciones</text>
+<text x="559" y="188">Hechos propios,</text><text x="559" y="206">qué decidiste y</text><text x="559" y="224">qué cambió</text>
+<text x="778" y="188">Dirección y</text><text x="778" y="206">pasos que ya</text><text x="778" y="224">has dado</text>
+<text x="121" y="316">Lo que aún no</text><text x="121" y="334">conoces del puesto</text>
+<text x="340" y="316">No la conoces</text><text x="340" y="334">por dentro</text>
+<text x="559" y="316">Lo reservado o</text><text x="559" y="334">ajeno no se cuenta</text>
+<text x="778" y="316">No se garantiza</text><text x="778" y="334">la permanencia</text>
+</g>
+</svg>

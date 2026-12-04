@@ -23,11 +23,11 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B08](B08/README.md) | Formatos de entrevista | 🟡 parcial |
-| [B09](B09/README.md) | Métodos de respuesta | 🟡 parcial |
-| [B10](B10/README.md) | Comunicación | 🟡 parcial |
-| [B11](B11/README.md) | Habilidades sociales y autorregulación | 🟡 parcial |
-| [B12](B12/README.md) | Entrevistas remotas y accesibles | 🟡 parcial |
+| [B08](B08/README.md) | Formatos de entrevista | ✅ desarrollado |
+| [B09](B09/README.md) | Métodos de respuesta | ✅ desarrollado |
+| [B10](B10/README.md) | Comunicación | ✅ desarrollado |
+| [B11](B11/README.md) | Habilidades sociales y autorregulación | ✅ desarrollado |
+| [B12](B12/README.md) | Entrevistas remotas y accesibles | ✅ desarrollado |
 
 ## Etapa 4 · Demostrar en evaluaciones
 

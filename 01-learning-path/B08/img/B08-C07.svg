@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Plano de recorrido de una visita, de la puerta a la salida, con seis puntos de control</title>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Recorrido de la visita y sus puntos de control</text>
+<rect x="20" y="52" width="860" height="360" fill="none" stroke="#57606a" stroke-width="3"/>
+<line x1="307" y1="52" x2="307" y2="412" stroke="#d0d7de" stroke-width="2"/>
+<line x1="594" y1="52" x2="594" y2="412" stroke="#d0d7de" stroke-width="2"/>
+<line x1="20" y1="232" x2="880" y2="232" stroke="#d0d7de" stroke-width="2"/>
+<g fill="none" stroke="#1f6feb" stroke-width="4" stroke-dasharray="8 6">
+<path d="M260 105H345M547 105H632M737 200V262M632 372H547M345 372H260"/>
+</g>
+<g fill="#1f6feb">
+<path d="M357 105l-14-7v14zM644 105l-14-7v14zM737 274l-7-14h14zM535 372l14-7v14zM248 372l14-7v14z"/>
+</g>
+<g font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">
+<text x="145" y="86">1. Antes de salir</text><text x="450" y="86">2. Puerta y portería</text><text x="737" y="86">3. Espera</text>
+<text x="737" y="300">4. Sala de entrevista</text><text x="450" y="300">5. Zona de trabajo</text><text x="145" y="300">6. Salida</text>
+</g>
+<g font-size="13" fill="#1f2328" text-anchor="middle">
+<text x="145" y="144">¿Sé dónde, con quién,</text><text x="145" y="162">cuánto dura y qué llevo?</text>
+<text x="450" y="144">¿Me esperan y puedo</text><text x="450" y="162">entrar sin barreras?</text>
+<text x="737" y="144">¿Sé cuánto tardará y</text><text x="737" y="162">dónde está el baño?</text>
+<text x="737" y="338">¿Oigo, veo y hay</text><text x="737" y="356">privacidad?</text>
+<text x="450" y="338">¿Conozco las reglas, uso</text><text x="450" y="356">protección y voy con alguien?</text>
+<text x="145" y="338">¿Quedaron claros los pasos</text><text x="145" y="356">y el canal de contacto?</text>
+</g>
+<g font-size="12" fill="#57606a" text-anchor="middle">
+<text x="145" y="200">Si no: preguntar</text><text x="450" y="200">Si no: llamar al anfitrión</text><text x="670" y="200">Si no: pedir plazo</text>
+<text x="737" y="398">Si no: cambiar de sala</text><text x="450" y="398">Si no: no entrar</text><text x="145" y="398">Si no: pedirlos por escrito</text>
+</g>
+<text x="450" y="446" text-anchor="middle" font-size="13" fill="#b35900">Un punto sin resolver se atiende o se reprograma; no se cruza por inercia.</text>
+</svg>
