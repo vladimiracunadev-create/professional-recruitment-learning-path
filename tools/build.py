@@ -146,10 +146,12 @@ def outputs():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     readme = re.sub(r"desarrolladas-\d+-", f"desarrolladas-{len(developed)}-", readme)
     blocks = ", ".join(sorted(done))
-    note = (f"> **En construcción.** Desarrollados: {blocks} ({len(developed)} clases, {words:,} palabras). "
-            "El resto es itinerario: tema y objetivo, sin desarrollo todavía.").replace(",", ",")
+    miles = f"{words:,}".replace(",", ".")
+    note = (f"> **En construcción.** Desarrollados: {blocks} ({len(developed)} clases, {miles} palabras). "
+            "El resto es itinerario: tema y objetivo, sin desarrollo todavía.")
     if len(developed) == len(rows):
-        note = f"> **Completo.** {len(developed)} clases desarrolladas, {words:,} palabras."
+        note = (f"> **Completo.** {len(developed)} clases desarrolladas, {miles} palabras. "
+                "Falta la [revisión experta](docs/REVISION_PENDIENTE.md).")
     out[ROOT / "README.md"] = re.sub(r"> \*\*(En construcción|Completo)\.\*\*.*", note, readme)
     return out
 

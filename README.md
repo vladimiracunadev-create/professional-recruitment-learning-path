@@ -36,7 +36,7 @@
 > Material formativo. No es asesoría legal ni una herramienta para decidir contrataciones, y no concede certificación. Los ejemplos son ficticios.
 
 > [!NOTE]
-> **Completo.** 263 clases desarrolladas, 1,097,521 palabras.
+> **Completo.** 263 clases desarrolladas, 1.097.521 palabras. Falta la [revisión experta](docs/REVISION_PENDIENTE.md).
 
 ## Qué sí y qué no
 | Sí | No |

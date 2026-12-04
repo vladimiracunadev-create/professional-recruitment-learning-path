@@ -1,4 +1,8 @@
 # Cambios
+## Sin publicar
+- Desarrollados los 26 bloques (263 clases).
+- Lista de [revisión pendiente](docs/REVISION_PENDIENTE.md).
+
 ## 0.2.0
 - Desarrollo progresivo de bloques con clases de 3.000+ palabras y diagramas SVG.
 - Malla ampliada a 26 bloques.
