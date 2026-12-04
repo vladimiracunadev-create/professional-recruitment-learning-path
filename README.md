@@ -93,16 +93,6 @@ Las fuentes se guardan como datos auditables, no como bibliografía decorativa. 
 Los datos bibliográficos se consultaron principalmente en Crossref. Una fuente asignada **no demuestra**
 que cada afirmación esté sustentada por ella: esa revisión está pendiente.
 
-## 🔗 Ecosistema y fronteras
-
-Este repositorio enseña a **prepararse, demostrar y decidir** en procesos de selección. No sustituye el
-estudio de una disciplina:
-
-| Repositorio | Responsabilidad |
-|---|---|
-| [modern-software-engineering-program](https://github.com/vladimiracunadev-create/modern-software-engineering-program) | aprender ingeniería de software en profundidad |
-| este programa | explicar y defender esa capacidad con evidencia en una selección |
-
 ## 🗂️ Los 26 bloques, numerados de B01 a B26
 
 La numeración sigue el orden de estudio, sin saltos entre etapas.
