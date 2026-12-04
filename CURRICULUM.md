@@ -279,16 +279,16 @@
 
 ### B21 — IA y selección
 
-- 🚧 [B21-C01 · IA como apoyo](01-learning-path/B21/README.md)
-- 🚧 [B21-C02 · Prompts](01-learning-path/B21/README.md)
-- 🚧 [B21-C03 · Verificación](01-learning-path/B21/README.md)
-- 🚧 [B21-C04 · Alucinaciones](01-learning-path/B21/README.md)
-- 🚧 [B21-C05 · Privacidad](01-learning-path/B21/README.md)
-- 🚧 [B21-C06 · Sesgos](01-learning-path/B21/README.md)
-- 🚧 [B21-C07 · Transparencia](01-learning-path/B21/README.md)
-- 🚧 [B21-C08 · Simulación](01-learning-path/B21/README.md)
-- 🚧 [B21-C09 · Evaluación pedagógica](01-learning-path/B21/README.md)
-- 🚧 [B21-C10 · Control humano](01-learning-path/B21/README.md)
+- ✅ [B21-C01 · IA como apoyo](01-learning-path/B21/B21-C01.md)
+- ✅ [B21-C02 · Prompts](01-learning-path/B21/B21-C02.md)
+- ✅ [B21-C03 · Verificación](01-learning-path/B21/B21-C03.md)
+- ✅ [B21-C04 · Alucinaciones](01-learning-path/B21/B21-C04.md)
+- ✅ [B21-C05 · Privacidad](01-learning-path/B21/B21-C05.md)
+- ✅ [B21-C06 · Sesgos](01-learning-path/B21/B21-C06.md)
+- ✅ [B21-C07 · Transparencia](01-learning-path/B21/B21-C07.md)
+- ✅ [B21-C08 · Simulación](01-learning-path/B21/B21-C08.md)
+- ✅ [B21-C09 · Evaluación pedagógica](01-learning-path/B21/B21-C09.md)
+- ✅ [B21-C10 · Control humano](01-learning-path/B21/B21-C10.md)
 
 ### B22 — Diseño de selección
 

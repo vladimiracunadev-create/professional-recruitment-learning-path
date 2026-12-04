@@ -1,0 +1,10 @@
+{
+  "b21b_aiact": {"cita": "Unión Europea. Reglamento (UE) 2024/1689, Reglamento de Inteligencia Artificial (DO L de 12-07-2024). Texto de la Oficina de Publicaciones, consultado el 04-12-2026.", "url": "http://data.europa.eu/eli/reg/2024/1689/oj"},
+  "b21b_omnibus": {"cita": "Unión Europea. Reglamento (UE) 2026/1744, Ómnibus digital sobre IA, que modifica el Reglamento (UE) 2024/1689 (DO L de 24-07-2026). Consultado el 04-12-2026.", "url": "http://data.europa.eu/eli/reg/2026/1744/oj"},
+  "b21b_l21719do": {"cita": "Chile. Ley 21.719, publicación en el Diario Oficial del 13-12-2024. Consultada el 04-12-2026.", "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/13/44023/01/2583630.pdf"},
+  "b21b_l21855do": {"cita": "Chile. Ley 21.855, modifica la Ley 21.719, Diario Oficial del 23-11-2026. Consultada el 04-12-2026.", "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"},
+  "b21b_obermeyer2019": {"cita": "Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. Science, 366(6464), 447–453.", "url": "https://doi.org/10.1126/science.aax2342"},
+  "b21b_chouldechova2017": {"cita": "Chouldechova, A. (2017). Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. Big Data, 5(2), 153–163.", "url": "https://doi.org/10.1089/big.2016.0047"},
+  "b21b_newman2020": {"cita": "Newman, D. T., Fast, N. J., & Harmon, D. J. (2020). When eliminating bias isn't fair: Algorithmic reductionism and procedural justice in human resource decisions. Organizational Behavior and Human Decision Processes, 160, 149–167.", "url": "https://doi.org/10.1016/j.obhdp.2020.03.008"},
+  "b21b_acikgoz2020": {"cita": "Acikgoz, Y., Davison, K. H., Compagnone, M., & Laske, M. (2020). Justice perceptions of artificial intelligence in selection. International Journal of Selection and Assessment, 28(4), 399–416.", "url": "https://doi.org/10.1111/ijsa.12306"}
+}

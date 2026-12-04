@@ -1,0 +1,11 @@
+{
+  "b21a_nist_ai600": {"cita": "National Institute of Standards and Technology. (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1).", "url": "https://doi.org/10.6028/NIST.AI.600-1"},
+  "b21a_unesco2023": {"cita": "Miao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO.", "url": "https://doi.org/10.54675/EWZM9535"},
+  "b21a_parasuraman1997": {"cita": "Parasuraman, R., & Riley, V. (1997). Humans and automation: Use, misuse, disuse, abuse. Human Factors, 39(2), 230–253.", "url": "https://doi.org/10.1518/001872097778543886"},
+  "b21a_lee2004": {"cita": "Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. Human Factors, 46(1), 50–80.", "url": "https://doi.org/10.1518/hfes.46.1.50_30392"},
+  "b21a_liu2023": {"cita": "Liu, P., Yuan, W., Fu, J., Jiang, Z., Hayashi, H., & Neubig, G. (2023). Pre-train, prompt, and predict: A systematic survey of prompting methods in natural language processing. ACM Computing Surveys, 55(9), 1–35.", "url": "https://doi.org/10.1145/3560815"},
+  "b21a_wineburg2019": {"cita": "Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Teachers College Record, 121(11), 1–40.", "url": "https://doi.org/10.1177/016146811912101102"},
+  "b21a_gao2023": {"cita": "Gao, T., Yen, H., Yu, J., & Chen, D. (2023). Enabling large language models to generate text with citations. Proceedings of EMNLP 2023, 6465–6488.", "url": "https://doi.org/10.18653/v1/2023.emnlp-main.398"},
+  "b21a_maynez2020": {"cita": "Maynez, J., Narayan, S., Bohnet, B., & McDonald, R. (2020). On faithfulness and factuality in abstractive summarization. Proceedings of ACL 2020, 1906–1919.", "url": "https://doi.org/10.18653/v1/2020.acl-main.173"},
+  "b21a_farquhar2024": {"cita": "Farquhar, S., Kossen, J., Kuhn, L., & Gal, Y. (2024). Detecting hallucinations in large language models using semantic entropy. Nature, 630, 625–630.", "url": "https://doi.org/10.1038/s41586-024-07421-0"}
+}
