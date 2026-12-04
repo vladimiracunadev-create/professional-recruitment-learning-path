@@ -1,0 +1,79 @@
+{
+ "B01": {"titulo": "Fundamentos del reclutamiento", "desde": 11, "clases": [
+  ["Validez y fiabilidad", "Juzgar la calidad de una evaluación."],
+  ["Equidad, accesibilidad y datos personales", "Auditar un proceso justo."],
+  ["Oferta, negociación e incorporación", "Cerrar el ciclo y empezar bien."]
+ ]},
+ "B21": {"titulo": "Estrategia de búsqueda de empleo", "desde": 1, "clases": [
+  ["Objetivo profesional", "Definir un foco con criterios de entrada y salida."],
+  ["Mercado y demanda", "Contrastar el foco con una muestra de avisos fechada."],
+  ["Propuesta de valor", "Conectar evidencia propia con problemas del empleador."],
+  ["Priorización de vacantes", "Puntuar ajuste, costo y probabilidad declarando supuestos."],
+  ["Redes de contacto", "Pedir información sin presionar ni exagerar vínculos."],
+  ["Sistema de seguimiento", "Registrar estados, fechas y próximas acciones."],
+  ["Métricas del embudo", "Leer tasas con pocos casos sin sobreinterpretar."],
+  ["Energía y rechazo", "Planificar ritmo, apoyo y pausas."],
+  ["Fraudes laborales", "Verificar una oferta antes de entregar datos."],
+  ["Revisión de estrategia", "Decidir qué mantener, cambiar o abandonar."]
+ ]},
+ "B22": {"titulo": "Entrevistas remotas y accesibles", "desde": 1, "clases": [
+  ["Preparación técnica", "Probar conexión, audio y plan de respaldo."],
+  ["Presencia en cámara", "Comunicar con claridad sin actuar un personaje."],
+  ["Entrevista telefónica", "Estructurar respuestas sin apoyo visual."],
+  ["Video asíncrono", "Responder con límite de tiempo y criterios visibles."],
+  ["Panel de entrevistadores", "Distribuir la atención y registrar preguntas."],
+  ["Pantalla compartida", "Mostrar trabajo sin exponer información ajena."],
+  ["Ajustes de accesibilidad", "Solicitar y ofrecer apoyos proporcionales."],
+  ["Entrevista en otro idioma", "Pedir aclaraciones y reformular con precisión."],
+  ["Interrupciones y fallas", "Recuperar la conversación con calma."],
+  ["Simulación remota", "Integrar y autoevaluar con una rúbrica."]
+ ]},
+ "B23": {"titulo": "Remuneración y negociación", "desde": 1, "clases": [
+  ["Componentes de la compensación", "Distinguir fijo, variable y beneficios."],
+  ["Bruto y líquido", "Estimar el líquido citando reglas vigentes."],
+  ["Investigación de rangos", "Triangular fuentes y declarar su fecha."],
+  ["Piso, objetivo y alternativa", "Fijar límites antes de conversar."],
+  ["Preguntar y anclar", "Proponer rangos justificados."],
+  ["Concesiones", "Intercambiar condiciones según prioridad."],
+  ["Oferta por escrito", "Revisar coherencia entre lo hablado y lo escrito."],
+  ["Contraofertas", "Evaluar consecuencias antes de responder."],
+  ["Declinar", "Cerrar sin dañar la relación."],
+  ["Simulación de negociación", "Practicar y revisar concesiones."]
+ ]},
+ "B24": {"titulo": "Incorporación y primeros 90 días", "desde": 1, "clases": [
+  ["Antes del primer día", "Preparar documentos y expectativas."],
+  ["Expectativas con la jefatura", "Acordar resultados y frecuencia de revisión."],
+  ["Mapa de personas y sistemas", "Entender dependencias antes de proponer."],
+  ["Aprender el dominio", "Registrar preguntas y decisiones."],
+  ["Primeras contribuciones", "Elegir mejoras pequeñas y reversibles."],
+  ["Pedir ayuda", "Plantear dudas con contexto e intentos."],
+  ["Retroalimentación", "Solicitarla y convertirla en acciones."],
+  ["Errores tempranos", "Informar, contener y aprender."],
+  ["Señales de desajuste", "Distinguir adaptación de problema estructural."],
+  ["Revisión de 90 días", "Presentar evidencia y siguiente plan."]
+ ]},
+ "B25": {"titulo": "Derechos, ética e integridad", "desde": 1, "clases": [
+  ["Marco antidiscriminación", "Ubicar las normas vigentes y sus límites."],
+  ["Datos personales", "Identificar finalidad, plazo y derechos."],
+  ["Preguntas improcedentes", "Responder sin perder el control."],
+  ["Veracidad del currículum", "Separar resumir de inventar."],
+  ["Confidencialidad", "Anonimizar experiencias reales."],
+  ["Referencias y verificaciones", "Pedir consentimiento y alcance."],
+  ["Propiedad de las tareas", "Acordar el uso de entregables."],
+  ["Uso de IA al postular", "Declarar apoyo y verificar cada afirmación."],
+  ["Canales de reclamo", "Documentar y acudir a la instancia correcta."],
+  ["Dilemas éticos", "Decidir y justificar casos ambiguos."]
+ ]},
+ "B26": {"titulo": "Transiciones de carrera", "desde": 1, "clases": [
+  ["Primer empleo", "Mostrar evidencia de estudios y proyectos."],
+  ["Cambio de área", "Traducir competencias transferibles."],
+  ["Pausas laborales", "Explicarlas con honestidad y sin datos de más."],
+  ["Reconversión tecnológica", "Diseñar un portafolio verificable."],
+  ["Trayectoria senior", "Seleccionar evidencia pertinente."],
+  ["Trabajo independiente", "Presentar encargos y resultados."],
+  ["Retorno tras un despido", "Narrar hechos y aprendizaje."],
+  ["Promoción interna", "Demostrar preparación para otro nivel."],
+  ["Trabajo internacional", "Verificar requisitos y condiciones en fuentes oficiales."],
+  ["Plan de evolución", "Revisar metas y evidencia cada trimestre."]
+ ]}
+}

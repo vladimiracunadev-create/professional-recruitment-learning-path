@@ -1,0 +1,962 @@
+[
+  {
+    "id": "Q001",
+    "competencia": "Pensamiento analítico",
+    "pregunta": "Cuénteme una experiencia real que demuestre pensamiento analítico.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q002",
+    "competencia": "Pensamiento analítico",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar pensamiento analítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q003",
+    "competencia": "Pensamiento analítico",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con pensamiento analítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q004",
+    "competencia": "Pensamiento analítico",
+    "pregunta": "¿Cómo verificó un resultado relacionado con pensamiento analítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q005",
+    "competencia": "Pensamiento crítico",
+    "pregunta": "Cuénteme una experiencia real que demuestre pensamiento crítico.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q006",
+    "competencia": "Pensamiento crítico",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar pensamiento crítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q007",
+    "competencia": "Pensamiento crítico",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con pensamiento crítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q008",
+    "competencia": "Pensamiento crítico",
+    "pregunta": "¿Cómo verificó un resultado relacionado con pensamiento crítico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q009",
+    "competencia": "Creatividad",
+    "pregunta": "Cuénteme una experiencia real que demuestre creatividad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q010",
+    "competencia": "Creatividad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar creatividad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q011",
+    "competencia": "Creatividad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con creatividad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q012",
+    "competencia": "Creatividad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con creatividad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q013",
+    "competencia": "Pensamiento sistémico",
+    "pregunta": "Cuénteme una experiencia real que demuestre pensamiento sistémico.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q014",
+    "competencia": "Pensamiento sistémico",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar pensamiento sistémico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q015",
+    "competencia": "Pensamiento sistémico",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con pensamiento sistémico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q016",
+    "competencia": "Pensamiento sistémico",
+    "pregunta": "¿Cómo verificó un resultado relacionado con pensamiento sistémico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q017",
+    "competencia": "Resolución de problemas",
+    "pregunta": "Cuénteme una experiencia real que demuestre resolución de problemas.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q018",
+    "competencia": "Resolución de problemas",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar resolución de problemas?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q019",
+    "competencia": "Resolución de problemas",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con resolución de problemas?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q020",
+    "competencia": "Resolución de problemas",
+    "pregunta": "¿Cómo verificó un resultado relacionado con resolución de problemas?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q021",
+    "competencia": "Autonomía",
+    "pregunta": "Cuénteme una experiencia real que demuestre autonomía.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q022",
+    "competencia": "Autonomía",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar autonomía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q023",
+    "competencia": "Autonomía",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con autonomía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q024",
+    "competencia": "Autonomía",
+    "pregunta": "¿Cómo verificó un resultado relacionado con autonomía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q025",
+    "competencia": "Responsabilidad",
+    "pregunta": "Cuénteme una experiencia real que demuestre responsabilidad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q026",
+    "competencia": "Responsabilidad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar responsabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q027",
+    "competencia": "Responsabilidad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con responsabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q028",
+    "competencia": "Responsabilidad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con responsabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q029",
+    "competencia": "Perseverancia",
+    "pregunta": "Cuénteme una experiencia real que demuestre perseverancia.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q030",
+    "competencia": "Perseverancia",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar perseverancia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q031",
+    "competencia": "Perseverancia",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con perseverancia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q032",
+    "competencia": "Perseverancia",
+    "pregunta": "¿Cómo verificó un resultado relacionado con perseverancia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q033",
+    "competencia": "Adaptabilidad",
+    "pregunta": "Cuénteme una experiencia real que demuestre adaptabilidad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q034",
+    "competencia": "Adaptabilidad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar adaptabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q035",
+    "competencia": "Adaptabilidad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con adaptabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q036",
+    "competencia": "Adaptabilidad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con adaptabilidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q037",
+    "competencia": "Autoconocimiento",
+    "pregunta": "Cuénteme una experiencia real que demuestre autoconocimiento.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q038",
+    "competencia": "Autoconocimiento",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar autoconocimiento?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q039",
+    "competencia": "Autoconocimiento",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con autoconocimiento?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q040",
+    "competencia": "Autoconocimiento",
+    "pregunta": "¿Cómo verificó un resultado relacionado con autoconocimiento?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q041",
+    "competencia": "Comunicación",
+    "pregunta": "Cuénteme una experiencia real que demuestre comunicación.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q042",
+    "competencia": "Comunicación",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar comunicación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q043",
+    "competencia": "Comunicación",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con comunicación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q044",
+    "competencia": "Comunicación",
+    "pregunta": "¿Cómo verificó un resultado relacionado con comunicación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q045",
+    "competencia": "Escucha activa",
+    "pregunta": "Cuénteme una experiencia real que demuestre escucha activa.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q046",
+    "competencia": "Escucha activa",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar escucha activa?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q047",
+    "competencia": "Escucha activa",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con escucha activa?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q048",
+    "competencia": "Escucha activa",
+    "pregunta": "¿Cómo verificó un resultado relacionado con escucha activa?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q049",
+    "competencia": "Empatía",
+    "pregunta": "Cuénteme una experiencia real que demuestre empatía.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q050",
+    "competencia": "Empatía",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar empatía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q051",
+    "competencia": "Empatía",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con empatía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q052",
+    "competencia": "Empatía",
+    "pregunta": "¿Cómo verificó un resultado relacionado con empatía?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q053",
+    "competencia": "Colaboración",
+    "pregunta": "Cuénteme una experiencia real que demuestre colaboración.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q054",
+    "competencia": "Colaboración",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar colaboración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q055",
+    "competencia": "Colaboración",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con colaboración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q056",
+    "competencia": "Colaboración",
+    "pregunta": "¿Cómo verificó un resultado relacionado con colaboración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q057",
+    "competencia": "Trabajo en equipo",
+    "pregunta": "Cuénteme una experiencia real que demuestre trabajo en equipo.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q058",
+    "competencia": "Trabajo en equipo",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar trabajo en equipo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q059",
+    "competencia": "Trabajo en equipo",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con trabajo en equipo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q060",
+    "competencia": "Trabajo en equipo",
+    "pregunta": "¿Cómo verificó un resultado relacionado con trabajo en equipo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q061",
+    "competencia": "Planificación",
+    "pregunta": "Cuénteme una experiencia real que demuestre planificación.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q062",
+    "competencia": "Planificación",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar planificación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q063",
+    "competencia": "Planificación",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con planificación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q064",
+    "competencia": "Planificación",
+    "pregunta": "¿Cómo verificó un resultado relacionado con planificación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q065",
+    "competencia": "Gestión del tiempo",
+    "pregunta": "Cuénteme una experiencia real que demuestre gestión del tiempo.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q066",
+    "competencia": "Gestión del tiempo",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar gestión del tiempo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q067",
+    "competencia": "Gestión del tiempo",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con gestión del tiempo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q068",
+    "competencia": "Gestión del tiempo",
+    "pregunta": "¿Cómo verificó un resultado relacionado con gestión del tiempo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q069",
+    "competencia": "Priorización",
+    "pregunta": "Cuénteme una experiencia real que demuestre priorización.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q070",
+    "competencia": "Priorización",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar priorización?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q071",
+    "competencia": "Priorización",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con priorización?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q072",
+    "competencia": "Priorización",
+    "pregunta": "¿Cómo verificó un resultado relacionado con priorización?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q073",
+    "competencia": "Orientación a resultados",
+    "pregunta": "Cuénteme una experiencia real que demuestre orientación a resultados.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q074",
+    "competencia": "Orientación a resultados",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar orientación a resultados?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q075",
+    "competencia": "Orientación a resultados",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con orientación a resultados?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q076",
+    "competencia": "Orientación a resultados",
+    "pregunta": "¿Cómo verificó un resultado relacionado con orientación a resultados?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q077",
+    "competencia": "Calidad",
+    "pregunta": "Cuénteme una experiencia real que demuestre calidad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q078",
+    "competencia": "Calidad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar calidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q079",
+    "competencia": "Calidad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con calidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q080",
+    "competencia": "Calidad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con calidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q081",
+    "competencia": "Liderazgo",
+    "pregunta": "Cuénteme una experiencia real que demuestre liderazgo.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q082",
+    "competencia": "Liderazgo",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar liderazgo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q083",
+    "competencia": "Liderazgo",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con liderazgo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q084",
+    "competencia": "Liderazgo",
+    "pregunta": "¿Cómo verificó un resultado relacionado con liderazgo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q085",
+    "competencia": "Delegación",
+    "pregunta": "Cuénteme una experiencia real que demuestre delegación.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q086",
+    "competencia": "Delegación",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar delegación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q087",
+    "competencia": "Delegación",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con delegación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q088",
+    "competencia": "Delegación",
+    "pregunta": "¿Cómo verificó un resultado relacionado con delegación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q089",
+    "competencia": "Negociación",
+    "pregunta": "Cuénteme una experiencia real que demuestre negociación.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q090",
+    "competencia": "Negociación",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar negociación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q091",
+    "competencia": "Negociación",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con negociación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q092",
+    "competencia": "Negociación",
+    "pregunta": "¿Cómo verificó un resultado relacionado con negociación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q093",
+    "competencia": "Toma de decisiones",
+    "pregunta": "Cuénteme una experiencia real que demuestre toma de decisiones.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q094",
+    "competencia": "Toma de decisiones",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar toma de decisiones?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q095",
+    "competencia": "Toma de decisiones",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con toma de decisiones?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q096",
+    "competencia": "Toma de decisiones",
+    "pregunta": "¿Cómo verificó un resultado relacionado con toma de decisiones?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q097",
+    "competencia": "Gestión de conflictos",
+    "pregunta": "Cuénteme una experiencia real que demuestre gestión de conflictos.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q098",
+    "competencia": "Gestión de conflictos",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar gestión de conflictos?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q099",
+    "competencia": "Gestión de conflictos",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con gestión de conflictos?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q100",
+    "competencia": "Gestión de conflictos",
+    "pregunta": "¿Cómo verificó un resultado relacionado con gestión de conflictos?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q101",
+    "competencia": "Autocontrol",
+    "pregunta": "Cuénteme una experiencia real que demuestre autocontrol.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q102",
+    "competencia": "Autocontrol",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar autocontrol?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q103",
+    "competencia": "Autocontrol",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con autocontrol?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q104",
+    "competencia": "Autocontrol",
+    "pregunta": "¿Cómo verificó un resultado relacionado con autocontrol?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q105",
+    "competencia": "Tolerancia a la presión",
+    "pregunta": "Cuénteme una experiencia real que demuestre tolerancia a la presión.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q106",
+    "competencia": "Tolerancia a la presión",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar tolerancia a la presión?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q107",
+    "competencia": "Tolerancia a la presión",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con tolerancia a la presión?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q108",
+    "competencia": "Tolerancia a la presión",
+    "pregunta": "¿Cómo verificó un resultado relacionado con tolerancia a la presión?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q109",
+    "competencia": "Resiliencia",
+    "pregunta": "Cuénteme una experiencia real que demuestre resiliencia.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q110",
+    "competencia": "Resiliencia",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar resiliencia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q111",
+    "competencia": "Resiliencia",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con resiliencia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q112",
+    "competencia": "Resiliencia",
+    "pregunta": "¿Cómo verificó un resultado relacionado con resiliencia?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q113",
+    "competencia": "Manejo de frustración",
+    "pregunta": "Cuénteme una experiencia real que demuestre manejo de frustración.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q114",
+    "competencia": "Manejo de frustración",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar manejo de frustración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q115",
+    "competencia": "Manejo de frustración",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con manejo de frustración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q116",
+    "competencia": "Manejo de frustración",
+    "pregunta": "¿Cómo verificó un resultado relacionado con manejo de frustración?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q117",
+    "competencia": "Regulación emocional",
+    "pregunta": "Cuénteme una experiencia real que demuestre regulación emocional.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q118",
+    "competencia": "Regulación emocional",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar regulación emocional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q119",
+    "competencia": "Regulación emocional",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con regulación emocional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q120",
+    "competencia": "Regulación emocional",
+    "pregunta": "¿Cómo verificó un resultado relacionado con regulación emocional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q121",
+    "competencia": "Innovación",
+    "pregunta": "Cuénteme una experiencia real que demuestre innovación.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q122",
+    "competencia": "Innovación",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar innovación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q123",
+    "competencia": "Innovación",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con innovación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q124",
+    "competencia": "Innovación",
+    "pregunta": "¿Cómo verificó un resultado relacionado con innovación?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q125",
+    "competencia": "Aprendizaje continuo",
+    "pregunta": "Cuénteme una experiencia real que demuestre aprendizaje continuo.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q126",
+    "competencia": "Aprendizaje continuo",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar aprendizaje continuo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q127",
+    "competencia": "Aprendizaje continuo",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con aprendizaje continuo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q128",
+    "competencia": "Aprendizaje continuo",
+    "pregunta": "¿Cómo verificó un resultado relacionado con aprendizaje continuo?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q129",
+    "competencia": "Pensamiento computacional",
+    "pregunta": "Cuénteme una experiencia real que demuestre pensamiento computacional.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q130",
+    "competencia": "Pensamiento computacional",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar pensamiento computacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q131",
+    "competencia": "Pensamiento computacional",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con pensamiento computacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q132",
+    "competencia": "Pensamiento computacional",
+    "pregunta": "¿Cómo verificó un resultado relacionado con pensamiento computacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q133",
+    "competencia": "Gestión del cambio",
+    "pregunta": "Cuénteme una experiencia real que demuestre gestión del cambio.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q134",
+    "competencia": "Gestión del cambio",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar gestión del cambio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q135",
+    "competencia": "Gestión del cambio",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con gestión del cambio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q136",
+    "competencia": "Gestión del cambio",
+    "pregunta": "¿Cómo verificó un resultado relacionado con gestión del cambio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q137",
+    "competencia": "Criterio técnico",
+    "pregunta": "Cuénteme una experiencia real que demuestre criterio técnico.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q138",
+    "competencia": "Criterio técnico",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar criterio técnico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q139",
+    "competencia": "Criterio técnico",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con criterio técnico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q140",
+    "competencia": "Criterio técnico",
+    "pregunta": "¿Cómo verificó un resultado relacionado con criterio técnico?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q141",
+    "competencia": "Probidad",
+    "pregunta": "Cuénteme una experiencia real que demuestre probidad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q142",
+    "competencia": "Probidad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar probidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q143",
+    "competencia": "Probidad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con probidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q144",
+    "competencia": "Probidad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con probidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q145",
+    "competencia": "Confidencialidad",
+    "pregunta": "Cuénteme una experiencia real que demuestre confidencialidad.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q146",
+    "competencia": "Confidencialidad",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar confidencialidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q147",
+    "competencia": "Confidencialidad",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con confidencialidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q148",
+    "competencia": "Confidencialidad",
+    "pregunta": "¿Cómo verificó un resultado relacionado con confidencialidad?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q149",
+    "competencia": "Orientación al servicio",
+    "pregunta": "Cuénteme una experiencia real que demuestre orientación al servicio.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q150",
+    "competencia": "Orientación al servicio",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar orientación al servicio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q151",
+    "competencia": "Orientación al servicio",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con orientación al servicio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q152",
+    "competencia": "Orientación al servicio",
+    "pregunta": "¿Cómo verificó un resultado relacionado con orientación al servicio?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q153",
+    "competencia": "Compromiso organizacional",
+    "pregunta": "Cuénteme una experiencia real que demuestre compromiso organizacional.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q154",
+    "competencia": "Compromiso organizacional",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar compromiso organizacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q155",
+    "competencia": "Compromiso organizacional",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con compromiso organizacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q156",
+    "competencia": "Compromiso organizacional",
+    "pregunta": "¿Cómo verificó un resultado relacionado con compromiso organizacional?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q157",
+    "competencia": "Gestión de riesgos",
+    "pregunta": "Cuénteme una experiencia real que demuestre gestión de riesgos.",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q158",
+    "competencia": "Gestión de riesgos",
+    "pregunta": "¿Qué dificultad enfrentó al aplicar gestión de riesgos?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q159",
+    "competencia": "Gestión de riesgos",
+    "pregunta": "¿Qué hizo personalmente en un caso relacionado con gestión de riesgos?",
+    "tipo": "conductual"
+  },
+  {
+    "id": "Q160",
+    "competencia": "Gestión de riesgos",
+    "pregunta": "¿Cómo verificó un resultado relacionado con gestión de riesgos?",
+    "tipo": "conductual"
+  }
+]

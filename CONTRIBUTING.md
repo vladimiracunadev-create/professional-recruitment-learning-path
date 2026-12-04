@@ -1,0 +1,16 @@
+# Contribuir
+
+## Licencias
+Código: [MIT](LICENSE). Contenido educativo: [CC BY-NC-SA 4.0](LICENSE-CONTENT.md). Aporta solo material sobre el que tengas derechos.
+
+## Reglas de contenido
+Cumple el [estándar pedagógico](docs/PEDAGOGICAL_STANDARD.md): mínimo 3.000 palabras, diagrama SVG, fuentes registradas y ejemplos ficticios rotulados.
+
+## Antes de proponer un cambio
+```bash
+python tools/diagrams.py
+python tools/build.py
+python tools/validate.py
+python -m unittest discover -s 15-tests
+```
+Los índices, `STATUS.md`, `CURRICULUM.md` y `SOURCES.md` se generan: no se editan a mano.

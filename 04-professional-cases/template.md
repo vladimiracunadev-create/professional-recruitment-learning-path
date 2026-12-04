@@ -1,0 +1,13 @@
+# Caso CXXX
+- Tipo: laboral / personal / prueba técnica / simulación
+- Fecha y contexto:
+- Competencias:
+- Situación:
+- Tarea y responsabilidad personal:
+- Acción y coordinación:
+- Resultado verificable:
+- Aprendizaje:
+- Evidencia anonimizada:
+- Datos pendientes de confirmar:
+- Respuesta de 30 / 60 / 90 segundos:
+- Repreguntas:
