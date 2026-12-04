@@ -1,0 +1,26 @@
+{
+ "titulo": "Cuatro capas",
+ "forma": "matrix",
+ "items": [
+  [
+   "Dinero seguro",
+   "Sueldo base y lo pactado sin condición"
+  ],
+  [
+   "Beneficio seguro",
+   "Con regla escrita y estable"
+  ],
+  [
+   "Dinero incierto",
+   "Comisiones y bonos que dependen de algo"
+  ],
+  [
+   "Beneficio incierto",
+   "Revisable o que quizá no uses"
+  ]
+ ],
+ "ejes": [
+  "Forma",
+  "Certeza"
+ ]
+}

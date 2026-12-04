@@ -1,0 +1,22 @@
+{
+ "titulo": "Escalera de límites",
+ "forma": "stairs",
+ "items": [
+  [
+   "Alternativa",
+   "Qué haces si no hay acuerdo"
+  ],
+  [
+   "Piso",
+   "Bajo esto prefieres la alternativa"
+  ],
+  [
+   "Objetivo",
+   "Resultado ambicioso con razones"
+  ],
+  [
+   "Apertura",
+   "Lo que pides, preparado de antemano"
+  ]
+ ]
+}

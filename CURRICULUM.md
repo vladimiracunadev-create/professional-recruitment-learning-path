@@ -318,16 +318,16 @@
 
 ### B24 — Remuneración y negociación
 
-- 🚧 [B24-C01 · Componentes de la compensación](01-learning-path/B24/README.md)
-- 🚧 [B24-C02 · Bruto y líquido](01-learning-path/B24/README.md)
-- 🚧 [B24-C03 · Investigación de rangos](01-learning-path/B24/README.md)
-- 🚧 [B24-C04 · Piso, objetivo y alternativa](01-learning-path/B24/README.md)
-- 🚧 [B24-C05 · Preguntar y anclar](01-learning-path/B24/README.md)
-- 🚧 [B24-C06 · Concesiones](01-learning-path/B24/README.md)
-- 🚧 [B24-C07 · Oferta por escrito](01-learning-path/B24/README.md)
-- 🚧 [B24-C08 · Contraofertas](01-learning-path/B24/README.md)
-- 🚧 [B24-C09 · Declinar](01-learning-path/B24/README.md)
-- 🚧 [B24-C10 · Simulación de negociación](01-learning-path/B24/README.md)
+- ✅ [B24-C01 · Componentes de la compensación](01-learning-path/B24/B24-C01.md)
+- ✅ [B24-C02 · Bruto y líquido](01-learning-path/B24/B24-C02.md)
+- ✅ [B24-C03 · Investigación de rangos](01-learning-path/B24/B24-C03.md)
+- ✅ [B24-C04 · Piso, objetivo y alternativa](01-learning-path/B24/B24-C04.md)
+- ✅ [B24-C05 · Preguntar y anclar](01-learning-path/B24/B24-C05.md)
+- ✅ [B24-C06 · Concesiones](01-learning-path/B24/B24-C06.md)
+- ✅ [B24-C07 · Oferta por escrito](01-learning-path/B24/B24-C07.md)
+- ✅ [B24-C08 · Contraofertas](01-learning-path/B24/B24-C08.md)
+- ✅ [B24-C09 · Declinar](01-learning-path/B24/B24-C09.md)
+- ✅ [B24-C10 · Simulación de negociación](01-learning-path/B24/B24-C10.md)
 
 ### B25 — Incorporación y primeros 90 días
 

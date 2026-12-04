@@ -54,6 +54,6 @@
 | [B21](B21/README.md) | IA y selección | ✅ desarrollado |
 | [B22](B22/README.md) | Diseño de selección | ✅ desarrollado |
 | [B23](B23/README.md) | Simulación y mejora | ✅ desarrollado |
-| [B24](B24/README.md) | Remuneración y negociación | 🚧 itinerario |
+| [B24](B24/README.md) | Remuneración y negociación | ✅ desarrollado |
 | [B25](B25/README.md) | Incorporación y primeros 90 días | 🚧 itinerario |
 | [B26](B26/README.md) | Transiciones de carrera | 🚧 itinerario |

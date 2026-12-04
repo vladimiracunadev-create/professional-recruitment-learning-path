@@ -1,0 +1,26 @@
+{
+ "titulo": "De bruto a líquido",
+ "forma": "flow",
+ "items": [
+  [
+   "Haberes",
+   "Separar imponibles y no imponibles"
+  ],
+  [
+   "Cotizaciones",
+   "Pensión, salud y cesantía con sus topes"
+  ],
+  [
+   "Base tributable",
+   "Imponible menos cotizaciones rebajables"
+  ],
+  [
+   "Impuesto",
+   "Factor del tramo menos cantidad a rebajar"
+  ],
+  [
+   "Líquido",
+   "Restar y sumar lo no imponible"
+  ]
+ ]
+}
