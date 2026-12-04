@@ -1,0 +1,1 @@
+{"titulo": "Responder sobre DevOps", "forma": "flow", "items": [["Contexto", "Qué sistema, quién lo usa y qué está en riesgo"], ["Flujo", "Cómo llega un cambio desde el código hasta producción"], ["Señales", "Qué se mide para saber si algo va mal"], ["Recuperación", "Cómo se detiene, revierte y verifica"], ["Aprendizaje", "Qué cambia para que no se repita"]]}

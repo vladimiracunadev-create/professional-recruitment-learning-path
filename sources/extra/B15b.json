@@ -1,0 +1,50 @@
+{
+  "behroozi2020": {
+    "cita": "Behroozi, M., Shirolkar, S., Barik, T., & Parnin, C. (2020). Does stress impact technical interview performance? Proceedings of ESEC/FSE '20, 481–492.",
+    "url": "https://doi.org/10.1145/3368089.3409712"
+  },
+  "shahin2017": {
+    "cita": "Shahin, M., Ali Babar, M., & Zhu, L. (2017). Continuous integration, delivery and deployment: A systematic review on approaches, tools, challenges and practices. IEEE Access, 5, 3909–3943.",
+    "url": "https://doi.org/10.1109/ACCESS.2017.2685629"
+  },
+  "sre_postmortem": {
+    "cita": "Google. Postmortem culture: Learning from failure. Site Reliability Engineering (libro en línea).",
+    "url": "https://sre.google/sre-book/postmortem-culture/"
+  },
+  "sre_slo": {
+    "cita": "Google. Service level objectives. Site Reliability Engineering (libro en línea).",
+    "url": "https://sre.google/sre-book/service-level-objectives/"
+  },
+  "dora_metrics": {
+    "cita": "DORA. Guía de métricas de entrega de software. Documentación oficial en línea.",
+    "url": "https://dora.dev/guides/dora-metrics/"
+  },
+  "py_sqlite3": {
+    "cita": "Python Software Foundation. sqlite3 — DB-API 2.0 interface for SQLite databases. Documentación oficial de Python.",
+    "url": "https://docs.python.org/3/library/sqlite3.html"
+  },
+  "wasserstein2016": {
+    "cita": "Wasserstein, R. L., & Lazar, N. A. (2016). The ASA statement on p-values: Context, process, and purpose. The American Statistician, 70(2), 129–133.",
+    "url": "https://doi.org/10.1080/00031305.2016.1154108"
+  },
+  "kaufman2012": {
+    "cita": "Kaufman, S., Rosset, S., Perlich, C., & Stitelman, O. (2012). Leakage in data mining. ACM Transactions on Knowledge Discovery from Data, 6(4), 1–21.",
+    "url": "https://doi.org/10.1145/2382577.2382579"
+  },
+  "kapoor2023": {
+    "cita": "Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in machine-learning-based science. Patterns, 4(9), 100804.",
+    "url": "https://doi.org/10.1016/j.patter.2023.100804"
+  },
+  "saito2015": {
+    "cita": "Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLOS ONE, 10(3), e0118432.",
+    "url": "https://doi.org/10.1371/journal.pone.0118432"
+  },
+  "breck2017": {
+    "cita": "Breck, E., Cai, S., Nielsen, E., Salib, M., & Sculley, D. (2017). The ML test score: A rubric for ML production readiness and technical debt reduction. IEEE International Conference on Big Data, 1123–1132.",
+    "url": "https://doi.org/10.1109/BigData.2017.8258038"
+  },
+  "nist_airmf": {
+    "cita": "National Institute of Standards and Technology. AI Risk Management Framework. Sitio oficial.",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+  }
+}

@@ -197,16 +197,16 @@
 
 ### B15 — Entrevistas TI
 
-- 🚧 [B15-C01 · Programación](01-learning-path/B15/README.md)
-- 🚧 [B15-C02 · Bases de datos](01-learning-path/B15/README.md)
-- 🚧 [B15-C03 · Arquitectura](01-learning-path/B15/README.md)
-- 🚧 [B15-C04 · Seguridad](01-learning-path/B15/README.md)
-- 🚧 [B15-C05 · DevOps](01-learning-path/B15/README.md)
-- 🚧 [B15-C06 · Datos](01-learning-path/B15/README.md)
-- 🚧 [B15-C07 · IA](01-learning-path/B15/README.md)
-- 🚧 [B15-C08 · Diseño de sistemas](01-learning-path/B15/README.md)
-- 🚧 [B15-C09 · Incidentes](01-learning-path/B15/README.md)
-- 🚧 [B15-C10 · Comunicación con negocio](01-learning-path/B15/README.md)
+- ✅ [B15-C01 · Programación](01-learning-path/B15/B15-C01.md)
+- ✅ [B15-C02 · Bases de datos](01-learning-path/B15/B15-C02.md)
+- ✅ [B15-C03 · Arquitectura](01-learning-path/B15/B15-C03.md)
+- ✅ [B15-C04 · Seguridad](01-learning-path/B15/B15-C04.md)
+- ✅ [B15-C05 · DevOps](01-learning-path/B15/B15-C05.md)
+- ✅ [B15-C06 · Datos](01-learning-path/B15/B15-C06.md)
+- ✅ [B15-C07 · IA](01-learning-path/B15/B15-C07.md)
+- ✅ [B15-C08 · Diseño de sistemas](01-learning-path/B15/B15-C08.md)
+- ✅ [B15-C09 · Incidentes](01-learning-path/B15/B15-C09.md)
+- ✅ [B15-C10 · Comunicación con negocio](01-learning-path/B15/B15-C10.md)
 
 ### B16 — Casos prácticos
 

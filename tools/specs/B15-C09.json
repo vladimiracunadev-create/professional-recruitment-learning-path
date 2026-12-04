@@ -1,0 +1,22 @@
+{
+ "titulo": "Ciclo de un incidente",
+ "forma": "cycle",
+ "items": [
+  [
+   "Detectar",
+   "Confirmar la señal y medir el impacto"
+  ],
+  [
+   "Estabilizar",
+   "Mitigar con acciones reversibles"
+  ],
+  [
+   "Recuperar",
+   "Verificar el servicio y los datos"
+  ],
+  [
+   "Aprender",
+   "Revisar sin culpas y asignar acciones"
+  ]
+ ]
+}

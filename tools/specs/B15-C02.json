@@ -1,0 +1,1 @@
+{"titulo": "Escalera de datos", "forma": "stairs", "items": [["Consultar", "Filtrar, unir y agrupar sin perder filas"], ["Modelar", "Claves, restricciones y normalización"], ["Rendimiento", "Plan de consulta, índices y su costo"], ["Concurrencia", "Transacciones, aislamiento y fallas"], ["Decidir", "Elegir almacenamiento y justificar concesiones"]]}

@@ -1,0 +1,38 @@
+{
+ "little1961": {
+  "cita": "Little, J. D. C. (1961). A proof for the queuing formula: L = λW. Operations Research, 9(3), 383–387.",
+  "url": "https://doi.org/10.1287/opre.9.3.383"
+ },
+ "dean2013": {
+  "cita": "Dean, J., & Barroso, L. A. (2013). The tail at scale. Communications of the ACM, 56(2), 74–80.",
+  "url": "https://doi.org/10.1145/2408776.2408794"
+ },
+ "brewer2012": {
+  "cita": "Brewer, E. (2012). CAP twelve years later: How the \"rules\" have changed. Computer, 45(2), 23–29.",
+  "url": "https://doi.org/10.1109/MC.2012.37"
+ },
+ "gilbertlynch2002": {
+  "cita": "Gilbert, S., & Lynch, N. (2002). Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services. ACM SIGACT News, 33(2), 51–59.",
+  "url": "https://doi.org/10.1145/564585.564601"
+ },
+ "decandia2007": {
+  "cita": "DeCandia, G., Hastorun, D., Jampani, M., Kakulapati, G., Lakshman, A., Pilchin, A., Sivasubramanian, S., Vosshall, P., & Vogels, W. (2007). Dynamo: Amazon's highly available key-value store. Proceedings of SOSP '07, 205–220.",
+  "url": "https://doi.org/10.1145/1294261.1294281"
+ },
+ "sreincidents2016": {
+  "cita": "Stribblehill, A. (2016). Managing incidents. En B. Beyer, C. Jones, J. Petoff y N. R. Murphy (Eds.), Site reliability engineering. O'Reilly.",
+  "url": "https://sre.google/sre-book/managing-incidents/"
+ },
+ "sretroubleshooting2016": {
+  "cita": "Jones, C. (2016). Effective troubleshooting. En B. Beyer, C. Jones, J. Petoff y N. R. Murphy (Eds.), Site reliability engineering. O'Reilly.",
+  "url": "https://sre.google/sre-book/effective-troubleshooting/"
+ },
+ "nist80061r3": {
+  "cita": "Nelson, A., Rekhi, S., Souppaya, M., & Scarfone, K. (2025). Incident response recommendations and considerations for cybersecurity risk management: A CSF 2.0 community profile (NIST SP 800-61 Rev. 3). National Institute of Standards and Technology.",
+  "url": "https://doi.org/10.6028/NIST.SP.800-61r3"
+ },
+ "gigerenzer1995": {
+  "cita": "Gigerenzer, G., & Hoffrage, U. (1995). How to improve Bayesian reasoning without instruction: Frequency formats. Psychological Review, 102(4), 684–704.",
+  "url": "https://doi.org/10.1037/0033-295X.102.4.684"
+ }
+}

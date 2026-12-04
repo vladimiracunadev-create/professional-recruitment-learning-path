@@ -1,0 +1,1 @@
+{"titulo": "Responder sobre IA", "forma": "flow", "items": [["Problema", "Qué decisión mejora y si hace falta un modelo"], ["Datos", "Origen, etiquetas, permisos y fugas"], ["Línea base", "Lo simple que el modelo debe superar"], ["Evaluación", "Errores por tipo, grupo y costo"], ["Operación", "Vigilancia, respaldo y control humano"]]}
