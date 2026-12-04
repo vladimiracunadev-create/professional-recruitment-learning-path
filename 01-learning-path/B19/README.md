@@ -1,35 +1,18 @@
 # B19 — Derechos, ética e integridad
 
-**Estado: en construcción.** Objetivos definidos; las clases aún no están desarrolladas.
+**Estado: desarrollado** · 10 clases, de lo básico a lo avanzado.
 
-## B19-C01 — Marco antidiscriminación
-**Objetivo:** Ubicar las normas vigentes y sus límites.
-
-## B19-C02 — Datos personales
-**Objetivo:** Identificar finalidad, plazo y derechos.
-
-## B19-C03 — Preguntas improcedentes
-**Objetivo:** Responder sin perder el control.
-
-## B19-C04 — Veracidad del currículum
-**Objetivo:** Separar resumir de inventar.
-
-## B19-C05 — Confidencialidad
-**Objetivo:** Anonimizar experiencias reales.
-
-## B19-C06 — Referencias y verificaciones
-**Objetivo:** Pedir consentimiento y alcance.
-
-## B19-C07 — Propiedad de las tareas
-**Objetivo:** Acordar el uso de entregables.
-
-## B19-C08 — Uso de IA al postular
-**Objetivo:** Declarar apoyo y verificar cada afirmación.
-
-## B19-C09 — Canales de reclamo
-**Objetivo:** Documentar y acudir a la instancia correcta.
-
-## B19-C10 — Dilemas éticos
-**Objetivo:** Decidir y justificar casos ambiguos.
+| Clase | Tema |
+|---|---|
+| [B19-C01](B19-C01.md) | Marco antidiscriminación |
+| [B19-C02](B19-C02.md) | Datos personales |
+| [B19-C03](B19-C03.md) | Preguntas improcedentes |
+| [B19-C04](B19-C04.md) | Veracidad del currículum |
+| [B19-C05](B19-C05.md) | Confidencialidad |
+| [B19-C06](B19-C06.md) | Referencias y verificaciones |
+| [B19-C07](B19-C07.md) | Propiedad de las tareas |
+| [B19-C08](B19-C08.md) | Uso de IA al postular |
+| [B19-C09](B19-C09.md) | Canales de reclamo |
+| [B19-C10](B19-C10.md) | Dilemas éticos |
 
 [← Malla](../README.md)

@@ -251,16 +251,16 @@
 
 ### B19 — Derechos, ética e integridad
 
-- 🚧 [B19-C01 · Marco antidiscriminación](01-learning-path/B19/README.md)
-- 🚧 [B19-C02 · Datos personales](01-learning-path/B19/README.md)
-- 🚧 [B19-C03 · Preguntas improcedentes](01-learning-path/B19/README.md)
-- 🚧 [B19-C04 · Veracidad del currículum](01-learning-path/B19/README.md)
-- 🚧 [B19-C05 · Confidencialidad](01-learning-path/B19/README.md)
-- 🚧 [B19-C06 · Referencias y verificaciones](01-learning-path/B19/README.md)
-- 🚧 [B19-C07 · Propiedad de las tareas](01-learning-path/B19/README.md)
-- 🚧 [B19-C08 · Uso de IA al postular](01-learning-path/B19/README.md)
-- 🚧 [B19-C09 · Canales de reclamo](01-learning-path/B19/README.md)
-- 🚧 [B19-C10 · Dilemas éticos](01-learning-path/B19/README.md)
+- ✅ [B19-C01 · Marco antidiscriminación](01-learning-path/B19/B19-C01.md)
+- ✅ [B19-C02 · Datos personales](01-learning-path/B19/B19-C02.md)
+- ✅ [B19-C03 · Preguntas improcedentes](01-learning-path/B19/B19-C03.md)
+- ✅ [B19-C04 · Veracidad del currículum](01-learning-path/B19/B19-C04.md)
+- ✅ [B19-C05 · Confidencialidad](01-learning-path/B19/B19-C05.md)
+- ✅ [B19-C06 · Referencias y verificaciones](01-learning-path/B19/B19-C06.md)
+- ✅ [B19-C07 · Propiedad de las tareas](01-learning-path/B19/B19-C07.md)
+- ✅ [B19-C08 · Uso de IA al postular](01-learning-path/B19/B19-C08.md)
+- ✅ [B19-C09 · Canales de reclamo](01-learning-path/B19/B19-C09.md)
+- ✅ [B19-C10 · Dilemas éticos](01-learning-path/B19/B19-C10.md)
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 
