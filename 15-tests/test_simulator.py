@@ -1,4 +1,5 @@
-import importlib.util, pathlib, unittest, json
+import importlib.util, pathlib, unittest, json, re
+from collections import Counter
 root=pathlib.Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("sim",root/"09-interview-simulator/simulator.py")
 sim=importlib.util.module_from_spec(spec); spec.loader.exec_module(sim)
@@ -25,3 +26,20 @@ class CurriculumTest(unittest.TestCase):
         """La numeración sigue el orden de las etapas, sin saltos."""
         staged=[int(b[1:]) for _,blocks in self.build.STAGES for b in blocks]
         self.assertEqual(staged,list(range(1,27)))
+
+
+class DecisionCaseTest(unittest.TestCase):
+    """La opción correcta no debe adivinarse por su letra."""
+    # Reconoce solo respuestas explícitas; las condicionales con otro formato no cuentan.
+    ANSWER=re.compile(r"\*\*Resolución razonada[:.]\*\*\s+(?:[Ss]e\s+(?:elige|escoge)(?:\s+la)?(?:\s+opción)?\s+)?([A-D])\b(?=[.,:;]|\s+(?:es|si|como)\b)")
+
+    def test_correct_letter_is_balanced(self):
+        answers=Counter()
+        for path in (root/"01-learning-path").glob("B*/B*-C*.md"):
+            case=re.search(r"^## Caso de decisión.*?(?=^## |\Z)",path.read_text(encoding="utf-8"),re.M|re.S)
+            found=self.ANSWER.search(case.group(0)) if case else None
+            if found: answers[found.group(1)]+=1
+        total=sum(answers.values())
+        self.assertGreater(total,200,"se reconocen muy pocas respuestas: revisar el formato")
+        for letter,count in answers.items():
+            self.assertLessEqual(count/total,0.45,f"{letter} concentra {count} de {total}")
