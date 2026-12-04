@@ -76,16 +76,16 @@
 
 ### B06 — CV y marca
 
-- 🚧 [B06-C01 · CV por cargo](01-learning-path/B06/README.md)
-- 🚧 [B06-C02 · Logros](01-learning-path/B06/README.md)
-- 🚧 [B06-C03 · Palabras clave](01-learning-path/B06/README.md)
-- 🚧 [B06-C04 · ATS](01-learning-path/B06/README.md)
-- 🚧 [B06-C05 · LinkedIn](01-learning-path/B06/README.md)
-- 🚧 [B06-C06 · Portafolio](01-learning-path/B06/README.md)
-- 🚧 [B06-C07 · Carta](01-learning-path/B06/README.md)
-- 🚧 [B06-C08 · Correo de seguimiento](01-learning-path/B06/README.md)
-- 🚧 [B06-C09 · Referencias](01-learning-path/B06/README.md)
-- 🚧 [B06-C10 · Privacidad](01-learning-path/B06/README.md)
+- ✅ [B06-C01 · CV por cargo](01-learning-path/B06/B06-C01.md)
+- ✅ [B06-C02 · Logros](01-learning-path/B06/B06-C02.md)
+- ✅ [B06-C03 · Palabras clave](01-learning-path/B06/B06-C03.md)
+- ✅ [B06-C04 · ATS](01-learning-path/B06/B06-C04.md)
+- ✅ [B06-C05 · LinkedIn](01-learning-path/B06/B06-C05.md)
+- ✅ [B06-C06 · Portafolio](01-learning-path/B06/B06-C06.md)
+- ✅ [B06-C07 · Carta](01-learning-path/B06/B06-C07.md)
+- ✅ [B06-C08 · Correo de seguimiento](01-learning-path/B06/B06-C08.md)
+- ✅ [B06-C09 · Referencias](01-learning-path/B06/B06-C09.md)
+- ✅ [B06-C10 · Privacidad](01-learning-path/B06/B06-C10.md)
 
 ### B07 — Estrategia de búsqueda de empleo
 

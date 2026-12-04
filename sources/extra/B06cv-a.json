@@ -1,0 +1,8 @@
+{
+  "furnas1987": {"cita": "Furnas, G. W., Landauer, T. K., Gomez, L. M., & Dumais, S. T. (1987). The vocabulary problem in human-system communication. Communications of the ACM, 30(11), 964–971.", "url": "https://doi.org/10.1145/32206.32212"},
+  "salton1988": {"cita": "Salton, G., & Buckley, C. (1988). Term-weighting approaches in automatic text retrieval. Information Processing & Management, 24(5), 513–523.", "url": "https://doi.org/10.1016/0306-4573(88)90021-0"},
+  "brown1994": {"cita": "Brown, B. K., & Campion, M. A. (1994). Biodata phenomenology: Recruiters' perceptions and use of biographical information in resume screening. Journal of Applied Psychology, 79(6), 897–908.", "url": "https://doi.org/10.1037/0021-9010.79.6.897"},
+  "raghavan2020": {"cita": "Raghavan, M., Barocas, S., Kleinberg, J., & Levy, K. (2020). Mitigating bias in algorithmic hiring. Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency, 469–481.", "url": "https://doi.org/10.1145/3351095.3372828"},
+  "wilson2024": {"cita": "Wilson, K., & Caliskan, A. (2024). Gender, race, and intersectional bias in resume screening via language model retrieval. Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 7, 1578–1590.", "url": "https://doi.org/10.1609/aies.v7i1.31748"},
+  "hbs_hidden2021": {"cita": "Harvard Business School Working Knowledge. How to tap the talent automated HR platforms miss (sobre el estudio Hidden Workers, HBS y Accenture, 2021).", "url": "https://www.library.hbs.edu/working-knowledge/how-to-tap-the-talent-automated-hr-platforms-miss"}
+}
