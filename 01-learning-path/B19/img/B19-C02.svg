@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 505" font-family="Arial, sans-serif" role="img">
+<title>Matriz de seis categorías y quince niveles sobre la dotación en horas de atención primaria</title>
+<rect width="900" height="505" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Atención primaria: categorías, niveles y dotación (Ley 19.378)</text>
+<text x="80" y="75" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Categoría</text>
+<text x="80" y="125" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Requisito</text>
+<rect x="150" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="208.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">a)</text>
+<text x="208.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Médicos y afines</text>
+<rect x="150" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="208.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Título</text>
+<text x="208.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">8 semestres</text>
+<rect x="272" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="330.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">b)</text>
+<text x="330.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Otros prof.</text>
+<rect x="272" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="330.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Título</text>
+<text x="330.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">8 semestres</text>
+<rect x="394" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="452.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">c)</text>
+<text x="452.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Téc. superior</text>
+<rect x="394" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="452.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Título</text>
+<text x="452.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">técnico sup.</text>
+<rect x="516" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="574.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">d)</text>
+<text x="574.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Téc. de salud</text>
+<rect x="516" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="574.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">E. media y</text>
+<text x="574.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">curso 1.500 h</text>
+<rect x="638" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="696.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">e)</text>
+<text x="696.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Administrativos</text>
+<rect x="638" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="696.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Enseñanza</text>
+<text x="696.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">media</text>
+<rect x="760" y="50" width="116" height="48" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="818.0" y="70.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">f)</text>
+<text x="818.0" y="87.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Auxiliares</text>
+<rect x="760" y="102" width="116" height="46" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="818.0" y="121.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Enseñanza</text>
+<text x="818.0" y="138.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">básica</text>
+<text x="80" y="189" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Nivel 1</text>
+<text x="80" y="207" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">el más alto</text>
+<rect x="150" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="208.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">a · 1</text>
+<rect x="272" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="330.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">b · 1</text>
+<rect x="394" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="452.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">c · 1</text>
+<rect x="516" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="574.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">d · 1</text>
+<rect x="638" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="696.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">e · 1</text>
+<rect x="760" y="165" width="116" height="56" fill="#dbe7f6" stroke="#2b5c9b"/>
+<text x="818.0" y="198" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">f · 1</text>
+<text x="80" y="251" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Niveles 2 a 14</text>
+<text x="80" y="269" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">ascenso por puntaje</text>
+<rect x="150" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="208.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">a · 2–14</text>
+<rect x="272" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="330.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">b · 2–14</text>
+<rect x="394" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="452.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">c · 2–14</text>
+<rect x="516" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="574.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">d · 2–14</text>
+<rect x="638" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="696.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">e · 2–14</text>
+<rect x="760" y="227" width="116" height="56" fill="#eaf1fa" stroke="#2b5c9b"/>
+<text x="818.0" y="260" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">f · 2–14</text>
+<text x="80" y="313" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Nivel 15</text>
+<text x="80" y="331" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">inicial</text>
+<rect x="150" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="208.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">a · 15</text>
+<rect x="272" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="330.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">b · 15</text>
+<rect x="394" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="452.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">c · 15</text>
+<rect x="516" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="574.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">d · 15</text>
+<rect x="638" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="696.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">e · 15</text>
+<rect x="760" y="289" width="116" height="56" fill="#f7f9fd" stroke="#2b5c9b"/>
+<text x="818.0" y="322" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">f · 15</text>
+<path d="M884,345 L884,170" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="884,170 879,179 889,179" fill="#444"/>
+<text x="450" y="375" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Experiencia (bienios), capacitación y mérito determinan el avance (arts. 37 y 38)</text>
+<rect x="150" y="420" width="726" height="66" rx="6" fill="#e9f5ea" stroke="#2f7d3a" stroke-width="1.5"/>
+<text x="513.0" y="449.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Dotación = total de horas semanales que requiere la entidad (art. 10)</text>
+<text x="513.0" y="466.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Plazo fijo: hasta 20 % de la dotación, sin contar reemplazos (art. 14)</text>
+<path d="M513,420 L513,390" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="513,390 508,399 518,399" fill="#444"/>
+</svg>

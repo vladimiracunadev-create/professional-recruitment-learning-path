@@ -67,3 +67,17 @@ La mayoría de las fuentes se leyó en resumen o procesada por una herramienta i
 | B16 (todo el bloque) | Vacíos principales: inhabilidades para cuidar personas mayores o con discapacidad; denuncia y jardines infantiles; alcance del art. 38 N° 7 a centros de contacto; trabajo en altura y bloqueo de energías; vigencia y transición de la Ley 21.659; habilitaciones contables; jornada de conductores; Ley 20.423 y Ley 20.564 sin leer. |
 | B17-C12 | Normas leídas en la publicación de SUSESO, no en BCN. Sin números de emergencia ni protocolos propios. |
 
+## Clases nuevas de B18 a B23 (requieren revisión de abogado)
+Las normas se leyeron en fragmentos, resúmenes de herramienta o copias publicadas por otros organismos; varias no se contrastaron con el texto consolidado de BCN ni se revisaron vigencias diferidas.
+
+| Clase | Pendiente |
+|---|---|
+| B18-C11 a B18-C13 | Reglamento posterior a la Ley 21.690; etapa y precedencia de la preferencia por discapacidad frente al art. 57 del Estatuto; fallos de 2026 sobre confianza legítima; pronunciamientos antiguos sobre prácticas. |
+| B19-C01 a B19-C03 | Algunos artículos solo en resumen; Ley 19.664 leída en una copia; no se describe el concurso de la Ley 19.198. |
+| B19-C04 | **La más débil en vigencia:** usa el Estatuto Docente actualizado solo hasta la Ley 21.006, sin la Ley 21.040 ni cambios posteriores. |
+| B19-C05 a B19-C07 | Sin texto consolidado de las Leyes 21.109 y 19.464; Ley 21.094 en su versión de 2018; sin marco legal de las instituciones uniformadas. |
+| B20-C08 a B20-C10 | Versión de la ley de cooperativas fechada en abril de 2027; redacción vigente del art. 545 del Código Civil. |
+| B21 | El Dictamen 594/37 es de diciembre de 2026: volver a comprobarlo por reconsideraciones o fallos. Directiva (UE) 2024/2831 solo en resumen; cifras de ingreso mínimo y retención cambian. |
+| B22 | Varios pronunciamientos solo en resumen; art. 6 bis del DL 645 sin lectura directa. B22-C13: confirmar los plazos de la denuncia de tutela y su tope cuando se suspende. |
+| B23 | Cuota calculada con 1 %: verificar si se activó el 2 %. Convenio 169 sin revisar; confirmar cambios a las Leyes 21.120 y 19.253. |
+

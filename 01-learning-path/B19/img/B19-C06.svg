@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Dos carriles de ingreso en una universidad estatal: académico y no académico</title>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="500" fill="#fff"/>
+<rect x="280" y="18" width="340" height="54" rx="8" fill="#24292f"/>
+<text x="450" y="41" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Cargo en universidad estatal</text>
+<text x="450" y="61" text-anchor="middle" font-size="13" fill="#fff">Ley 21.094, art. 42: empleados públicos</text>
+<path d="M450 72V92H225V112" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<path d="M450 72V92H675V112" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="40" y="114" width="370" height="40" rx="8" fill="#6e40c9"/><text x="225" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Carril académico</text>
+<rect x="490" y="114" width="370" height="40" rx="8" fill="#1a7f5a"/><text x="675" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Carril no académico</text>
+<g fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"><rect x="40" y="180" width="370" height="58" rx="8"/><rect x="40" y="264" width="370" height="58" rx="8"/><rect x="40" y="348" width="370" height="58" rx="8"/></g>
+<g fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"><rect x="490" y="180" width="370" height="58" rx="8"/><rect x="490" y="264" width="370" height="58" rx="8"/><rect x="490" y="348" width="370" height="58" rx="8"/></g>
+<g stroke="#57606a" stroke-width="2" marker-end="url(#g)"><line x1="225" y1="154" x2="225" y2="178"/><line x1="225" y1="238" x2="225" y2="262"/><line x1="225" y1="322" x2="225" y2="346"/><line x1="675" y1="154" x2="675" y2="178"/><line x1="675" y1="238" x2="675" y2="262"/><line x1="675" y1="322" x2="675" y2="346"/></g>
+<g text-anchor="middle" font-size="13" fill="#1f2328">
+<text x="225" y="204">Reglamentos de la universidad</text><text x="225" y="224">En lo no previsto: Estatuto Administrativo</text>
+<text x="225" y="288">Concurso según reglamento y bases</text><text x="225" y="308">Comisión según cada reglamento</text>
+<text x="225" y="372">Jerarquía en la carrera académica</text><text x="225" y="392">Evaluación y promoción propias</text>
+<text x="675" y="204">Estatuto Administrativo (DFL 29)</text><text x="675" y="224">y demás disposiciones aplicables</text>
+<text x="675" y="288">Resolución del llamado y bases</text><text x="675" y="308">Requisitos generales y del cargo</text>
+<text x="675" y="372">Calidad jurídica que informe el llamado</text><text x="675" y="392">Capacitación promovida (art. 47)</text>
+</g>
+<rect x="40" y="436" width="820" height="46" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-dasharray="6 4"/>
+<text x="450" y="464" text-anchor="middle" font-size="13" fill="#1f2328">Fuera de ambos carriles: honorarios solo para labores accidentales y no habituales (art. 48)</text>
+</svg>

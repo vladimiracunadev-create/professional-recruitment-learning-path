@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Matriz de cargo por registro exigible y efecto de cada resultado</title>
+<rect width="900" height="430" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700">Cargo por registro: ¿hay deber de consultar?</text>
+<g stroke="#8c959f" fill="#f6f8fa"><rect x="20" y="50" width="250" height="56"/><rect x="270" y="50" width="305" height="56"/><rect x="575" y="50" width="305" height="56"/></g>
+<g text-anchor="middle" font-weight="700"><text x="145" y="83">Cargo (ficticio)</text><text x="422" y="74">Inhabilidades con menores</text><text x="422" y="94" font-weight="400">DL 645, art. 6 bis</text><text x="727" y="74">Deudores de alimentos</text><text x="727" y="94" font-weight="400">Ley 14.908, art. 36</text></g>
+<g stroke="#8c959f" fill="#fff"><rect x="20" y="106" width="250" height="62"/><rect x="20" y="168" width="250" height="62"/><rect x="20" y="230" width="250" height="62"/><rect x="20" y="292" width="250" height="62"/></g>
+<g stroke="#8c959f"><rect x="270" y="106" width="305" height="62" fill="#ffebe9"/><rect x="575" y="106" width="305" height="62" fill="#fff"/><rect x="270" y="168" width="305" height="62" fill="#fff"/><rect x="575" y="168" width="305" height="62" fill="#fff8c5"/><rect x="270" y="230" width="305" height="62" fill="#ffebe9"/><rect x="575" y="230" width="305" height="62" fill="#fff8c5"/><rect x="270" y="292" width="305" height="62" fill="#fff"/><rect x="575" y="292" width="305" height="62" fill="#fff"/></g>
+<g text-anchor="middle"><text x="145" y="142">Taller infantil, entidad privada</text><text x="145" y="204">Analista, servicio público</text><text x="145" y="266">Monitora infantil, municipio</text><text x="145" y="328">Venta, tienda privada</text>
+<text x="422" y="142">Exigible antes de contratar</text><text x="727" y="142">No corresponde</text><text x="422" y="204">Según tareas: sin menores, no</text><text x="727" y="204">Exigible: consultar siempre</text><text x="422" y="266">Exigible antes de designar</text><text x="727" y="266">Exigible: consultar siempre</text><text x="422" y="328">Sin activador identificado</text><text x="727" y="328">Sin consulta previa identificada</text></g>
+<rect x="20" y="372" width="18" height="18" fill="#ffebe9" stroke="#8c959f"/><text x="46" y="386">Un hallazgo impide ejercer la función</text>
+<rect x="330" y="372" width="18" height="18" fill="#fff8c5" stroke="#8c959f"/><text x="356" y="386">Un hallazgo condiciona: autorizar retención</text>
+<text x="20" y="416" fill="#57606a">Ámbitos no verificados se anotan como "por confirmar", nunca como exigibles.</text>
+</svg>

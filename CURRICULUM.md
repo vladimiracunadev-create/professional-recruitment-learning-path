@@ -294,19 +294,19 @@
 - ✅ [B18-C08 · Comisión](01-learning-path/B18/B18-C08.md)
 - ✅ [B18-C09 · Probidad](01-learning-path/B18/B18-C09.md)
 - ✅ [B18-C10 · Seguimiento y reclamos del concurso](01-learning-path/B18/B18-C10.md)
-- 🚧 [B18-C11 · Preferencia y ajustes por discapacidad en concursos](01-learning-path/B18/README.md)
-- 🚧 [B18-C12 · Carrera funcionaria: concursos internos, promoción y contrata](01-learning-path/B18/README.md)
-- 🚧 [B18-C13 · Prácticas, honorarios, reemplazos y llamados fuera de concurso](01-learning-path/B18/README.md)
+- ✅ [B18-C11 · Preferencia y ajustes por discapacidad en concursos](01-learning-path/B18/B18-C11.md)
+- ✅ [B18-C12 · Carrera funcionaria: concursos internos, promoción y contrata](01-learning-path/B18/B18-C12.md)
+- ✅ [B18-C13 · Prácticas, honorarios, reemplazos y llamados fuera de concurso](01-learning-path/B18/B18-C13.md)
 
 ### B19 — Empleo público: regímenes especiales
 
-- 🚧 [B19-C01 · Municipalidades](01-learning-path/B19/README.md)
-- 🚧 [B19-C02 · Atención primaria de salud municipal](01-learning-path/B19/README.md)
-- 🚧 [B19-C03 · Profesionales de los Servicios de Salud](01-learning-path/B19/README.md)
-- 🚧 [B19-C04 · Docentes del sector público](01-learning-path/B19/README.md)
-- 🚧 [B19-C05 · Asistentes de la educación](01-learning-path/B19/README.md)
-- 🚧 [B19-C06 · Universidades estatales](01-learning-path/B19/README.md)
-- 🚧 [B19-C07 · Fuerzas Armadas, de Orden y Gendarmería](01-learning-path/B19/README.md)
+- ✅ [B19-C01 · Municipalidades](01-learning-path/B19/B19-C01.md)
+- ✅ [B19-C02 · Atención primaria de salud municipal](01-learning-path/B19/B19-C02.md)
+- ✅ [B19-C03 · Profesionales de los Servicios de Salud](01-learning-path/B19/B19-C03.md)
+- ✅ [B19-C04 · Docentes del sector público](01-learning-path/B19/B19-C04.md)
+- ✅ [B19-C05 · Asistentes de la educación](01-learning-path/B19/B19-C05.md)
+- ✅ [B19-C06 · Universidades estatales](01-learning-path/B19/B19-C06.md)
+- ✅ [B19-C07 · Fuerzas Armadas, de Orden y Gendarmería](01-learning-path/B19/B19-C07.md)
 
 ### B20 — Sector privado y tipos de organización
 
@@ -317,19 +317,19 @@
 - ✅ [B20-C05 · Jefatura técnica](01-learning-path/B20/B20-C05.md)
 - ✅ [B20-C06 · Prueba de trabajo en el sector privado](01-learning-path/B20/B20-C06.md)
 - ✅ [B20-C07 · Referencias en el proceso privado](01-learning-path/B20/B20-C07.md)
-- 🚧 [B20-C08 · Postular a pymes y empresas familiares](01-learning-path/B20/README.md)
-- 🚧 [B20-C09 · Fundaciones, cooperativas y entidades sin fines de lucro](01-learning-path/B20/README.md)
-- 🚧 [B20-C10 · Selección masiva y de temporada](01-learning-path/B20/README.md)
+- ✅ [B20-C08 · Postular a pymes y empresas familiares](01-learning-path/B20/B20-C08.md)
+- ✅ [B20-C09 · Fundaciones, cooperativas y entidades sin fines de lucro](01-learning-path/B20/B20-C09.md)
+- ✅ [B20-C10 · Selección masiva y de temporada](01-learning-path/B20/B20-C10.md)
 - ✅ [B20-C11 · Oferta en el sector privado](01-learning-path/B20/B20-C11.md)
 - ✅ [B20-C12 · Negociación salarial en el sector privado](01-learning-path/B20/B20-C12.md)
 - ✅ [B20-C13 · Onboarding](01-learning-path/B20/B20-C13.md)
 
 ### B21 — Contratos y trabajo no estándar
 
-- 🚧 [B21-C01 · Tipos de contrato y jornada antes de firmar](01-learning-path/B21/README.md)
-- 🚧 [B21-C02 · Servicios transitorios y subcontratación](01-learning-path/B21/README.md)
-- 🚧 [B21-C03 · Trabajo en plataformas digitales (Ley 21.431)](01-learning-path/B21/README.md)
-- 🚧 [B21-C04 · Reputación algorítmica y desactivación](01-learning-path/B21/README.md)
+- ✅ [B21-C01 · Tipos de contrato y jornada antes de firmar](01-learning-path/B21/B21-C01.md)
+- ✅ [B21-C02 · Servicios transitorios y subcontratación](01-learning-path/B21/B21-C02.md)
+- ✅ [B21-C03 · Trabajo en plataformas digitales (Ley 21.431)](01-learning-path/B21/B21-C03.md)
+- ✅ [B21-C04 · Reputación algorítmica y desactivación](01-learning-path/B21/B21-C04.md)
 
 ### B22 — Derechos, ética e integridad
 
@@ -339,21 +339,21 @@
 - ✅ [B22-C04 · Veracidad del currículum](01-learning-path/B22/B22-C04.md)
 - ✅ [B22-C05 · Confidencialidad](01-learning-path/B22/B22-C05.md)
 - ✅ [B22-C06 · Referencias y verificaciones](01-learning-path/B22/B22-C06.md)
-- 🚧 [B22-C07 · Consultas obligatorias a registros e inhabilidades](01-learning-path/B22/README.md)
-- 🚧 [B22-C08 · Exámenes de salud y condiciones previas al ingreso](01-learning-path/B22/README.md)
+- ✅ [B22-C07 · Consultas obligatorias a registros e inhabilidades](01-learning-path/B22/B22-C07.md)
+- ✅ [B22-C08 · Exámenes de salud y condiciones previas al ingreso](01-learning-path/B22/B22-C08.md)
 - ✅ [B22-C09 · Propiedad de las tareas](01-learning-path/B22/B22-C09.md)
 - ✅ [B22-C10 · Uso de IA al postular](01-learning-path/B22/B22-C10.md)
-- 🚧 [B22-C11 · Quién paga el reclutamiento: cobros y deudas condicionadas](01-learning-path/B22/README.md)
-- 🚧 [B22-C12 · Acoso y violencia durante la selección](01-learning-path/B22/README.md)
+- ✅ [B22-C11 · Quién paga el reclutamiento: cobros y deudas condicionadas](01-learning-path/B22/B22-C11.md)
+- ✅ [B22-C12 · Acoso y violencia durante la selección](01-learning-path/B22/B22-C12.md)
 - ✅ [B22-C13 · Canales de reclamo](01-learning-path/B22/B22-C13.md)
 - ✅ [B22-C14 · Dilemas éticos](01-learning-path/B22/B22-C14.md)
 
 ### B23 — Inclusión y trayectorias diversas
 
-- 🚧 [B23-C01 · Inclusión laboral por cuota: Ley 21.015 y reforma](01-learning-path/B23/README.md)
-- 🚧 [B23-C02 · Edad en la selección, de jóvenes a mayores](01-learning-path/B23/README.md)
-- 🚧 [B23-C03 · Identidad de género, orientación sexual y pueblos originarios](01-learning-path/B23/README.md)
-- 🚧 [B23-C04 · Adolescentes y primer ingreso protegido](01-learning-path/B23/README.md)
+- ✅ [B23-C01 · Inclusión laboral por cuota: Ley 21.015 y reforma](01-learning-path/B23/B23-C01.md)
+- ✅ [B23-C02 · Edad en la selección, de jóvenes a mayores](01-learning-path/B23/B23-C02.md)
+- ✅ [B23-C03 · Identidad de género, orientación sexual y pueblos originarios](01-learning-path/B23/B23-C03.md)
+- ✅ [B23-C04 · Adolescentes y primer ingreso protegido](01-learning-path/B23/B23-C04.md)
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 

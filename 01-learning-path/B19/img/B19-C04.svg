@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 455" font-family="Arial, sans-serif" role="img">
+<title>Ruta docente con comisiones calificadoras y tramos de desarrollo profesional</title>
+<rect width="900" height="455" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Ruta docente: concurso y tramos son ejes distintos (Ley 19.070)</text>
+<text x="20" y="62" font-size="14" text-anchor="start" font-weight="bold" fill="#1b1b1b">Eje de la vacante</text>
+<rect x="20" y="100" width="180" height="70" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="110.0" y="122.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Llamado a concurso</text>
+<text x="110.0" y="139.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">público</text>
+<text x="110.0" y="156.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(arts. 27, 28 y 32)</text>
+<rect x="260" y="75" width="330" height="62" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="425.0" y="93.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Comisión calificadora de aula (art. 31)</text>
+<text x="425.0" y="110.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">director de educación, director del</text>
+<text x="425.0" y="127.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">establecimiento y docente sorteado</text>
+<rect x="260" y="160" width="330" height="62" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="425.0" y="178.5" font-size="12" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Comisión para director (art. 31 bis)</text>
+<text x="425.0" y="195.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">jefe de educación, Alta Dirección Pública</text>
+<text x="425.0" y="212.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">y docente sorteado de otra escuela</text>
+<rect x="660" y="75" width="220" height="62" rx="6" fill="#e9f5ea" stroke="#2f7d3a" stroke-width="1.5"/>
+<text x="770.0" y="93.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Titular de aula</text>
+<text x="770.0" y="110.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">secretario municipal</text>
+<text x="770.0" y="127.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">da fe del proceso</text>
+<rect x="660" y="160" width="220" height="62" rx="6" fill="#e9f5ea" stroke="#2f7d3a" stroke-width="1.5"/>
+<text x="770.0" y="178.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Nómina de 3 a 5</text>
+<text x="770.0" y="195.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">sostenedor nombra</text>
+<text x="770.0" y="212.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">por 5 años (art. 32 bis)</text>
+<path d="M200,120 L230,120 L230,106 L260,106" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="260,106 251,101 251,111" fill="#444"/>
+<path d="M200,150 L230,150 L230,191 L260,191" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="260,191 251,186 251,196" fill="#444"/>
+<path d="M590,106 L660,106" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="660,106 651,101 651,111" fill="#444"/>
+<path d="M590,191 L660,191" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="660,191 651,186 651,196" fill="#444"/>
+<line x1="20" y1="250" x2="880" y2="250" stroke="#999" stroke-dasharray="4 4"/>
+<text x="20" y="280" font-size="14" text-anchor="start" font-weight="bold" fill="#1b1b1b">Eje del desarrollo profesional (arts. 19 A a 19 H)</text>
+<rect x="20" y="300" width="140" height="56" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="90.0" y="324.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Inicial</text>
+<text x="90.0" y="341.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">con el título</text>
+<path d="M160,328 L200,328" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="200,328 191,323 191,333" fill="#444"/>
+<rect x="200" y="300" width="140" height="56" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="270.0" y="324.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Temprano</text>
+<text x="270.0" y="341.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">4 años mín.</text>
+<path d="M340,328 L380,328" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="380,328 371,323 371,333" fill="#444"/>
+<rect x="380" y="300" width="140" height="56" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="450.0" y="324.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Avanzado</text>
+<text x="450.0" y="341.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">4 años mín.</text>
+<path d="M520,328 L560,328" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="560,328 551,323 551,333" fill="#444"/>
+<rect x="560" y="300" width="140" height="56" rx="6" fill="#f4effa" stroke="#6b4a9b" stroke-width="1.5"/>
+<text x="630.0" y="324.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Experto I</text>
+<text x="630.0" y="341.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">8 años mín.</text>
+<path d="M700,328 L740,328" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="740,328 731,323 731,333" fill="#444"/>
+<rect x="740" y="300" width="140" height="56" rx="6" fill="#f4effa" stroke="#6b4a9b" stroke-width="1.5"/>
+<text x="810.0" y="324.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Experto II</text>
+<text x="810.0" y="341.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">12 años mín.</text>
+<text x="250" y="385" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Tres tramos hasta el nivel esperado</text>
+<text x="720" y="385" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Dos tramos voluntarios</text>
+<text x="450" y="415" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">El avance exige instrumentos de evaluación; el tiempo solo no basta (art. 19 Ñ).</text>
+<text x="450" y="436" font-size="12" text-anchor="middle" font-weight="normal" fill="#1b1b1b">Texto leído: actualizado hasta la Ley 21.006. Confirmar la versión vigente.</text>
+</svg>

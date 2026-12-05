@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Un día ficticio de selección: capacidad por hora de cinco estaciones en dos diseños</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker></defs>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Un día de proceso: capacidad por estación (ficticio)</text>
+<text x="450" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Llegan 100 personas en 6 horas: 16,7 por hora</text>
+<text x="30" y="102" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">Diseño inicial: la salida no pasa de 15 por hora</text>
+<rect x="30" y="120" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="94" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Registro</text>
+<text x="94" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">30 / h</text>
+<text x="94" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 56 %</text>
+<path d="M158 162 L206 162" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="208" y="120" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="272" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Charla</text>
+<text x="272" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">75 / h</text>
+<text x="272" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 22 %</text>
+<path d="M336 162 L384 162" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="386" y="120" width="128" height="84" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="450" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Muestra</text>
+<text x="450" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">16 / h</text>
+<text x="450" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 104 %</text>
+<path d="M514 162 L562 162" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="564" y="120" width="128" height="84" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="628" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Entrevista</text>
+<text x="628" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">15 / h</text>
+<text x="628" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 111 %</text>
+<path d="M692 162 L740 162" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="742" y="120" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="806" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Cierre</text>
+<text x="806" y="168" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">20 / h</text>
+<text x="806" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 83 %</text>
+<text x="30" y="267" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">Rediseño: un puesto de muestra y un entrevistador más</text>
+<rect x="30" y="285" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="94" y="309" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Registro</text>
+<text x="94" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">30 / h</text>
+<text x="94" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 56 %</text>
+<path d="M158 327 L206 327" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="208" y="285" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="272" y="309" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Charla</text>
+<text x="272" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">75 / h</text>
+<text x="272" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 22 %</text>
+<path d="M336 327 L384 327" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="386" y="285" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="450" y="309" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Muestra</text>
+<text x="450" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">20 / h</text>
+<text x="450" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 83 %</text>
+<path d="M514 327 L562 327" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="564" y="285" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="628" y="309" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Entrevista</text>
+<text x="628" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">20 / h</text>
+<text x="628" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 83 %</text>
+<path d="M692 327 L740 327" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#f)"/>
+<rect x="742" y="285" width="128" height="84" rx="8" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/>
+<text x="806" y="309" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Cierre</text>
+<text x="806" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">20 / h</text>
+<text x="806" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">uso 83 %</text>
+<text x="450" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#cf222e">En rojo: la demanda supera la capacidad y se forma fila</text>
+<text x="450" y="410" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Atención sin esperas: 57 minutos. Con 1,5 h de permanencia supuesta,</text>
+<text x="450" y="434" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">habrá en promedio unas 25 personas en el lugar (L = λW).</text>
+</svg>

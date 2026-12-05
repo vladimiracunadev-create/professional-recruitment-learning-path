@@ -43,12 +43,12 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B18](B18/README.md) | Empleo público en Chile: el concurso | 🟡 parcial |
-| [B19](B19/README.md) | Empleo público: regímenes especiales | 🚧 itinerario |
-| [B20](B20/README.md) | Sector privado y tipos de organización | 🟡 parcial |
-| [B21](B21/README.md) | Contratos y trabajo no estándar | 🚧 itinerario |
-| [B22](B22/README.md) | Derechos, ética e integridad | 🟡 parcial |
-| [B23](B23/README.md) | Inclusión y trayectorias diversas | 🚧 itinerario |
+| [B18](B18/README.md) | Empleo público en Chile: el concurso | ✅ desarrollado |
+| [B19](B19/README.md) | Empleo público: regímenes especiales | ✅ desarrollado |
+| [B20](B20/README.md) | Sector privado y tipos de organización | ✅ desarrollado |
+| [B21](B21/README.md) | Contratos y trabajo no estándar | ✅ desarrollado |
+| [B22](B22/README.md) | Derechos, ética e integridad | ✅ desarrollado |
+| [B23](B23/README.md) | Inclusión y trayectorias diversas | ✅ desarrollado |
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 

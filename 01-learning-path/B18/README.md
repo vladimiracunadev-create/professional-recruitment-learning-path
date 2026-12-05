@@ -1,6 +1,6 @@
 # B18 — Empleo público en Chile: el concurso
 
-**Estado: en construcción** · 10 de 13 clases desarrolladas. Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.
+**Estado: desarrollado** · 13 clases, de lo básico a lo avanzado.
 
 | Clase | Tema | Estado |
 |---|---|---|
@@ -14,8 +14,8 @@
 | [B18-C08](B18-C08.md) | Comisión | ✅ |
 | [B18-C09](B18-C09.md) | Probidad | ✅ |
 | [B18-C10](B18-C10.md) | Seguimiento | ✅ |
-| B18-C11 | Preferencia y ajustes por discapacidad en concursos. Solicitar y aplicar selección preferente. | 🚧 |
-| B18-C12 | Carrera funcionaria: concursos internos, promoción y contrata. Distinguir ascenso, encasillamiento y concurso interno. | 🚧 |
-| B18-C13 | Prácticas, honorarios, reemplazos y llamados fuera de concurso. Qué garantías aplican a cada vía. | 🚧 |
+| [B18-C11](B18-C11.md) | Preferencia y ajustes por discapacidad en concursos | ✅ |
+| [B18-C12](B18-C12.md) | Carrera funcionaria: concursos internos, promoción y contrata | ✅ |
+| [B18-C13](B18-C13.md) | Prácticas, honorarios, reemplazos y llamados fuera de concurso | ✅ |
 
 [← Malla](../README.md)

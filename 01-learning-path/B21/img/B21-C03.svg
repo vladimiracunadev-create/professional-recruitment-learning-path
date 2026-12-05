@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Cascada de ingreso bruto a neto por un viaje ficticio</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="450" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" fill="#1f2328" font-weight="700">Un viaje ficticio: del precio al neto estimado</text>
+<path d="M30 360 L870 360" stroke="#57606a"/>
+<rect x="45" y="74.0" width="74" height="286.0" fill="#0969da"/>
+<text x="82" y="67.0" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">$5.200</text>
+<text x="82" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Paga cliente</text>
+<path d="M119 74.0 L149 74.0" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="149" y="74.0" width="74" height="71.5" fill="#cf222e"/>
+<text x="186" y="67.0" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">-$1.300</text>
+<text x="186" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Plataforma</text>
+<path d="M223 145.5 L253 145.5" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="253" y="145.5" width="74" height="214.5" fill="#0969da"/>
+<text x="290" y="138.5" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">$3.900</text>
+<text x="290" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Honorario</text>
+<path d="M327 145.5 L357 145.5" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="357" y="145.5" width="74" height="32.7" fill="#cf222e"/>
+<text x="394" y="138.5" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">-$595</text>
+<text x="394" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Retención</text>
+<path d="M431 178.2 L461 178.2" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="461" y="178.2" width="74" height="49.5" fill="#cf222e"/>
+<text x="498" y="171.2" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">-$900</text>
+<text x="498" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Combustible</text>
+<path d="M535 227.7 L565 227.7" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="565" y="227.7" width="74" height="23.1" fill="#cf222e"/>
+<text x="602" y="220.7" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">-$420</text>
+<text x="602" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Desgaste</text>
+<path d="M639 250.8 L669 250.8" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="669" y="250.8" width="74" height="10.2" fill="#cf222e"/>
+<text x="706" y="243.8" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">-$185</text>
+<text x="706" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Otros</text>
+<path d="M743 261.0 L773 261.0" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="773" y="261.0" width="74" height="99.0" fill="#1a7f37"/>
+<text x="810" y="254.0" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">$1.800</text>
+<text x="810" y="380" text-anchor="middle" font-size="12" fill="#1f2328">Neto estimado</text>
+<text x="450" y="412" text-anchor="middle" font-size="13" fill="#1f2328">18 min efectivos + 12 de espera: $3.600 netos por hora conectada (cifras inventadas).</text>
+<text x="450" y="434" text-anchor="middle" font-size="13" fill="#1f2328">Retención 2026 de 15,25 %: es un anticipo, no el resultado anual.</text>
+</svg>

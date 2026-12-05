@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Embudo esquemático de admisión institucional: filtros y pruebas sucesivas, y orden final según vacantes</title>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="520" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Admisión institucional (esquema; el orden varía)</text>
+<g fill="#ddf4ff" stroke="#1f6feb" stroke-width="2">
+<path d="M90 46H810L780 108H120Z"/><path d="M130 128H770L740 190H160Z"/><path d="M170 210H730L700 272H200Z"/><path d="M210 292H690L660 354H240Z"/>
+</g>
+<g text-anchor="middle" fill="#1f2328" font-size="15" font-weight="700">
+<text x="450" y="72">Requisitos y documentos</text><text x="450" y="154">Pruebas de conocimiento o psicométricas</text><text x="450" y="236">Exámenes médicos, dentales y físicos</text><text x="450" y="318">Psicológica, antecedentes y entrevista</text>
+</g>
+<g text-anchor="middle" fill="#1f2328" font-size="13">
+<text x="450" y="94">Edad, estudios, antecedentes, plazos</text><text x="450" y="176">Según la convocatoria: eliminan, puntúan o ambas</text><text x="450" y="258">Aptitud definida por la instancia institucional</text><text x="450" y="340">Veracidad exigida en todo el recorrido</text>
+</g>
+<g stroke="#57606a" stroke-width="2" marker-end="url(#h)">
+<line x1="450" y1="108" x2="450" y2="126"/><line x1="450" y1="190" x2="450" y2="208"/><line x1="450" y1="272" x2="450" y2="290"/><line x1="450" y1="354" x2="450" y2="376"/>
+</g>
+<rect x="250" y="378" width="400" height="54" rx="8" fill="#6e40c9"/>
+<text x="450" y="401" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Ordenamiento entre quienes pasan</text>
+<text x="450" y="421" text-anchor="middle" font-size="13" fill="#fff">Resultados, perfil y vacantes</text>
+<line x1="450" y1="432" x2="450" y2="454" stroke="#57606a" stroke-width="2" marker-end="url(#h)"/>
+<rect x="300" y="456" width="300" height="44" rx="8" fill="#1a7f5a"/>
+<text x="450" y="483" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Ingreso a la escuela</text>
+</svg>

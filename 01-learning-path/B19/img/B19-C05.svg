@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Cuatro categorías de asistentes de la educación, condición común de idoneidad y competencias evaluadas aparte</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="460" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Categoría según la función del cargo</text>
+<g stroke-width="2" fill="#f6f8fa">
+<rect x="20" y="48" width="203" height="122" rx="8" stroke="#6e40c9"/><rect x="239" y="48" width="203" height="122" rx="8" stroke="#1f6feb"/><rect x="458" y="48" width="203" height="122" rx="8" stroke="#1a7f5a"/><rect x="677" y="48" width="203" height="122" rx="8" stroke="#b35900"/>
+</g>
+<g text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">
+<text x="121" y="74">Profesional</text><text x="340" y="74">Técnica</text><text x="559" y="74">Administrativa</text><text x="778" y="74">Auxiliar</text>
+</g>
+<g text-anchor="middle" font-size="13" fill="#1f2328">
+<text x="121" y="100">Apoyo al aprendizaje,</text><text x="121" y="117">psicosocial, gestión</text><text x="121" y="148" font-weight="700">Título profesional</text>
+<text x="340" y="100">Apoyo educativo que</text><text x="340" y="117">pide formación técnica</text><text x="340" y="141" font-weight="700">Técnico superior (4 sem.)</text><text x="340" y="158" font-weight="700">o técnico de nivel medio</text>
+<text x="559" y="100">Apoyo administrativo</text><text x="559" y="117">con destrezas prácticas</text><text x="559" y="148" font-weight="700">Licencia media</text>
+<text x="778" y="100">Reparación, mantención,</text><text x="778" y="117">aseo y seguridad</text><text x="778" y="148" font-weight="700">Licencia media</text>
+</g>
+<g stroke="#57606a" stroke-width="2" marker-end="url(#f)">
+<line x1="121" y1="170" x2="121" y2="206"/><line x1="340" y1="170" x2="340" y2="206"/><line x1="559" y1="170" x2="559" y2="206"/><line x1="778" y1="170" x2="778" y2="206"/>
+</g>
+<rect x="20" y="208" width="860" height="82" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2"/>
+<text x="450" y="234" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Condición común a las cuatro, antes del contrato</text>
+<text x="450" y="258" text-anchor="middle" font-size="13" fill="#1f2328">Sin inhabilidades y con idoneidad psicológica acreditada</text>
+<text x="450" y="277" text-anchor="middle" font-size="13" fill="#1f2328">El informe trata solo la aptitud para relacionarse con menores</text>
+<line x1="450" y1="290" x2="450" y2="326" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="230" y="328" width="440" height="52" rx="8" fill="#1f6feb"/>
+<text x="450" y="359" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Contratación posible</text>
+<rect x="20" y="398" width="860" height="46" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-dasharray="6 4"/>
+<text x="450" y="426" text-anchor="middle" font-size="13" fill="#1f2328">Por separado: las competencias laborales se acreditan en la selección, no en ese informe</text>
+</svg>

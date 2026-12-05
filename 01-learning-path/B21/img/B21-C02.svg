@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Relaciones triangulares de subcontratación y servicios transitorios con contrato, mando y responsabilidad</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="465" fill="#fff"/>
+<text x="225" y="30" text-anchor="middle" font-size="17" fill="#1f2328" font-weight="700">Subcontratación</text>
+<text x="675" y="30" text-anchor="middle" font-size="17" fill="#1f2328" font-weight="700">Servicios transitorios</text>
+<path d="M450 20 L450 420" stroke="#d0d7de" stroke-width="2"/>
+<rect x="120" y="55" width="210" height="56" rx="7" fill="#fff8c5" stroke="#9a6700"/>
+<text x="225.0" y="78.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Empresa principal</text>
+<text x="225.0" y="96.5" text-anchor="middle" font-size="13" fill="#1f2328">recibe obra o servicio</text>
+<rect x="20" y="300" width="170" height="56" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="105.0" y="323.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Contratista</text>
+<text x="105.0" y="341.5" text-anchor="middle" font-size="13" fill="#1f2328">empleador</text>
+<rect x="260" y="300" width="170" height="56" rx="7" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="345.0" y="323.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Persona</text>
+<text x="345.0" y="341.5" text-anchor="middle" font-size="13" fill="#1f2328">trabajadora</text>
+<path d="M150 111 L85 300" fill="none" stroke="#57606a" stroke-width="2"/>
+<path d="M190 328 L260 328" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="225" y="320" text-anchor="middle" font-size="12" fill="#1f2328">contrato</text>
+<rect x="570" y="55" width="210" height="56" rx="7" fill="#fff8c5" stroke="#9a6700"/>
+<text x="675.0" y="78.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Usuaria</text>
+<text x="675.0" y="96.5" text-anchor="middle" font-size="13" fill="#1f2328">recibe a la persona</text>
+<rect x="470" y="300" width="170" height="56" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="555.0" y="323.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">EST</text>
+<text x="555.0" y="341.5" text-anchor="middle" font-size="13" fill="#1f2328">empleadora</text>
+<rect x="710" y="300" width="170" height="56" rx="7" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="795.0" y="323.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Persona</text>
+<text x="795.0" y="341.5" text-anchor="middle" font-size="13" fill="#1f2328">trabajadora</text>
+<path d="M600 111 L535 300" fill="none" stroke="#57606a" stroke-width="2"/>
+<path d="M640 328 L710 328" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="675" y="320" text-anchor="middle" font-size="12" fill="#1f2328">contrato</text>
+<text x="28" y="200" text-anchor="start" font-size="12" fill="#1f2328">acuerdo de</text>
+<text x="28" y="216" text-anchor="start" font-size="12" fill="#1f2328">servicio</text>
+<text x="466" y="200" text-anchor="start" font-size="12" fill="#1f2328">puesta a</text>
+<text x="466" y="216" text-anchor="start" font-size="12" fill="#1f2328">disposición</text>
+<path d="M105 356 L105 385 L345 385 L345 358" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="225" y="403" text-anchor="middle" font-size="12" fill="#1f2328" font-weight="700">Mando: contratista</text>
+<path d="M780 111 L815 298" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="848" y="190" text-anchor="middle" font-size="12" fill="#1f2328">Mando:</text>
+<text x="848" y="206" text-anchor="middle" font-size="12" fill="#1f2328">usuaria</text>
+<path d="M300 111 L350 298" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="350" y="175" text-anchor="start" font-size="12" fill="#1f2328">Responde</text>
+<text x="354" y="191" text-anchor="start" font-size="12" fill="#1f2328">solidaria o</text>
+<text x="358" y="207" text-anchor="start" font-size="12" fill="#1f2328">subsidiaria</text>
+<path d="M720 111 L765 298" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="700" y="200" text-anchor="middle" font-size="12" fill="#1f2328">Responde</text>
+<text x="700" y="216" text-anchor="middle" font-size="12" fill="#1f2328">subsidiaria;</text>
+<text x="700" y="232" text-anchor="middle" font-size="12" fill="#1f2328">directa en</text>
+<text x="700" y="248" text-anchor="middle" font-size="12" fill="#1f2328">seguridad</text>
+<text x="450" y="445" text-anchor="middle" font-size="13" fill="#1f2328">Línea continua sin punta: contrato. Continua con punta: mando. Punteada: responsabilidad.</text>
+</svg>

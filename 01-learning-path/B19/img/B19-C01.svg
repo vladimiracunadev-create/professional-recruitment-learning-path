@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" font-family="Arial, sans-serif" role="img">
+<title>Flujo del concurso municipal entre alcaldía, comité de selección y postulante</title>
+<rect width="900" height="690" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Concurso municipal: tres carriles (Ley 18.883)</text>
+<rect x="20" y="45" width="260" height="565" fill="#f7f7f7" stroke="#bbb"/>
+<text x="150" y="68" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Alcaldía</text>
+<rect x="320" y="45" width="260" height="565" fill="#f7f7f7" stroke="#bbb"/>
+<text x="450" y="68" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Comité o Secretario Municipal</text>
+<rect x="620" y="45" width="260" height="565" fill="#f7f7f7" stroke="#bbb"/>
+<text x="750" y="68" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Quien postula</text>
+<rect x="35" y="85" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="150.0" y="103.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Comunica la vacante</text>
+<text x="150.0" y="120.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">a la región, si no hay ascenso</text>
+<text x="150.0" y="137.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 17)</text>
+<rect x="35" y="175" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="150.0" y="193.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Publica aviso y bases</text>
+<text x="150.0" y="210.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">mínimo 8 días antes</text>
+<text x="150.0" y="227.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 18)</text>
+<rect x="635" y="175" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="750.0" y="193.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Postula y acredita</text>
+<text x="750.0" y="210.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">documentos y declaración</text>
+<text x="750.0" y="227.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 18)</text>
+<path d="M265,206 L635,206" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="635,206 626,201 626,211" fill="#444"/>
+<rect x="335" y="275" width="230" height="62" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="450.0" y="293.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Evalúa antecedentes</text>
+<text x="450.0" y="310.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">y pruebas si se exigen</text>
+<text x="450.0" y="327.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(arts. 16 y 19)</text>
+<path d="M750,237 L750,306 L565,306" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="565,306 574,301 574,311" fill="#444"/>
+<rect x="335" y="370" width="230" height="62" rx="6" fill="#fdf3e1" stroke="#a86b00" stroke-width="1.5"/>
+<text x="450.0" y="388.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Propone hasta tres</text>
+<text x="450.0" y="405.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">con puntaje idóneo</text>
+<text x="450.0" y="422.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 19)</text>
+<path d="M450,337 L450,370" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="450,370 445,361 455,361" fill="#444"/>
+<rect x="35" y="370" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="150.0" y="388.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Selecciona y notifica</text>
+<text x="150.0" y="405.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">a una persona propuesta</text>
+<text x="150.0" y="422.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 20)</text>
+<path d="M335,401 L265,401" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="265,401 274,396 274,406" fill="#444"/>
+<rect x="635" y="455" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="750.0" y="473.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Acepta y entrega</text>
+<text x="750.0" y="490.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">documentos en el plazo</text>
+<text x="750.0" y="507.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(art. 20)</text>
+<path d="M150,432 L150,486 L635,486" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="635,486 626,481 626,491" fill="#444"/>
+<rect x="35" y="535" width="230" height="62" rx="6" fill="#eef3fb" stroke="#2b5c9b" stroke-width="1.5"/>
+<text x="150.0" y="553.5" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Designa titular</text>
+<text x="150.0" y="570.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">decreto alcaldicio</text>
+<text x="150.0" y="587.5" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">(arts. 21 y 14)</text>
+<path d="M750,517 L750,566 L265,566" fill="none" stroke="#444" stroke-width="1.6"/>
+<polygon points="265,566 274,561 274,571" fill="#444"/>
+<rect x="320" y="625" width="260" height="48" rx="6" fill="#fbeaea" stroke="#a33" stroke-width="1.5"/>
+<text x="450.0" y="645.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1b1b1b">Si no entrega documentos:</text>
+<text x="450.0" y="662.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">se nombra a otro propuesto</text>
+<path d="M800,517 L800,649 L580,649" fill="none" stroke="#444" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polygon points="580,649 589,644 589,654" fill="#444"/>
+</svg>

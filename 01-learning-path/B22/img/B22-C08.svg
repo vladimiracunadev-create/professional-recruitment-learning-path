@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Cinco compuertas previas al ingreso, con consentimiento y custodia de la información</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="400" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700">Antes del ingreso: ninguna compuerta se salta</text>
+<g fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"><rect x="20" y="70" width="148" height="120" rx="8"/><rect x="198" y="70" width="148" height="120" rx="8"/><rect x="376" y="70" width="148" height="120" rx="8" fill="#fff8c5" stroke="#9a6700"/><rect x="554" y="70" width="148" height="120" rx="8"/><rect x="732" y="70" width="148" height="120" rx="8"/></g>
+<g stroke="#57606a" stroke-width="2" marker-end="url(#f)"><path d="M168 130H196"/><path d="M346 130H374"/><path d="M524 130H552"/><path d="M702 130H730"/></g>
+<g text-anchor="middle"><g font-weight="700" font-size="14"><text x="94" y="98">1. Función</text><text x="272" y="98">2. Norma</text><text x="450" y="98">3. Consentimiento</text><text x="628" y="98">4. Examen</text><text x="806" y="98">5. Resultado</text></g>
+<text x="94" y="130">¿Qué tarea y</text><text x="94" y="150">qué riesgo?</text><text x="272" y="130">¿Exige, permite</text><text x="272" y="150">o prohíbe?</text><text x="450" y="130">Qué, para qué,</text><text x="450" y="150">quién ve y paga</text><text x="628" y="130">Prestador y</text><text x="628" y="150">costo acordado</text><text x="806" y="130">Conclusión,</text><text x="806" y="150">ajustes, revisión</text></g>
+<path d="M272 190V232" stroke="#cf222e" stroke-width="2" marker-end="url(#f)"/>
+<rect x="150" y="234" width="244" height="52" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<g text-anchor="middle"><text x="272" y="256">Embarazo, cáncer, VIH:</text><text x="272" y="275">no condicionan la contratación</text></g>
+<path d="M806 190V316" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<path d="M628 190V316" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="318" width="860" height="62" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<g text-anchor="middle"><text x="450" y="343" font-weight="700">Custodia</text><text x="450" y="366">Detalle clínico: solo el prestador. Organización: aptitud y restricciones. Selección: nada.</text></g>
+</svg>

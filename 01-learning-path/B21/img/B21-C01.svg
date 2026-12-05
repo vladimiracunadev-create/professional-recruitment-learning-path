@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Clasificación de un vínculo por sus hechos: contrato de trabajo u honorarios, duración y jornada</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="480" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" fill="#1f2328" font-weight="700">Primero los hechos; después la duración y la jornada</text>
+<rect x="280" y="50" width="340" height="56" rx="7" fill="#fff8c5" stroke="#9a6700"/>
+<text x="450.0" y="73.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">¿Servicios personales pagados,</text>
+<text x="450.0" y="91.5" text-anchor="middle" font-size="13" fill="#1f2328">bajo dependencia y subordinación?</text>
+<path d="M280 78 L160 78 L160 148" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="220" y="70" text-anchor="middle" font-size="12" fill="#1f2328">No</text>
+<rect x="40" y="150" width="240" height="70" rx="7" fill="#f6f8fa" stroke="#57606a"/>
+<text x="160.0" y="171.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Prestación independiente</text>
+<text x="160.0" y="189.5" text-anchor="middle" font-size="13" fill="#1f2328">honorarios; revisar si los</text>
+<text x="160.0" y="207.5" text-anchor="middle" font-size="13" fill="#1f2328">hechos dicen otra cosa</text>
+<path d="M620 78 L700 78 L700 148" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="660" y="70" text-anchor="middle" font-size="12" fill="#1f2328">Sí</text>
+<rect x="520" y="150" width="360" height="52" rx="7" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="700.0" y="171.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Contrato de trabajo (arts. 7 y 8)</text>
+<text x="700.0" y="189.5" text-anchor="middle" font-size="13" fill="#1f2328">aunque no esté escrito (art. 9)</text>
+<path d="M700 202 L700 240 L300 240 L300 268" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M700 202 L700 268" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="270" width="360" height="34" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="300.0" y="291.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Eje 1: ¿qué lo termina?</text>
+<rect x="560" y="270" width="280" height="34" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="700.0" y="291.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Eje 2: ¿cuántas horas?</text>
+<path d="M300 304 L300 322 L90 322 L90 348" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M300 322 L300 348" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M300 322 L450 322 L450 348" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="350" width="140" height="76" rx="7" fill="#fff" stroke="#0969da"/>
+<text x="90.0" y="374.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Indefinido</text>
+<text x="90.0" y="392.5" text-anchor="middle" font-size="13" fill="#1f2328">no anuncia</text>
+<text x="90.0" y="410.5" text-anchor="middle" font-size="13" fill="#1f2328">final</text>
+<rect x="200" y="350" width="180" height="76" rx="7" fill="#fff" stroke="#0969da"/>
+<text x="290.0" y="374.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Plazo fijo</text>
+<text x="290.0" y="392.5" text-anchor="middle" font-size="13" fill="#1f2328">fecha; máx. 1 año</text>
+<text x="290.0" y="410.5" text-anchor="middle" font-size="13" fill="#1f2328">(2 en casos legales)</text>
+<rect x="400" y="350" width="140" height="76" rx="7" fill="#fff" stroke="#0969da"/>
+<text x="470.0" y="374.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Obra o faena</text>
+<text x="470.0" y="392.5" text-anchor="middle" font-size="13" fill="#1f2328">trabajo</text>
+<text x="470.0" y="410.5" text-anchor="middle" font-size="13" fill="#1f2328">determinado</text>
+<path d="M700 304 L700 322 L630 322 L630 348" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M700 322 L805 322 L805 348" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="560" y="350" width="140" height="76" rx="7" fill="#fff" stroke="#0969da"/>
+<text x="630.0" y="374.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Parcial</text>
+<text x="630.0" y="392.5" text-anchor="middle" font-size="13" fill="#1f2328">hasta 30 horas</text>
+<text x="630.0" y="410.5" text-anchor="middle" font-size="13" fill="#1f2328">semanales</text>
+<rect x="730" y="350" width="150" height="76" rx="7" fill="#fff" stroke="#0969da"/>
+<text x="805.0" y="374.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Completa</text>
+<text x="805.0" y="392.5" text-anchor="middle" font-size="13" fill="#1f2328">máx. vigente 42</text>
+<text x="805.0" y="410.5" text-anchor="middle" font-size="13" fill="#1f2328">(40 desde 2028)</text>
+<text x="450" y="458" text-anchor="middle" font-size="13" fill="#1f2328">Los dos ejes se combinan: un contrato puede ser indefinido y parcial, o a plazo y completo.</text>
+</svg>

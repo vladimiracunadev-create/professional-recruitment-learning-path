@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#1f2328">
+<title>Flujo de dinero entre persona, intermediario y empleador, con los cobros que deben detenerse</title>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs>
+<rect width="900" height="420" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="19" font-weight="700">¿Hacia dónde va el dinero?</text>
+<g fill="#f6f8fa" stroke="#57606a" stroke-width="2"><rect x="360" y="52" width="180" height="56" rx="8"/><rect x="40" y="250" width="180" height="70" rx="8"/><rect x="680" y="250" width="180" height="70" rx="8"/></g>
+<g text-anchor="middle" font-weight="700" font-size="15"><text x="450" y="85">Intermediario</text><text x="130" y="290">Persona</text><text x="770" y="290">Empleador</text></g>
+<path d="M770 250L542 90" stroke="#1a7f37" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="690" y="140">Paga el servicio</text>
+<path d="M680 306H222" stroke="#1a7f37" stroke-width="3" marker-end="url(#g)"/>
+<text x="450" y="326" text-anchor="middle">Paga el trabajo (remuneración)</text>
+<path d="M130 250L358 90" stroke="#cf222e" stroke-width="3" stroke-dasharray="7 5" fill="none" marker-end="url(#r)"/>
+<g fill="#cf222e"><text x="30" y="130">Inscripción, curso,</text><text x="30" y="150">evaluación, "reserva"</text></g>
+<path d="M220 266H678" stroke="#cf222e" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#r)"/>
+<text x="450" y="236" text-anchor="middle" fill="#cf222e">Equipo, descuentos, deuda por irse</text>
+<rect x="40" y="348" width="820" height="56" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+<g text-anchor="middle"><text x="450" y="371">Línea punteada: detener y anotar quién exige, quién recibe, cuándo y qué pasa sin contrato.</text><text x="450" y="392">En servicios transitorios, el art. 183-S prohíbe todo cobro al trabajador.</text></g>
+</svg>

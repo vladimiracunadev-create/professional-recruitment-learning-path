@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 495" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Bucle de calificación, asignación, suspensión y apelación</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="495" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" fill="#1f2328" font-weight="700">El bucle de la reputación y sus salidas</text>
+<rect x="60" y="70" width="220" height="70" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="170.0" y="91.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">1. Calificación</text>
+<text x="170.0" y="109.5" text-anchor="middle" font-size="13" fill="#1f2328">notas, rechazos,</text>
+<text x="170.0" y="127.5" text-anchor="middle" font-size="13" fill="#1f2328">incidentes registrados</text>
+<rect x="620" y="70" width="220" height="70" rx="7" fill="#ddf4ff" stroke="#0969da"/>
+<text x="730.0" y="91.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">2. Asignación</text>
+<text x="730.0" y="109.5" text-anchor="middle" font-size="13" fill="#1f2328">qué ofertas llegan</text>
+<text x="730.0" y="127.5" text-anchor="middle" font-size="13" fill="#1f2328">y con qué prioridad</text>
+<rect x="620" y="300" width="220" height="70" rx="7" fill="#ffebe9" stroke="#cf222e"/>
+<text x="730.0" y="321.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">3. Restricción</text>
+<text x="730.0" y="339.5" text-anchor="middle" font-size="13" fill="#1f2328">suspensión o</text>
+<text x="730.0" y="357.5" text-anchor="middle" font-size="13" fill="#1f2328">desactivación</text>
+<rect x="60" y="300" width="220" height="70" rx="7" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="170.0" y="321.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">4. Apelación</text>
+<text x="170.0" y="339.5" text-anchor="middle" font-size="13" fill="#1f2328">evidencia y revisión</text>
+<text x="170.0" y="357.5" text-anchor="middle" font-size="13" fill="#1f2328">por una persona</text>
+<path d="M280 105 L618 105" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="450" y="96" text-anchor="middle" font-size="12" fill="#1f2328">puede influir</text>
+<path d="M730 140 L730 298" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="742" y="224" text-anchor="start" font-size="12" fill="#1f2328">según reglas</text>
+<path d="M620 335 L282 335" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="326" text-anchor="middle" font-size="12" fill="#1f2328">se impugna</text>
+<path d="M170 300 L170 142" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="182" y="224" text-anchor="start" font-size="12" fill="#1f2328">corrige el registro</text>
+<path d="M235 300 L640 142" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="255" text-anchor="middle" font-size="12" fill="#1f2328">restituye el acceso</text>
+<rect x="250" y="400" width="400" height="52" rx="7" fill="#fff8c5" stroke="#9a6700"/>
+<text x="450.0" y="421.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Expediente propio, fechado y fuera de la app</text>
+<text x="450.0" y="439.5" text-anchor="middle" font-size="13" fill="#1f2328">contrato · pagos · avisos · mensajes</text>
+<path d="M250 426 L170 426 L170 372" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="478" text-anchor="middle" font-size="13" fill="#1f2328">Punteado: relación posible que conviene preguntar, no demostrada para una plataforma concreta.</text>
+</svg>
