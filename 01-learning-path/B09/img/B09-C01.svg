@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>STAR: cuatro piezas</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">STAR: cuatro piezas</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Situación</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">El contexto mínimo para</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">entender el episodio</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Tarea</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo que te correspondía</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">lograr a ti</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Acción</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo que hiciste, decidiste</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">y por qué</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Resultado</text><text x="765.5" y="215.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué cambió y cómo lo sabes</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>STAR en bloques proporcionados sobre el episodio de las ensaladas</title>
+<desc>Cuatro bloques de ancho desigual: situación y tarea ocupan cerca de una quinta parte, la acción más de la mitad y el resultado el resto, con el contenido del caso ficticio de Dani.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="360" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">STAR: cuatro bloques, no cuatro partes iguales</text>
+<text x="450" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Dani (ficticio): el ancho de cada bloque es el tiempo que conviene darle al hablar</text>
+<rect x="20" y="76" width="86" height="70" rx="0" fill="#eef4ff" stroke="#0b57d0" stroke-width="2" />
+<text x="63.0" y="121" text-anchor="middle" font-size="28" font-weight="700" fill="#0b57d0">S</text>
+<rect x="106" y="76" width="86" height="70" rx="0" fill="#f4efff" stroke="#6e40c9" stroke-width="2" />
+<text x="149.0" y="121" text-anchor="middle" font-size="28" font-weight="700" fill="#6e40c9">T</text>
+<rect x="192" y="76" width="481" height="70" rx="0" fill="#ecf8ef" stroke="#1a7f37" stroke-width="2" />
+<text x="432.5" y="121" text-anchor="middle" font-size="28" font-weight="700" fill="#1a7f37">A</text>
+<rect x="673" y="76" width="207" height="70" rx="0" fill="#fff4e5" stroke="#9a4d00" stroke-width="2" />
+<text x="776.5" y="121" text-anchor="middle" font-size="28" font-weight="700" fill="#9a4d00">R</text>
+<path d="M20 166 H192" fill="none" stroke="#57606a" stroke-width="2.5"/>
+<text x="106" y="186" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">S + T: cerca de 1/5</text>
+<path d="M196 166 H671" fill="none" stroke="#57606a" stroke-width="2.5"/>
+<text x="432" y="186" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">Acción: más de la mitad</text>
+<path d="M675 166 H880" fill="none" stroke="#57606a" stroke-width="2.5"/>
+<text x="776" y="186" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">Resultado: el resto</text>
+<path d="M63 146 L63 156 L18 156 L18 200 L60 200 L60 212" fill="none" stroke="#0b57d0" stroke-width="2.5" marker-end="url(#f)"/>
+<path d="M170 146 V158 H205 V200 H245 V212" fill="none" stroke="#6e40c9" stroke-width="2.5" marker-end="url(#f)"/>
+<path d="M470 190 V212" fill="none" stroke="#1a7f37" stroke-width="2.5" marker-end="url(#f)"/>
+<path d="M776 190 V212" fill="none" stroke="#9a4d00" stroke-width="2.5" marker-end="url(#f)"/>
+<rect x="10" y="214" width="170" height="130" rx="8" fill="#eef4ff" stroke="#0b57d0" stroke-width="2" />
+<text x="95.0" y="237" text-anchor="middle" font-size="15" font-weight="700" fill="#0b57d0">Situación</text>
+<text x="95.0" y="259" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Casino de colegio.</text>
+<text x="95.0" y="277" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Faltó quien hacía</text>
+<text x="95.0" y="295" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">las ensaladas, a dos</text>
+<text x="95.0" y="313" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">horas del almuerzo.</text>
+<rect x="190" y="214" width="170" height="130" rx="8" fill="#f4efff" stroke="#6e40c9" stroke-width="2" />
+<text x="275.0" y="237" text-anchor="middle" font-size="15" font-weight="700" fill="#6e40c9">Tarea</text>
+<text x="275.0" y="259" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Cubrir las ensaladas</text>
+<text x="275.0" y="277" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">sin dejar de lavar</text>
+<text x="275.0" y="295" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">las bandejas.</text>
+<rect x="370" y="214" width="300" height="130" rx="8" fill="#ecf8ef" stroke="#1a7f37" stroke-width="2" />
+<text x="520.0" y="237" text-anchor="middle" font-size="15" font-weight="700" fill="#1a7f37">Acción</text>
+<text x="520.0" y="259" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Calculó que tres no cabían</text>
+<text x="520.0" y="277" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Propuso servir dos sin cocción</text>
+<text x="520.0" y="295" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Cortó de una vez; aliño al final</text>
+<text x="520.0" y="313" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Pidió ayuda con el último lote</text>
+<rect x="680" y="214" width="210" height="130" rx="8" fill="#fff4e5" stroke="#9a4d00" stroke-width="2" />
+<text x="785.0" y="237" text-anchor="middle" font-size="15" font-weight="700" fill="#9a4d00">Resultado</text>
+<text x="785.0" y="259" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Almuerzo a la hora</text>
+<text x="785.0" y="277" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">con dos ensaladas.</text>
+<text x="785.0" y="295" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Espera breve de</text>
+<text x="785.0" y="313" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">bandejas en un turno.</text>
+</svg>

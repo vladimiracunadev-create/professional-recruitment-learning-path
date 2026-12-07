@@ -114,3 +114,7 @@ Diagramas propios, consignas específicas y citas acotadas. Falta confirmar en e
 ## Mejoras de la etapa 2 (B04 a B07)
 
 Diagramas propios, 16 ampliaciones, consignas y citas. Las ampliaciones son recomendaciones del curso, sin fuente nueva. No se volvieron a verificar las normas en su texto oficial. Los diagramas de B05-C01 y B06-C11 completan sus ejemplos con datos ficticios o criterio propio. Quedan títulos distintos entre la malla y la clase en B04-C07, B04-C08, B05-C10 y B06-C07.
+
+## Mejoras de la etapa 3 (B08 a B12)
+
+Diagramas propios, 25 ampliaciones y consignas. Las ampliaciones son recomendaciones del curso, sin fuente nueva; las normas no se volvieron a verificar en su texto oficial. Pendiente de una pasada de coherencia: algunos «Requisitos» no coinciden con las dependencias de la malla (por ejemplo B11-C04, B12-C04 y B12-C06) y varios títulos difieren de la malla en B08, B09 y B12.

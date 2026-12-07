@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Reparar sin perderse</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Reparar sin perderse</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Detectar</text><text x="440" y="128.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Notar qué parte no se entendió</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Pedir</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Solicitar esa parte con una frase</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">precisa</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Reformular</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Devolver la pregunta con palabras</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">propias</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Confirmar</text><text x="190" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Esperar el sí antes de responder</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" width="900" height="465" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Estrategias de reparación ante una pregunta no entendida</title>
+<desc>Según falle el sonido, la palabra, la intención o el alcance se pide una cosa distinta, se confirma y, si no coincide, se vuelve a empezar.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="465" fill="#ffffff"/>
+<rect x="290" y="20" width="320" height="56" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5" />
+<text x="450" y="44" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2937">No entendí la pregunta</text>
+<text x="450" y="65" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">¿Qué parte falló?</text>
+<path d="M450 76L450 96" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115 96L785 96" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M120 96L120 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="118" width="200" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5" />
+<text x="120" y="142" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Sonido</text>
+<text x="120" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No oí una parte</text>
+<path d="M120 178L120 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="204" width="200" height="60" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1.5" />
+<text x="120" y="229" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">«Could you repeat</text><text x="120" y="247" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">the last part?»</text>
+<path d="M120 264L120 304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M340 96L340 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="118" width="200" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5" />
+<text x="340" y="142" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Palabra</text>
+<text x="340" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Oí, pero no la conozco</text>
+<path d="M340 178L340 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="204" width="200" height="60" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1.5" />
+<text x="340" y="229" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">«What do you mean</text><text x="340" y="247" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">by push back?»</text>
+<path d="M340 264L340 304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560 96L560 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="460" y="118" width="200" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5" />
+<text x="560" y="142" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Intención</text>
+<text x="560" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No sé qué buscan</text>
+<path d="M560 178L560 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="460" y="204" width="200" height="60" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1.5" />
+<text x="560" y="229" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">«Would a short work</text><text x="560" y="247" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">summary help?»</text>
+<path d="M560 264L560 304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M780 96L780 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="680" y="118" width="200" height="60" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5" />
+<text x="780" y="142" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Alcance</text>
+<text x="780" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Es demasiado amplio</text>
+<path d="M780 178L780 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="680" y="204" width="200" height="60" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1.5" />
+<text x="780" y="229" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">«May I use an example</text><text x="780" y="247" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">from my studies?»</text>
+<path d="M780 264L780 304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="306" width="860" height="48" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5" />
+<text x="450" y="336" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Reformular y confirmar: «So you are asking about…, is that right?»</text>
+<path d="M300 354L300 392" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="312" y="378" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">Sí</text>
+<rect x="150" y="394" width="300" height="48" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5" />
+<text x="300" y="423" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">Responder con frases cortas</text>
+<path d="M640 354L640 392" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="652" y="378" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">No coincide</text>
+<rect x="490" y="394" width="310" height="48" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5" />
+<text x="645" y="423" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">Pedirla por escrito en el chat</text>
+<path d="M800 418L890 418L890 48L612 48" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="740" y="40" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">volver a ubicar la falla</text>
+</svg>

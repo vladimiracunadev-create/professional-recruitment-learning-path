@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Medio y diálogo</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Medio y diálogo</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Teléfono</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Hay diálogo en vivo y no hay imagen</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Videollamada</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Hay diálogo en vivo y hay imagen</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Escrito o audio</text><text x="250" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Sin diálogo en vivo y sin imagen</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Video grabado</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Sin diálogo en vivo y con imagen</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Imagen: no / sí →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Diálogo: en vivo / diferido →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Comparación de entrevista presencial y remota por variable controlada</title>
+<desc>Tabla de siete variables con su forma presencial, su forma remota y el control que se aplica a ambas.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="460" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" text-anchor="start" font-weight="bold" fill="#1f2937">Presencial y remota: qué variable se controla</text>
+<rect x="30" y="52" width="180" height="38" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+<rect x="210" y="52" width="210" height="38" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+<rect x="420" y="52" width="210" height="38" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="1.5" />
+<rect x="630" y="52" width="240" height="38" rx="8" fill="#bfdbfe" stroke="#334155" stroke-width="1.5" />
+<text x="44" y="76" font-size="14" text-anchor="start" font-weight="bold" fill="#1f2937">Variable</text>
+<text x="315" y="76" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Presencial</text>
+<text x="525" y="76" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Remota</text>
+<text x="750" y="76" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Control común</text>
+<rect x="30" y="90" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="90" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="90" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="90" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="118" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Preguntas y anclas</text>
+<text x="315" y="118" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Misma pauta</text>
+<text x="525" y="118" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Misma pauta</text>
+<text x="750" y="118" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No cambia con el medio</text>
+<rect x="30" y="136" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="136" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="136" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="136" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="164" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Turnos</text>
+<text x="315" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Gestos los anticipan</text>
+<text x="525" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Retardo y solapes</text>
+<text x="750" y="164" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Pausa y traspaso dicho</text>
+<rect x="30" y="182" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="182" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="182" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="182" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="210" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Señales visibles</text>
+<text x="315" y="210" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Cuerpo y sala</text>
+<text x="525" y="210" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Recuadro recortado</text>
+<text x="750" y="210" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No puntuar mirada</text>
+<rect x="30" y="228" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="228" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="228" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="228" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="256" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Entorno</text>
+<text x="315" y="256" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Lo pone la organización</text>
+<text x="525" y="256" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Lo pone quien postula</text>
+<text x="750" y="256" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No puntuar fondo ni ruido</text>
+<rect x="30" y="274" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="274" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="274" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="274" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="302" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Equipo y red</text>
+<text x="315" y="302" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">No intervienen</text>
+<text x="525" y="302" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Pueden fallar</text>
+<text x="750" y="302" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Plan y reposición</text>
+<rect x="30" y="320" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="320" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="320" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="320" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="348" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Acceso</text>
+<text x="315" y="348" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Traslado y sala</text>
+<text x="525" y="348" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Dispositivo y programa</text>
+<text x="750" y="348" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Ajustes y alternativa</text>
+<rect x="30" y="366" width="180" height="46" rx="0" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="210" y="366" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="420" y="366" width="210" height="46" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="630" y="366" width="240" height="46" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="44" y="394" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Registro</text>
+<text x="315" y="394" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Notas</text>
+<text x="525" y="394" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Notas o grabación</text>
+<text x="750" y="394" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Avisar finalidad y plazo</text>
+<text x="450" y="440" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">Misma pauta no garantiza equivalencia: registra la condición y revisa las excepciones.</text>
+</svg>
