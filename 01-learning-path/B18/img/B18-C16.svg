@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Línea de un contrato ficticio de ordenamiento de archivo con hitos, entregables del proveedor y control de la contraparte</title>
+<rect width="900" height="520" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="30" y="34" font-size="18" font-weight="700" fill="#0f172a">Contrato ficticio: qué entra en cada hito y qué se controla</text>
+<text x="30" y="78" font-size="14" font-weight="700" fill="#1d4ed8">Entregable del proveedor</text>
+<g font-size="13" fill="#0f172a" text-anchor="middle">
+<g fill="#eff6ff" stroke="#1d4ed8" stroke-width="2">
+<rect x="30" y="92" width="150" height="80" rx="8"/>
+<rect x="202" y="92" width="150" height="80" rx="8"/>
+<rect x="374" y="92" width="150" height="80" rx="8"/>
+<rect x="546" y="92" width="150" height="80" rx="8"/>
+<rect x="718" y="92" width="150" height="80" rx="8"/>
+</g>
+<text x="105" y="122" font-weight="700">Oferta</text><text x="105" y="146">según las bases</text>
+<text x="277" y="122" font-weight="700">E1</text><text x="277" y="146">plan de trabajo</text>
+<text x="449" y="122" font-weight="700">E2</text><text x="449" y="146">inventario de</text><text x="449" y="163">4 bodegas</text>
+<text x="621" y="122" font-weight="700">E3</text><text x="621" y="146">propuesta con</text><text x="621" y="163">alternativas</text>
+<text x="793" y="122" font-weight="700">Traspaso</text><text x="793" y="146">datos y formatos</text>
+</g>
+
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+<path d="M105 172 V228"/><path d="M277 172 V228"/><path d="M449 172 V228"/><path d="M621 172 V228"/><path d="M793 172 V228"/>
+</g>
+<path d="M30 248 H868" stroke="#334155" stroke-width="4" marker-end="url(#a)"/>
+<g fill="#0f172a"><circle cx="105" cy="248" r="12"/><circle cx="277" cy="248" r="12"/><circle cx="449" cy="248" r="12"/><circle cx="621" cy="248" r="12"/><circle cx="793" cy="248" r="12"/></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle">
+<text x="105" y="284">Adjudicación</text>
+<text x="277" y="284">Semana 2</text>
+<text x="449" y="284">Semana 6</text>
+<text x="621" y="284">Semana 10</text>
+<text x="793" y="284">Cierre</text>
+</g>
+
+<text x="30" y="324" font-size="14" font-weight="700" fill="#047857">Control de la entidad</text>
+<g font-size="13" fill="#0f172a" text-anchor="middle">
+<g fill="#ecfdf5" stroke="#047857" stroke-width="2">
+<rect x="30" y="338" width="150" height="96" rx="8"/>
+<rect x="202" y="338" width="150" height="96" rx="8"/>
+<rect x="374" y="338" width="150" height="96" rx="8"/>
+<rect x="546" y="338" width="150" height="96" rx="8"/>
+<rect x="718" y="338" width="150" height="96" rx="8"/>
+</g>
+<text x="105" y="364">Comisión evalúa</text><text x="105" y="386">con criterios</text><text x="105" y="408">publicados</text>
+<text x="277" y="364">Responsables</text><text x="277" y="386">designados e</text><text x="277" y="408">insumos fechados</text>
+<text x="449" y="364">Criterios por</text><text x="449" y="386">entregable;</text><text x="449" y="408">observar o aceptar</text>
+<text x="621" y="364">Evidencia de</text><text x="621" y="386">cada conclusión;</text><text x="621" y="408">alcance sin extras</text>
+<text x="793" y="364">Recepción por</text><text x="793" y="386">escrito y</text><text x="793" y="408">evaluación</text>
+</g>
+
+<rect x="30" y="458" width="838" height="44" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="449" y="485" font-size="13" fill="#0f172a" text-anchor="middle">En todos los hitos: bitácora de ambas partes; cambios, multas y término solo por quien tiene atribución</text>
+</svg>

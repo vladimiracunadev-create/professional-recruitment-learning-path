@@ -1,6 +1,6 @@
 # Glosario de términos
 
-604 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
+621 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
 
 ![Cómo usar el glosario](img/glosario.svg)
 
@@ -23,6 +23,8 @@
 **Activación de rasgo** — Una situación ofrece pistas para que una tendencia de personalidad se exprese. _Ver [B13-C06](../01-learning-path/B13/B13-C06.md)._
 
 **Acuse** — Confirmación de qué se recibió y se entendió, y de lo que no se puede asumir. _Ver [B10-C12](../01-learning-path/B10/B10-C12.md)._
+
+**Administrador del contrato** — Persona que realiza las gestiones de un contrato durante su ejecución. _Ver [B18-C16](../01-learning-path/B18/B18-C16.md)._
 
 **Admisibilidad** — Verificación de las condiciones para participar, sin ordenar por mérito. _Ver [B18-C04](../01-learning-path/B18/B18-C04.md)._
 
@@ -94,6 +96,8 @@
 
 **Asignación** — Suma destinada a un gasto o situación concreta, como colación o movilización. _Ver [B24-C01](../01-learning-path/B24/B24-C01.md)._
 
+**Asignación de modernización** — Asignación de la Ley 19.553, con un componente base e incrementos por desempeño, pagada en cuatro cuotas. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
+
 **Assessment center** — Método que combina varios ejercicios, varios observadores y una regla de integración. _Ver [B13-C14](../01-learning-path/B13/B13-C14.md)._
 
 **Atribución** — Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes. _Ver [B14-C10](../01-learning-path/B14/B14-C10.md)._
@@ -127,6 +131,8 @@
 **Bases** — Reglas escritas del concurso: requisitos, factores, ponderaciones, mínimos y calendario. _Ver [B18-C03](../01-learning-path/B18/B18-C03.md)._
 
 **Bases ficticias** — Reglas inventadas que rigen solo un ensayo de concurso. _Ver [B32-C06](../01-learning-path/B32/B32-C06.md)._
+
+**Bases técnicas** — Documentos aprobados que describen especificaciones y requisitos del bien o servicio que se contrata. _Ver [B18-C16](../01-learning-path/B18/B18-C16.md)._
 
 **Batería de selección** — Conjunto de métodos con un orden y una regla de integración. _Ver [B29-C04](../01-learning-path/B29/B29-C04.md)._
 
@@ -179,6 +185,8 @@
 **Caso análogo** — Situación real distinta que exigió una conducta parecida, presentada declarando sus diferencias. _Ver [B09-C12](../01-learning-path/B09/B09-C12.md)._
 
 **Caso de prueba** — Entrada con un criterio conocido de aceptación para comprobar una instrucción. _Ver [B30-C02](../01-learning-path/B30/B30-C02.md)._
+
+**Catálogo de datos** — Colección ordenada de descripciones de conjuntos de datos que permite encontrarlos y usarlos. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
 
 **Categoría funcionaria** — Una de las seis clases en que la Ley 19.378 ordena al personal. _Ver [B19-C02](../01-learning-path/B19/B19-C02.md)._
 
@@ -326,6 +334,8 @@
 
 **Criterio administrativo** — Interpretación de un servicio público, como un dictamen; no es una ley ni una sentencia. _Ver [B22-C01](../01-learning-path/B22/B22-C01.md)._
 
+**Criterio de aceptación de un entregable** — Condición verificable para dar por cumplido un producto contratado. _Ver [B18-C16](../01-learning-path/B18/B18-C16.md)._
+
 **Criterio de continuidad** — Conducta o resultado esperado, anunciado antes, con que se decide si la relación sigue. _Ver [B31-C04](../01-learning-path/B31/B31-C04.md)._
 
 **Criterio de parada** — Condición fijada de antemano que obliga a suspender un piloto. _Ver [B17-C10](../01-learning-path/B17/B17-C10.md)._
@@ -434,9 +444,13 @@
 
 **Dominio** — Conocimiento propio del problema que se trabaja, distinto de la herramienta que se usa. _Ver [B25-C05](../01-learning-path/B25/B25-C05.md)._
 
+**Dosier de una oferta** — Documento fechado que reúne hechos, brechas y preguntas para preparar cada etapa de una convocatoria. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
+
 **Dossier de 90 días** — Documento breve con acuerdo de partida, logros comprobables, aprendizajes, brechas y plan siguiente. _Ver [B25-C13](../01-learning-path/B25/B25-C13.md)._
 
 **Dotación en salud primaria** — Total de horas semanales de trabajo que la entidad requiere. _Ver [B19-C02](../01-learning-path/B19/B19-C02.md)._
+
+**Dueño del dato** — Rol que decide sobre el significado, el acceso y el destino de un conjunto de datos. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
 
 ## E
 
@@ -489,6 +503,8 @@
 **Error** — Desviación no buscada respecto de lo que se quería lograr, que podría haberse evitado. _Ver [B04-C08](../01-learning-path/B04/B04-C08.md)._
 
 **Error estándar de medida** — Dispersión típica del error aleatorio, expresada en las unidades del puntaje. _Ver [B02-C10](../01-learning-path/B02/B02-C10.md), [B29-C08](../01-learning-path/B29/B29-C08.md)._
+
+**Escala Única de Sueldos** — Tabla de grados con sueldos base del Decreto Ley 249, aplicable a las entidades que regula. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
 
 **Escalada de compromiso** — Seguir invirtiendo en un curso de acción por lo ya puesto en él. _Ver [B27-C10](../01-learning-path/B27/B27-C10.md)._
 
@@ -575,6 +591,10 @@
 ## G
 
 **Gestión de impresiones** — Conductas dirigidas a influir en cómo te perciben; no implica necesariamente mentir. _Ver [B04-C10](../01-learning-path/B04/B04-C10.md)._
+
+**Gobernanza de datos** — Definición de qué decisiones se toman sobre los datos y quién responde por ellas. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
+
+**Grado** — Posición de un cargo en una escala de sueldos. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
 
 **Gradualidad** — Aplicación de una regla por tramos o grupos a lo largo del tiempo. _Ver [B24-C04](../01-learning-path/B24/B24-C04.md)._
 
@@ -698,6 +718,8 @@
 
 **Límite personal** — Condición que no se acepta aunque el resto de una opción convenga. _Ver [B04-C03](../01-learning-path/B04/B04-C03.md)._
 
+**Linaje** — Recorrido de un dato: de dónde viene y qué transformaciones tuvo. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
+
 **Línea base** — Estado de las cosas antes de la acción, contra el que se compara el resultado. _Ver [B05-C03](../01-learning-path/B05/B05-C03.md), [B15-C13](../01-learning-path/B15/B15-C13.md), [B32-C01](../01-learning-path/B32/B32-C01.md)._
 
 **Línea base (no cambiar)** — Lo que pasaría si no se hace nada nuevo; no equivale a costo cero. _Ver [B17-C05](../01-learning-path/B17/B17-C05.md)._
@@ -719,6 +741,8 @@
 **Mapa del cargo** — Vista integrada y trazable del trabajo, los requisitos y la evaluación. _Ver [B03-C12](../01-learning-path/B03/B03-C12.md)._
 
 **Margen de contribución** — Precio menos costo variable por unidad. _Ver [B20-C02](../01-learning-path/B20/B20-C02.md)._
+
+**Matriz de ajuste** — Cruce de cada exigencia con la evidencia propia, su estado y la siguiente acción. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
 
 **Matriz de competencias** — Cruce entre competencias, métodos de evaluación y reglas de uso de los puntajes. _Ver [B29-C02](../01-learning-path/B29/B29-C02.md)._
 
@@ -992,6 +1016,8 @@
 
 **Rebanada completa** — Camino mínimo que va de la entrada a la salida y funciona antes de ampliarse. _Ver [B14-C05](../01-learning-path/B14/B14-C05.md)._
 
+**Recepción conforme** — Constatación de que lo contratado se recibió según lo pactado. _Ver [B18-C16](../01-learning-path/B18/B18-C16.md)._
+
 **Rechazo condicionado** — Negativa que indica el cambio con el cual sí se aceptaría. _Ver [B24-C13](../01-learning-path/B24/B24-C13.md)._
 
 **Reclamo** — Pedido formal de revisión por un vicio que afecta derechos. _Ver [B18-C10](../01-learning-path/B18/B18-C10.md)._
@@ -1005,6 +1031,8 @@
 **Recuperación** — Traer una respuesta desde la memoria sin mirar el material; es distinto de reconocer algo al releerlo. _Ver [B14-C03](../01-learning-path/B14/B14-C03.md)._
 
 **Rediseño del trabajo** — Cambiar qué se hace, cómo o en qué orden, como alternativa a sumar personas. _Ver [B28-C01](../01-learning-path/B28/B28-C01.md)._
+
+**Reexpresión** — Publicación de una versión corregida de una cifra, indicando qué cambió. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
 
 **Referencia** — Información de un tercero sobre desempeño o conducta laboral observada. _Ver [B06-C10](../01-learning-path/B06/B06-C10.md)._
 
@@ -1033,6 +1061,8 @@
 **Remisión** — Frase de un texto que envía a otro documento para completar una condición. _Ver [B24-C11](../01-learning-path/B24/B24-C11.md)._
 
 **Rendición de cuentas** — Explicar y justificar lo hecho ante quien puede pedirlo. _Ver [B27-C11](../01-learning-path/B27/B27-C11.md)._
+
+**Renta mensualizada** — Cifra que reparte entre los meses pagos que no se reciben todos los meses. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
 
 **Reputación** — Resumen que la plataforma construye sobre una persona con calificaciones y otros registros. _Ver [B21-C04](../01-learning-path/B21/B21-C04.md)._
 
@@ -1134,6 +1164,8 @@
 
 **Socialización** — Proceso por el que la persona aprende su rol y las formas del grupo. _Ver [B20-C13](../01-learning-path/B20/B20-C13.md)._
 
+**Solicitud de acceso a la información** — Petición formal de información a un órgano de la Administración del Estado, con plazo legal de respuesta. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
+
 **Solicitud de contratación** — Documento interno que justifica abrir un cargo y fija presupuesto, criterios y condiciones. No es el aviso. _Ver [B28-C01](../01-learning-path/B28/B28-C01.md)._
 
 **Solución temporal** — Forma de seguir trabajando sin haber eliminado la causa del problema. _Ver [B15-C07](../01-learning-path/B15/B15-C07.md)._
@@ -1209,6 +1241,8 @@
 **Transacción** — Grupo de operaciones que se confirma o se deshace por completo. _Ver [B15-C02](../01-learning-path/B15/B15-C02.md)._
 
 **Transferencia** — Uso de lo aprendido en una tarea distinta de aquella en que se practicó. _Ver [B14-C13](../01-learning-path/B14/B14-C13.md)._
+
+**Transparencia activa** — Antecedentes que un organismo debe publicar en su sitio sin que se los pidan. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
 
 **Transporte de validez** — Uso de evidencia de un estudio hecho en otro lugar suficientemente similar, bajo condiciones declaradas. _Ver [B29-C15](../01-learning-path/B29/B29-C15.md)._
 

@@ -1,13 +1,13 @@
 {
  "version": 2,
  "resumen": {
-  "clases": 391,
+  "clases": 395,
   "bloques": 32,
   "etapas": 8,
   "actuales": 263,
   "por_accion": {
    "mantener": 180,
-   "nueva": 128,
+   "nueva": 132,
    "ampliar": 81,
    "mover": 2
   },
@@ -2887,6 +2887,19 @@
        "accion": "nueva",
        "diagrama": "Radios de impacto por nivel de responsabilidad",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C18",
+       "titulo": "Gobernanza de datos y reportería en la entrevista",
+       "aporte": "Explicar roles, calidad, catálogo y reportes periódicos de un sistema de datos",
+       "depende_de": [
+        "B15-C03",
+        "B14-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo de un dato desde la fuente al reporte, con responsable y control en cada paso",
+       "fuente_pendiente": true
       }
      ]
     },
@@ -3372,6 +3385,45 @@
        "origen": [],
        "accion": "nueva",
        "diagrama": "Bifurcación de vías de ingreso con garantías",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B18-C14",
+       "titulo": "Dosier de una oferta: investigar la institución y preparar cada etapa",
+       "aporte": "Convertir un aviso en un informe por etapa con hechos, brechas y preguntas",
+       "depende_de": [
+        "B18-C03",
+        "B18-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Del aviso al dosier: fuentes oficiales, matriz de ajuste e informes por etapa",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B18-C15",
+       "titulo": "Renta pública: estamento, grado y asignación de modernización",
+       "aporte": "Leer la renta publicada de un cargo y comparar meses y promedio",
+       "depende_de": [
+        "B18-C03",
+        "B24-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Doce meses de renta ficticia con los meses de asignación",
+       "fuente_pendiente": true
+      },
+      {
+       "id": "B18-C16",
+       "titulo": "Contraparte técnica de consultorías y compras públicas",
+       "aporte": "Responder cómo se especifica, supervisa y recibe un servicio contratado",
+       "depende_de": [
+        "B18-C09",
+        "B15-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Línea de un contrato ficticio con hitos, entregables y control de la contraparte",
        "fuente_pendiente": true
       }
      ]

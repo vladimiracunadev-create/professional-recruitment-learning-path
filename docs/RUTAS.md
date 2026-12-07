@@ -125,7 +125,7 @@
 | Fase | Clases, en orden |
 |---|---|
 | 1. Resolver una tarea | [B14-C01 Lectura del enunciado](../01-learning-path/B14/B14-C01.md) · [B14-C04 Supuestos](../01-learning-path/B14/B14-C04.md) · [B14-C06 Pruebas](../01-learning-path/B14/B14-C06.md) · [B14-C09 Reproducibilidad](../01-learning-path/B14/B14-C09.md) |
-| 2. Tu especialidad | [B15-C01 Programación](../01-learning-path/B15/B15-C01.md) · [B15-C02 Bases de datos](../01-learning-path/B15/B15-C02.md) · [B15-C09 Diseño de sistemas](../01-learning-path/B15/B15-C09.md) · [B15-C12 Incidentes](../01-learning-path/B15/B15-C12.md) |
+| 2. Tu especialidad | [B15-C01 Programación](../01-learning-path/B15/B15-C01.md) · [B15-C02 Bases de datos](../01-learning-path/B15/B15-C02.md) · [B15-C18 Gobernanza de datos y reportería en la entrevista](../01-learning-path/B15/B15-C18.md) · [B15-C09 Diseño de sistemas](../01-learning-path/B15/B15-C09.md) · [B15-C12 Incidentes](../01-learning-path/B15/B15-C12.md) |
 | 3. Defender | [B10-C08 Explicación técnica](../01-learning-path/B10/B10-C08.md) · [B14-C12 Defensa oral](../01-learning-path/B14/B14-C12.md) · [B15-C16 Comunicación con negocio](../01-learning-path/B15/B15-C16.md) · [B32-C05 Simulación técnica](../01-learning-path/B32/B32-C05.md) |
 
 **Entregable:** Una tarea reproducible, con pruebas y documentación, y su defensa oral.
@@ -234,8 +234,8 @@
 
 | Fase | Clases, en orden |
 |---|---|
-| 1. Leer las bases | [B18-C01 Institucionalidad](../01-learning-path/B18/B18-C01.md) · [B18-C03 Bases concursales](../01-learning-path/B18/B18-C03.md) · [B18-C04 Admisibilidad](../01-learning-path/B18/B18-C04.md) · [B18-C05 Evaluación curricular](../01-learning-path/B18/B18-C05.md) |
-| 2. Evaluaciones | [B18-C06 Prueba técnica](../01-learning-path/B18/B18-C06.md) · [B18-C07 Entrevista por competencias](../01-learning-path/B18/B18-C07.md) · [B18-C08 Comisión](../01-learning-path/B18/B18-C08.md) · [B13-C07 La entrevista psicolaboral y el informe](../01-learning-path/B13/B13-C07.md) |
+| 1. Leer las bases | [B18-C01 Institucionalidad](../01-learning-path/B18/B18-C01.md) · [B18-C03 Bases concursales](../01-learning-path/B18/B18-C03.md) · [B18-C15 Renta pública: estamento, grado y asignación de modernización](../01-learning-path/B18/B18-C15.md) · [B18-C04 Admisibilidad](../01-learning-path/B18/B18-C04.md) · [B18-C05 Evaluación curricular](../01-learning-path/B18/B18-C05.md) |
+| 2. Evaluaciones | [B18-C14 Dosier de una oferta: investigar la institución y preparar cada etapa](../01-learning-path/B18/B18-C14.md) · [B18-C06 Prueba técnica](../01-learning-path/B18/B18-C06.md) · [B18-C07 Entrevista por competencias](../01-learning-path/B18/B18-C07.md) · [B18-C08 Comisión](../01-learning-path/B18/B18-C08.md) · [B13-C07 La entrevista psicolaboral y el informe](../01-learning-path/B13/B13-C07.md) |
 | 3. Régimen y reclamos | [B19-C01 Municipalidades](../01-learning-path/B19/B19-C01.md) · [B18-C10 Seguimiento y reclamos del concurso](../01-learning-path/B18/B18-C10.md) · [B18-C09 Probidad](../01-learning-path/B18/B18-C09.md) · [B32-C06 Simulación pública](../01-learning-path/B32/B32-C06.md) |
 
 **Entregable:** Una matriz requisito–documento–evidencia de unas bases reales, guardada en privado.

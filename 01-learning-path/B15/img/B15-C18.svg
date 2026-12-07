@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Ciclo de un dato desde la fuente al reporte, con responsable y control en cada paso, y retorno de las correcciones al origen</title>
+<rect width="900" height="560" fill="#ffffff"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="30" y="34" font-size="18" font-weight="700" fill="#0f172a">Un dato, de la fuente al reporte: quién responde y qué se comprueba</text>
+
+<g font-size="13" fill="#0f172a" text-anchor="middle">
+<rect x="40" y="70" width="230" height="120" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="155" y="96" font-size="16" font-weight="700">1. Fuente y captura</text>
+<text x="155" y="124">Responde: encargado operativo</text>
+<text x="155" y="148">Control: campos obligatorios</text>
+<text x="155" y="170">y formato al registrar</text>
+
+<rect x="335" y="70" width="230" height="120" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="450" y="96" font-size="16" font-weight="700">2. Carga</text>
+<text x="450" y="124">Responde: equipo técnico</text>
+<text x="450" y="148">Control: llegaron todas las</text>
+<text x="450" y="170">sedes, sin repetidos</text>
+
+<rect x="630" y="70" width="230" height="120" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<text x="745" y="96" font-size="16" font-weight="700">3. Transformación</text>
+<text x="745" y="124">Responde: equipo técnico</text>
+<text x="745" y="148">Control: filas antes y</text>
+<text x="745" y="170">después de cada unión</text>
+
+<rect x="630" y="300" width="230" height="120" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<text x="745" y="326" font-size="16" font-weight="700">4. Cálculo</text>
+<text x="745" y="354">Responde: dueño de la regla</text>
+<text x="745" y="378">Control: definición versionada</text>
+<text x="745" y="400">y sumas que cuadran</text>
+
+<rect x="335" y="300" width="230" height="120" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+<text x="450" y="326" font-size="16" font-weight="700">5. Publicación</text>
+<text x="450" y="354">Responde: dueño del dato</text>
+<text x="450" y="378">Control: corte, versión y</text>
+<text x="450" y="400">nota de calidad visibles</text>
+
+<rect x="40" y="300" width="230" height="120" rx="10" fill="#fdf4ff" stroke="#a21caf" stroke-width="2"/>
+<text x="155" y="326" font-size="16" font-weight="700">6. Uso y reclamo</text>
+<text x="155" y="354">Responde: quien lee e informa</text>
+<text x="155" y="378">Control: canal de errores</text>
+<text x="155" y="400">y reexpresión avisada</text>
+</g>
+
+<g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#f)">
+<path d="M270 130 H333"/>
+<path d="M565 130 H628"/>
+<path d="M745 190 V298"/>
+<path d="M630 360 H567"/>
+<path d="M335 360 H272"/>
+<path d="M155 300 V192"/>
+</g>
+<text x="170" y="250" font-size="13" fill="#0f172a">la causa vuelve al origen</text>
+
+<rect x="40" y="460" width="820" height="70" rx="10" fill="#f8fafc" stroke="#475569"/>
+<text x="450" y="489" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Acompaña todo el recorrido: ficha de catálogo y procedencia</text>
+<text x="450" y="513" font-size="13" fill="#0f172a" text-anchor="middle">qué es una fila · quién publica · frecuencia · qué actividad produjo cada versión · acceso a datos personales</text>
+</svg>

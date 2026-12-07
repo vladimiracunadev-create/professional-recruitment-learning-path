@@ -2,7 +2,7 @@
 
 # 🎯 Professional Recruitment Learning Path
 
-## **391 clases en 32 bloques · 8 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
+## **395 clases en 32 bloques · 8 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
 
 **Programa abierto en español para comprender la selección de personas, reunir evidencia propia,
 comunicarla, demostrarla, decidir e ingresar con honestidad.**
@@ -10,8 +10,8 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![CI](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml)
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
-[![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Clases](https://img.shields.io/badge/clases-391-2e8b57?style=for-the-badge)](STATUS.md)
+[![Malla](https://img.shields.io/badge/malla-395%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
+[![Clases](https://img.shields.io/badge/clases-395-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **391 clases · 1.692.768 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
+> **395 clases · 1.711.137 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -128,7 +128,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 |---:|---|---:|---|
 | [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | [19 · C01–C19](01-learning-path/B13/README.md#índice-de-clases) | psicometría, instrumentos y derechos ante evaluaciones |
 | [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | [13 · C01–C13](01-learning-path/B14/README.md#índice-de-clases) | resolver, probar, documentar y defender una tarea |
-| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [17 · C01–C17](01-learning-path/B15/README.md#índice-de-clases) | programación, datos, arquitectura, seguridad e IA |
+| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [18 · C01–C18](01-learning-path/B15/README.md#índice-de-clases) | programación, datos, arquitectura, seguridad e IA |
 | [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | [8 · C01–C08](01-learning-path/B16/README.md#índice-de-clases) | preparar la evaluación según la familia ocupacional |
 | [B17](01-learning-path/B17/README.md) | Casos prácticos | [13 · C01–C13](01-learning-path/B17/README.md#índice-de-clases) | del problema a la decisión, con un caso conductor |
 
@@ -136,7 +136,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [13 · C01–C13](01-learning-path/B18/README.md#índice-de-clases) | concursos públicos, bases, comisión y probidad |
+| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [16 · C01–C16](01-learning-path/B18/README.md#índice-de-clases) | concursos públicos, bases, comisión y probidad |
 | [B19](01-learning-path/B19/README.md) | Empleo público: regímenes especiales | [7 · C01–C07](01-learning-path/B19/README.md#índice-de-clases) | particularidades de municipios, salud, educación y empresas públicas |
 | [B20](01-learning-path/B20/README.md) | Sector privado y tipos de organización | [13 · C01–C13](01-learning-path/B20/README.md#índice-de-clases) | empresa, interlocutores, referencias, oferta |
 | [B21](01-learning-path/B21/README.md) | Contratos y trabajo no estándar | [4 · C01–C04](01-learning-path/B21/README.md#índice-de-clases) | contextos distintos del empleo dependiente en una empresa |
@@ -167,7 +167,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 |---:|---|---:|---|
 | [B32](01-learning-path/B32/README.md) | Simulación y mejora | [13 · C01–C13](01-learning-path/B32/README.md#índice-de-clases) | guiones de práctica, rúbricas y plan de mejora |
 
-➡️ [Abrir el índice plano con las 391 clases](CURRICULUM.md).
+➡️ [Abrir el índice plano con las 395 clases](CURRICULUM.md).
 
 ## 🧪 Práctica y material de apoyo
 
@@ -281,10 +281,10 @@ El detalle de cada ruta (para quién es, error a evitar, tres fases con sus clas
 
 | Contenido | Cantidad | Dónde |
 |---|---:|---|
-| 📚 clases | 391 | [índice completo](CURRICULUM.md) |
+| 📚 clases | 395 | [índice completo](CURRICULUM.md) |
 | 🗂️ guías de bloque con mapa | 32 | [malla](01-learning-path/README.md) |
 | 🧭 rutas por situación y rol | 25 | [rutas](docs/RUTAS.md) |
-| 📖 términos de glosario | 604 | [glosario](docs/GLOSARIO.md) |
+| 📖 términos de glosario | 621 | [glosario](docs/GLOSARIO.md) |
 | 📕 archivos PDF | 33 | [docs/pdf](docs/pdf/) |
 | 🧪 preguntas de práctica | 160 | [banco](05-question-bank/README.md) y [simulador](09-interview-simulator/README.md) |
 | 🌐 portal web | 1 | [abrir](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) |
@@ -297,7 +297,7 @@ Cada push y cada pull request a `main` ejecutan tres comprobaciones:
 
 | Comprobación | Qué exige |
 |---|---|
-| [pruebas](15-tests/) | simulador, banco de preguntas, malla de 391 clases y numeración consecutiva |
+| [pruebas](15-tests/) | simulador, banco de preguntas, malla de 395 clases y numeración consecutiva |
 | `tools/build.py --check` | índices, fuentes y navegación sincronizados |
 | `tools/validate.py` | secciones obligatorias, 3.000 palabras, diagrama, fuentes, enlaces y patrones de datos personales |
 
@@ -341,7 +341,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques con guías de bloque, glosario y rutas;
+- 📚 un currículo **secuencial** de 395 clases en 32 bloques con guías de bloque, glosario y rutas;
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

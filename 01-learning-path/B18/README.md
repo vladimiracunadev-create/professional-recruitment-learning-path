@@ -1,6 +1,6 @@
 # B18 — Empleo público en Chile: el concurso
 
-**Etapa 5 · Contextos y derechos** · 13 clases, de lo básico a lo avanzado.
+**Etapa 5 · Contextos y derechos** · 16 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -18,9 +18,9 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 
 ## Mapa del bloque
 
-![Diagrama de dos carriles verticales a lo largo del tiempo. Arriba, el marco: C01 institucionalidad y C02 portal Empleos Públicos. Debajo, una columna central con la secuencia del concurso: C03 bases, C04 admisibilidad, C05 evaluación curricular, C06 prueba técnica, C07 entrevista por competencias, C08 comisión que propone y C10 seguimiento y reclamos. A la izquierda, dos garantías que acompañan toda la secuencia: C09 probidad y C11 discapacidad, ajustes y preferencia. A la derecha, dos caminos distintos del concurso de ingreso: C12 carrera funcionaria para quien ya está dentro y C13 prácticas, honorarios, reemplazos y llamados fuera de concurso.](img/mapa.svg)
+![Diagrama de dos carriles verticales a lo largo del tiempo. Arriba, el marco: C01 institucionalidad y C02 portal Empleos Públicos. Debajo, una columna central con la secuencia del concurso: C03 bases, C04 admisibilidad, C05 evaluación curricular, C06 prueba técnica, C07 entrevista por competencias, C08 comisión que propone y C10 seguimiento y reclamos. A la izquierda, dos garantías que acompañan toda la secuencia: C09 probidad y C11 discapacidad, ajustes y preferencia. A la derecha, dos caminos distintos del concurso de ingreso: C12 carrera funcionaria para quien ya está dentro y C13 prácticas, honorarios, reemplazos y llamados fuera de concurso. Abajo, tres aplicaciones: C14 dosier de una oferta, C15 renta pública y C16 contraparte técnica de consultorías y compras públicas.](img/mapa.svg)
 
-**Cómo leer la figura.** La columna central es el orden temporal de un concurso: cada etapa filtra o puntúa y deja constancia para la siguiente. Los cuadros de la izquierda no son etapas, sino exigencias que atraviesan todas. Los de la derecha muestran puertas que no siguen esa columna, y por eso no conviene suponer que traen las mismas garantías.
+**Cómo leer la figura.** La columna central es el orden temporal de un concurso: cada etapa filtra o puntúa y deja constancia para la siguiente. Los cuadros de la izquierda no son etapas, sino exigencias que atraviesan todas. Los de la derecha muestran puertas que no siguen esa columna, y por eso no conviene suponer que traen las mismas garantías. La fila inferior aplica lo anterior: preparar una oferta concreta, leer su renta y responder por un servicio contratado.
 
 ## Qué sabrás hacer al terminar
 
@@ -32,6 +32,7 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 - Reconocer una inhabilidad, un motivo de abstención o una posible falta a la probidad.
 - Contar un plazo en días hábiles declarando tus supuestos y redactar un reclamo basado en hechos.
 - Distinguir concurso público, promoción interna, proceso para contrata y llamados fuera de concurso.
+- Convertir un aviso en un informe por etapa, leer la renta de un grado y explicar cómo especificarías y recibirías un servicio contratado.
 
 ## Ideas que atraviesan el bloque
 
@@ -58,6 +59,8 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 **Tramo 4. Decidir y controlar (C08 a C11).** Comisión, probidad, reclamos y discapacidad. Pregunta de control: ¿a quién se atribuye cada decisión, qué la fundamenta y por qué vía se revisa?
 
 **Tramo 5. Otras puertas (C12 y C13).** Movilidad interna y llamados distintos del concurso de ingreso. Pregunta de control: ¿qué puede exigir la persona y qué solo puede preguntar?
+
+**Tramo 6. Aplicarlo a una oferta (C14 a C16).** Dosier por etapa, lectura de la renta y trabajo como contraparte técnica. Pregunta de control: ¿qué de tu preparación está respaldado por una fuente o un hecho propio, y qué sigue siendo una suposición?
 
 ## Clase por clase
 
@@ -113,6 +116,18 @@ En el pasillo todo es "subir de grado". Jurídicamente, promoción por concurso 
 
 La palabra "convocatoria" cubre realidades muy distintas. Con un método de cinco preguntas clasificas el vínculo, determinas si corresponde un proceso de selección y con qué mínimos, cuándo se admite una excepción fundada y qué información debe tener una práctica. Compara cuatro llamados de un mismo servicio para mostrar que sus garantías no coinciden. Es el cierre natural del bloque: vuelve a la pregunta por el vínculo que abrió C01, ahora con herramientas para responderla. Cuando ninguna fuente leída sostiene una respuesta, la clase te pide marcarla como no verificada en vez de completarla.
 
+### [B18-C14 · Dosier de una oferta: investigar la institución y preparar cada etapa](B18-C14.md)
+
+Mucha lectura no equivale a estar preparado. Numeras las exigencias del aviso, buscas hechos en la transparencia activa y en documentos de gestión, y cruzas todo con tus respaldos en una matriz de cuatro estados: acreditado, parcial, brecha y no sé. De ella salen informes de una página para el currículum, la prueba, la entrevista y el cierre. La clase calcula además por qué una solicitud de acceso puede llegar después de la etapa que querías preparar y fija límites sobre lo que no se investiga. El método y sus estados son una propuesta del curso.
+
+### [B18-C15 · Renta pública: estamento, grado y asignación de modernización](B18-C15.md)
+
+La cifra de un aviso puede ser un promedio que no coincide con ningún mes. Distingues escala, grado, estamento y base de cálculo; revisas a quién alcanza la Ley 19.553 y de qué dependen sus tres elementos, y armas un calendario de doce meses con cuotas en marzo, junio, septiembre y diciembre. Calculas tres escenarios a mano y en código, comparas con otra oferta y redactas las preguntas para la unidad de personal. Las cifras son ficticias, las normas se leyeron en versiones fechadas y no es asesoría financiera ni legal.
+
+### [B18-C16 · Contraparte técnica de consultorías y compras públicas](B18-C16.md)
+
+¿Cómo sabes que un servicio contratado cumplió? La clase responde antes de que llegue la entrega: especificar con entregables y criterios verificables, distinguir quién evalúa ofertas, quién administra el contrato y quién dicta los actos, supervisar con hitos y bitácora, observar o proponer la recepción y reconocer los límites ante cambios, multas y término. Las referencias a la Ley 19.886 y su reglamento son generales, se consultaron en diciembre de 2026 y no son asesoría legal. Se practica con un contrato inventado de ordenamiento de archivo, un acta de revisión y una respuesta de entrevista.
+
 ## Cómo estudiarlo
 
 Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión entre vínculos se arrastra. De C03 a C07 trabaja con un mismo concurso ficticio y conserva la tabla, porque las bases, mínimos y puntajes se encadenan. Si integras comisiones, lee C09 antes de C08. Si ya estás dentro y buscas moverte, puedes ir a C12 tras C01 y C03. Como entregable integrador, arma un expediente ficticio: ficha de marco, tabla de bases, decisión de admisibilidad, puntajes de las tres etapas, acta con propuesta y un registro de plazos con una consulta o reclamo redactado. Cuando uses una norma, anota la fecha en que la abriste.
@@ -121,7 +136,7 @@ Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión 
 
 El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección Pública; no cubre municipios ni otros estatutos, que van en B19, ni jurisprudencia o dictámenes de forma sistemática, ni la vía judicial. Se leyeron artículos seleccionados; algunas normas se consultaron en ediciones anteriores a reformas o mediante resúmenes, como detalla cada clase en sus límites. No se probó una postulación real en el portal ni sus estados de avance. Los casos, bases y puntajes son ficticios y no constituyen criterios oficiales.
 
-<!-- fuentes: cl_dfl1_18575, cl_dfl29_2004, cl_ds69_2004, cl_res1_2017_dnsc, cl_ley19882, cl_empleospublicos_ayuda, b17c_ley19880, b17c_cgr922, b18n_ds65, b18n_ley21690 -->
+<!-- fuentes: B18d_ley19553, B18d_ley20285, cl_dfl1_18575, cl_dfl29_2004, cl_ds69_2004, cl_res1_2017_dnsc, cl_ley19882, cl_empleospublicos_ayuda, b17c_ley19880, b17c_cgr922, b18n_ds65, b18n_ley21690 -->
 
 <!-- guía: fin -->
 
@@ -142,9 +157,14 @@ El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección 
 | [B18-C11](B18-C11.md) | Preferencia y ajustes por discapacidad en concursos |
 | [B18-C12](B18-C12.md) | Carrera funcionaria: concursos internos, promoción y contrata |
 | [B18-C13](B18-C13.md) | Prácticas, honorarios, reemplazos y llamados fuera de concurso |
+| [B18-C14](B18-C14.md) | Dosier de una oferta: investigar la institución y preparar cada etapa |
+| [B18-C15](B18-C15.md) | Renta pública: estamento, grado y asignación de modernización |
+| [B18-C16](B18-C16.md) | Contraparte técnica de consultorías y compras públicas |
 
 ## Fuentes del bloque
 
+- Chile. Ley 19.553, concede asignación de modernización y otros beneficios que indica (versión del 01-01-2021; impresión BCN generada el 16-03-2021, publicada por la Dirección de Presupuestos). Consultado el 07-12-2026. <https://www.dipres.gob.cl/598/articles-218454_doc_pdf.pdf>
+- Chile. Ley 20.285, sobre acceso a la información pública (publicada el 20-08-2008; impresión BCN del texto original, alojada por la Superintendencia de Salud). Consultado el 07-12-2026. <https://superdesalud.gob.cl/normativa/571/articles-4750_recurso_1.pdf>
 - Chile. DFL 1-19.653 (2000), texto refundido de la Ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado (versión del 01-08-2024). BCN LeyChile. Consultado el 04-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=191865>
 - Chile. DFL 29 (Hacienda), texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo (versión del 01-09-2025). BCN LeyChile. Consultado el 04-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=236392>
 - Chile. Decreto 69 (Hacienda), Reglamento sobre concursos del Estatuto Administrativo, publicado el 14-08-2004. BCN LeyChile. Consultado el 04-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=229098>

@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
 <title id="t">Mapa del bloque B18: empleo público en Chile</title>
-<desc id="d">C01 y C02 sitúan; C03, C04, C05, C06, C07, C08 y C10 forman la secuencia del concurso; C09 y C11 la atraviesan; C12 y C13 son otras vías.</desc>
+<desc id="d">C01 y C02 sitúan; C03, C04, C05, C06, C07, C08 y C10 forman la secuencia del concurso; C09 y C11 la atraviesan; C12 y C13 son otras vías; C14, C15 y C16 aplican lo anterior a una oferta, a su renta y al trabajo de contraparte.</desc>
 <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
-<rect width="900" height="640" fill="#f7f9fc"/>
+<rect width="900" height="750" fill="#f7f9fc"/>
+<text x="450" y="648" font-size="15" font-weight="700" fill="#1d4e89" text-anchor="middle">De las reglas al caso: preparar, comparar y desempeñar</text>
+<g font-size="14" fill="#1f2933" text-anchor="middle">
+<rect x="30" y="662" width="260" height="70" rx="8" fill="#e3eefc" stroke="#1d4e89" stroke-width="1.5"/><text x="160" y="692" font-weight="700">C14 · Dosier de una oferta</text><text x="160" y="714">un informe por etapa</text>
+<rect x="320" y="662" width="260" height="70" rx="8" fill="#e3eefc" stroke="#1d4e89" stroke-width="1.5"/><text x="450" y="692" font-weight="700">C15 · Renta pública</text><text x="450" y="714">grado, cuotas y promedio</text>
+<rect x="610" y="662" width="260" height="70" rx="8" fill="#e3eefc" stroke="#1d4e89" stroke-width="1.5"/><text x="740" y="684" font-weight="700">C16 · Contraparte técnica</text><text x="740" y="704">de consultorías y</text><text x="740" y="722">compras públicas</text>
+</g>
 <text x="450" y="32" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle">El concurso: marco, secuencia y garantías</text>
 <rect x="235" y="52" width="205" height="56" rx="8" fill="#e8e4f7" stroke="#4b3f8f" stroke-width="1.5"/><text x="337.5" y="76.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C01</text><text x="337.5" y="94.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Institucionalidad</text>
 <rect x="460" y="52" width="205" height="56" rx="8" fill="#e8e4f7" stroke="#4b3f8f" stroke-width="1.5"/><text x="562.5" y="76.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C02</text><text x="562.5" y="94.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Portal Empleos Públicos</text>

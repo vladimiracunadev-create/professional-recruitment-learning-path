@@ -1,6 +1,6 @@
 # Malla curricular
 
-32 bloques · 391 clases ordenadas en 8 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
+32 bloques · 395 clases ordenadas en 8 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
 
 ![El programa en 8 etapas](../docs/img/programa.svg)
 
@@ -37,7 +37,7 @@
 |---|---|---:|
 | [B13](B13/README.md) | Evaluaciones psicolaborales | 19 |
 | [B14](B14/README.md) | Evaluaciones técnicas | 13 |
-| [B15](B15/README.md) | Entrevistas TI | 17 |
+| [B15](B15/README.md) | Entrevistas TI | 18 |
 | [B16](B16/README.md) | Evaluaciones por familia ocupacional | 8 |
 | [B17](B17/README.md) | Casos prácticos | 13 |
 
@@ -45,7 +45,7 @@
 
 | Bloque | Tema | Clases |
 |---|---|---:|
-| [B18](B18/README.md) | Empleo público en Chile: el concurso | 13 |
+| [B18](B18/README.md) | Empleo público en Chile: el concurso | 16 |
 | [B19](B19/README.md) | Empleo público: regímenes especiales | 7 |
 | [B20](B20/README.md) | Sector privado y tipos de organización | 13 |
 | [B21](B21/README.md) | Contratos y trabajo no estándar | 4 |

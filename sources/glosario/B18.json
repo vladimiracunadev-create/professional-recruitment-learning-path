@@ -113,5 +113,65 @@
   "termino": "Suplencia",
   "definicion": "Designación en un cargo de planta que está vacante o que su titular no sirve.",
   "clase": "B18-C13"
+ },
+ {
+  "termino": "Dosier de una oferta",
+  "definicion": "Documento fechado que reúne hechos, brechas y preguntas para preparar cada etapa de una convocatoria.",
+  "clase": "B18-C14"
+ },
+ {
+  "termino": "Matriz de ajuste",
+  "definicion": "Cruce de cada exigencia con la evidencia propia, su estado y la siguiente acción.",
+  "clase": "B18-C14"
+ },
+ {
+  "termino": "Transparencia activa",
+  "definicion": "Antecedentes que un organismo debe publicar en su sitio sin que se los pidan.",
+  "clase": "B18-C14"
+ },
+ {
+  "termino": "Solicitud de acceso a la información",
+  "definicion": "Petición formal de información a un órgano de la Administración del Estado, con plazo legal de respuesta.",
+  "clase": "B18-C14"
+ },
+ {
+  "termino": "Escala Única de Sueldos",
+  "definicion": "Tabla de grados con sueldos base del Decreto Ley 249, aplicable a las entidades que regula.",
+  "clase": "B18-C15"
+ },
+ {
+  "termino": "Grado",
+  "definicion": "Posición de un cargo en una escala de sueldos.",
+  "clase": "B18-C15"
+ },
+ {
+  "termino": "Asignación de modernización",
+  "definicion": "Asignación de la Ley 19.553, con un componente base e incrementos por desempeño, pagada en cuatro cuotas.",
+  "clase": "B18-C15"
+ },
+ {
+  "termino": "Renta mensualizada",
+  "definicion": "Cifra que reparte entre los meses pagos que no se reciben todos los meses.",
+  "clase": "B18-C15"
+ },
+ {
+  "termino": "Bases técnicas",
+  "definicion": "Documentos aprobados que describen especificaciones y requisitos del bien o servicio que se contrata.",
+  "clase": "B18-C16"
+ },
+ {
+  "termino": "Administrador del contrato",
+  "definicion": "Persona que realiza las gestiones de un contrato durante su ejecución.",
+  "clase": "B18-C16"
+ },
+ {
+  "termino": "Criterio de aceptación de un entregable",
+  "definicion": "Condición verificable para dar por cumplido un producto contratado.",
+  "clase": "B18-C16"
+ },
+ {
+  "termino": "Recepción conforme",
+  "definicion": "Constatación de que lo contratado se recibió según lo pactado.",
+  "clase": "B18-C16"
  }
 ]

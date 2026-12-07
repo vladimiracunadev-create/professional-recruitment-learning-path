@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="t" font-family="Segoe UI, Arial, sans-serif">
+<title id="t">Doce meses de una renta ficticia: ocho meses de 1.400.000 y cuatro meses con cuota de 2.318.000; el promedio es 1.706.000</title>
+<rect width="900" height="460" fill="#ffffff"/>
+<text x="450" y="30" font-size="17" font-weight="700" fill="#1f2933" text-anchor="middle">Un año de renta bruta ficticia, metas plenas</text>
+<rect x="90" y="46" width="16" height="12" fill="#1d4e89"/><text x="112" y="57" font-size="13" fill="#1f2933">Pago de todos los meses: 1.400.000</text>
+<rect x="380" y="46" width="16" height="12" fill="#e0a030"/><text x="402" y="57" font-size="13" fill="#1f2933">Cuota de asignación: 918.000</text>
+<line x1="630" y1="52" x2="660" y2="52" stroke="#b00020" stroke-width="2" stroke-dasharray="6 4"/><text x="668" y="57" font-size="13" fill="#1f2933">Promedio: 1.706.000</text>
+<rect x="60" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="84" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="84" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Ene</text>
+<rect x="128" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="152" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="152" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Feb</text>
+<rect x="196" y="212" width="48" height="168" fill="#1d4e89"/>
+<rect x="196" y="102" width="48" height="110" fill="#e0a030"/>
+<text x="220" y="94" font-size="12" fill="#1f2933" text-anchor="middle">2.318</text>
+<text x="220" y="400" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">Mar</text>
+<rect x="264" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="288" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="288" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Abr</text>
+<rect x="332" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="356" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="356" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">May</text>
+<rect x="400" y="212" width="48" height="168" fill="#1d4e89"/>
+<rect x="400" y="102" width="48" height="110" fill="#e0a030"/>
+<text x="424" y="94" font-size="12" fill="#1f2933" text-anchor="middle">2.318</text>
+<text x="424" y="400" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">Jun</text>
+<rect x="468" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="492" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="492" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Jul</text>
+<rect x="536" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="560" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="560" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Ago</text>
+<rect x="604" y="212" width="48" height="168" fill="#1d4e89"/>
+<rect x="604" y="102" width="48" height="110" fill="#e0a030"/>
+<text x="628" y="94" font-size="12" fill="#1f2933" text-anchor="middle">2.318</text>
+<text x="628" y="400" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">Sep</text>
+<rect x="672" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="696" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="696" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Oct</text>
+<rect x="740" y="212" width="48" height="168" fill="#1d4e89"/>
+<text x="764" y="204" font-size="12" fill="#1f2933" text-anchor="middle">1.400</text>
+<text x="764" y="400" font-size="13" font-weight="400" fill="#1f2933" text-anchor="middle">Nov</text>
+<rect x="808" y="212" width="48" height="168" fill="#1d4e89"/>
+<rect x="808" y="102" width="48" height="110" fill="#e0a030"/>
+<text x="832" y="94" font-size="12" fill="#1f2933" text-anchor="middle">2.318</text>
+<text x="832" y="400" font-size="13" font-weight="700" fill="#1f2933" text-anchor="middle">Dic</text>
+<line x1="50" y1="175" x2="866" y2="175" stroke="#b00020" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="50" y1="380" x2="866" y2="380" stroke="#52606d"/>
+<text x="450" y="428" font-size="13" fill="#1f2933" text-anchor="middle">Cifras en miles, antes de descuentos, sin la bonificación compensatoria. Total anual: 20.472.000.</text>
+<text x="450" y="448" font-size="13" fill="#52606d" text-anchor="middle">El promedio no coincide con ningún mes.</text></svg>

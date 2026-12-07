@@ -1,0 +1,34 @@
+{
+  "B15g_khatri2010": {
+    "cita": "Khatri, V., & Brown, C. V. (2010). Designing data governance. Communications of the ACM, 53(1), 148–152.",
+    "url": "https://doi.org/10.1145/1629175.1629210"
+  },
+  "B15g_ukdqf": {
+    "cita": "Government Data Quality Hub (Reino Unido). (2020). The Government Data Quality Framework. GOV.UK (3 de diciembre de 2020; consultado el 07-12-2026).",
+    "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+  },
+  "B15g_dcat3": {
+    "cita": "World Wide Web Consortium (W3C). (2024). Data Catalog Vocabulary (DCAT), versión 3. Recomendación del 22 de agosto de 2024.",
+    "url": "https://www.w3.org/TR/vocab-dcat-3/"
+  },
+  "B15g_prov": {
+    "cita": "World Wide Web Consortium (W3C). (2013). PROV-Overview: An overview of the PROV family of documents. Nota de grupo de trabajo, 30 de abril de 2013.",
+    "url": "https://www.w3.org/TR/prov-overview/"
+  },
+  "B15g_ley19886": {
+    "cita": "República de Chile. Ley 19.886, de bases sobre contratos administrativos de suministro y prestación de servicios (versión con fecha 17-10-2026 según el servicio XML de LeyChile; consultado el 07-12-2026 mediante herramienta que resume).",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=213004"
+  },
+  "B15g_ds661": {
+    "cita": "República de Chile. Ministerio de Hacienda. Decreto 661, reglamento de la Ley 19.886 (publicado el 12-12-2024; consultado el 07-12-2026 en el servicio XML de LeyChile mediante herramienta que resume).",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1209290"
+  },
+  "B15g_cc_condiciones": {
+    "cita": "Dirección de Compras y Contratación Pública (ChileCompra). Políticas y condiciones de uso (última actualización 09-02-2026; consultado el 07-12-2026).",
+    "url": "https://www.chilecompra.gob.cl/terminos-y-condiciones-de-uso/"
+  },
+  "B15g_cc_reglamento": {
+    "cita": "ChileCompra. (2024). Conoce las principales disposiciones del nuevo Reglamento de Compras Públicas (consultado el 07-12-2026).",
+    "url": "https://www.chilecompra.gob.cl/2024/12/conoce-las-principales-disposiciones-del-nuevo-reglamento-de-compras-publicas/"
+  }
+}

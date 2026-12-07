@@ -283,6 +283,10 @@ def outputs():
         count = sum(cid.startswith(block + "-") for cid in rows)
         readme = re.sub(rf"(?m)^(\| \[{block}\]\([^)]*\) \|[^|]*\| )[^|]*?( \|)",
                         rf"\g<1>[{count} · C01–C{count:02d}]({'01-learning-path/' + block}/README.md#índice-de-clases)\g<2>", readme)
+    # Toda mención del total de clases en la portada sale de la malla.
+    for pattern in (r"(\*\*)\d+( clases en \d+ bloques)", r"(malla-)\d+(%20clases)", r"(índice plano con las )\d+( clases)",
+                    r"(\| 📚 clases \| )\d+( \|)", r"(malla de )\d+( clases)", r"(\*\*secuencial\*\* de )\d+( clases)"):
+        readme = re.sub(pattern, rf"\g<1>{len(rows)}\g<2>", readme)
     readme = readme.replace("| Bloque | Tema | Desarrolladas | Foco |", "| Bloque | Tema | Clases | Foco |")
     head, rest = readme.split(ROUTE_MARKS[0], 1)
     readme = head + ROUTE_MARKS[0] + chr(10) + route_summary(routes) + chr(10) * 2 + ROUTE_MARKS[1] + rest.split(ROUTE_MARKS[1], 1)[1]

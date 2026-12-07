@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t" font-family="Segoe UI, Arial, sans-serif">
+<title id="t">Del aviso al dosier: aviso y bases, fuentes oficiales y evidencia propia alimentan una matriz de ajuste que produce cuatro informes por etapa</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<g fill="#1f2933" text-anchor="middle" font-size="13">
+<rect x="30" y="30" width="250" height="110" rx="8" fill="#e8e4f7" stroke="#4b3f8f"/>
+<text x="155" y="56" font-size="15" font-weight="700">Aviso y bases</text>
+<text x="155" y="82">qué se pide</text>
+<text x="155" y="102">exigencias numeradas</text>
+<text x="155" y="122">etapas, mínimos y fechas</text>
+<rect x="325" y="30" width="250" height="110" rx="8" fill="#e3eefc" stroke="#1d4e89"/>
+<text x="450" y="56" font-size="15" font-weight="700">Fuentes oficiales</text>
+<text x="450" y="82">dónde se trabajará</text>
+<text x="450" y="102">transparencia activa, balance,</text>
+<text x="450" y="122">ficha estratégica (fechadas)</text>
+<rect x="620" y="30" width="250" height="110" rx="8" fill="#e0f2e5" stroke="#1e6b3a"/>
+<text x="745" y="56" font-size="15" font-weight="700">Tu evidencia</text>
+<text x="745" y="82">qué puedes demostrar</text>
+<text x="745" y="102">certificados, fechas,</text>
+<text x="745" y="122">relatos reales</text>
+<rect x="180" y="200" width="540" height="116" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/>
+<text x="450" y="226" font-size="16" font-weight="700">Matriz de ajuste: una fila por exigencia</text>
+<text x="450" y="252">efecto: excluye · puntúa · se conversa</text>
+<text x="450" y="276">estado: acreditado · parcial · brecha · no sé</text>
+<text x="450" y="300">siguiente acción con fecha</text>
+<rect x="30" y="390" width="195" height="108" rx="8" fill="#ffffff" stroke="#1d4e89"/>
+<text x="127" y="416" font-size="14" font-weight="700">Admisión y CV</text>
+<text x="127" y="442">documentos</text>
+<text x="127" y="462">puntaje prudente</text>
+<text x="127" y="482">mínimos</text>
+<rect x="245" y="390" width="195" height="108" rx="8" fill="#ffffff" stroke="#1d4e89"/>
+<text x="342" y="416" font-size="14" font-weight="700">Prueba técnica</text>
+<text x="342" y="442">temas y su fuente</text>
+<text x="342" y="462">ejercicios propios</text>
+<text x="342" y="482">reglas de la etapa</text>
+<rect x="460" y="390" width="195" height="108" rx="8" fill="#ffffff" stroke="#1d4e89"/>
+<text x="557" y="416" font-size="14" font-weight="700">Entrevista</text>
+<text x="557" y="442">relatos por función</text>
+<text x="557" y="462">brechas declaradas</text>
+<text x="557" y="482">preguntas al panel</text>
+<rect x="675" y="390" width="195" height="108" rx="8" fill="#ffffff" stroke="#1d4e89"/>
+<text x="772" y="416" font-size="14" font-weight="700">Cierre</text>
+<text x="772" y="442">resultados y plazos</text>
+<text x="772" y="462">reclamo</text>
+<text x="772" y="482">condiciones</text>
+</g>
+<g fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)">
+<path d="M155 140V170H260V198"/>
+<path d="M450 140V198"/>
+<path d="M745 140V170H640V198"/>
+<path d="M450 316V352H127V388"/>
+<path d="M450 316V352H342V388"/>
+<path d="M450 316V352H557V388"/>
+<path d="M450 316V352H772V388"/>
+</g>
+<text x="450" y="374" font-size="12" fill="#52606d" text-anchor="middle">informes</text>
+</svg>

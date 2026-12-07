@@ -103,5 +103,30 @@
   "termino": "Influencia",
   "definicion": "Lograr que otros consideren y adopten algo por razones y confianza, sin recurrir a presión ni depender de autoridad formal.",
   "clase": "B15-C17"
+ },
+ {
+  "termino": "Gobernanza de datos",
+  "definicion": "Definición de qué decisiones se toman sobre los datos y quién responde por ellas.",
+  "clase": "B15-C18"
+ },
+ {
+  "termino": "Dueño del dato",
+  "definicion": "Rol que decide sobre el significado, el acceso y el destino de un conjunto de datos.",
+  "clase": "B15-C18"
+ },
+ {
+  "termino": "Catálogo de datos",
+  "definicion": "Colección ordenada de descripciones de conjuntos de datos que permite encontrarlos y usarlos.",
+  "clase": "B15-C18"
+ },
+ {
+  "termino": "Linaje",
+  "definicion": "Recorrido de un dato: de dónde viene y qué transformaciones tuvo.",
+  "clase": "B15-C18"
+ },
+ {
+  "termino": "Reexpresión",
+  "definicion": "Publicación de una versión corregida de una cifra, indicando qué cambió.",
+  "clase": "B15-C18"
  }
 ]

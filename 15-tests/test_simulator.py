@@ -16,7 +16,7 @@ class CurriculumTest(unittest.TestCase):
         import sys; sys.path.insert(0,str(root/"tools"))
         import build; self.build=build
     def test_totals(self):
-        rows,_=self.build.curriculum(); self.assertEqual(len(rows),391)
+        rows,_=self.build.curriculum(); self.assertEqual(len(rows),395)
     def test_stages_cover_all_blocks(self):
         rows,_=self.build.curriculum()
         staged=[b for _,blocks in self.build.STAGES for b in blocks]
@@ -59,3 +59,21 @@ class DecisionCaseTest(unittest.TestCase):
         self.assertGreater(total,200,"se reconocen muy pocas respuestas: revisar el formato")
         for letter,count in answers.items():
             self.assertLessEqual(count/total,0.45,f"{letter} concentra {count} de {total}")
+
+
+class DossierTest(unittest.TestCase):
+    """El dosier privado se crea completo y no pisa lo que ya se escribió."""
+    def test_create_is_complete_and_keeps_edits(self):
+        import sys, tempfile; sys.path.insert(0,str(root/"tools"))
+        import dosier
+        with tempfile.TemporaryDirectory() as tmp:
+            base=pathlib.Path(tmp)
+            self.assertEqual(len(dosier.create("oferta-ficticia",base=base)),len(dosier.REPORTS))
+            report=base/"oferta-ficticia"/"00-oferta-y-ajuste.md"
+            report.write_text("mis notas",encoding="utf-8")
+            self.assertEqual(dosier.create("oferta-ficticia",base=base),[])
+            self.assertEqual(report.read_text(encoding="utf-8"),"mis notas")
+    def test_rejects_paths(self):
+        import sys; sys.path.insert(0,str(root/"tools"))
+        import dosier
+        with self.assertRaises(SystemExit): dosier.folder("../fuera")

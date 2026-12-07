@@ -6,6 +6,7 @@ Instrucciones de rol para practicar con una IA bajo tu control. Se copian en el 
 
 | Asistente | Para qué |
 |---|---|
+| [application-dossier](application-dossier.md) | revisa una oferta y arma el dosier privado por etapa |
 | [recruitment-analyst](recruitment-analyst.md) | analiza el cargo |
 | [competency-analyst](competency-analyst.md) | revisa competencias |
 | [evidence-validator](evidence-validator.md) | cuestiona la evidencia |

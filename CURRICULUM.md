@@ -1,6 +1,6 @@
 # Currículo completo
 
-391 clases en orden de estudio.
+395 clases en orden de estudio.
 
 ![El programa en 8 etapas](docs/img/programa.svg)
 
@@ -254,6 +254,7 @@
 - [B15-C15 · Producto y experiencia de usuario](01-learning-path/B15/B15-C15.md)
 - [B15-C16 · Comunicación con negocio](01-learning-path/B15/B15-C16.md)
 - [B15-C17 · Liderazgo técnico y entrevista senior](01-learning-path/B15/B15-C17.md)
+- [B15-C18 · Gobernanza de datos y reportería en la entrevista](01-learning-path/B15/B15-C18.md)
 
 ### B16 — Evaluaciones por familia ocupacional
 
@@ -299,6 +300,9 @@
 - [B18-C11 · Preferencia y ajustes por discapacidad en concursos](01-learning-path/B18/B18-C11.md)
 - [B18-C12 · Carrera funcionaria: concursos internos, promoción y contrata](01-learning-path/B18/B18-C12.md)
 - [B18-C13 · Prácticas, honorarios, reemplazos y llamados fuera de concurso](01-learning-path/B18/B18-C13.md)
+- [B18-C14 · Dosier de una oferta: investigar la institución y preparar cada etapa](01-learning-path/B18/B18-C14.md)
+- [B18-C15 · Renta pública: estamento, grado y asignación de modernización](01-learning-path/B18/B18-C15.md)
+- [B18-C16 · Contraparte técnica de consultorías y compras públicas](01-learning-path/B18/B18-C16.md)
 
 ### B19 — Empleo público: regímenes especiales
 

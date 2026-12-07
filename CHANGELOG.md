@@ -2,6 +2,12 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.4.0
+| Área | Entrega |
+|---|---|
+| Malla | 395 clases: [gobernanza de datos](01-learning-path/B15/B15-C18.md), [dosier de una oferta](01-learning-path/B18/B18-C14.md), [renta pública](01-learning-path/B18/B18-C15.md) y [contraparte técnica](01-learning-path/B18/B18-C16.md) |
+| Preparación | [asistente de dosier](10-ai-agents/application-dossier.md) y `tools/dosier.py`: un informe privado por etapa, con PDF |
+
 ## 0.3.0
 | Área | Entrega |
 |---|---|

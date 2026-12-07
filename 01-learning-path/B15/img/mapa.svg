@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>B15: líneas de preparación según el cargo</title>
-<desc>Desde C01 salen cuatro líneas: construcción (C04, C05, C08, C09), datos e IA (C02, C03, C13), operación (C06, C07, C10, C11, C12) y negocio (C14, C15, C16). Todas terminan en C17.</desc>
+<desc>Desde C01 salen cuatro líneas: construcción (C04, C05, C08, C09), datos e IA (C02, C03, C13, C18), operación (C06, C07, C10, C11, C12) y negocio (C14, C15, C16). Todas terminan en C17.</desc>
 <rect width="900" height="640" fill="#ffffff"/>
 <text x="30" y="32" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">Elige tu línea: todas parten en C01 y llegan a C17</text>
 <path d="M80 320 L170 110 H710 L810 320" fill="none" stroke="#1d4ed8" stroke-width="7" stroke-linejoin="round"/>
@@ -25,6 +25,9 @@
 <circle cx="450.0" cy="240" r="11" fill="#ffffff" stroke="#047857" stroke-width="5"/>
 <text x="450.0" y="271" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C03</text>
 <text x="450.0" y="289" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Datos</text>
+<circle cx="560.0" cy="240" r="11" fill="#ffffff" stroke="#047857" stroke-width="5"/>
+<text x="560.0" y="271" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C18</text>
+<text x="560.0" y="289" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Gobernanza</text>
 <circle cx="670.0" cy="240" r="11" fill="#ffffff" stroke="#047857" stroke-width="5"/>
 <text x="670.0" y="271" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C13</text>
 <text x="670.0" y="289" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">IA</text>
