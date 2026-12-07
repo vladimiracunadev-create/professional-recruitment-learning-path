@@ -33,6 +33,7 @@ Instrucción de rol para un asistente que puede leer páginas y escribir archivo
 | Cierre y condiciones | renta, contrato y seguimiento |
 | Plan de preparación | calendario hasta la fecha |
 | Institución y contexto | qué hace, hechos recientes y normas, con fuente |
+| Ficha del aviso | todas sus condiciones, funciones, requisitos y plazos |
 | Plan de aporte | qué harías en 30 días, 90 días y un año |
 
 ## Reglas

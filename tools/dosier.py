@@ -28,6 +28,7 @@ REPORTS = {
     "07-cierre-y-condiciones": ("Cierre y condiciones", "Renta y calidad contractual|Resultados posibles|Seguimiento"),
     "08-plan-de-preparacion": ("Plan de preparación", "Calendario día a día|Lista de control del día"),
     "09-institucion-y-contexto": ("Institución y contexto", "Qué hace|Cifras y hechos recientes|Herramientas y datos|Normas que conviene conocer|Pendiente de leer"),
+    "11-ficha-del-aviso": ("Ficha completa de la postulación", "Identificación|Renta y condiciones|Funciones|Perfil y competencias|Requisitos|Etapas y calendario"),
     "10-plan-de-aporte": ("Mi plan: 30 días, 90 días y un año", "Primeros 30 días|Primeros 90 días|Durante el año|Riesgos"),
 }
 
@@ -71,7 +72,7 @@ a{color:#4c1d95;text-decoration:none} section{margin-top:22px} section:first-of-
 """
 
 # Orden de lectura del documento completo: primero lo que se usa en la entrevista.
-ORDER = ["04", "10", "09", "05", "08", "00", "07", "06", "01", "02", "03"]
+ORDER = ["04", "10", "09", "05", "08", "00", "11", "07", "06", "01", "02", "03"]
 
 
 def page(title, files, index=False):
