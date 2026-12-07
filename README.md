@@ -81,7 +81,7 @@ El programa no depende de un autor, una empresa ni un portal de empleo:
 
 ## 📖 De dónde sale el material
 
-Las fuentes se guardan como datos auditables, no como bibliografía decorativa. Son más de 1.100:
+Las fuentes se guardan como datos auditables, no como bibliografía decorativa. Son más de 1.000 obras:
 
 - [registro base](sources/bibliography.json) y [registros por bloque](sources/extra/);
 - [catálogo completo](SOURCES.md), generado desde esos registros;
