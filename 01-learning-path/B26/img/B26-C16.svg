@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Relación entre delito, tiempo y cargo, con compuerta de inhabilidad legal y cuidados del puesto</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="480" fill="#fff"/>
+<g fill="#1f2328" font-size="13" text-anchor="middle">
+<text x="450" y="30" font-size="19" font-weight="700">Primero la compuerta legal; después la lectura conjunta</text>
+<rect x="290" y="52" width="320" height="50" rx="10" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="450" y="82" font-size="14">¿Una norma inhabilita para la función?</text>
+<path d="M610 77H687" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="648" y="68" font-weight="700">Sí</text>
+<rect x="690" y="52" width="180" height="50" rx="10" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+<text x="780" y="82">Se cumple la norma</text>
+<path d="M450 102V132" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="470" y="121" font-weight="700">No</text>
+<g fill="none" stroke-width="2"><circle cx="360" cy="220" r="85" stroke="#6e40c9"/><circle cx="540" cy="220" r="85" stroke="#b35900"/><circle cx="450" cy="300" r="85" stroke="#1a7f5a"/></g>
+<text x="325" y="200" font-weight="700">Delito</text><text x="325" y="220">qué afectó</text>
+<text x="575" y="200" font-weight="700">Tiempo</text><text x="575" y="220">y trayectoria</text>
+<text x="450" y="338" font-weight="700">Cargo</text><text x="450" y="358">tareas y accesos</text>
+<text x="450" y="248" font-weight="700">Pertinencia</text>
+<path d="M450 385V414" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="418" width="500" height="46" rx="10" fill="#e6f4ea" stroke="#1a7f5a" stroke-width="2"/>
+<text x="450" y="446">Cuidados del puesto, razones escritas y derecho a explicar y corregir</text>
+</g></svg>

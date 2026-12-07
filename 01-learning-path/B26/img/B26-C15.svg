@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Árbol de decisión sobre revelar o no en cada etapa de un proceso</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="470" fill="#fff"/>
+<g fill="#1f2328" font-size="13" text-anchor="middle">
+<text x="450" y="30" font-size="19" font-weight="700">En cada etapa: currículum, prueba, entrevista, oferta, ingreso</text>
+<rect x="260" y="55" width="380" height="56" rx="10" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="450" y="88" font-size="14">¿Hay una barrera o un derecho que quiero activar?</text>
+<path d="M330 111L180 176" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="220" y="138" font-weight="700">No</text>
+<path d="M570 111L670 176" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="650" y="138" font-weight="700">Sí</text>
+<rect x="40" y="180" width="270" height="70" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="175" y="210">No cuento nada ahora</text><text x="175" y="230">y reviso en la etapa siguiente</text>
+<rect x="520" y="180" width="320" height="56" rx="10" fill="#ddf4ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="680" y="213" font-size="14">¿Basta describir barrera y apoyo?</text>
+<path d="M610 236L500 306" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="525" y="268" font-weight="700">Sí</text>
+<path d="M750 236L760 306" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><text x="785" y="272" font-weight="700">No</text>
+<rect x="350" y="310" width="270" height="86" rx="10" fill="#e6f4ea" stroke="#1a7f5a" stroke-width="2"/>
+<text x="485" y="338">Cuento solo eso</text><text x="485" y="358">a quien organiza el apoyo,</text><text x="485" y="378">no a quien puntúa</text>
+<rect x="645" y="310" width="230" height="86" rx="10" fill="#fff1e5" stroke="#b35900" stroke-width="2"/>
+<text x="760" y="338">Cuota o preferencia:</text><text x="760" y="358">acreditación a quien</text><text x="760" y="378">deba recibirla</text>
+<text x="450" y="440">Se puede contar más después; retirar lo dicho es mucho más difícil.</text>
+</g></svg>

@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-345-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-364-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 345 de 391 clases desarrolladas (1.446.695 palabras); 23 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **En construcción.** 364 de 391 clases desarrolladas (1.520.088 palabras); 27 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -150,10 +150,10 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | 10 de 16 | compensación, rangos, concesiones y oferta escrita |
-| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | 10 de 14 | expectativas, primeras contribuciones y revisión |
-| [B26](01-learning-path/B26/README.md) | Transiciones de carrera | 10 de 18 | primer empleo, cambio de área, pausas y evolución |
-| [B27](01-learning-path/B27/README.md) | Liderazgo y conflictos | 10 de 11 | delegación, desacuerdos, feedback y responsabilidad |
+| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | 16 de 16 | compensación, rangos, concesiones y oferta escrita |
+| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | 14 de 14 | expectativas, primeras contribuciones y revisión |
+| [B26](01-learning-path/B26/README.md) | Transiciones de carrera | 18 de 18 | primer empleo, cambio de área, pausas y evolución |
+| [B27](01-learning-path/B27/README.md) | Liderazgo y conflictos | 11 de 11 | delegación, desacuerdos, feedback y responsabilidad |
 
 ### Etapa 7 · Diseñar y conducir la selección
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 345 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 364 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (345 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (364 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

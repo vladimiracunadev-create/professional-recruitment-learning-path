@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Bloques de dinero anual de un caso ficticio repartidos sobre las horas facturables</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="500" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Tarifa mínima (caso ficticio)</text>
+<text x="170" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Dinero que debe facturarse al año</text>
+<g text-anchor="middle" font-size="13" fill="#fff">
+<rect x="40" y="80" width="260" height="64" fill="#6e40c9"/><text x="170" y="117">Provisión (p ficticio): 4.400.000</text>
+<rect x="40" y="146" width="260" height="36" fill="#b35900"/><text x="170" y="169">Reserva: 1.200.000</text>
+<rect x="40" y="184" width="260" height="48" fill="#1a7f5a"/><text x="170" y="213">Costos: 2.000.000</text>
+<rect x="40" y="234" width="260" height="176" fill="#1f6feb"/><text x="170" y="327">Retiro: 14.400.000</text>
+</g>
+<text x="170" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Total: 22.000.000</text>
+<text x="620" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Horas disponibles al año: 1.840</text>
+<rect x="390" y="106" width="253" height="60" fill="#1f6feb"/>
+<rect x="643" y="106" width="207" height="60" fill="#fff" stroke="#57606a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="516" y="141" text-anchor="middle" font-size="13" fill="#fff">Facturables: 1.012 (55 %)</text>
+<text x="746" y="141" text-anchor="middle" font-size="13" fill="#1f2328">Sin pago: 828</text>
+<text x="746" y="188" text-anchor="middle" font-size="12" fill="#57606a">búsqueda, gestión, esperas</text>
+<rect x="430" y="270" width="380" height="120" rx="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<g text-anchor="middle" fill="#1f2328"><text x="620" y="306" font-size="14">22.000.000 ÷ 1.012 horas facturables</text><text x="620" y="346" font-size="24" font-weight="700">$21.740 por hora</text><text x="620" y="372" font-size="12">redondeado hacia arriba</text></g>
+<g fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)">
+<path d="M300 320 L430 320"/>
+<path d="M516 166 L516 270"/>
+</g>
+<text x="450" y="474" text-anchor="middle" font-size="12" fill="#57606a">Cifras inventadas. La provisión no es la retención de la boleta ni una tasa oficial.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ciclo salarial anual en cuatro tramos, con evidencias que se acumulan hasta la presentación del caso</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="540" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">El año de una revisión salarial</text>
+<g stroke-width="2" fill="#fff">
+<rect x="310" y="60" width="280" height="76" rx="10" stroke="#1f6feb"/>
+<rect x="610" y="216" width="270" height="76" rx="10" stroke="#1a7f5a"/>
+<rect x="310" y="372" width="280" height="76" rx="10" stroke="#b35900"/>
+<rect x="20" y="216" width="270" height="76" rx="10" stroke="#6e40c9"/>
+</g>
+<g text-anchor="middle" fill="#1f2328" font-size="13">
+<text x="450" y="90" font-size="15" font-weight="700">1. Acordar</text><text x="450" y="114">Qué se espera y cómo se verá</text>
+<text x="745" y="246" font-size="15" font-weight="700">2. Acumular</text><text x="745" y="270">Hechos fechados con respaldo</text>
+<text x="450" y="402" font-size="15" font-weight="700">3. Presentar</text><text x="450" y="426">Antes de cerrar el presupuesto</text>
+<text x="155" y="246" font-size="15" font-weight="700">4. Registrar</text><text x="155" y="270">Respuesta, razones y fecha</text>
+</g>
+<g fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)">
+<path d="M590 98 Q745 98 745 216"/>
+<path d="M745 292 Q745 410 590 410"/>
+<path d="M310 410 Q155 410 155 292"/>
+<path d="M155 216 Q155 98 310 98"/>
+</g>
+<text x="450" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Bitácora que crece durante el año</text>
+<g fill="#1a7f5a"><rect x="352" y="300" width="40" height="24"/><rect x="404" y="276" width="40" height="48"/><rect x="456" y="244" width="40" height="80"/><rect x="508" y="206" width="40" height="118"/></g>
+<line x1="340" y1="324" x2="562" y2="324" stroke="#57606a" stroke-width="2"/>
+<g text-anchor="middle" font-size="12" fill="#1f2328"><text x="372" y="342">T1</text><text x="424" y="342">T2</text><text x="476" y="342">T3</text><text x="528" y="342">T4</text></g>
+<text x="450" y="488" text-anchor="middle" font-size="13" fill="#1f2328">Una negativa también se registra y abre el ciclo siguiente.</text>
+<text x="450" y="512" text-anchor="middle" font-size="12" fill="#57606a">T1 a T4: trimestres. Los meses reales dependen del calendario de cada organización.</text>
+</svg>

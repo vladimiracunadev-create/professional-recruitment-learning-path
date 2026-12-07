@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Peligro, medida y verificación del primer día, con retorno cuando algo cambia</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="420" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Antes de operar, cada tarea responde tres preguntas</text>
+<g font-size="13" fill="#1f2328" text-anchor="middle">
+<rect x="30" y="60" width="240" height="140" rx="10" fill="#ffebe9" stroke="#cf222e"/><text x="150" y="90" font-size="16" font-weight="700">Peligro</text><text x="150" y="118">¿Qué puede dañarme?</text><text x="150" y="150">Ejemplo: desengrasante</text><text x="150" y="170">y limpieza en altura</text>
+<rect x="330" y="60" width="240" height="140" rx="10" fill="#ddf4ff" stroke="#0969da"/><text x="450" y="90" font-size="16" font-weight="700">Medida</text><text x="450" y="118">¿Qué lo impide?</text><text x="450" y="150">Ficha, lentes, escalón</text><text x="450" y="170">y extractor encendido</text>
+<rect x="630" y="60" width="240" height="140" rx="10" fill="#dafbe1" stroke="#1a7f37"/><text x="750" y="90" font-size="16" font-weight="700">Verificación</text><text x="750" y="118">¿Está y lo entendí?</text><text x="750" y="150">Lo muestro o lo repito;</text><text x="750" y="170">una firma no basta</text>
+<line x1="270" y1="130" x2="328" y2="130" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/><line x1="570" y1="130" x2="628" y2="130" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<line x1="750" y1="200" x2="750" y2="248" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="250" width="240" height="74" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="750" y="280" font-weight="700">Falta algo</text><text x="750" y="302">No inicio; pido y ofrezco otra tarea</text>
+<path d="M630 175 L600 175 L600 232 L450 232 L450 248" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="250" width="240" height="74" rx="10" fill="#f6f8fa" stroke="#57606a"/><text x="450" y="280" font-weight="700">Todo comprobado</text><text x="450" y="302">Opero dentro de lo habilitado</text>
+<line x1="330" y1="287" x2="272" y2="287" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="250" width="240" height="74" rx="10" fill="#fff8c5" stroke="#9a6700"/><text x="150" y="280" font-weight="700">Algo cambia</text><text x="150" y="302">Proceso, equipo o sustancia</text>
+<line x1="150" y1="250" x2="150" y2="202" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="350" width="840" height="52" rx="10" fill="#fff" stroke="#cf222e" stroke-width="2"/><text x="450" y="372" font-weight="700">En cualquier punto: riesgo grave e inminente</text><text x="450" y="392">Interrumpir, salir si es necesario y dar cuenta cuanto antes (art. 184 bis)</text></g></svg>

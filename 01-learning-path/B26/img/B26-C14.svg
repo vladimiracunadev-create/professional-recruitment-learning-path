@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ruta documental: permiso para trabajar, reconocimiento del título y habilitación profesional</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="360" fill="#fff"/>
+<g fill="#1f2328" font-size="13" text-anchor="middle">
+<text x="450" y="32" font-size="19" font-weight="700">Tres puertas, tres llaves distintas</text>
+<g fill="#f6f8fa" stroke="#57606a" stroke-width="2"><rect x="30" y="70" width="230" height="150" rx="10"/><rect x="335" y="70" width="230" height="150" rx="10"/><rect x="640" y="70" width="230" height="150" rx="10"/></g>
+<text x="145" y="98" font-size="15" font-weight="700">1. Poder trabajar</text>
+<text x="145" y="126">Residencia o permiso</text><text x="145" y="144">que habilite, o certificado</text><text x="145" y="162">de trámite que lo permita</text>
+<text x="145" y="198" font-weight="700">Servicio de Migraciones</text>
+<text x="450" y="98" font-size="15" font-weight="700">2. Que el estudio cuente</text>
+<text x="450" y="126">Reconocimiento o</text><text x="450" y="144">revalidación, solo si</text><text x="450" y="162">el cargo lo requiere</text>
+<text x="450" y="198" font-weight="700">Cancillería, Mineduc o U.</text>
+<text x="755" y="98" font-size="15" font-weight="700">3. Poder ejercer</text>
+<text x="755" y="126">Registro, examen o</text><text x="755" y="144">autorización propia</text><text x="755" y="162">de la profesión</text>
+<text x="755" y="198" font-weight="700">Autoridad del sector</text>
+<path d="M262 145H332M567 145H637" stroke="#57606a" stroke-width="2" marker-end="url(#a)" fill="none"/>
+<path d="M145 222V272H292" stroke="#57606a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)" fill="none"/>
+<rect x="295" y="248" width="310" height="50" rx="10" fill="#e6f4ea" stroke="#1a7f5a" stroke-width="2"/>
+<text x="450" y="278">Cargo sin título ni habilitación exigida</text>
+<text x="450" y="336">Cada requisito se anota con su fuente y la fecha de consulta.</text>
+</g></svg>

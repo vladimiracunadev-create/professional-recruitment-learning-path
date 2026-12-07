@@ -51,7 +51,7 @@ La mayoría de las fuentes de estas clases se leyó en resumen o procesada por u
 | B08-C07 | No cita normas de seguridad en visitas ni de cobertura de accidentes; las reglas son criterio propio. La atribución a Campion y colegas (1997) no se reabrió. |
 | B09-C11, B09-C12 | Dos fuentes son sustitutos débiles (un reportaje divulgativo y un documento de trabajo preliminar): reemplazarlas por los artículos originales. B09-C12 no cita normas sobre información reservada. |
 | B10-C09, B10-C11 | Sin evidencia específica sobre chats de selección; no se pudo leer la norma chilena sobre información a pacientes. |
-| B11-C03 | Confirmar la vigencia de la línea *4141 (fuente de 2023). |
+| B11-C03 | La línea *4141 se apoya en un anuncio de 2023; B26-C11 cita además la ficha oficial consultada el 07-12-2026. |
 | B11-C11, B11-C12 | El protocolo de la Ley 21.643 se resumió desde extractos; B11-C12 no trata normas chilenas sobre protección a denunciantes. |
 | B12-C09, B12-C11, B12-C13, B12-C14 | Datos y estudios de otros países o contextos educativos; no se verificaron normas chilenas nuevas. |
 
@@ -80,4 +80,17 @@ Las normas se leyeron en fragmentos, resúmenes de herramienta o copias publicad
 | B21 | El Dictamen 594/37 es de diciembre de 2026: volver a comprobarlo por reconsideraciones o fallos. Directiva (UE) 2024/2831 solo en resumen; cifras de ingreso mínimo y retención cambian. |
 | B22 | Varios pronunciamientos solo en resumen; art. 6 bis del DL 645 sin lectura directa. B22-C13: confirmar los plazos de la denuncia de tutela y su tope cuando se suspende. |
 | B23 | Cuota calculada con 1 %: verificar si se activó el 2 %. Convenio 169 sin revisar; confirmar cambios a las Leyes 21.120 y 19.253. |
+
+## Clases nuevas de B24 a B27 (las normas requieren revisión de abogado)
+Casi todo se leyó mediante una herramienta que resume o solo en el resumen del estudio. Los métodos y plantillas son propuesta del curso.
+
+| Clase | Pendiente |
+|---|---|
+| B24-C03, B24-C04 | Pronunciamientos sin revisar si fueron modificados. **Sala cuna universal:** despachada por el Congreso el 25-11-2026 y tratada como no vigente; comprobar su publicación. |
+| B24-C06, B24-C07 | Guía de la OIT y Directiva (UE) 2023/970 solo en extractos; no se hizo búsqueda exhaustiva sobre preguntar el historial salarial. |
+| B24-C14, B24-C15, B27-C06 | Sin evidencia sobre la eficacia de los métodos; no se revisó la normativa sobre acuerdos de precios; no se leyó el texto de la Ley 21.643. |
+| B25-C03, B25-C10, B25-C11, B25-C14 | B25-C10 y C14 necesitan revisión laboral; vigencia de la Resolución 1.117 calculada; no se cubre cesantía ni previsión al salir. |
+| B26-C02 a B26-C04, B26-C11 | Normas sin leer en texto oficial; las horas de práctica varían entre fuentes. |
+| B26-C14 | **Revisar antes de usar:** no se pudo leer el Decreto 174 de 2026 sobre revalidación de títulos. |
+| B26-C16, B26-C17 | Decreto 64 en copia antigua; no se leyeron el DL 409, el DL 3.500 ni la Ley 21.735. |
 

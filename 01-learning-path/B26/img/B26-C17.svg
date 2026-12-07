@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Tres modalidades comparadas en ingreso, aporte para pensión y salud</title>
+<rect width="900" height="350" fill="#fff"/>
+<g fill="#1f2328" font-size="13" text-anchor="middle">
+<text x="450" y="30" font-size="19" font-weight="700">Tres caminos para seguir trabajando</text>
+<g stroke-width="2"><rect x="200" y="50" width="220" height="56" rx="8" fill="#ddf4ff" stroke="#1f6feb"/><rect x="430" y="50" width="220" height="56" rx="8" fill="#e6f4ea" stroke="#1a7f5a"/><rect x="660" y="50" width="220" height="56" rx="8" fill="#fff1e5" stroke="#b35900"/></g>
+<g font-weight="700"><text x="310" y="74">A. Sin pensionarse</text><text x="540" y="74">B. Pensionado</text><text x="770" y="74">C. Pensionado</text></g>
+<text x="310" y="94">y trabajando</text><text x="540" y="94">que sigue cotizando</text><text x="770" y="94">que no cotiza pensión</text>
+<g stroke="#d0d7de" stroke-width="1"><path d="M20 118H880M20 172H880M20 246H880M20 300H880"/></g>
+<g font-weight="700"><text x="105" y="150">Ingreso</text><text x="105" y="214">Aporte pensión</text><text x="105" y="278">Salud</text></g>
+<text x="310" y="150">Sueldo</text><text x="540" y="150">Sueldo y pensión</text><text x="770" y="150">Sueldo y pensión</text>
+<text x="310" y="199">Obligatorio antes de</text><text x="310" y="217">la edad legal; después,</text><text x="310" y="235">exento con opción</text>
+<text x="540" y="214">Sí, por opción</text>
+<text x="770" y="205">No; requiere aviso</text><text x="770" y="224">escrito</text>
+<text x="310" y="278">Se cotiza</text><text x="540" y="278">Se cotiza</text><text x="770" y="278">Se cotiza</text>
+<text x="450" y="332">Reglas de dependientes en AFP consultadas el 07-12-2026; verificar antes de decidir.</text>
+</g></svg>
