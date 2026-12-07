@@ -128,7 +128,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 |---:|---|---:|---|
 | [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | [19 · C01–C19](01-learning-path/B13/README.md#índice-de-clases) | psicometría, instrumentos y derechos ante evaluaciones |
 | [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | [13 · C01–C13](01-learning-path/B14/README.md#índice-de-clases) | resolver, probar, documentar y defender una tarea |
-| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [18 · C01–C18](01-learning-path/B15/README.md#índice-de-clases) | programación, datos, arquitectura, seguridad e IA |
+| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [18 · C01–C18](01-learning-path/B15/README.md#índice-de-clases) | programación, datos y su gobernanza, arquitectura, seguridad e IA |
 | [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | [8 · C01–C08](01-learning-path/B16/README.md#índice-de-clases) | preparar la evaluación según la familia ocupacional |
 | [B17](01-learning-path/B17/README.md) | Casos prácticos | [13 · C01–C13](01-learning-path/B17/README.md#índice-de-clases) | del problema a la decisión, con un caso conductor |
 
@@ -136,7 +136,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [16 · C01–C16](01-learning-path/B18/README.md#índice-de-clases) | concursos públicos, bases, comisión y probidad |
+| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [16 · C01–C16](01-learning-path/B18/README.md#índice-de-clases) | concursos, bases, comisión, probidad, dosier de una oferta, renta y contraparte técnica |
 | [B19](01-learning-path/B19/README.md) | Empleo público: regímenes especiales | [7 · C01–C07](01-learning-path/B19/README.md#índice-de-clases) | particularidades de municipios, salud, educación y empresas públicas |
 | [B20](01-learning-path/B20/README.md) | Sector privado y tipos de organización | [13 · C01–C13](01-learning-path/B20/README.md#índice-de-clases) | empresa, interlocutores, referencias, oferta |
 | [B21](01-learning-path/B21/README.md) | Contratos y trabajo no estándar | [4 · C01–C04](01-learning-path/B21/README.md#índice-de-clases) | contextos distintos del empleo dependiente en una empresa |

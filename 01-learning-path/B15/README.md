@@ -8,7 +8,7 @@
 
 En una entrevista de tecnología rara vez basta con saber hacer algo: alguien observa cómo llegas a una respuesta, qué preguntas antes, qué das por cierto y qué haces cuando no sabes. Este bloque no enseña a programar, administrar redes ni diseñar productos. Enseña a prepararte para que te pregunten por esas cosas y a responder de manera que quien escucha pueda seguir tu razonamiento y comprobarlo.
 
-Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. No necesitas las dieciocho clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
+Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, gobernanza de datos y reportería, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. No necesitas las dieciocho clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
 
 Al terminar, deberías sustituir la reacción de recitar o saltar a una solución por un recorrido visible: acotar, declarar supuestos, comprobar, comparar opciones, nombrar lo que se sacrifica y decir qué evidencia te haría cambiar de idea. Y podrás separar con honestidad lo que has operado en un trabajo real, lo que solo practicaste y lo que desconoces. Esa distinción protege tu credibilidad cuando llegan las repreguntas.
 
@@ -27,6 +27,7 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 - Comprobar lo que afirmas: pruebas, filas contadas antes y después de una unión, una comprobación que separa hipótesis.
 - Diagnosticar una falla por orden, priorizando reducir el daño y comunicando lo que aún no sabes.
 - Hacer cuentas a mano (tráfico, almacenamiento, presupuesto de error, precisión, plazo de recuperación) mostrando unidades y supuestos.
+- Explicar quién responde por un dato, cómo se controla su calidad y cómo llega a un reporte periódico.
 - Traducir una situación técnica a la decisión que debe tomar alguien no técnico.
 - Contar un episodio propio delimitando tu aporte, sin inflar la experiencia ni revelar información reservada.
 
@@ -44,9 +45,9 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 
 ## Recorrido
 
-### Tramo 1 · Conversar sobre código y datos (C01 a C03)
+### Tramo 1 · Conversar sobre código y datos (C01 a C03; C18 si tu cargo es de datos)
 
-**Pregunta de control:** ¿puedes explicar en voz alta cómo sabes que un resultado cuenta lo que dice contar?
+**Pregunta de control:** ¿puedes explicar en voz alta cómo sabes que un resultado cuenta lo que dice contar? Para cargos de datos, [C18](B15-C18.md) añade: ¿quién responde por ese dato y qué haces cuando llega mal?
 
 ### Tramo 2 · Lo que toca a quien usa (C04 y C05)
 

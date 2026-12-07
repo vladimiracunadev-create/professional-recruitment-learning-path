@@ -6,7 +6,7 @@
 
 ## De qué trata este bloque
 
-En una empresa, buena parte del proceso de selección se decide sobre la marcha. En el Estado chileno, en cambio, muchas decisiones están sujetas a reglas escritas: quién puede convocar, qué se puede exigir, cómo se puntúa, quién propone, quién nombra y dónde se reclama. Este bloque enseña a leer y aplicar esas reglas, sobre todo las del concurso regido por el Estatuto Administrativo, con una mirada a Alta Dirección Pública.
+En una empresa, buena parte del proceso de selección se decide sobre la marcha. En el Estado chileno, en cambio, muchas decisiones están sujetas a reglas escritas: quién puede convocar, qué se puede exigir, cómo se puntúa, quién propone, quién nombra y dónde se reclama. Este bloque enseña a leer y aplicar esas reglas, sobre todo las del concurso regido por el Estatuto Administrativo, con una mirada a Alta Dirección Pública. Cierra aplicándolo a una oferta concreta: cómo prepararla etapa por etapa, cómo leer su renta y cómo se responde por un servicio contratado.
 
 Sirve a dos personas que suelen verse desde lados opuestos. La que postula necesita saber qué vínculo le ofrecen, qué documento manda, por qué puede quedar fuera, cómo se calculan sus puntos y qué plazos corren. La que participa en la selección necesita bases claras, pautas previas, actas que expliquen cada puntaje y la capacidad de abstenerse cuando corresponde.
 
@@ -130,11 +130,11 @@ La cifra de un aviso puede ser un promedio que no coincide con ningún mes. Dist
 
 ## Cómo estudiarlo
 
-Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión entre vínculos se arrastra. De C03 a C07 trabaja con un mismo concurso ficticio y conserva la tabla, porque las bases, mínimos y puntajes se encadenan. Si integras comisiones, lee C09 antes de C08. Si ya estás dentro y buscas moverte, puedes ir a C12 tras C01 y C03. Como entregable integrador, arma un expediente ficticio: ficha de marco, tabla de bases, decisión de admisibilidad, puntajes de las tres etapas, acta con propuesta y un registro de plazos con una consulta o reclamo redactado. Cuando uses una norma, anota la fecha en que la abriste.
+Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión entre vínculos se arrastra. De C03 a C07 trabaja con un mismo concurso ficticio y conserva la tabla, porque las bases, mínimos y puntajes se encadenan. Si integras comisiones, lee C09 antes de C08. Si ya estás dentro y buscas moverte, puedes ir a C12 tras C01 y C03. Si ya tienes una convocatoria en curso, ve a [C14](B18-C14.md) después de C03 y arma tu dosier; [C15](B18-C15.md) sirve antes de aceptar la renta y [C16](B18-C16.md) cuando el cargo incluya supervisar proveedores. Como entregable integrador, arma un expediente ficticio: ficha de marco, tabla de bases, decisión de admisibilidad, puntajes de las tres etapas, acta con propuesta y un registro de plazos con una consulta o reclamo redactado. Cuando uses una norma, anota la fecha en que la abriste.
 
 ## Límites
 
-El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección Pública; no cubre municipios ni otros estatutos, que van en B19, ni jurisprudencia o dictámenes de forma sistemática, ni la vía judicial. Se leyeron artículos seleccionados; algunas normas se consultaron en ediciones anteriores a reformas o mediante resúmenes, como detalla cada clase en sus límites. No se probó una postulación real en el portal ni sus estados de avance. Los casos, bases y puntajes son ficticios y no constituyen criterios oficiales.
+El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección Pública; no cubre municipios ni otros estatutos, que van en B19, ni jurisprudencia o dictámenes de forma sistemática, ni la vía judicial. De compras públicas trata solo lo necesario para actuar como contraparte técnica, y de la renta, cómo leerla, no cómo calcular el líquido. Se leyeron artículos seleccionados; algunas normas se consultaron en ediciones anteriores a reformas o mediante resúmenes, como detalla cada clase en sus límites. No se probó una postulación real en el portal ni sus estados de avance. Los casos, bases y puntajes son ficticios y no constituyen criterios oficiales.
 
 <!-- fuentes: B18d_ley19553, B18d_ley20285, cl_dfl1_18575, cl_dfl29_2004, cl_ds69_2004, cl_res1_2017_dnsc, cl_ley19882, cl_empleospublicos_ayuda, b17c_ley19880, b17c_cgr922, b18n_ds65, b18n_ley21690 -->
 

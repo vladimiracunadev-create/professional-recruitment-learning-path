@@ -74,6 +74,7 @@ La mayoría de las fuentes se leyó en resumen o procesada por una herramienta i
 | B13-C15 a B13-C18 | La fecha del Reglamento (UE) 2026/1744 se tomó de un considerando; contrastar el artículo modificado. Jacob y colegas se leyó en su versión previa. |
 | B14-C03, B14-C10, B14-C11 | Standards (2014), Panadero y Jonsson (2013) y Broman y Woo (2018) se citan sin haberlos abierto. No se estableció qué cobertura tiene quien rinde una prueba práctica sin contrato. |
 | B15-C04 a B15-C07, B15-C14, B15-C15, B15-C17 | Plantillas, matrices y pautas son propuestas del curso. Completar DOI y año de la fuente de Kohavi. |
+| B15-C18 | Fuentes leídas en resumen; matriz de roles, ficha de catálogo y calendario de cierre son propuestas del curso. |
 | B16 (todo el bloque) | Vacíos principales: inhabilidades para cuidar personas mayores o con discapacidad; denuncia y jardines infantiles; alcance del art. 38 N° 7 a centros de contacto; trabajo en altura y bloqueo de energías; vigencia y transición de la Ley 21.659; habilitaciones contables; jornada de conductores; Ley 20.423 y Ley 20.564 sin leer. |
 | B17-C12 | Normas leídas en la publicación de SUSESO, no en BCN. Sin números de emergencia ni protocolos propios. |
 
@@ -83,6 +84,8 @@ Las normas se leyeron en fragmentos, resúmenes de herramienta o copias publicad
 | Clase | Punto no confirmado |
 |---|---|
 | B18-C11 a B18-C13 | Reglamento posterior a la Ley 21.690; etapa y precedencia de la preferencia por discapacidad frente al art. 57 del Estatuto; fallos de 2026 sobre confianza legítima; pronunciamientos antiguos sobre prácticas. |
+| B18-C14 y B18-C15 | Ley 19.553 y DL 249 en versiones anteriores a 2026; sin tabla vigente de montos por grado; la estructura del dosier es propuesta del curso. |
+| B18-C16 | Ley 19.886 y Decreto 661 leídos mediante resúmenes: contrastar montos, porcentajes y plazos con el texto oficial. |
 | B19-C01 a B19-C03 | Algunos artículos solo en resumen; Ley 19.664 leída en una copia; no se describe el concurso de la Ley 19.198. |
 | B19-C04 | **La más débil en vigencia:** usa el Estatuto Docente actualizado solo hasta la Ley 21.006, sin la Ley 21.040 ni cambios posteriores. |
 | B19-C05 a B19-C07 | Sin texto consolidado de las Leyes 21.109 y 19.464; Ley 21.094 en su versión de 2018; sin marco legal de las instituciones uniformadas. |
