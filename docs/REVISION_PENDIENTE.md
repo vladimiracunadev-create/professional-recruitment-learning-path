@@ -133,3 +133,12 @@ Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliac
 | B20 | Los artículos del Código del Trabajo se leyeron en resumen. |
 | B22-C06 | Se corrigió la redacción sobre el art. 2 según un resumen de LeyChile; confirmar en el texto literal. |
 | B22-C09 | La frase sobre consensualidad y escrituración (art. 9) no se contrastó con el texto. |
+
+## Mejoras de la etapa 6 (B24 a B27; las normas requieren revisión de abogado)
+
+| Clases | Qué falta confirmar |
+|---|---|
+| B24-C01, C05, C08, C12; B25-C01, C04; B26-C09 | Las citas del Código del Trabajo se acotaron según lo que las clases ya afirmaban, sin releer el texto oficial. |
+| B26-C10 | Menciona el art. 162 y no tiene fuente del Código registrada: verificar y registrar. |
+| B27-C05 a C07 | Las menciones a la Ley 21.643 no se contrastaron con el texto oficial. |
+| B24-C02, B24-C14 | Reservas ya declaradas en las clases: tope en UF anterior del SII y art. 11 sin releer. |

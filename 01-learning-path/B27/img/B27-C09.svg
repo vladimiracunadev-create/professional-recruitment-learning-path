@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Conducir un cambio</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="372" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Conducir un cambio</text><rect x="24.0" y="222" width="160.0" height="130" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="104.0" y="252.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Por qué</text><text x="104.0" y="293.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Explicar el problema</text><text x="104.0" y="310.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">que el cambio intenta</text><text x="104.0" y="326.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">resolver</text><rect x="192.0" y="184" width="160.0" height="168" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="272.0" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Qué se pierde</text><text x="272.0" y="263.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Nombrar costos para</text><text x="272.0" y="280.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">cada grupo afectado</text><rect x="360.0" y="146" width="160.0" height="206" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="176.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cómo se podrá</text><text x="440.0" y="225.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Dar capacidad, tiempo</text><text x="440.0" y="242.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">y apoyo concretos</text><rect x="528.0" y="108" width="160.0" height="244" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="608.0" y="138.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Probar</text><text x="608.0" y="187.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Ensayar en pequeño</text><text x="608.0" y="204.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">con señales de ajuste</text><rect x="696.0" y="70" width="160.0" height="282" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="776.0" y="100.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Sostener</text><text x="776.0" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Revisar uso real y</text><text x="776.0" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">cerrar lo antiguo</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Mapa de afectados y pérdida percibida ante el cambio</title>
+<desc>Al centro, el paso a un registro digital en una clínica veterinaria ficticia. Cuatro grupos alrededor, cada uno con lo que siente que pierde, lo que no sabe y cómo puede influir.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="480" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Quién siente que pierde qué</text>
+<rect x="335" y="200" width="230" height="80" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="450.0" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">El cambio</text>
+<text x="450.0" y="244" text-anchor="middle" font-size="13" fill="#1f2328">nuevo registro de atención</text>
+<text x="450.0" y="262" text-anchor="middle" font-size="13" fill="#1f2328">(clínica ficticia)</text>
+<rect x="20" y="60" width="290" height="116" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="165.0" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Recepción</text>
+<text x="165.0" y="113" text-anchor="middle" font-size="13" fill="#1f2328">Pierde: rapidez al principio</text>
+<text x="165.0" y="131" text-anchor="middle" font-size="13" fill="#1f2328">No sabe: quién corrige errores</text>
+<text x="165.0" y="149" text-anchor="middle" font-size="13" fill="#1f2328">Influye: prueba el formulario</text>
+<path d="M335 215L292 178" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="590" y="60" width="290" height="116" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="735.0" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Veterinarias</text>
+<text x="735.0" y="113" text-anchor="middle" font-size="13" fill="#1f2328">Pierden: anotar a su modo</text>
+<text x="735.0" y="131" text-anchor="middle" font-size="13" fill="#1f2328">No saben: campos obligatorios</text>
+<text x="735.0" y="149" text-anchor="middle" font-size="13" fill="#1f2328">Influyen: definen esos campos</text>
+<path d="M565 215L608 178" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="310" width="290" height="116" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="165.0" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Clientes</text>
+<text x="165.0" y="363" text-anchor="middle" font-size="13" fill="#1f2328">Pierden: minutos al registrarse</text>
+<text x="165.0" y="381" text-anchor="middle" font-size="13" fill="#1f2328">No saben: uso de sus datos</text>
+<text x="165.0" y="399" text-anchor="middle" font-size="13" fill="#1f2328">Influyen: consultas y reclamos</text>
+<path d="M335 265L292 308" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="590" y="310" width="290" height="116" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="735.0" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Administración</text>
+<text x="735.0" y="363" text-anchor="middle" font-size="13" fill="#1f2328">Pierde: presupuesto y atención</text>
+<text x="735.0" y="381" text-anchor="middle" font-size="13" fill="#1f2328">No sabe: esfuerzo real</text>
+<text x="735.0" y="399" text-anchor="middle" font-size="13" fill="#1f2328">Influye: asigna tiempo</text>
+<path d="M565 265L608 308" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="458" text-anchor="middle" font-size="12" fill="#57606a">La pérdida percibida es una hipótesis hasta preguntar a cada grupo</text>
+</svg>

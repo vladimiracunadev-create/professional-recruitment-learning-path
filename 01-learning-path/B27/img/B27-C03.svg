@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Priorizar el trabajo</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Priorizar el trabajo</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Hacer visible</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Una sola lista con pedidos, plazos</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">y responsables</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Ordenar</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Daño por esperar, plazo real y</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">esfuerzo</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Acordar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Decir qué entra, qué espera y qué</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">no se hará</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Revisar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Volver al orden cuando cambia un</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">dato</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Cola única con trabajo en curso limitado</title>
+<desc>Tres pedidos de distintos orígenes entran a una sola cola ordenada por cuatro reglas. Solo dos tareas pueden estar en curso; al terminar una entra la siguiente. Una urgencia obliga a nombrar qué sale.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="460" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Una cola, un orden conocido y un tope de trabajo abierto</text>
+<rect x="20" y="90" width="160" height="56" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="122" text-anchor="middle" font-size="13" fill="#1f2328">Pedido de ventas</text>
+<path d="M180 118H214" fill="none" stroke="#57606a" stroke-width="2"/>
+<rect x="20" y="180" width="160" height="56" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="212" text-anchor="middle" font-size="13" fill="#1f2328">Pedido de jefatura</text>
+<path d="M180 208H214" fill="none" stroke="#57606a" stroke-width="2"/>
+<rect x="20" y="270" width="160" height="56" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="302" text-anchor="middle" font-size="13" fill="#1f2328">Pedido de un cliente</text>
+<path d="M180 298H214" fill="none" stroke="#57606a" stroke-width="2"/>
+<path d="M214 118V298" fill="none" stroke="#57606a" stroke-width="2"/>
+<path d="M214 208H248" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="380" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Cola única y visible</text>
+<rect x="250" y="84" width="260" height="54" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="380.0" y="115" text-anchor="middle" font-size="13" fill="#1f2328">1. Riesgo o daño que crece</text>
+<rect x="250" y="148" width="260" height="54" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="380.0" y="179" text-anchor="middle" font-size="13" fill="#1f2328">2. Plazo real que vence</text>
+<rect x="250" y="212" width="260" height="54" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="380.0" y="243" text-anchor="middle" font-size="13" fill="#1f2328">3. Importante sin plazo cercano</text>
+<rect x="250" y="276" width="260" height="54" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="380.0" y="307" text-anchor="middle" font-size="13" fill="#1f2328">4. Lo demás</text>
+<path d="M510 111H578" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="670" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">En curso: máximo 2</text>
+<rect x="580" y="84" width="180" height="160" rx="8" fill="none" stroke="#8250df" stroke-width="2.5"/>
+<rect x="592" y="94" width="156" height="66" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="670.0" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Tarea A</text>
+<text x="670.0" y="140" text-anchor="middle" font-size="13" fill="#1f2328">con responsable</text>
+<rect x="592" y="168" width="156" height="66" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="670.0" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Tarea B</text>
+<text x="670.0" y="214" text-anchor="middle" font-size="13" fill="#1f2328">con responsable</text>
+<path d="M760 164H788" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="790" y="134" width="92" height="60" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="836.0" y="168" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Hecho</text>
+<path d="M836 194V300H670V246" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="753" y="320" text-anchor="middle" font-size="12" fill="#1f2328">al cerrar una, entra la siguiente</text>
+<rect x="250" y="372" width="510" height="54" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="505.0" y="394" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Urgencia a mitad de semana</text>
+<text x="505.0" y="412" text-anchor="middle" font-size="13" fill="#1f2328">entra solo si se nombra qué sale y se avisa a quien lo pidió</text>
+<path d="M380 372V332" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="450" y="448" text-anchor="middle" font-size="12" fill="#57606a">El tope de 2 es un ejemplo: cada equipo acuerda el suyo y lo revisa</text>
+</svg>

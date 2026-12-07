@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cómo delegar</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cómo delegar</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Elegir</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué tarea y qué margen de</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">decisión entregar</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Acordar</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Resultado, límites,</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">recursos y plazo</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Acompañar</text><text x="548.5" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Puntos de control</text><text x="548.5" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">pactados, sin retomar la</text><text x="548.5" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">tarea</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cerrar</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Revisar resultado,</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">aprendizaje y crédito</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Niveles de delegación según riesgo y experiencia</title>
+<desc>Cuadrícula de tres niveles de riesgo y tres grados de experiencia en la tarea. Cada celda propone un nivel de margen de 1 a 5; el margen crece con la experiencia y baja con el riesgo.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Cuánto margen entregar: riesgo cruzado con experiencia</text>
+<text x="300" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Tarea nueva</text>
+<text x="530" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Criterio demostrado</text>
+<text x="760" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Experiencia sostenida</text>
+<rect x="20" y="86" width="160" height="88" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="134" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Riesgo alto</text>
+<rect x="192" y="86" width="216" height="88" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="300.0" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 1</text>
+<text x="300.0" y="144" text-anchor="middle" font-size="14" fill="#1f2328">Reúne y lo vemos</text>
+<rect x="422" y="86" width="216" height="88" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="530.0" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 2</text>
+<text x="530.0" y="144" text-anchor="middle" font-size="14" fill="#1f2328">Propón y decido</text>
+<rect x="652" y="86" width="216" height="88" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="760.0" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 3</text>
+<text x="760.0" y="144" text-anchor="middle" font-size="14" fill="#1f2328">Decide; avisa antes</text>
+<rect x="20" y="186" width="160" height="88" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="234" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Riesgo medio</text>
+<rect x="192" y="186" width="216" height="88" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="300.0" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 2</text>
+<text x="300.0" y="244" text-anchor="middle" font-size="14" fill="#1f2328">Propón y decido</text>
+<rect x="422" y="186" width="216" height="88" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="530.0" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 3</text>
+<text x="530.0" y="244" text-anchor="middle" font-size="14" fill="#1f2328">Decide; avisa antes</text>
+<rect x="652" y="186" width="216" height="88" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="760.0" y="225" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 4</text>
+<text x="760.0" y="244" text-anchor="middle" font-size="14" fill="#1f2328">Actúa; informa después</text>
+<rect x="20" y="286" width="160" height="88" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="100.0" y="334" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Error corregible</text>
+<rect x="192" y="286" width="216" height="88" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="300.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 2</text>
+<text x="300.0" y="344" text-anchor="middle" font-size="14" fill="#1f2328">Propón y decido</text>
+<rect x="422" y="286" width="216" height="88" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="530.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 4</text>
+<text x="530.0" y="344" text-anchor="middle" font-size="14" fill="#1f2328">Actúa; informa después</text>
+<rect x="652" y="286" width="216" height="88" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="760.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Nivel 5</text>
+<text x="760.0" y="344" text-anchor="middle" font-size="14" fill="#1f2328">Es tuyo; solo excepciones</text>
+<path d="M192 404H866" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="529" y="426" text-anchor="middle" font-size="13" fill="#1f2328">Más experiencia en esta tarea: el margen puede subir</text>
+<text x="450" y="454" text-anchor="middle" font-size="12" fill="#57606a">El nivel es de una tarea, no de la persona; se revisa en la fecha acordada y puede bajar con aviso y motivo</text>
+</svg>

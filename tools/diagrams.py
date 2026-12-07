@@ -111,7 +111,7 @@ def cycle(items):
     return "".join(out), 420
 
 
-# B01-B23 usan SVG hechos a mano; las especificaciones restantes viven en tools/specs.
+# B01-B27 usan SVG hechos a mano; las especificaciones restantes viven en tools/specs.
 SPECS = {}
 
 

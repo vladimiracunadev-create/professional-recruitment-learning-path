@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Decidir lo difícil</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Decidir lo difícil</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Encuadrar</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué se decide, quién</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">y para cuándo</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Criterios</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Fijarlos antes de</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">mirar las opciones</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Anticipar</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Imaginar que salió</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">mal y buscar causas</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Comunicar</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Decir la decisión,</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">la razón y el costo</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Revisar</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Juzgar el proceso</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">además del resultado</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Matriz de afectados y reversibilidad en el caso de la editorial</title>
+<desc>Filas de personas afectadas y columnas con tres opciones. Cada celda describe el costo y si es reversible, difícil de revertir o incierto. Se eligió aplazar el primer libro.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="480" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Quién paga cada opción y si se puede deshacer</text>
+<rect x="200" y="52" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="310.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">A) Ambos a la vez</text>
+<rect x="432" y="52" width="220" height="40" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="542.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">B) Aplazar (elegida)</text>
+<rect x="664" y="52" width="220" height="40" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="774.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">C) Solo errores</text>
+<rect x="20" y="102" width="170" height="74" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="105.0" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Autoría del libro 1</text>
+<rect x="200" y="102" width="220" height="74" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="310.0" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Texto apurado</text>
+<text x="310.0" y="152" text-anchor="middle" font-size="13" fill="#1f2328">Difícil de revertir</text>
+<rect x="432" y="102" width="220" height="74" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="542.0" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Publica más tarde</text>
+<text x="542.0" y="152" text-anchor="middle" font-size="13" fill="#1f2328">Costo asumido</text>
+<rect x="664" y="102" width="220" height="74" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="774.0" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Texto que no acepta</text>
+<text x="774.0" y="152" text-anchor="middle" font-size="13" fill="#1f2328">Difícil de revertir</text>
+<rect x="20" y="186" width="170" height="74" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="105.0" y="227" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Compromiso de feria</text>
+<rect x="200" y="186" width="220" height="74" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="310.0" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Fecha en riesgo</text>
+<text x="310.0" y="236" text-anchor="middle" font-size="13" fill="#1f2328">Difícil de revertir</text>
+<rect x="432" y="186" width="220" height="74" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="542.0" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Se protege</text>
+<text x="542.0" y="236" text-anchor="middle" font-size="13" fill="#1f2328">Sin costo previsto</text>
+<rect x="664" y="186" width="220" height="74" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="774.0" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Se protege</text>
+<text x="774.0" y="236" text-anchor="middle" font-size="13" fill="#1f2328">Sin costo previsto</text>
+<rect x="20" y="270" width="170" height="74" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="105.0" y="311" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Persona de diseño</text>
+<rect x="200" y="270" width="220" height="74" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="310.0" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Sobrecarga</text>
+<text x="310.0" y="320" text-anchor="middle" font-size="13" fill="#1f2328">Reversibilidad incierta</text>
+<rect x="432" y="270" width="220" height="74" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="542.0" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Un solo título</text>
+<text x="542.0" y="320" text-anchor="middle" font-size="13" fill="#1f2328">Sin costo previsto</text>
+<rect x="664" y="270" width="220" height="74" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="774.0" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Carga acotada</text>
+<text x="774.0" y="320" text-anchor="middle" font-size="13" fill="#1f2328">Reversible</text>
+<rect x="20" y="354" width="170" height="74" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="105.0" y="395" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Mar (quien decide)</text>
+<rect x="200" y="354" width="220" height="74" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="310.0" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Responde por ambos</text>
+<text x="310.0" y="404" text-anchor="middle" font-size="13" fill="#1f2328">Incierto</text>
+<rect x="432" y="354" width="220" height="74" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="542.0" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Conversación difícil</text>
+<text x="542.0" y="404" text-anchor="middle" font-size="13" fill="#1f2328">Reparable</text>
+<rect x="664" y="354" width="220" height="74" rx="8" fill="#ffebe9" stroke="#cf222e" stroke-width="1.5"/>
+<text x="774.0" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Relación dañada</text>
+<text x="774.0" y="404" text-anchor="middle" font-size="13" fill="#1f2328">Difícil de revertir</text>
+<text x="450" y="462" text-anchor="middle" font-size="12" fill="#57606a">Caso ficticio; las celdas son juicios que conviene confirmar con las personas afectadas</text>
+</svg>
