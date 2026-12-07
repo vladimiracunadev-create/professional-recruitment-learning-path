@@ -1,0 +1,117 @@
+[
+  {
+    "termino": "Apoyo de la IA",
+    "definicion": "Uso en que la herramienta aporta insumos y una persona toma la decisión.",
+    "clase": "B30-C01"
+  },
+  {
+    "termino": "Confianza calibrada",
+    "definicion": "Confiar según lo que la herramienta ha demostrado en esa tarea, no en bloque.",
+    "clase": "B30-C01"
+  },
+  {
+    "termino": "Prompt",
+    "definicion": "Texto con que se solicita una tarea a un sistema generativo, con propósito, material, límites y criterio de aceptación.",
+    "clase": "B30-C02"
+  },
+  {
+    "termino": "Caso de prueba",
+    "definicion": "Entrada con un criterio conocido de aceptación para comprobar una instrucción.",
+    "clase": "B30-C02"
+  },
+  {
+    "termino": "Fuente primaria",
+    "definicion": "Origen directo de una afirmación: la norma, las bases, el estudio o el documento.",
+    "clase": "B30-C03"
+  },
+  {
+    "termino": "Lectura lateral",
+    "definicion": "Salir de una página para averiguar en otras fuentes quién está detrás y si lo que afirma se sostiene.",
+    "clase": "B30-C03"
+  },
+  {
+    "termino": "Alucinación",
+    "definicion": "Contenido sin sustento o falso que un sistema presenta como válido.",
+    "clase": "B30-C04"
+  },
+  {
+    "termino": "Abstención de la herramienta",
+    "definicion": "Responder que algo no se sabe o no consta, en lugar de completarlo.",
+    "clase": "B30-C04"
+  },
+  {
+    "termino": "Reidentificación",
+    "definicion": "Volver a saber de quién es un dato al que se le quitaron señas.",
+    "clase": "B30-C05"
+  },
+  {
+    "termino": "Dato inferido",
+    "definicion": "Conclusión generada sobre una persona, como un puntaje, resumen o etiqueta.",
+    "clase": "B30-C05"
+  },
+  {
+    "termino": "Razón de impacto",
+    "definicion": "Tasa de selección de un grupo dividida por la tasa más alta.",
+    "clase": "B30-C06"
+  },
+  {
+    "termino": "Variable sustituta",
+    "definicion": "Dato que permite inferir otro, de modo que quitar una columna no elimina la información.",
+    "clase": "B30-C06"
+  },
+  {
+    "termino": "Explicación de un resultado",
+    "definicion": "Información sobre qué pesó en un caso concreto, distinta de describir la tecnología.",
+    "clase": "B30-C07"
+  },
+  {
+    "termino": "Guion de simulación",
+    "definicion": "Instrucciones que fijan rol, reglas, criterios y término de un ensayo con IA.",
+    "clase": "B30-C08"
+  },
+  {
+    "termino": "Desempeño asistido",
+    "definicion": "Calidad de la respuesta o producto con la ayuda presente, que no equivale a capacidad propia.",
+    "clase": "B30-C09"
+  },
+  {
+    "termino": "Sesgo de automatización",
+    "definicion": "Tendencia a apoyarse en la ayuda automática en lugar de buscar y evaluar información.",
+    "clase": "B30-C10"
+  },
+  {
+    "termino": "Control efectivo",
+    "definicion": "Capacidad real de entender, cambiar, detener y responder por lo que hace un sistema.",
+    "clase": "B30-C10"
+  },
+  {
+    "termino": "Puntuador automático",
+    "definicion": "Programa que asigna un número a un texto, audio o video; no equivale a la decisión de contratar.",
+    "clase": "B30-C11"
+  },
+  {
+    "termino": "Debida diligencia",
+    "definicion": "Comprobar con evidencia antes de comprometerse con un proveedor y seguir comprobando después.",
+    "clase": "B30-C12"
+  },
+  {
+    "termino": "Identidad sintética",
+    "definicion": "Persona inventada, a veces con datos reales mezclados.",
+    "clase": "B30-C13"
+  },
+  {
+    "termino": "Proporcionalidad de la verificación",
+    "definicion": "Que el control sea acorde al daño posible y a la etapa del proceso.",
+    "clase": "B30-C13"
+  },
+  {
+    "termino": "Agente que postula",
+    "definicion": "Herramienta que ejecuta varios pasos y puede enviar candidaturas sin confirmación.",
+    "clase": "B30-C14"
+  },
+  {
+    "termino": "Inyección de instrucciones",
+    "definicion": "Contenido que altera la conducta de un modelo que lo lee.",
+    "clase": "B30-C14"
+  }
+]

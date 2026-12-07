@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Uso de IA al postular</title>
+<desc>Tus hechos → Pedido acotado; Pedido acotado → Borrador; Borrador → Cada afirmación tiene evidencia; Cada afirmación tiene evidencia → Revisión de voz y reglas (sí); Revisión de voz y reglas → Envío; Cada afirmación tiene evidencia → Corregir o borrar (no); Corregir o borrar → Cada afirmación tiene evidencia</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="634" fill="#f8fafc"/>
+<path d="M437 64L437 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 174L437 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 284L437 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 394L224 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M224 504L437 568" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 394L650 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M800 488H878V366H590" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="287" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="437" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Tus hechos</text>
+<rect x="287" y="130" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="437" y="157" font-size="14" text-anchor="middle" fill="#0f172a">Pedido acotado</text>
+<rect x="287" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="437" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Borrador</text>
+<rect x="287" y="350" width="300" height="44" rx="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="437" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Cada afirmación tiene evidencia</text>
+<rect x="74" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="224" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Revisión de voz y reglas</text>
+<rect x="500" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="650" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Corregir o borrar</text>
+<rect x="287" y="570" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="437" y="597" font-size="14" text-anchor="middle" fill="#0f172a">Envío</text>
+<rect x="301" y="421" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="313" y="436" font-size="13" text-anchor="middle" fill="#334155">sí</text>
+<rect x="549" y="421" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="561" y="436" font-size="13" text-anchor="middle" fill="#334155">no</text>
+</svg>

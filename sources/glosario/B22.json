@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Criterio administrativo",
+    "definicion": "Interpretación de un servicio público, como un dictamen; no es una ley ni una sentencia.",
+    "clase": "B22-C01"
+  },
+  {
+    "termino": "Distinción justificada",
+    "definicion": "Diferencia ligada a lo que el empleo exige o a otra causa que la norma admite.",
+    "clase": "B22-C01"
+  },
+  {
+    "termino": "Dato personal",
+    "definicion": "Información sobre una persona identificada o identificable.",
+    "clase": "B22-C02"
+  },
+  {
+    "termino": "Finalidad",
+    "definicion": "Para qué se recoge y usa un dato; gobierna quién accede y cuánto se conserva.",
+    "clase": "B22-C02"
+  },
+  {
+    "termino": "Vigencia diferida",
+    "definicion": "Situación de una norma publicada cuya aplicación comienza más adelante.",
+    "clase": "B22-C02"
+  },
+  {
+    "termino": "Reconducción",
+    "definicion": "Responder a la preocupación laboral de una pregunta sin entregar información privada.",
+    "clase": "B22-C03"
+  },
+  {
+    "termino": "Omisión engañosa",
+    "definicion": "Callar algo que cambia el sentido de lo que se afirma.",
+    "clase": "B22-C04"
+  },
+  {
+    "termino": "Secreto comercial",
+    "definicion": "Información no divulgada, con valor por ser secreta y resguardada con medidas razonables.",
+    "clase": "B22-C05"
+  },
+  {
+    "termino": "Identificador indirecto",
+    "definicion": "Dato que, combinado con otros, permite reconocer a alguien.",
+    "clase": "B22-C05"
+  },
+  {
+    "termino": "Seudonimizar",
+    "definicion": "Reemplazar identificadores conservando una clave que permite volver a la persona.",
+    "clase": "B22-C05"
+  },
+  {
+    "termino": "Consentimiento",
+    "definicion": "Permiso de la persona, informado sobre lo que acepta; no basta haber postulado.",
+    "clase": "B22-C06"
+  },
+  {
+    "termino": "Pertinencia",
+    "definicion": "Relación de un dato con la capacidad e idoneidad para el cargo.",
+    "clase": "B22-C06"
+  },
+  {
+    "termino": "Inhabilidad",
+    "definicion": "Situación que impide ejercer cierta función o cargo.",
+    "clase": "B22-C07"
+  },
+  {
+    "termino": "Certificado de aptitud",
+    "definicion": "Constancia médica exigida para ciertas faenas; no es un informe clínico completo.",
+    "clase": "B22-C08"
+  },
+  {
+    "termino": "Derecho moral",
+    "definicion": "Facultades personales del autor sobre su obra, como la de ser reconocido como tal.",
+    "clase": "B22-C09"
+  },
+  {
+    "termino": "Autorización de uso",
+    "definicion": "Permiso del titular para usos definidos, conservando la titularidad.",
+    "clase": "B22-C09"
+  },
+  {
+    "termino": "Declaración de apoyo",
+    "definicion": "Aviso breve de qué herramienta de IA ayudó y en qué.",
+    "clase": "B22-C10"
+  },
+  {
+    "termino": "Deuda condicionada",
+    "definicion": "Obligación que nace o se cobra si ocurre algo, como renunciar antes de cierta fecha.",
+    "clase": "B22-C11"
+  },
+  {
+    "termino": "Condicionamiento",
+    "definicion": "Hacer depender el avance en un proceso de algo ajeno al cargo.",
+    "clase": "B22-C12"
+  },
+  {
+    "termino": "Denuncia administrativa",
+    "definicion": "Informar hechos a un órgano que fiscaliza; no equivale a una demanda judicial.",
+    "clase": "B22-C13"
+  },
+  {
+    "termino": "Dilema",
+    "definicion": "Choque entre razones de peso en el que no hay salida sin costo.",
+    "clase": "B22-C14"
+  }
+]

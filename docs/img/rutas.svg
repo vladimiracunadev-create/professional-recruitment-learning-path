@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 448" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Cómo elegir una ruta</title>
+<desc>Cinco familias de rutas (buscas trabajo, según tu área, según el contexto, según tu momento, lideras o seleccionas); cada ruta avanza en tres fases hasta un entregable.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="448" fill="#f8fafc"/>
+<text x="450" y="34" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="700">Cómo elegir una ruta</text>
+<rect x="300" y="55" width="300" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="86" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">¿Qué necesitas resolver ahora?</text>
+<path d="M450 105V125H96V150" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="12" y="152" width="168" height="145" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="96" y="178" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Buscas trabajo</text>
+<text x="96" y="208" font-size="14" text-anchor="middle" fill="#0f172a">primer empleo</text>
+<text x="96" y="232" font-size="14" text-anchor="middle" fill="#0f172a">cambio o pausa</text>
+<text x="96" y="256" font-size="14" text-anchor="middle" fill="#0f172a">despido o espera</text>
+<text x="96" y="280" font-size="14" text-anchor="middle" fill="#0f172a">empleado o senior</text>
+<path d="M450 105V125H273V150" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="189" y="152" width="168" height="145" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="273" y="178" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Según tu área</text>
+<text x="273" y="208" font-size="14" text-anchor="middle" fill="#0f172a">tecnología · salud</text>
+<text x="273" y="232" font-size="14" text-anchor="middle" fill="#0f172a">oficios · comercio</text>
+<text x="273" y="256" font-size="14" text-anchor="middle" fill="#0f172a">administración</text>
+<text x="273" y="280" font-size="14" text-anchor="middle" fill="#0f172a">plataformas</text>
+<path d="M450 105V125H450V150" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="366" y="152" width="168" height="145" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="450" y="178" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Según el contexto</text>
+<text x="450" y="208" font-size="14" text-anchor="middle" fill="#0f172a">concurso público</text>
+<text x="450" y="232" font-size="14" text-anchor="middle" fill="#0f172a">privado o pyme</text>
+<text x="450" y="256" font-size="14" text-anchor="middle" fill="#0f172a">internacional</text>
+<text x="450" y="280" font-size="14" text-anchor="middle" fill="#0f172a">ajustes</text>
+<path d="M450 105V125H627V150" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="543" y="152" width="168" height="145" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="627" y="178" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Según tu momento</text>
+<text x="627" y="208" font-size="14" text-anchor="middle" fill="#0f172a">entrevista cerca</text>
+<text x="627" y="232" font-size="14" text-anchor="middle" fill="#0f172a">oferta en la mano</text>
+<path d="M450 105V125H804V150" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="720" y="152" width="168" height="145" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="804" y="178" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Lideras o seleccionas</text>
+<text x="804" y="208" font-size="14" text-anchor="middle" fill="#0f172a">liderar · reclutar</text>
+<text x="804" y="232" font-size="14" text-anchor="middle" fill="#0f172a">entrevistar · pyme</text>
+<text x="804" y="256" font-size="14" text-anchor="middle" fill="#0f172a">psicología · IA</text>
+<text x="804" y="280" font-size="14" text-anchor="middle" fill="#0f172a">docencia</text>
+<text x="450" y="335" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Cada ruta tiene tres fases:</text>
+<rect x="110" y="350" width="200" height="45" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="210" y="378" font-size="15" text-anchor="middle" fill="#0f172a">1. Entender y preparar</text>
+<path d="M312 372H353" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="355" y="350" width="200" height="45" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="455" y="378" font-size="15" text-anchor="middle" fill="#0f172a">2. Demostrar</text>
+<path d="M557 372H598" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="600" y="350" width="200" height="45" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="700" y="378" font-size="15" text-anchor="middle" fill="#0f172a">3. Decidir y cerrar</text>
+<text x="450" y="428" font-size="14" text-anchor="middle" fill="#0f172a">Entregable propio y señal de avance al final de cada ruta</text>
+</svg>

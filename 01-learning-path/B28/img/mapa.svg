@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="system-ui, sans-serif" role="img">
+<title>Mapa del bloque B28: atracción y gestión del reclutamiento</title>
+<desc>C01 decide si se contrata. Si se contrata, se usan el aviso (C02), la búsqueda activa (C03) o la selección interna (C05), apoyadas por la base de talentos (C06) y terceros (C07). Las vías pasan por la experiencia de candidatura (C04) y la medición (C08), que retroalimenta C01.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="480" fill="#f8fafc"/>
+<polygon points="110,155 200,230 110,305 20,230" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<g text-anchor="middle" fill="#1f2937" font-size="15">
+<text x="110" y="220" font-weight="700">C01</text><text x="110" y="241">¿Contratar?</text><text x="110" y="330" font-size="14">o rediseñar,</text><text x="110" y="349" font-size="14">redistribuir, esperar</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#f)">
+<path d="M200 230H235V125H268"/><path d="M200 230H268"/><path d="M200 230H235V335H268"/>
+<path d="M478 125H515V230H548"/><path d="M478 230H548"/><path d="M478 335H515V230H548"/>
+<path d="M710 230H742"/>
+<path d="M815 270V440H110V362"/>
+</g>
+<g fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"><rect x="270" y="95" width="208" height="60" rx="10"/><rect x="270" y="200" width="208" height="60" rx="10"/><rect x="270" y="305" width="208" height="60" rx="10"/></g>
+<rect x="550" y="190" width="160" height="80" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="744" y="190" width="142" height="80" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<g fill="#fff" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"><rect x="270" y="20" width="208" height="45" rx="8"/><rect x="270" y="385" width="208" height="42" rx="8"/></g>
+<g stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#f)"><path d="M374 65V93"/><path d="M374 385V367"/></g>
+<g text-anchor="middle" fill="#1f2937" font-size="15">
+<text x="374" y="48">C06 Base de talentos</text><text x="374" y="130">C02 Aviso y propuesta</text><text x="374" y="235">C03 Búsqueda activa</text><text x="374" y="340">C05 Selección interna</text><text x="374" y="411">C07 Búsqueda por terceros</text>
+<text x="630" y="225">C04 Experiencia</text><text x="630" y="247">de candidatura</text>
+<text x="815" y="225">C08 Medir</text><text x="815" y="247">y decidir</text>
+<text x="660" y="428" font-size="14">lo medido revisa la próxima apertura</text>
+</g>
+</svg>

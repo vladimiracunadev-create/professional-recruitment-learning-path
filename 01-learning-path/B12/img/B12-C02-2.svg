@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 524" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Interrupciones y fallas</title>
+<desc>Nombrar → Reparar; Reparar → Reubicar; Reubicar → Continuar; Continuar → Registrar; Reparar → Cambiar canal o reprogramar (no se resuelve)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="524" fill="#f8fafc"/>
+<path d="M450 64L450 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L230 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M230 284L450 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 394L450 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L670 238" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Nombrar</text>
+<rect x="300" y="130" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="157" font-size="14" text-anchor="middle" fill="#0f172a">Reparar</text>
+<rect x="80" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Reubicar</text>
+<rect x="520" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="670" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Cambiar canal o reprogramar</text>
+<rect x="300" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="450" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Continuar</text>
+<rect x="300" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Registrar</text>
+<rect x="522" y="201" width="111" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="578" y="216" font-size="13" text-anchor="middle" fill="#334155">no se resuelve</text>
+</svg>

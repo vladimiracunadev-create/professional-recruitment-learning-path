@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 414" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Análisis de puesto</title>
+<desc>Tarea → ¿Importancia alta o consecuencia grave?; ¿Importancia alta o consecuencia grave? → No fundamenta requisitos excluyentes (No); ¿Importancia alta o consecuencia grave? → ¿Se necesita al ingresar? (Sí); ¿Se necesita al ingresar? → Evaluar al seleccionar (Sí); ¿Se necesita al ingresar? → Planificar en la incorporación (No)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="414" fill="#f8fafc"/>
+<path d="M450 64L450 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L230 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L670 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 284L230 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 284L670 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Tarea</text>
+<rect x="300" y="130" width="300" height="44" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="157" font-size="14" text-anchor="middle" fill="#0f172a">¿Importancia alta o consecuencia grave?</text>
+<rect x="80" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="267" font-size="14" text-anchor="middle" fill="#0f172a">No fundamenta requisitos excluyentes</text>
+<rect x="520" y="240" width="300" height="44" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="670" y="267" font-size="14" text-anchor="middle" fill="#0f172a">¿Se necesita al ingresar?</text>
+<rect x="80" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Evaluar al seleccionar</text>
+<rect x="520" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="670" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Planificar en la incorporación</text>
+<rect x="310" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="322" y="216" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="565" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="578" y="216" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="403" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="415" y="326" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="658" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="670" y="326" font-size="13" text-anchor="middle" fill="#334155">No</text>
+</svg>

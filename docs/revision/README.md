@@ -1,5 +1,7 @@
 # Registro de revisión de atribuciones
 
+![Cómo se contrasta una atribución](../img/revision.svg)
+
 Contraste, hecho por asistentes de IA, entre lo que las clases atribuyen a una obra y lo que se pudo leer en acceso abierto. **No es revisión experta.**
 
 | Bloque | Atribuciones | Texto completo | Solo resumen | No verificables | Erróneas |

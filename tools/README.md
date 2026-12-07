@@ -1,0 +1,12 @@
+# Herramientas
+
+![De dónde sale cada página](../docs/img/generacion.svg)
+
+| Archivo | Función |
+|---|---|
+| [build.py](build.py) | genera índices, fuentes, navegación, glosario, rutas y cifras (`--check` en CI) |
+| [validate.py](validate.py) | secciones, extensión, fuentes, diagramas, guías, enlaces y datos personales |
+| [build_site.py](build_site.py) | portal estático en `site/` |
+| [build_pdf.py](build_pdf.py) | PDF en `docs/pdf/` (usa Edge o Chrome) |
+| [malla.json](malla.json) | etapas, bloques y clases |
+| [rutas.json](rutas.json) | recorridos por situación y rol |

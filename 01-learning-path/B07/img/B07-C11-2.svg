@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 542" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Fraudes laborales</title>
+<desc>Llega una oferta → Detener la prisa; Detener la prisa → Verificar por fuera; Verificar por fuera → ¿Coincide?; ¿Coincide? → Entregar lo mínimo de la etapa (Sí); ¿Coincide? → No entregar; preguntar, guardar, reportar (No o dudoso)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="542" fill="#f8fafc"/>
+<path d="M450 64L450 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L450 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 284L450 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 394L230 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 394L670 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Llega una oferta</text>
+<rect x="300" y="130" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="157" font-size="14" text-anchor="middle" fill="#0f172a">Detener la prisa</text>
+<rect x="300" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="450" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Verificar por fuera</text>
+<rect x="300" y="350" width="300" height="44" rx="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="450" y="377" font-size="14" text-anchor="middle" fill="#0f172a">¿Coincide?</text>
+<rect x="80" y="460" width="300" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="230" y="496" font-size="14" text-anchor="middle" fill="#0f172a">Entregar lo mínimo de la etapa</text>
+<rect x="520" y="460" width="300" height="62" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="670" y="487" font-size="14" text-anchor="middle" fill="#0f172a">No entregar; preguntar, guardar,</text>
+<text x="670" y="505" font-size="14" text-anchor="middle" fill="#0f172a">reportar</text>
+<rect x="310" y="421" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="322" y="436" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="533" y="421" width="89" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="578" y="436" font-size="13" text-anchor="middle" fill="#334155">No o dudoso</text>
+</svg>

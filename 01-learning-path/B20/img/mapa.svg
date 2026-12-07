@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+<title id="t">Mapa del bloque B20: sector privado y tipos de organización</title>
+<desc id="d">Camino de investigar (C01 a C03), conversar (C04, C05), comprobar (C06, C07) y cerrar (C11 a C13), con retorno; C08, C09 y C10 son contextos transversales.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
+<rect width="900" height="550" fill="#fffdfa"/>
+<text x="450" y="32" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle">Sector privado: un camino y tres contextos</text>
+<rect x="14" y="70" width="200" height="262" rx="40" fill="#fbe9e0" stroke="#9c4221" stroke-width="1.5"/>
+<text x="114" y="104" font-size="16" font-weight="700" fill="#7b341e" text-anchor="middle">Investigar</text>
+<rect x="36" y="120" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="114.0" y="142.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C01</text><text x="114.0" y="160.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Empresa</text>
+<rect x="36" y="184" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="114.0" y="206.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C02</text><text x="114.0" y="224.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Negocio</text>
+<rect x="36" y="248" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="114.0" y="270.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C03</text><text x="114.0" y="288.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Cultura</text>
+<rect x="238" y="70" width="200" height="262" rx="40" fill="#fbe9e0" stroke="#9c4221" stroke-width="1.5"/>
+<text x="338" y="104" font-size="16" font-weight="700" fill="#7b341e" text-anchor="middle">Conversar</text>
+<rect x="260" y="152" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="338.0" y="174.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C04</text><text x="338.0" y="192.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Reclutador</text>
+<rect x="260" y="216" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="338.0" y="238.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C05</text><text x="338.0" y="256.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Jefatura técnica</text>
+<rect x="462" y="70" width="200" height="262" rx="40" fill="#fbe9e0" stroke="#9c4221" stroke-width="1.5"/>
+<text x="562" y="104" font-size="16" font-weight="700" fill="#7b341e" text-anchor="middle">Comprobar</text>
+<rect x="484" y="152" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="562.0" y="174.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C06</text><text x="562.0" y="192.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Prueba de trabajo</text>
+<rect x="484" y="216" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="562.0" y="238.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C07</text><text x="562.0" y="256.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Referencias</text>
+<rect x="686" y="70" width="200" height="262" rx="40" fill="#fbe9e0" stroke="#9c4221" stroke-width="1.5"/>
+<text x="786" y="104" font-size="16" font-weight="700" fill="#7b341e" text-anchor="middle">Cerrar y empezar</text>
+<rect x="708" y="120" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="786.0" y="142.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C11</text><text x="786.0" y="160.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Oferta</text>
+<rect x="708" y="184" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="786.0" y="206.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C12</text><text x="786.0" y="224.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Negociación</text>
+<rect x="708" y="248" width="156" height="52" rx="8" fill="#ffffff" stroke="#9c4221" stroke-width="1.5"/><text x="786.0" y="270.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C13</text><text x="786.0" y="288.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Onboarding</text>
+<path d="M214 200H236" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M438 200H460" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M662 200H684" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M786 332V358H114V334" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<text x="450" y="378" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">lo aprendido al incorporar corrige el aviso y la selección</text>
+<text x="450" y="420" font-size="16" font-weight="700" fill="#2c5282" text-anchor="middle">Contextos que cambian cómo se recorre el camino</text>
+<path d="M40 460L70 436H250L280 460V530H40Z" fill="#e6effa" stroke="#2c5282" stroke-width="1.5"/>
+<text x="160" y="470" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle">C08</text>
+<text x="160" y="490" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">Pymes y empresas</text>
+<text x="160" y="510" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">familiares</text>
+<path d="M330 460L360 436H540L570 460V530H330Z" fill="#e6effa" stroke="#2c5282" stroke-width="1.5"/>
+<text x="450" y="470" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle">C09</text>
+<text x="450" y="490" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">Fundaciones y</text>
+<text x="450" y="510" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">cooperativas</text>
+<path d="M620 460L650 436H830L860 460V530H620Z" fill="#e6effa" stroke="#2c5282" stroke-width="1.5"/>
+<text x="740" y="470" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle">C10</text>
+<text x="740" y="490" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">Selección masiva</text>
+<text x="740" y="510" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle">y de temporada</text>
+</svg>

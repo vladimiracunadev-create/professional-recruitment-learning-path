@@ -1,0 +1,107 @@
+[
+ {
+  "termino": "Síntoma",
+  "definicion": "Señal visible de que algo no va bien; todavía no dice cuál es la brecha.",
+  "clase": "B17-C01"
+ },
+ {
+  "termino": "Problema",
+  "definicion": "Brecha entre lo que ocurre y lo que debería ocurrir, delimitada y observable.",
+  "clase": "B17-C01"
+ },
+ {
+  "termino": "Parte afectada",
+  "definicion": "Quien sufre, produce o decide sobre un problema; no es solo el cliente.",
+  "clase": "B17-C01"
+ },
+ {
+  "termino": "Punto porcentual",
+  "definicion": "Resta entre dos porcentajes; no es lo mismo que el cambio relativo.",
+  "clase": "B17-C02"
+ },
+ {
+  "termino": "Composición",
+  "definicion": "Peso de cada grupo dentro de un total; si cambia, el total puede moverse aunque los grupos no.",
+  "clase": "B17-C02"
+ },
+ {
+  "termino": "Sensibilidad",
+  "definicion": "Cuánto cambia un resultado estimado al mover uno de sus factores.",
+  "clase": "B17-C03"
+ },
+ {
+  "termino": "Triangulación",
+  "definicion": "Comprobar una estimación por un camino distinto, no repitiendo la misma cuenta.",
+  "clase": "B17-C03"
+ },
+ {
+  "termino": "Factor de confusión",
+  "definicion": "Tercera variable que puede explicar la relación observada entre otras dos.",
+  "clase": "B17-C04"
+ },
+ {
+  "termino": "Mecanismo",
+  "definicion": "Manera en que una acción produciría el efecto esperado.",
+  "clase": "B17-C05"
+ },
+ {
+  "termino": "Línea base (no cambiar)",
+  "definicion": "Lo que pasaría si no se hace nada nuevo; no equivale a costo cero.",
+  "clase": "B17-C05"
+ },
+ {
+  "termino": "Restricción dura",
+  "definicion": "Condición que no se puede incumplir, a diferencia de la que se puede mover pagando un costo.",
+  "clase": "B17-C06"
+ },
+ {
+  "termino": "Cartera",
+  "definicion": "Conjunto de acciones que se ejecutan juntas; no es lo mismo que una lista ordenada.",
+  "clase": "B17-C07"
+ },
+ {
+  "termino": "Riesgo residual",
+  "definicion": "Lo que queda de un riesgo después de tratarlo.",
+  "clase": "B17-C08"
+ },
+ {
+  "termino": "Punto de equilibrio",
+  "definicion": "Valor de un supuesto en que dos opciones empatan.",
+  "clase": "B17-C09"
+ },
+ {
+  "termino": "Registro de decisión",
+  "definicion": "Nota de lo que se sabía, qué se eligió y por qué.",
+  "clase": "B17-C09"
+ },
+ {
+  "termino": "Fidelidad",
+  "definicion": "Cuánto se aplica un cambio según lo acordado; no indica por sí sola que funcione.",
+  "clase": "B17-C10"
+ },
+ {
+  "termino": "Criterio de parada",
+  "definicion": "Condición fijada de antemano que obliga a suspender un piloto.",
+  "clase": "B17-C10"
+ },
+ {
+  "termino": "Regresión a la media",
+  "definicion": "Tendencia de un valor extremo a ir seguido de otro menos extremo por variación aleatoria.",
+  "clase": "B17-C11"
+ },
+ {
+  "termino": "Medida de equilibrio",
+  "definicion": "Dato que vigila daños en otra parte mientras se persigue una mejora.",
+  "clase": "B17-C11"
+ },
+ {
+  "termino": "Emergencia",
+  "definicion": "Situación que amenaza vida, salud o entorno y exige actuar ya.",
+  "clase": "B17-C12"
+ },
+ {
+  "termino": "Lección",
+  "definicion": "Regla de acción apoyada en lo ocurrido, con las condiciones en que vale.",
+  "clase": "B17-C13"
+ }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Diagnóstico de desempeño",
+    "definicion": "Muestra de lo que una persona hace sin ayuda, usada para decidir qué practicar; no aprueba ni reprueba.",
+    "clase": "B32-C01"
+  },
+  {
+    "termino": "Línea base",
+    "definicion": "Registro inicial del desempeño con sus condiciones anotadas.",
+    "clase": "B32-C01"
+  },
+  {
+    "termino": "Simulación breve",
+    "definicion": "Ensayo corto con un solo objetivo observable y vueltas repetidas.",
+    "clase": "B32-C02"
+  },
+  {
+    "termino": "Vuelta de práctica",
+    "definicion": "Secuencia de intento, devolución y nuevo intento.",
+    "clase": "B32-C02"
+  },
+  {
+    "termino": "Sondeo",
+    "definicion": "Pregunta que pide precisar lo dicho sin dar pistas sobre la respuesta deseada.",
+    "clase": "B32-C03"
+  },
+  {
+    "termino": "Preparación honesta",
+    "definicion": "Ordenar y ensayar hechos propios, sin inventarlos ni apropiarse de ajenos.",
+    "clase": "B32-C03"
+  },
+  {
+    "termino": "Frontera de conocimiento",
+    "definicion": "Punto donde termina lo que se sabe o se puede decir; declararlo es parte de la respuesta.",
+    "clase": "B32-C04"
+  },
+  {
+    "termino": "Premisa",
+    "definicion": "Lo que una pregunta da por cierto y que puede necesitar corrección.",
+    "clase": "B32-C04"
+  },
+  {
+    "termino": "Pista",
+    "definicion": "Ayuda prevista durante un ejercicio que se registra, sin resolver por la persona.",
+    "clase": "B32-C05"
+  },
+  {
+    "termino": "Bases ficticias",
+    "definicion": "Reglas inventadas que rigen solo un ensayo de concurso.",
+    "clase": "B32-C06"
+  },
+  {
+    "termino": "Incidente programado",
+    "definicion": "Dificultad prevista que se introduce en un momento dado de la simulación.",
+    "clase": "B32-C07"
+  },
+  {
+    "termino": "Puntuación independiente",
+    "definicion": "Calificar antes de escuchar el juicio de los demás.",
+    "clase": "B32-C07"
+  },
+  {
+    "termino": "Defensa de bandeja",
+    "definicion": "Explicación oral de las decisiones tomadas por escrito en un ejercicio de bandeja.",
+    "clase": "B32-C08"
+  },
+  {
+    "termino": "Punto crítico",
+    "definicion": "Acción cuya omisión no se compensa con el buen desempeño en otras.",
+    "clase": "B32-C09"
+  },
+  {
+    "termino": "Circuito de estaciones",
+    "definicion": "Secuencia de encargos breves, cada uno con observador y tiempo, que todos recorren.",
+    "clase": "B32-C09"
+  },
+  {
+    "termino": "Rúbrica integradora",
+    "definicion": "Criterios con niveles descritos que observan a la vez varias destrezas de una instancia remota.",
+    "clase": "B32-C10"
+  },
+  {
+    "termino": "Descriptor",
+    "definicion": "Frase que define cómo se ve un nivel de desempeño.",
+    "clase": "B32-C11"
+  },
+  {
+    "termino": "Meta de desempeño",
+    "definicion": "Nivel que se quiere alcanzar en una tarea, distinto del resultado que depende de terceros.",
+    "clase": "B32-C12"
+  },
+  {
+    "termino": "Plan si-entonces",
+    "definicion": "Acción prevista que se activa ante una situación concreta definida de antemano.",
+    "clase": "B32-C12"
+  },
+  {
+    "termino": "Expediente",
+    "definicion": "Conjunto ordenado de entregables y decisiones del proyecto final.",
+    "clase": "B32-C13"
+  },
+  {
+    "termino": "Trazabilidad",
+    "definicion": "Posibilidad de seguir cada afirmación del expediente hasta su origen.",
+    "clase": "B32-C13"
+  }
+]

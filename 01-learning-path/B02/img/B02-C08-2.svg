@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Sesgos de evaluación</title>
+<desc>Lo que hizo la persona → Puntaje observado; Situación y pregunta → Puntaje observado; Quien evalúa → Puntaje observado; Azar del momento → Puntaje observado</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="300" fill="#f8fafc"/>
+<path d="M420 42L478 147" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M420 112L478 147" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M420 182L478 147" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M420 252L478 147" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="190" y="20" width="230" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="305" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Lo que hizo la persona</text>
+<rect x="190" y="90" width="230" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="305" y="117" font-size="14" text-anchor="middle" fill="#0f172a">Situación y pregunta</text>
+<rect x="190" y="160" width="230" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="305" y="187" font-size="14" text-anchor="middle" fill="#0f172a">Quien evalúa</text>
+<rect x="190" y="230" width="230" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="305" y="257" font-size="14" text-anchor="middle" fill="#0f172a">Azar del momento</text>
+<rect x="480" y="125" width="230" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="595" y="152" font-size="14" text-anchor="middle" fill="#0f172a">Puntaje observado</text>
+</svg>

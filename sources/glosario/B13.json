@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Finalidad de la evaluación",
+    "definicion": "La decisión o pregunta que justifica evaluar a una persona.",
+    "clase": "B13-C01"
+  },
+  {
+    "termino": "Informe psicolaboral",
+    "definicion": "Comunicación de resultados y de sus límites a un destinatario definido; no es la decisión.",
+    "clase": "B13-C01"
+  },
+  {
+    "termino": "Percentil",
+    "definicion": "Posición relativa: proporción del grupo de referencia que queda por debajo de un puntaje.",
+    "clase": "B13-C02"
+  },
+  {
+    "termino": "Puntaje T",
+    "definicion": "Transformación del puntaje z con media 50 y desviación estándar 10.",
+    "clase": "B13-C02"
+  },
+  {
+    "termino": "Norma o baremo",
+    "definicion": "Distribución de puntajes de un grupo de referencia usada para comparar.",
+    "clase": "B13-C02"
+  },
+  {
+    "termino": "Alfa de Cronbach",
+    "definicion": "Coeficiente de consistencia interna; no demuestra que se mida una sola cosa ni lo correcto.",
+    "clase": "B13-C03"
+  },
+  {
+    "termino": "Correlación intraclase",
+    "definicion": "Índice del parecido entre evaluadores que puede referirse a consistencia del orden o a acuerdo absoluto.",
+    "clase": "B13-C03"
+  },
+  {
+    "termino": "Declaración de uso",
+    "definicion": "Frase que fija qué se infiere de un puntaje, sobre quién y para qué decisión.",
+    "clase": "B13-C04"
+  },
+  {
+    "termino": "Razón de validez de contenido",
+    "definicion": "Índice de Lawshe sobre cuánto un panel considera esencial un elemento.",
+    "clase": "B13-C04"
+  },
+  {
+    "termino": "Prueba de velocidad",
+    "definicion": "Prueba con preguntas sencillas y tiempo escaso, a diferencia de la de potencia.",
+    "clase": "B13-C05"
+  },
+  {
+    "termino": "Activación de rasgo",
+    "definicion": "Una situación ofrece pistas para que una tendencia de personalidad se exprese.",
+    "clase": "B13-C06"
+  },
+  {
+    "termino": "Correlación ilusoria",
+    "definicion": "Percibir una asociación que los datos no muestran.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Tasa base",
+    "definicion": "Frecuencia real de una conducta en el grupo evaluado.",
+    "clase": "B13-C09"
+  },
+  {
+    "termino": "Invarianza de medición",
+    "definicion": "Grado en que una medida mantiene sus propiedades entre grupos, lo que condiciona compararlos.",
+    "clase": "B13-C10"
+  },
+  {
+    "termino": "Estándar mínimo",
+    "definicion": "Nivel necesario para realizar una tarea de forma segura y aceptable.",
+    "clase": "B13-C11"
+  },
+  {
+    "termino": "Clave de una SJT",
+    "definicion": "Regla que asigna puntaje a las respuestas de una prueba de juicio situacional.",
+    "clase": "B13-C12"
+  },
+  {
+    "termino": "Retraducción",
+    "definicion": "Paso en que un segundo grupo reasigna los incidentes a las dimensiones de una escala.",
+    "clase": "B13-C13"
+  },
+  {
+    "termino": "Assessment center",
+    "definicion": "Método que combina varios ejercicios, varios observadores y una regla de integración.",
+    "clase": "B13-C14"
+  },
+  {
+    "termino": "Disparador de simulación",
+    "definicion": "Frase o reacción prevista del personaje que abre una oportunidad de observar una conducta.",
+    "clase": "B13-C17"
+  },
+  {
+    "termino": "Telemetría",
+    "definicion": "Registro de clics, tiempos y movimientos durante una evaluación digital.",
+    "clase": "B13-C18"
+  }
+]

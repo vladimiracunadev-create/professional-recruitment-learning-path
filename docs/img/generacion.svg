@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 375" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>De dónde sale cada página</title>
+<desc>Clases, malla, rutas, fuentes y glosario pasan por build.py, luego validación y pruebas, y producen el sitio web y los PDF.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="375" fill="#f8fafc"/>
+<text x="450" y="34" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="700">De dónde sale cada página</text>
+<rect x="20" y="65" width="220" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130" y="93" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Clases escritas</text>
+<text x="130" y="115" font-size="14" text-anchor="middle" fill="#0f172a">01-learning-path/</text>
+<path d="M240 97H300V187H338" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="155" width="220" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130" y="183" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Malla y rutas</text>
+<text x="130" y="205" font-size="14" text-anchor="middle" fill="#0f172a">tools/*.json</text>
+<path d="M240 187H300V187H338" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="245" width="220" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130" y="273" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Fuentes y glosario</text>
+<text x="130" y="295" font-size="14" text-anchor="middle" fill="#0f172a">sources/</text>
+<path d="M240 277H300V187H338" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="340" y="152" width="170" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="425" y="182" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">build.py</text>
+<text x="425" y="204" font-size="14" text-anchor="middle" fill="#0f172a">índices y navegación</text>
+<path d="M510 187H558" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="560" y="152" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="635" y="182" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">validate.py</text>
+<text x="635" y="204" font-size="14" text-anchor="middle" fill="#0f172a">y pruebas</text>
+<path d="M710 187H738" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="740" y="65" width="140" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="810" y="95" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">Sitio web</text>
+<text x="810" y="117" font-size="14" text-anchor="middle" fill="#0f172a">build_site.py</text>
+<rect x="740" y="245" width="140" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="810" y="275" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">PDF</text>
+<text x="810" y="297" font-size="14" text-anchor="middle" fill="#0f172a">build_pdf.py</text>
+<path d="M738 187H725V100H736" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<path d="M725 187V280H736" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<text x="450" y="355" font-size="15" text-anchor="middle" fill="#0f172a">La automatización comprueba estructura; la exactitud requiere revisión humana</text>
+</svg>

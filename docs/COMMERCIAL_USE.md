@@ -2,6 +2,14 @@
 
 **Código abierto no significa currículo libre para explotación comercial.** El software usa [MIT](../LICENSE); el contenido, [CC BY-NC-SA 4.0](../LICENSE-CONTENT.md).
 
+| Uso | ¿Permitido? |
+|---|---|
+| Estudio individual o grupo gratuito | sí, con atribución |
+| Enseñanza sin cobro por el material | sí, con atribución |
+| Adaptación no comercial | sí, compartiendo igual |
+| Cursos, talleres o certificaciones pagados | requiere autorización escrita |
+| Producto, academia o consultoría pagada | requiere autorización escrita |
+
 ## Normalmente previsto (con atribución y compartir-igual)
 Estudio individual, grupos gratuitos, enseñanza sin cobro por el material y adaptación no comercial.
 

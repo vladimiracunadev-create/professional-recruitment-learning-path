@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="system-ui, sans-serif" role="img">
+<title>Mapa del bloque B30: anillos alrededor de la persona responsable</title>
+<desc>Centro: persona responsable y C10 control humano. Anillo interior: C01, C02, C03, C04, C08 y C09, uso cotidiano. Anillo exterior: C05 privacidad, C06 sesgos, C07 transparencia. Esquinas: C11, C12, C13 y C14, presiones del entorno.</desc>
+<rect width="900" height="600" fill="#f7f9fc"/>
+<circle cx="450" cy="300" r="272" fill="#fdf0c4" stroke="#b45309" stroke-width="2"/>
+<circle cx="450" cy="300" r="190" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="450" cy="300" r="72" fill="#fff" stroke="#111827" stroke-width="3"/>
+<g text-anchor="middle" font-size="15" fill="#111827">
+<text x="450" y="283">Persona que</text><text x="450" y="303">responde</text><text x="450" y="330" font-weight="700">C10 Control</text>
+<text x="450" y="146">C01 Apoyo</text><text x="560" y="232">C02 Prompts</text><text x="558" y="378">C03 Verificar</text><text x="450" y="452">C04 Alucinaciones</text><text x="342" y="378">C08 Simulación</text><text x="342" y="232">C09 Aprendizaje</text>
+<text x="450" y="76" font-weight="700">C05 Privacidad</text><text x="648" y="462" font-weight="700">C06 Sesgos</text><text x="250" y="462" font-weight="700">C07 Transparencia</text>
+</g>
+<g fill="#fff" stroke="#6d28d9" stroke-width="2" stroke-dasharray="6 4"><rect x="12" y="20" width="168" height="62" rx="10"/><rect x="720" y="20" width="168" height="62" rx="10"/><rect x="12" y="518" width="168" height="62" rx="10"/><rect x="720" y="518" width="168" height="62" rx="10"/></g>
+<g text-anchor="middle" font-size="15" fill="#111827">
+<text x="96" y="46">C11 Entrevistas</text><text x="96" y="68">automáticas</text>
+<text x="804" y="46">C12 Evaluar</text><text x="804" y="68">proveedores</text>
+<text x="96" y="544">C13 Suplantación</text><text x="96" y="566">y sintéticos</text>
+<text x="804" y="544">C14 Agentes que</text><text x="804" y="566">postulan</text>
+</g>
+</svg>

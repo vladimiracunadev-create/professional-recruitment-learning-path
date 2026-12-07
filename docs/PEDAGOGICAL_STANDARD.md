@@ -1,6 +1,8 @@
 # Estándar pedagógico
 
-Una clase está desarrollada cuando su contenido es propio del tema y permite demostrar algo observable.
+Una clase cumple el estándar cuando su contenido es propio del tema y permite demostrar algo observable.
+
+![Anatomía de una clase](img/clase.svg)
 
 ## Contrato de cada clase
 1. Propósito conectado con clases anteriores.

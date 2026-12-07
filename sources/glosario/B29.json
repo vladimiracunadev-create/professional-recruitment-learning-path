@@ -1,0 +1,117 @@
+[
+  {
+    "termino": "Incidente crítico",
+    "definicion": "Episodio concreto de trabajo, con situación, conducta y consecuencia, que muestra qué distingue hacerlo bien o mal.",
+    "clase": "B29-C01"
+  },
+  {
+    "termino": "Criticidad",
+    "definicion": "Gravedad de las consecuencias si una tarea se hace mal o no se hace; es distinta de su frecuencia.",
+    "clase": "B29-C01"
+  },
+  {
+    "termino": "Matriz de competencias",
+    "definicion": "Cruce entre competencias, métodos de evaluación y reglas de uso de los puntajes.",
+    "clase": "B29-C02"
+  },
+  {
+    "termino": "Contaminación",
+    "definicion": "Que un puntaje recoja algo ajeno a la competencia que se quería medir.",
+    "clase": "B29-C02"
+  },
+  {
+    "termino": "Pregunta excluyente",
+    "definicion": "Ítem del formulario cuya respuesta deja fuera automáticamente a una candidatura.",
+    "clase": "B29-C03"
+  },
+  {
+    "termino": "Falso negativo",
+    "definicion": "Persona que cumple el requisito y fue rechazada por el filtro.",
+    "clase": "B29-C03"
+  },
+  {
+    "termino": "Validez incremental",
+    "definicion": "Lo que un método agrega a los que ya se usan.",
+    "clase": "B29-C04"
+  },
+  {
+    "termino": "Batería de selección",
+    "definicion": "Conjunto de métodos con un orden y una regla de integración.",
+    "clase": "B29-C04"
+  },
+  {
+    "termino": "Pregunta situacional",
+    "definicion": "Pregunta que plantea una situación hipotética y pide qué haría la persona.",
+    "clase": "B29-C05"
+  },
+  {
+    "termino": "Ancla conductual",
+    "definicion": "Ejemplo descrito de conducta propio de un nivel de la escala; no es una respuesta literal correcta.",
+    "clase": "B29-C06"
+  },
+  {
+    "termino": "Calibración",
+    "definicion": "Puntuar por separado y discutir las diferencias para aplicar la pauta de la misma forma.",
+    "clase": "B29-C06"
+  },
+  {
+    "termino": "Prueba de trabajo",
+    "definicion": "Ejecución de una muestra de tareas del cargo que se puntúa con una pauta previa.",
+    "clase": "B29-C07"
+  },
+  {
+    "termino": "Error estándar de medida",
+    "definicion": "Cuánto podría variar el puntaje de una persona por la imprecisión del instrumento.",
+    "clase": "B29-C08"
+  },
+  {
+    "termino": "Punto de corte",
+    "definicion": "Puntaje bajo el cual una candidatura no avanza.",
+    "clase": "B29-C08"
+  },
+  {
+    "termino": "Ajuste razonable",
+    "definicion": "Cambio que quita una barrera ajena a lo medido sin rebajar el estándar.",
+    "clase": "B29-C09"
+  },
+  {
+    "termino": "Deriva del evaluador",
+    "definicion": "Cambio gradual y no acordado en la manera de puntuar.",
+    "clase": "B29-C10"
+  },
+  {
+    "termino": "Kappa ponderada",
+    "definicion": "Coeficiente de acuerdo corregido por azar que castiga más los desacuerdos más lejanos.",
+    "clase": "B29-C11"
+  },
+  {
+    "termino": "Conflicto de interés",
+    "definicion": "Vínculo que puede inclinar un juicio o hacerlo parecer inclinado, sin implicar mala fe.",
+    "clase": "B29-C12"
+  },
+  {
+    "termino": "Impacto adverso",
+    "definicion": "Diferencia relevante en las tasas con que un procedimiento selecciona a distintos grupos; no prueba intención.",
+    "clase": "B29-C13"
+  },
+  {
+    "termino": "Trazabilidad",
+    "definicion": "Capacidad de ir desde una decisión hasta la tarea que la justifica y volver.",
+    "clase": "B29-C14"
+  },
+  {
+    "termino": "Potencia estadística",
+    "definicion": "Probabilidad de detectar una relación que realmente existe.",
+    "clase": "B29-C15"
+  },
+  {
+    "termino": "Transporte de validez",
+    "definicion": "Uso de evidencia de un estudio hecho en otro lugar suficientemente similar, bajo condiciones declaradas.",
+    "clase": "B29-C15"
+  },
+  {
+    "termino": "Hallazgo de auditoría",
+    "definicion": "Diferencia relevante entre el criterio establecido y lo que se encontró, respaldada con evidencia.",
+    "clase": "B29-C16"
+  }
+]

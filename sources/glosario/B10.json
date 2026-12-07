@@ -1,0 +1,102 @@
+[
+ {
+  "termino": "Síntesis",
+  "definicion": "Reorganizar la información alrededor de una conclusión pertinente a la pregunta, en vez de contar lo mismo en menos.",
+  "clase": "B10-C01"
+ },
+ {
+  "termino": "Titular",
+  "definicion": "Primera frase que contesta o enmarca la respuesta y que informa algo aunque la conversación se corte ahí.",
+  "clase": "B10-C01"
+ },
+ {
+  "termino": "Lenguaje claro",
+  "definicion": "Comunicación que su destinatario puede encontrar, entender y usar, sin perder precisión.",
+  "clase": "B10-C02"
+ },
+ {
+  "termino": "Nominalización",
+  "definicion": "Convertir una acción en sustantivo, lo que a menudo oculta quién la hizo.",
+  "clase": "B10-C02"
+ },
+ {
+  "termino": "Paralenguaje",
+  "definicion": "Rasgos de la voz como volumen, ritmo y entonación, distintos del contenido de las palabras.",
+  "clase": "B10-C03"
+ },
+ {
+  "termino": "Muletilla",
+  "definicion": "Expresión repetida que no aporta al mensaje.",
+  "clase": "B10-C04"
+ },
+ {
+  "termino": "Latencia",
+  "definicion": "Retardo técnico de una llamada, que no debe confundirse con duda de la otra persona.",
+  "clase": "B10-C04"
+ },
+ {
+  "termino": "Puerta",
+  "definicion": "Cierre de una respuesta breve que señala un límite o un detalle disponible sin repetir lo dicho.",
+  "clase": "B10-C05"
+ },
+ {
+  "termino": "Bisagra",
+  "definicion": "Frase que marca el paso de una parte de la respuesta a otra.",
+  "clase": "B10-C06"
+ },
+ {
+  "termino": "Alternativa descartada",
+  "definicion": "Opción plausible que no se tomó, contada junto con el criterio de la elección.",
+  "clase": "B10-C07"
+ },
+ {
+  "termino": "Analogía",
+  "definicion": "Comparación que traslada una relación conocida a algo nuevo y que debe declarar dónde deja de servir.",
+  "clase": "B10-C08"
+ },
+ {
+  "termino": "Respuesta autónoma",
+  "definicion": "Texto que se entiende sin ver la pregunta ni la conversación anterior.",
+  "clase": "B10-C09"
+ },
+ {
+  "termino": "Corrección visible",
+  "definicion": "Mensaje que dice qué estaba mal, qué vale ahora y qué debe hacer quien lo recibe.",
+  "clase": "B10-C09"
+ },
+ {
+  "termino": "Tesis",
+  "definicion": "Afirmación discutible que una exposición sostiene, a diferencia del tema.",
+  "clase": "B10-C10"
+ },
+ {
+  "termino": "Teach-back",
+  "definicion": "Ciclo de explicar, pedir que la persona lo diga o haga a su manera, corregir y volver a comprobar.",
+  "clase": "B10-C11"
+ },
+ {
+  "termino": "Traspaso",
+  "definicion": "Entrega de estado, pendientes, riesgos y accesos a quien continúa y desde entonces responde por ellos.",
+  "clase": "B10-C12"
+ },
+ {
+  "termino": "Acuse",
+  "definicion": "Confirmación de qué se recibió y se entendió, y de lo que no se puede asumir.",
+  "clase": "B10-C12"
+ },
+ {
+  "termino": "Foco de la repregunta",
+  "definicion": "Parte exacta sobre la que recae una pregunta, distinta del tema general.",
+  "clase": "B10-C13"
+ },
+ {
+  "termino": "Presuposición",
+  "definicion": "Algo que una pregunta da por cierto y que puede ser necesario corregir.",
+  "clase": "B10-C13"
+ },
+ {
+  "termino": "Prueba de cambio",
+  "definicion": "Intento acotado para comprobar si un ajuste sugerido por un comentario realmente ayuda.",
+  "clase": "B10-C14"
+ }
+]

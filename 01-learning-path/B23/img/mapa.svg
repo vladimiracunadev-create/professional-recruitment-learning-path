@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Mapa del bloque B23: inclusión y trayectorias diversas</title>
+<desc>Diagrama radial: el proceso de selección al centro y las clases C01 a C04 alrededor.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37474f"/></marker></defs>
+<rect width="900" height="570" fill="#f4f9f8"/>
+<text x="450" y="32" font-size="20" text-anchor="middle" fill="#1c2730" font-weight="bold">Un mismo proceso, cuatro situaciones distintas</text>
+<path d="M370 232 L292 176" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M530 232 L608 176" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M370 358 L292 424" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M530 358 L608 424" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<circle cx="450" cy="296" r="112" fill="#fff" stroke="#00695c" stroke-width="3"/>
+<text x="450" y="250" font-size="18" text-anchor="middle" fill="#00695c" font-weight="bold">El proceso</text>
+<text x="450" y="280" font-size="15" text-anchor="middle" fill="#1c2730">¿Qué exige el cargo?</text>
+<text x="450" y="304" font-size="15" text-anchor="middle" fill="#1c2730">¿Qué dato aparece?</text>
+<text x="450" y="328" font-size="15" text-anchor="middle" fill="#1c2730">¿Quién lo ve?</text>
+<text x="450" y="352" font-size="15" text-anchor="middle" fill="#1c2730">¿Qué norma aplica?</text>
+<rect x="20" y="60" width="300" height="124" rx="40" fill="#dcebf7" stroke="#37474f" stroke-width="1.5"/><text x="170.0" y="97.0" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">C01 · Cuota de inclusión</text><text x="170.0" y="117.0" font-size="15" text-anchor="middle" fill="#1c2730">Obligación positiva:</text><text x="170.0" y="137.0" font-size="15" text-anchor="middle" fill="#1c2730">contar, calcular, restar</text><text x="170.0" y="157.0" font-size="15" text-anchor="middle" fill="#1c2730">y decidir cómo cumplir</text>
+<rect x="580" y="60" width="300" height="124" rx="40" fill="#fff3d6" stroke="#37474f" stroke-width="1.5"/><text x="730.0" y="97.0" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">C02 · Edad</text><text x="730.0" y="117.0" font-size="15" text-anchor="middle" fill="#1c2730">Del supuesto</text><text x="730.0" y="137.0" font-size="15" text-anchor="middle" fill="#1c2730">a la evidencia pedida</text><text x="730.0" y="157.0" font-size="15" text-anchor="middle" fill="#1c2730">a cualquier persona</text>
+<rect x="20" y="420" width="300" height="124" rx="40" fill="#f3e2f0" stroke="#37474f" stroke-width="1.5"/><text x="170.0" y="457.0" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">C03 · Identidad y origen</text><text x="170.0" y="477.0" font-size="15" text-anchor="middle" fill="#1c2730">Género, orientación y</text><text x="170.0" y="497.0" font-size="15" text-anchor="middle" fill="#1c2730">pueblos originarios:</text><text x="170.0" y="517.0" font-size="15" text-anchor="middle" fill="#1c2730">no exponer ni filtrar</text>
+<rect x="580" y="420" width="300" height="124" rx="40" fill="#e3f1de" stroke="#37474f" stroke-width="1.5"/><text x="730.0" y="457.0" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">C04 · Adolescentes</text><text x="730.0" y="477.0" font-size="15" text-anchor="middle" fill="#1c2730">Edad, tarea y lugar,</text><text x="730.0" y="497.0" font-size="15" text-anchor="middle" fill="#1c2730">condiciones: si una falla,</text><text x="730.0" y="517.0" font-size="15" text-anchor="middle" fill="#1c2730">no se contrata así</text>
+<text x="170" y="214" font-size="15" text-anchor="middle" fill="#455a64">obligar</text>
+<text x="730" y="214" font-size="15" text-anchor="middle" fill="#455a64">desmontar supuestos</text>
+<text x="170" y="402" font-size="15" text-anchor="middle" fill="#455a64">cuidar la información</text>
+<text x="730" y="402" font-size="15" text-anchor="middle" fill="#455a64">proteger a la persona</text>
+</svg>

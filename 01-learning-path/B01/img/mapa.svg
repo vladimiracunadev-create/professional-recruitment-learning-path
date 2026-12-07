@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" role="img" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">
+<title>Mapa del bloque B01: el recorrido de una vacante</title>
+<desc>Serpiente de etapas desde C01 hasta C11 y C15, con C12 como desvío, C13 y C14 transversales y retorno de C15 a C03.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
+<rect width="900" height="616" fill="#f7f9fb"/>
+<text x="40" y="34" text-anchor="start" font-weight="bold">Antes de buscar: entender el trabajo</text>
+<rect x="40" y="48" width="144" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="112.0" y="74.0" text-anchor="middle" font-weight="bold">C01</text>
+<text x="112.0" y="94.0" text-anchor="middle">El ciclo</text>
+<path d="M184 79H208" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="210" y="48" width="144" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="282.0" y="74.0" text-anchor="middle" font-weight="bold">C02</text>
+<text x="282.0" y="94.0" text-anchor="middle">Los actores</text>
+<path d="M354 79H378" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="380" y="48" width="144" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="452.0" y="74.0" text-anchor="middle" font-weight="bold">C03</text>
+<text x="452.0" y="94.0" text-anchor="middle">Análisis de puesto</text>
+<path d="M524 79H548" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="48" width="144" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="622.0" y="74.0" text-anchor="middle" font-weight="bold">C04</text>
+<text x="622.0" y="94.0" text-anchor="middle">Perfil de cargo</text>
+<path d="M694 79H718" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="48" width="144" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="792.0" y="74.0" text-anchor="middle" font-weight="bold">C05</text>
+<text x="792.0" y="94.0" text-anchor="middle">Requisitos</text>
+<path d="M792 110V176" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="162" text-anchor="start" font-weight="bold">Con personas: atraer y evaluar (se lee de derecha a izquierda)</text>
+<rect x="80" y="178" width="170" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="165.0" y="204.0" text-anchor="middle" font-weight="bold">C09</text>
+<text x="165.0" y="224.0" text-anchor="middle">Evaluaciones</text>
+<rect x="290" y="178" width="170" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="375.0" y="204.0" text-anchor="middle" font-weight="bold">C08</text>
+<text x="375.0" y="224.0" text-anchor="middle">Entrevista inicial</text>
+<path d="M290 209H252" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="178" width="170" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="585.0" y="204.0" text-anchor="middle" font-weight="bold">C07</text>
+<text x="585.0" y="224.0" text-anchor="middle">Preselección</text>
+<path d="M500 209H462" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="710" y="178" width="170" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="795.0" y="204.0" text-anchor="middle" font-weight="bold">C06</text>
+<text x="795.0" y="224.0" text-anchor="middle">Fuentes</text>
+<path d="M710 209H672" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M165 240V306" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="288" text-anchor="start" font-weight="bold">Resolver y cerrar</text>
+<rect x="80" y="308" width="170" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="165.0" y="334.0" text-anchor="middle" font-weight="bold">C10</text>
+<text x="165.0" y="354.0" text-anchor="middle">Decisión</text>
+<path d="M250 339H298" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="308" width="170" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="385.0" y="334.0" text-anchor="middle" font-weight="bold">C11</text>
+<text x="385.0" y="354.0" text-anchor="middle">Comunicación</text>
+<path d="M470 339H658" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="308" width="190" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="755.0" y="334.0" text-anchor="middle" font-weight="bold">C15</text>
+<text x="755.0" y="354.0" text-anchor="middle">Oferta e incorporación</text>
+<rect x="445" y="408" width="230" height="62" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="560.0" y="434.0" text-anchor="middle" font-weight="bold">C12</text>
+<text x="560.0" y="454.0" text-anchor="middle">Si el proceso cambia</text>
+<path d="M385 370V439H443" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M755 370V392H22V132H452V112" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="42" y="126" text-anchor="start">lo aprendido al incorporar vuelve a C03</text>
+<rect x="40" y="494" width="820" height="104" rx="10" fill="#ece7f8" stroke="#5b4b8a"/>
+<text x="450" y="518" text-anchor="middle" font-weight="bold">Lentes que se aplican a todas las etapas</text>
+<rect x="80" y="530" width="340" height="54" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.6"/>
+<text x="250.0" y="552.0" text-anchor="middle" font-weight="bold">C13</text>
+<text x="250.0" y="572.0" text-anchor="middle">Validez y fiabilidad</text>
+<rect x="480" y="530" width="340" height="54" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.6"/>
+<text x="650.0" y="552.0" text-anchor="middle" font-weight="bold">C14</text>
+<text x="650.0" y="572.0" text-anchor="middle">Equidad, accesibilidad y datos</text>
+</svg>

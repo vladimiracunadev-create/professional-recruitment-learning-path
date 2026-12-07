@@ -1,0 +1,97 @@
+[
+ {
+  "termino": "Competencia",
+  "definicion": "En este curso, capacidad de actuar de forma efectiva en ciertas situaciones de trabajo, reconocible en conductas.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia técnica",
+  "definicion": "Actuación eficaz con los saberes, procedimientos y herramientas propios de un campo.",
+  "clase": "B03-C02"
+ },
+ {
+  "termino": "Muestra de trabajo",
+  "definicion": "Tarea parecida a la real, hecha en condiciones definidas e iguales.",
+  "clase": "B03-C02"
+ },
+ {
+  "termino": "Competencia conductual",
+  "definicion": "Modo de actuar eficaz ante exigencias de coordinación, decisión o trato.",
+  "clase": "B03-C03"
+ },
+ {
+  "termino": "Tarea oculta",
+  "definicion": "Acción necesaria que no aparece en el nombre ni en la descripción habitual del cargo.",
+  "clase": "B03-C04"
+ },
+ {
+  "termino": "Barrera del proceso",
+  "definicion": "Exigencia que impone la selección y que el trabajo no tiene.",
+  "clase": "B03-C04"
+ },
+ {
+  "termino": "Indicador",
+  "definicion": "Conducta o producto observable que apoya una inferencia sobre una competencia.",
+  "clase": "B03-C05"
+ },
+ {
+  "termino": "Nivel de dominio",
+  "definicion": "Descripción de cómo se ejerce una competencia en cierto grado de dificultad y autonomía.",
+  "clase": "B03-C06"
+ },
+ {
+  "termino": "Rúbrica",
+  "definicion": "Criterios, escala y descripciones para puntuar un desempeño.",
+  "clase": "B03-C07"
+ },
+ {
+  "termino": "Ancla",
+  "definicion": "Descripción de la conducta que corresponde a un punto de una escala.",
+  "clase": "B03-C07"
+ },
+ {
+  "termino": "Diccionario de competencias",
+  "definicion": "Catálogo de competencias con nombre y significado acordado, del que se eligen pocas para cada cargo.",
+  "clase": "B03-C08"
+ },
+ {
+  "termino": "Evidencia",
+  "definicion": "Información que permite sostener o poner en duda que alguien ha ejercido una competencia.",
+  "clase": "B03-C09"
+ },
+ {
+  "termino": "Contraevidencia",
+  "definicion": "Información que debilita una conclusión.",
+  "clase": "B03-C09"
+ },
+ {
+  "termino": "Brecha",
+  "definicion": "Distancia entre lo requerido y lo demostrado respecto de una tarea.",
+  "clase": "B03-C10"
+ },
+ {
+  "termino": "Falta de evidencia",
+  "definicion": "Situación en que no hay datos suficientes para juzgar; no equivale a que la capacidad no exista.",
+  "clase": "B03-C10"
+ },
+ {
+  "termino": "Potencial",
+  "definicion": "Pronóstico de que alguien podrá llegar a cierto desempeño futuro, para algo, en condiciones y plazo definidos.",
+  "clase": "B03-C11"
+ },
+ {
+  "termino": "Prueba de aprendizaje",
+  "definicion": "Tarea que incluye enseñanza y luego observa lo adquirido.",
+  "clase": "B03-C11"
+ },
+ {
+  "termino": "Mapa del cargo",
+  "definicion": "Vista integrada y trazable del trabajo, los requisitos y la evaluación.",
+  "clase": "B03-C12"
+ },
+ {
+  "termino": "Elemento huérfano",
+  "definicion": "Requisito o evaluación sin conexión con una tarea o un uso.",
+  "clase": "B03-C12"
+ }
+]

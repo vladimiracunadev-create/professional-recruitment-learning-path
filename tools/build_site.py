@@ -10,6 +10,8 @@ from pathlib import Path
 
 import markdown
 
+from build import slug
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 REPO = "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path"
@@ -36,7 +38,7 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
 <link rel="stylesheet" href="{base}style.css"></head><body>
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
-<a href="{base}CURRICULUM.html">Clases</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
+<a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
 <script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 m.initialize({{startOnLoad:true,theme:matchMedia("(prefers-color-scheme:dark)").matches?"dark":"default"}});</script>
 </body></html>"""
@@ -54,7 +56,8 @@ def convert(source):
     # Las alertas de GitHub ([!NOTE]...) se muestran como citas con rótulo.
     labels = {"NOTE": "ℹ️ Nota", "IMPORTANT": "⚠️ Importante"}
     text = re.sub(r"> \[!(NOTE|IMPORTANT)\]", lambda m: "> **" + labels[m.group(1)] + "**\n>", text)
-    body = markdown.markdown(text, extensions=["tables", "fenced_code", "md_in_html", "toc"])
+    body = markdown.markdown(text, extensions=["tables", "fenced_code", "md_in_html", "toc"],
+                             extension_configs={"toc": {"slugify": lambda value, separator: slug(value)}})
     body = re.sub(r'<pre><code class="language-mermaid">(.*?)</code></pre>',
                   r'<pre class="mermaid">\1</pre>', body, flags=re.S)
 
@@ -84,7 +87,7 @@ def main():
         title = html.escape(source.read_text(encoding="utf-8-sig").splitlines()[0].lstrip("# "))
         base = "../" * (len(target.relative_to(SITE).parts) - 1)
         target.write_text(PAGE.format(title=title, base=base, repo=REPO, body=convert(source)), encoding="utf-8")
-    for image in ROOT.glob("01-learning-path/*/img/*.svg"):
+    for image in [*ROOT.glob("01-learning-path/*/img/*.svg"), *ROOT.glob("docs/img/*.svg")]:
         target = SITE / image.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(image, target)

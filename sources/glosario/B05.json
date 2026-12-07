@@ -1,0 +1,117 @@
+[
+  {
+    "termino": "Episodio",
+    "definicion": "Situación concreta con comienzo y término reconocibles, distinta de una rutina repetida.",
+    "clase": "B05-C01"
+  },
+  {
+    "termino": "Ancla temporal",
+    "definicion": "Hecho cuya fecha se puede confirmar y que sirve de referencia para ubicar otros.",
+    "clase": "B05-C01"
+  },
+  {
+    "termino": "Nota en bruto",
+    "definicion": "Primer registro libre de un incidente, sin ordenar ni corregir.",
+    "clase": "B05-C02"
+  },
+  {
+    "termino": "Relato ajeno",
+    "definicion": "Lo que otra persona contó, que se registra aparte de la observación propia.",
+    "clase": "B05-C02"
+  },
+  {
+    "termino": "Línea base",
+    "definicion": "Estado de las cosas antes de la acción, contra el que se compara el resultado.",
+    "clase": "B05-C03"
+  },
+  {
+    "termino": "Explicación alternativa",
+    "definicion": "Otra causa posible del mismo resultado, que conviene examinar antes de atribuirlo.",
+    "clase": "B05-C03"
+  },
+  {
+    "termino": "Casi error",
+    "definicion": "Desviación detenida antes de causar consecuencias.",
+    "clase": "B05-C04"
+  },
+  {
+    "termino": "Conflicto",
+    "definicion": "Incompatibilidad percibida que afecta la relación o el trabajo, más allá de un desacuerdo puntual.",
+    "clase": "B05-C05"
+  },
+  {
+    "termino": "Posición e interés",
+    "definicion": "La posición es lo que alguien dice querer; el interés es la necesidad que hay detrás.",
+    "clase": "B05-C05"
+  },
+  {
+    "termino": "Coordinación",
+    "definicion": "Gestión de las dependencias entre actividades.",
+    "clase": "B05-C06"
+  },
+  {
+    "termino": "Señal temprana",
+    "definicion": "Dato que anticipa un incumplimiento antes de que ocurra.",
+    "clase": "B05-C06"
+  },
+  {
+    "termino": "Indicador",
+    "definicion": "Medida definida, con numerador, denominador, período y fuente, de algo que importa.",
+    "clase": "B05-C07"
+  },
+  {
+    "termino": "Punto porcentual",
+    "definicion": "Unidad de la diferencia directa entre dos porcentajes, distinta del cambio relativo.",
+    "clase": "B05-C07"
+  },
+  {
+    "termino": "Procedencia",
+    "definicion": "Quién produjo un documento, cuándo, cómo y para qué.",
+    "clase": "B05-C08"
+  },
+  {
+    "termino": "Atribución documental",
+    "definicion": "Qué parte del contenido de un documento corresponde a una persona.",
+    "clase": "B05-C08"
+  },
+  {
+    "termino": "Identificador indirecto",
+    "definicion": "Dato que identifica a alguien al combinarse con otros, como cargo, lugar y fecha.",
+    "clase": "B05-C09"
+  },
+  {
+    "termino": "Seudonimización",
+    "definicion": "Reemplazo de identificadores conservando una clave separada; no equivale a anonimizar.",
+    "clase": "B05-C09"
+  },
+  {
+    "termino": "Reidentificación",
+    "definicion": "Volver a asociar un dato transformado con una persona.",
+    "clase": "B05-C09"
+  },
+  {
+    "termino": "Portafolio",
+    "definicion": "Selección comentada de trabajos o episodios hecha para un propósito, no un archivo completo.",
+    "clase": "B05-C10"
+  },
+  {
+    "termino": "Habilitación legal",
+    "definicion": "Autorización que una norma pone como condición para realizar una actividad.",
+    "clase": "B05-C11"
+  },
+  {
+    "termino": "Competencia certificada",
+    "definicion": "Reconocimiento de que alguien demostró capacidades frente a un estándar definido.",
+    "clase": "B05-C11"
+  },
+  {
+    "termino": "Encargo",
+    "definicion": "Unidad de trabajo con alguien que pide y algo que se entrega.",
+    "clase": "B05-C12"
+  },
+  {
+    "termino": "Cadena de rastros",
+    "definicion": "Huellas ordenadas que cubren petición, acuerdo, ejecución, entrega y cierre de un encargo.",
+    "clase": "B05-C12"
+  }
+]

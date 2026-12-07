@@ -1,0 +1,92 @@
+[
+  {
+    "termino": "Contrato de trabajo",
+    "definicion": "Acuerdo por servicios personales prestados bajo dependencia y subordinación, a cambio de una remuneración.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Contrato indefinido",
+    "definicion": "Contrato sin fecha ni obra que lo termine; igualmente puede concluir por causales legales.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Contrato a plazo fijo",
+    "definicion": "Contrato que termina al vencer el plazo convenido.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Contrato por obra o faena",
+    "definicion": "Contrato que dura lo que dura una obra específica y determinada.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Jornada parcial",
+    "definicion": "Jornada convenida no superior a 30 horas semanales; es un eje distinto de la duración del contrato.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Honorarios",
+    "definicion": "Pago por servicios prestados sin dependencia de un empleador.",
+    "clase": "B21-C01"
+  },
+  {
+    "termino": "Subcontratación",
+    "definicion": "Figura en que un contratista ejecuta una obra o servicio por su cuenta y riesgo, con su gente, para una empresa principal.",
+    "clase": "B21-C02"
+  },
+  {
+    "termino": "Empresa usuaria",
+    "definicion": "Quien recibe y dirige a trabajadores puestos a disposición por una empresa de servicios transitorios.",
+    "clase": "B21-C02"
+  },
+  {
+    "termino": "Empresa principal",
+    "definicion": "Dueña de la obra, empresa o faena donde se desarrollan los servicios subcontratados.",
+    "clase": "B21-C02"
+  },
+  {
+    "termino": "Responsabilidad solidaria",
+    "definicion": "Permite dirigirse por la obligación completa a quien responde de este modo, junto con el empleador.",
+    "clase": "B21-C02"
+  },
+  {
+    "termino": "Responsabilidad subsidiaria",
+    "definicion": "Responsabilidad en segundo lugar, cuando no cumple el obligado principal.",
+    "clase": "B21-C02"
+  },
+  {
+    "termino": "Empresa de plataforma digital de servicios",
+    "definicion": "Organización que, a título oneroso, administra una aplicación o sistema que permite ejecutar servicios para sus usuarios en un territorio.",
+    "clase": "B21-C03"
+  },
+  {
+    "termino": "Tiempo efectivo",
+    "definicion": "En plataformas, el que va desde el inicio del servicio asignado hasta su conclusión.",
+    "clase": "B21-C03"
+  },
+  {
+    "termino": "Tiempo conectado",
+    "definicion": "Todo el periodo entre que se accede a la aplicación y se desconecta, esperas incluidas.",
+    "clase": "B21-C03"
+  },
+  {
+    "termino": "Ingreso neto estimado",
+    "definicion": "Lo recibido menos retenciones y costos atribuibles al trabajo.",
+    "clase": "B21-C03"
+  },
+  {
+    "termino": "Reputación",
+    "definicion": "Resumen que la plataforma construye sobre una persona con calificaciones y otros registros.",
+    "clase": "B21-C04"
+  },
+  {
+    "termino": "Desactivación",
+    "definicion": "Cierre del acceso a la cuenta de la plataforma; puede implicar el término del contrato.",
+    "clase": "B21-C04"
+  },
+  {
+    "termino": "Impugnación",
+    "definicion": "Petición fundada de revisión de una decisión.",
+    "clase": "B21-C04"
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Privacidad de la identidad profesional</title>
+<desc>Un dato → ¿Sirve para evaluar el trabajo?; ¿Sirve para evaluar el trabajo? → ¿Daña si circula? (Sí); ¿Sirve para evaluar el trabajo? → ¿Daña si circula? (No); ¿Daña si circula? → Mostrar (No); ¿Daña si circula? → Entregar a pedido, a destinatario conocido (Sí); ¿Daña si circula? → Opcional (No); ¿Daña si circula? → Retirar o restringir (Sí)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="432" fill="#f8fafc"/>
+<path d="M450 64L450 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L230 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L670 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M230 284L120 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M230 284L340 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 284L560 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 284L780 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Un dato</text>
+<rect x="300" y="130" width="300" height="44" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="157" font-size="14" text-anchor="middle" fill="#0f172a">¿Sirve para evaluar el trabajo?</text>
+<rect x="80" y="240" width="300" height="44" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="267" font-size="14" text-anchor="middle" fill="#0f172a">¿Daña si circula?</text>
+<rect x="520" y="240" width="300" height="44" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="670" y="267" font-size="14" text-anchor="middle" fill="#0f172a">¿Daña si circula?</text>
+<rect x="18" y="350" width="204" height="62" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="120" y="386" font-size="14" text-anchor="middle" fill="#0f172a">Mostrar</text>
+<rect x="238" y="350" width="204" height="62" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="340" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Entregar a pedido, a</text>
+<text x="340" y="395" font-size="14" text-anchor="middle" fill="#0f172a">destinatario conocido</text>
+<rect x="458" y="350" width="204" height="62" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="560" y="386" font-size="14" text-anchor="middle" fill="#0f172a">Opcional</text>
+<rect x="678" y="350" width="204" height="62" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="780" y="386" font-size="14" text-anchor="middle" fill="#0f172a">Retirar o restringir</text>
+<rect x="310" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="322" y="216" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="565" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="578" y="216" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="154" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="166" y="326" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="282" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="294" y="326" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="594" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="606" y="326" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="722" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="734" y="326" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+</svg>

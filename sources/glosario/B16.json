@@ -1,0 +1,82 @@
+[
+ {
+  "termino": "Alcance del rol",
+  "definicion": "Lo que el cargo, la formación y la norma permiten hacer, que puede ser menos de lo que se sabe o se ha visto hacer.",
+  "clase": "B16-C01"
+ },
+ {
+  "termino": "Habilitación profesional",
+  "definicion": "Autorización legal para ejercer; no la reemplazan la experiencia ni la buena disposición.",
+  "clase": "B16-C01"
+ },
+ {
+  "termino": "Inhabilidad",
+  "definicion": "Prohibición de ejercer ciertos cargos impuesta como pena.",
+  "clase": "B16-C02"
+ },
+ {
+  "termino": "Develación",
+  "definicion": "Momento en que un niño o niña cuenta algo que puede indicar daño; no es ocasión para investigar.",
+  "clase": "B16-C02"
+ },
+ {
+  "termino": "Conversión",
+  "definicion": "Atenciones que terminan en compra sobre el total de atenciones registradas.",
+  "clase": "B16-C03"
+ },
+ {
+  "termino": "Resolución en primer contacto",
+  "definicion": "Casos resueltos sin que la persona tenga que volver a contactar.",
+  "clase": "B16-C03"
+ },
+ {
+  "termino": "Permiso de trabajo",
+  "definicion": "Verificación escrita previa a una tarea determinada, distinta de la orden de trabajo.",
+  "clase": "B16-C04"
+ },
+ {
+  "termino": "Barrera",
+  "definicion": "Medida que impide un daño o reduce sus efectos.",
+  "clase": "B16-C04"
+ },
+ {
+  "termino": "Conciliación",
+  "definicion": "Comparación de dos registros de los mismos hechos hasta explicar cada diferencia.",
+  "clase": "B16-C05"
+ },
+ {
+  "termino": "Segregación de funciones",
+  "definicion": "Repartir entre distintas manos autorizar, registrar, revisar y custodiar.",
+  "clase": "B16-C05"
+ },
+ {
+  "termino": "Diferencia de inventario",
+  "definicion": "Cantidad física contada menos cantidad registrada; por sí sola no indica la causa.",
+  "clase": "B16-C06"
+ },
+ {
+  "termino": "Cadena de custodia",
+  "definicion": "Constancia de quién tuvo la carga y en qué momento.",
+  "clase": "B16-C06"
+ },
+ {
+  "termino": "Observación (bitácora)",
+  "definicion": "Lo que se percibió directamente, anotado aparte de lo referido por terceros y de la interpretación.",
+  "clase": "B16-C07"
+ },
+ {
+  "termino": "Relevo",
+  "definicion": "Entrega del puesto a quien sigue, incluyendo lo pendiente.",
+  "clase": "B16-C07"
+ },
+ {
+  "termino": "Contaminación cruzada",
+  "definicion": "Traspaso de un peligro de un alimento, superficie o mano a otro.",
+  "clase": "B16-C08"
+ },
+ {
+  "termino": "Inocuidad",
+  "definicion": "Condición de un alimento que no causa daño al consumirlo según su uso.",
+  "clase": "B16-C08"
+ }
+]

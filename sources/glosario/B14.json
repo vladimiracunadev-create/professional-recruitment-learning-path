@@ -1,0 +1,22 @@
+[
+{"termino":"Matriz de exigencias","definicion":"Tabla que pone una exigencia del enunciado por fila para clasificarla, detectar dudas y comprobar antes de entregar que cada una tiene respuesta.","clase":"B14-C01"},
+{"termino":"Condición de uso","definicion":"Regla del encargo sobre ayudas permitidas, autoría, confidencialidad y datos.","clase":"B14-C01"},
+{"termino":"Presupuesto de tiempo","definicion":"Reparto decidido de las horas disponibles antes de gastarlas, con tiempo asignado a verificar, redactar y reservar.","clase":"B14-C02"},
+{"termino":"Alcance mínimo","definicion":"Lo menor que, estando terminado, responde al objetivo; no es un borrador incompleto.","clase":"B14-C02"},
+{"termino":"Recuperación","definicion":"Traer una respuesta desde la memoria sin mirar el material; es distinto de reconocer algo al releerlo.","clase":"B14-C03"},
+{"termino":"Valor esperado de responder","definicion":"Promedio de puntos que daría contestar si la situación se repitiera muchas veces, según la probabilidad de acierto y el descuento por error.","clase":"B14-C03"},
+{"termino":"Supuesto","definicion":"Algo que se toma como cierto sin haberlo comprobado.","clase":"B14-C04"},
+{"termino":"Sensibilidad","definicion":"Cuánto cambia el resultado al cambiar un supuesto.","clase":"B14-C04"},
+{"termino":"Rebanada completa","definicion":"Camino mínimo que va de la entrada a la salida y funciona antes de ampliarse.","clase":"B14-C05"},
+{"termino":"Sobrediseño","definicion":"Estructura creada para necesidades que nadie planteó.","clase":"B14-C05"},
+{"termino":"Oráculo de prueba","definicion":"Aquello que permite decidir si un resultado es correcto, independiente del código que se prueba.","clase":"B14-C06"},
+{"termino":"Cobertura de código","definicion":"Parte del código que se ejecutó durante las pruebas; no equivale al comportamiento comprobado.","clase":"B14-C06"},
+{"termino":"Perfilado de datos","definicion":"Descripción del contenido de un archivo (filas, vacíos, formatos, repetidos) antes de transformarlo.","clase":"B14-C07"},
+{"termino":"Registro de decisiones","definicion":"Anotación de qué se eligió, entre qué opciones y por qué.","clase":"B14-C08"},
+{"termino":"Archivo de bloqueo","definicion":"Registro de las versiones exactas de las dependencias resueltas.","clase":"B14-C09"},
+{"termino":"Muestra de trabajo","definicion":"Ejercicio parecido a una tarea del cargo, con un producto observable.","clase":"B14-C10"},
+{"termino":"Atribución","definicion":"Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes.","clase":"B14-C10"},
+{"termino":"Punto de detención","definicion":"Momento de una tarea práctica en que no se avanza sin haber comprobado algo.","clase":"B14-C11"},
+{"termino":"Defensa oral","definicion":"Diálogo posterior a una entrega en que se examinan decisiones, alternativas y límites.","clase":"B14-C12"},
+{"termino":"Transferencia","definicion":"Uso de lo aprendido en una tarea distinta de aquella en que se practicó.","clase":"B14-C13"}
+]

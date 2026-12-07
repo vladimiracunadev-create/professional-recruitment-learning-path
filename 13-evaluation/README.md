@@ -1,2 +1,21 @@
 # Rúbrica de entrenamiento
-Siete criterios de 0 a 5: pertinencia, situación concreta, responsabilidad personal, acciones, resultado verificable, claridad y aprendizaje. 0 = ausente, 3 = suficiente para práctica, 5 = específico y respaldado. Total máximo 35. No es escala oficial ni diagnóstico.
+
+![Siete criterios de 0 a 5](../docs/img/rubrica.svg)
+
+| Criterio | Qué mirar |
+|---|---|
+| Pertinencia | responde lo preguntado |
+| Situación concreta | un episodio, no una generalidad |
+| Responsabilidad personal | se distingue tu parte de la del equipo |
+| Acciones | lo que hiciste y por qué |
+| Resultado verificable | cómo se sabe que ocurrió |
+| Claridad | se entiende sin conocer tu trabajo |
+| Aprendizaje | qué cambió después |
+
+| Puntaje | Significado |
+|---:|---|
+| 0 | ausente |
+| 3 | suficiente para practicar |
+| 5 | específico y respaldado |
+
+Máximo 35. Es una herramienta de práctica: no es escala oficial ni diagnóstico.

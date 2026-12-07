@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Mapa de B27: liderazgo y conflictos</title>
+<desc>Ciclo de cuatro momentos en torno a un centro que dice conductas observables y sus efectos. Primero, dirigir el trabajo: C01 liderazgo, C02 delegación, C03 priorización. Segundo, acordar y discrepar: C04 negociación, C05 desacuerdos, C06 mediación, C07 escalamiento. Tercero, corregir y cambiar: C08 feedback y bajo desempeño, C09 cambio organizacional. Cuarto, decidir y responder: C10 decisiones difíciles, C11 responsabilidad. Las flechas vuelven de responder a dirigir.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="500" fill="#f1f5f9"/>
+<text x="450" y="32" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">De influir a responder: un ciclo con cuatro momentos</text>
+<rect x="310" y="52" width="280" height="122" rx="16" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="450.0" y="80" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Dirigir el trabajo</text>
+<text x="450.0" y="106" font-size="14" text-anchor="middle" fill="#0f172a">C01 Liderazgo como conducta</text>
+<text x="450.0" y="132" font-size="14" text-anchor="middle" fill="#0f172a">C02 Delegar con margen</text>
+<text x="450.0" y="158" font-size="14" text-anchor="middle" fill="#0f172a">C03 Priorizar la semana</text>
+<rect x="620" y="200" width="260" height="148" rx="16" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<text x="750.0" y="228" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Acordar y discrepar</text>
+<text x="750.0" y="254" font-size="14" text-anchor="middle" fill="#0f172a">C04 Negociar</text>
+<text x="750.0" y="280" font-size="14" text-anchor="middle" fill="#0f172a">C05 Desacordar</text>
+<text x="750.0" y="306" font-size="14" text-anchor="middle" fill="#0f172a">C06 Mediar entre terceros</text>
+<text x="750.0" y="332" font-size="14" text-anchor="middle" fill="#0f172a">C07 Escalar</text>
+<rect x="310" y="388" width="280" height="96" rx="16" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="450.0" y="416" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Corregir y cambiar</text>
+<text x="450.0" y="442" font-size="14" text-anchor="middle" fill="#0f172a">C08 Feedback y desempeño</text>
+<text x="450.0" y="468" font-size="14" text-anchor="middle" fill="#0f172a">C09 Cambio organizacional</text>
+<rect x="20" y="226" width="260" height="96" rx="16" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
+<text x="150.0" y="254" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Decidir y responder</text>
+<text x="150.0" y="280" font-size="14" text-anchor="middle" fill="#0f172a">C10 Decisiones difíciles</text>
+<text x="150.0" y="306" font-size="14" text-anchor="middle" fill="#0f172a">C11 Responsabilidad</text>
+<path d="M592 110C690 110 750 140 750 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M750 350C750 410 690 436 594 436" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M308 436C210 436 150 400 150 324" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150 224C150 150 210 110 306 110" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="450" cy="274" r="86" fill="#334155"/>
+<text x="450" y="252" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">En el centro</text>
+<text x="450" y="276" font-size="15" text-anchor="middle" fill="#ffffff">conductas</text>
+<text x="450" y="298" font-size="15" text-anchor="middle" fill="#ffffff">observables y</text>
+<text x="450" y="320" font-size="15" text-anchor="middle" fill="#ffffff">sus efectos</text>
+</svg>

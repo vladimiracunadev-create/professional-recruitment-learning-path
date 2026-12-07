@@ -1,0 +1,117 @@
+[
+ {
+  "termino": "Planta",
+  "definicion": "Conjunto de cargos permanentes asignados por ley a una institución.",
+  "clase": "B18-C01"
+ },
+ {
+  "termino": "Contrata",
+  "definicion": "Empleo de carácter transitorio dentro de la dotación.",
+  "clase": "B18-C01"
+ },
+ {
+  "termino": "Alta Dirección Pública",
+  "definicion": "Sistema para seleccionar ciertos cargos de jefatura en servicios públicos.",
+  "clase": "B18-C01"
+ },
+ {
+  "termino": "Postulación en línea",
+  "definicion": "Aquella en que la persona postula a través de la misma plataforma que publica la convocatoria.",
+  "clase": "B18-C02"
+ },
+ {
+  "termino": "Bases",
+  "definicion": "Reglas escritas del concurso: requisitos, factores, ponderaciones, mínimos y calendario.",
+  "clase": "B18-C03"
+ },
+ {
+  "termino": "Ponderación",
+  "definicion": "Peso de un factor en el total; no es el puntaje que se obtiene.",
+  "clase": "B18-C03"
+ },
+ {
+  "termino": "Admisibilidad",
+  "definicion": "Verificación de las condiciones para participar, sin ordenar por mérito.",
+  "clase": "B18-C04"
+ },
+ {
+  "termino": "Inhabilidad",
+  "definicion": "Situación que impide ingresar a un cargo.",
+  "clase": "B18-C04"
+ },
+ {
+  "termino": "Acreditación",
+  "definicion": "Forma de demostrar una condición con el respaldo que se pide.",
+  "clase": "B18-C04"
+ },
+ {
+  "termino": "Tramo de puntaje",
+  "definicion": "Rango de antecedentes al que las bases asignan un puntaje.",
+  "clase": "B18-C05"
+ },
+ {
+  "termino": "Tabla de especificaciones",
+  "definicion": "Reparto de los puntos de una prueba por contenido y tipo de tarea.",
+  "clase": "B18-C06"
+ },
+ {
+  "termino": "Pauta",
+  "definicion": "Respuestas esperadas y puntos definidos antes de corregir.",
+  "clase": "B18-C06"
+ },
+ {
+  "termino": "Ancla de evaluación",
+  "definicion": "Descripción de lo que corresponde a cada nivel de una escala de entrevista.",
+  "clase": "B18-C07"
+ },
+ {
+  "termino": "Comité de selección",
+  "definicion": "Órgano colegiado que conduce la evaluación y propone nombres.",
+  "clase": "B18-C08"
+ },
+ {
+  "termino": "Quórum",
+  "definicion": "Mínimo de integrantes que debe concurrir para que un órgano funcione.",
+  "clase": "B18-C08"
+ },
+ {
+  "termino": "Probidad administrativa",
+  "definicion": "Conducta funcionaria intachable y desempeño honesto y leal, con preeminencia del interés general.",
+  "clase": "B18-C09"
+ },
+ {
+  "termino": "Motivo de abstención",
+  "definicion": "Circunstancia que obliga a quien interviene a no hacerlo y comunicarlo.",
+  "clase": "B18-C09"
+ },
+ {
+  "termino": "Reclamo",
+  "definicion": "Pedido formal de revisión por un vicio que afecta derechos.",
+  "clase": "B18-C10"
+ },
+ {
+  "termino": "Ajuste necesario",
+  "definicion": "Adecuación del ambiente o del procedimiento para participar en igualdad, sin carga desproporcionada.",
+  "clase": "B18-C11"
+ },
+ {
+  "termino": "Selección preferente",
+  "definicion": "Regla para elegir a la persona con discapacidad cuando hay igualdad de mérito.",
+  "clase": "B18-C11"
+ },
+ {
+  "termino": "Encasillamiento",
+  "definicion": "Ubicación del personal cuando se fija o modifica una planta.",
+  "clase": "B18-C12"
+ },
+ {
+  "termino": "Ascenso",
+  "definicion": "Derecho a acceder a un cargo vacante superior de la línea jerárquica, sujeto al escalafón.",
+  "clase": "B18-C12"
+ },
+ {
+  "termino": "Suplencia",
+  "definicion": "Designación en un cargo de planta que está vacante o que su titular no sirve.",
+  "clase": "B18-C13"
+ }
+]

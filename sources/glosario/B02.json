@@ -1,0 +1,102 @@
+[
+ {
+  "termino": "Conducta",
+  "definicion": "Lo que una persona hace o dice en una situación y que otra podría observar.",
+  "clase": "B02-C01"
+ },
+ {
+  "termino": "Inferencia",
+  "definicion": "Conclusión que alguien saca a partir de lo observado; no es la observación misma.",
+  "clase": "B02-C01"
+ },
+ {
+  "termino": "Desempeño contextual",
+  "definicion": "Conductas que sostienen el entorno social y psicológico en que se realiza el trabajo.",
+  "clase": "B02-C02"
+ },
+ {
+  "termino": "Conducta contraproducente",
+  "definicion": "Conducta que daña el bienestar de la organización; no incluye discrepar ni ejercer un derecho.",
+  "clase": "B02-C02"
+ },
+ {
+  "termino": "Contaminación del criterio",
+  "definicion": "Parte de una medida de desempeño que proviene de algo distinto de lo que se quiere valorar.",
+  "clase": "B02-C02"
+ },
+ {
+  "termino": "Motivación intrínseca",
+  "definicion": "Hacer algo por el interés o disfrute de la actividad misma.",
+  "clase": "B02-C03"
+ },
+ {
+  "termino": "Rasgo",
+  "definicion": "Tendencia relativamente estable a pensar, sentir o actuar, que no fija la conducta en toda situación.",
+  "clase": "B02-C04"
+ },
+ {
+  "termino": "Autoinforme",
+  "definicion": "Respuestas de una persona sobre sí misma, expuestas a la presión por quedar bien.",
+  "clase": "B02-C04"
+ },
+ {
+  "termino": "Seguridad psicológica",
+  "definicion": "Creencia compartida de que en el equipo es seguro asumir riesgos interpersonales, como admitir un error.",
+  "clase": "B02-C05"
+ },
+ {
+  "termino": "Clima organizacional",
+  "definicion": "Percepciones compartidas sobre políticas, prácticas y lo que se espera y recompensa.",
+  "clase": "B02-C06"
+ },
+ {
+  "termino": "Demandas y recursos",
+  "definicion": "Forma de ordenar las condiciones de trabajo entre las que exigen esfuerzo y las que ayudan a afrontarlo.",
+  "clase": "B02-C06"
+ },
+ {
+  "termino": "Ajuste necesidades y ofertas",
+  "definicion": "Grado en que el puesto entrega lo que la persona necesita.",
+  "clase": "B02-C07"
+ },
+ {
+  "termino": "Ruido",
+  "definicion": "Variación indeseada entre juicios que deberían coincidir; se distingue del sesgo, que se inclina en una dirección.",
+  "clase": "B02-C08"
+ },
+ {
+  "termino": "Efecto halo",
+  "definicion": "Extensión de una impresión a otros atributos que no se han observado.",
+  "clase": "B02-C08"
+ },
+ {
+  "termino": "Argumento de validez",
+  "definicion": "Cadena explícita de supuestos y evidencias que justifica un uso de un puntaje.",
+  "clase": "B02-C09"
+ },
+ {
+  "termino": "Validez incremental",
+  "definicion": "Lo que un predictor agrega a los que ya se usan.",
+  "clase": "B02-C09"
+ },
+ {
+  "termino": "Coeficiente alfa",
+  "definicion": "Estimación de la consistencia interna de un instrumento a partir de las varianzas de sus ítems.",
+  "clase": "B02-C10"
+ },
+ {
+  "termino": "Error estándar de medida",
+  "definicion": "Dispersión típica del error aleatorio, expresada en las unidades del puntaje.",
+  "clase": "B02-C10"
+ },
+ {
+  "termino": "Consentimiento informado",
+  "definicion": "Acuerdo dado con información comprensible y posibilidad real de preguntar.",
+  "clase": "B02-C11"
+ },
+ {
+  "termino": "Conflicto de interés",
+  "definicion": "Interés que puede torcer el juicio de quien evalúa, o parecer que lo hace.",
+  "clase": "B02-C11"
+ }
+]

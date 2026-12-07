@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from build import MARK, ROOT, bibliography
+from build import GUIDE, MARK, ROOT, bibliography, glossary
 
 SECTIONS = ["Propósito", "Resultados de aprendizaje", "Antes de empezar", "Conceptos centrales",
             "Modelo mental", "Desarrollo", "Ejemplo trabajado", "Práctica y entregable",
@@ -27,6 +27,23 @@ def check_class(path, sources):
     return errors
 
 
+def check_guide(folder, sources, terms):
+    """Cada bloque explica sus clases, con diagrama, fuentes y glosario."""
+    text = (folder / "README.md").read_text(encoding="utf-8")
+    guide = text.split(GUIDE[0], 1)[-1].split(GUIDE[1], 1)[0]
+    errors = [f"guía sin explicar {p.stem}" for p in sorted(folder.glob("B*-C*.md")) if f"### [{p.stem}" not in guide]
+    if "](img/mapa.svg)" not in guide:
+        errors.append("guía sin mapa SVG")
+    found = re.search(r"<!-- fuentes: (.+?) -->", guide)
+    keys = [k.strip() for k in found.group(1).split(",")] if found else []
+    if len(keys) < 4:
+        errors.append("guía con menos de 4 fuentes")
+    errors += [f"fuente no registrada: {k}" for k in keys if k not in sources]
+    errors += [f"glosario apunta a clase inexistente: {c}" for term in terms for c in term["clases"]
+               if c.startswith(folder.name + "-") and not (folder / f"{c}.md").exists()]
+    return errors
+
+
 def broken_links(path):
     for target in re.findall(r"\]\((?!https?:|#|mailto:)([^)#]+)", path.read_text(encoding="utf-8")):
         if not (path.parent / target).exists():
@@ -39,6 +56,9 @@ def main():
     classes = sorted((ROOT / "01-learning-path").glob("B*/B*-C*.md"))
     for path in classes:
         problems += [f"{path.name}: {e}" for e in check_class(path, sources)]
+    terms = list(glossary().values())
+    for folder in sorted((ROOT / "01-learning-path").glob("B*")):
+        problems += [f"{folder.name}/README.md: {e}" for e in check_guide(folder, sources, terms)]
     for path in ROOT.rglob("*.md"):
         if {".venv", "private", "site", ".claude"} & set(path.relative_to(ROOT).parts):
             continue

@@ -1,0 +1,117 @@
+[
+ {
+  "termino": "Inferencia",
+  "definicion": "Conclusión que se saca a partir de hechos; no es un hecho.",
+  "clase": "B20-C01"
+ },
+ {
+  "termino": "Fuente propia",
+  "definicion": "Lo que una empresa publica sobre sí misma; no es evidencia independiente.",
+  "clase": "B20-C01"
+ },
+ {
+  "termino": "Margen de contribución",
+  "definicion": "Precio menos costo variable por unidad.",
+  "clase": "B20-C02"
+ },
+ {
+  "termino": "Modelo de negocio",
+  "definicion": "Lógica con que se crea, entrega y retiene valor.",
+  "clase": "B20-C02"
+ },
+ {
+  "termino": "Microcultura",
+  "definicion": "Prácticas de un equipo, que pueden diferir del resto de la organización.",
+  "clase": "B20-C03"
+ },
+ {
+  "termino": "Vista realista del puesto",
+  "definicion": "Información franca sobre lo favorable y lo difícil del trabajo.",
+  "clase": "B20-C03"
+ },
+ {
+  "termino": "Reclutador externo",
+  "definicion": "Persona que busca candidaturas por encargo de una organización cliente.",
+  "clase": "B20-C04"
+ },
+ {
+  "termino": "Ajuste persona-cargo",
+  "definicion": "Relación entre las capacidades de una persona y las exigencias del trabajo.",
+  "clase": "B20-C05"
+ },
+ {
+  "termino": "Dedicación",
+  "definicion": "Horas efectivas que exige un encargo, distintas de los días disponibles para entregarlo.",
+  "clase": "B20-C06"
+ },
+ {
+  "termino": "Consulta por fuera",
+  "definicion": "Averiguación sobre una persona sin su conocimiento, a través de conocidos.",
+  "clase": "B20-C07"
+ },
+ {
+  "termino": "Verificación de datos",
+  "definicion": "Comprobación de cargo, fechas, títulos o certificaciones, sin opinar sobre desempeño.",
+  "clase": "B20-C07"
+ },
+ {
+  "termino": "Decisor",
+  "definicion": "Quien puede decir que sí y lograr que ese sí se cumpla.",
+  "clase": "B20-C08"
+ },
+ {
+  "termino": "Empresa familiar",
+  "definicion": "Organización donde una familia influye en la propiedad, la dirección o ambas.",
+  "clase": "B20-C08"
+ },
+ {
+  "termino": "Fondo restringido",
+  "definicion": "Dinero que solo puede usarse en lo acordado con quien lo aporta.",
+  "clase": "B20-C09"
+ },
+ {
+  "termino": "Cooperativa",
+  "definicion": "Asociación basada en la ayuda mutua, con socios que votan.",
+  "clase": "B20-C09"
+ },
+ {
+  "termino": "Cuello de botella",
+  "definicion": "Estación cuya capacidad limita el recorrido completo de selección.",
+  "clase": "B20-C10"
+ },
+ {
+  "termino": "Utilización",
+  "definicion": "Demanda de una estación dividida por su capacidad.",
+  "clase": "B20-C10"
+ },
+ {
+  "termino": "Condición suspensiva",
+  "definicion": "Requisito que debe cumplirse para que una propuesta siga adelante.",
+  "clase": "B20-C11"
+ },
+ {
+  "termino": "Elemento discrecional",
+  "definicion": "Parte de la oferta que la empresa puede decidir otorgar o no.",
+  "clase": "B20-C11"
+ },
+ {
+  "termino": "Banda salarial",
+  "definicion": "Rango que una empresa asigna a un nivel de cargo, cuando existe.",
+  "clase": "B20-C12"
+ },
+ {
+  "termino": "Ancla de negociación",
+  "definicion": "Cifra inicial que influye en los juicios posteriores de una negociación.",
+  "clase": "B20-C12"
+ },
+ {
+  "termino": "Socialización",
+  "definicion": "Proceso por el que la persona aprende su rol y las formas del grupo.",
+  "clase": "B20-C13"
+ },
+ {
+  "termino": "Señal temprana",
+  "definicion": "Indicio observable que invita a conversar, sin ser un veredicto sobre la persona.",
+  "clase": "B20-C13"
+ }
+]

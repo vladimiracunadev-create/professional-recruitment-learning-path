@@ -4,6 +4,8 @@ Registro verificado el 2026-12-04. Los DOI identifican artículos que pueden req
 
 **Estado de la verificación:** se comprobaron datos bibliográficos (principalmente en Crossref). No se leyó el texto completo de todas las obras: lo que cada clase atribuye a una fuente está pendiente de revisión experta.
 
+![De la fuente a la clase](docs/img/fuentes.svg)
+
 | Id | Referencia | Enlace |
 |---|---|---|
 | `abebe2025` | Abebe, G., Caria, A. S., Fafchamps, M., Falco, P., Franklin, S., Quinn, S., & Shilpi, F. (2025). Matching frictions and distorted beliefs: Evidence from a job fair experiment. The Economic Journal, 135(671), 2089–2121. | [abrir](https://doi.org/10.1093/ej/ueaf026) |

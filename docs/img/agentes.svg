@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Asistentes optativos</title>
+<desc>Tú decides y verificas: Analizar el cargo y competencias, Validar evidencia, Entrevistar y repreguntar, Revisar comunicación y STAR, Planificar el aprendizaje, Especialista en sector público</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="280" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Asistentes optativos</text>
+<path d="M345 160.0L274 90" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="60" width="250" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="145" y="86" font-size="14" text-anchor="middle" fill="#0f172a">Analizar el cargo y</text>
+<text x="145" y="104" font-size="14" text-anchor="middle" fill="#0f172a">competencias</text>
+<path d="M345 160.0L274 160" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="130" width="250" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="145" y="165" font-size="14" text-anchor="middle" fill="#0f172a">Validar evidencia</text>
+<path d="M345 160.0L274 230" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="20" y="200" width="250" height="60" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="145" y="235" font-size="14" text-anchor="middle" fill="#0f172a">Entrevistar y repreguntar</text>
+<path d="M555 160.0L626 90" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="630" y="60" width="250" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="755" y="95" font-size="14" text-anchor="middle" fill="#0f172a">Revisar comunicación y STAR</text>
+<path d="M555 160.0L626 160" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="630" y="130" width="250" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="755" y="165" font-size="14" text-anchor="middle" fill="#0f172a">Planificar el aprendizaje</text>
+<path d="M555 160.0L626 230" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="630" y="200" width="250" height="60" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="755" y="235" font-size="14" text-anchor="middle" fill="#0f172a">Especialista en sector público</text>
+<rect x="345" y="115" width="210" height="90" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="450" y="165" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">Tú decides y verificas</text>
+</svg>

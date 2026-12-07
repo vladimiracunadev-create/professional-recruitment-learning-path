@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 432" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Equidad, accesibilidad y datos personales en el proceso</title>
+<desc>Señal: diferencia en una etapa → ¿El criterio deriva de una tarea?; ¿El criterio deriva de una tarea? → Eliminar o reemplazar (No); ¿El criterio deriva de una tarea? → ¿Hay otra forma de medirlo con menor exclusión? (Sí); ¿Hay otra forma de medirlo con menor exclusión? → Probar y comparar (Sí); ¿Hay otra forma de medirlo con menor exclusión? → Documentar, apoyar y volver a revisar (No)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="432" fill="#f8fafc"/>
+<path d="M450 64L450 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L230 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 174L670 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 302L230 366" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M670 302L670 366" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Señal: diferencia en una etapa</text>
+<rect x="300" y="130" width="300" height="44" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="157" font-size="14" text-anchor="middle" fill="#0f172a">¿El criterio deriva de una tarea?</text>
+<rect x="80" y="240" width="300" height="62" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="276" font-size="14" text-anchor="middle" fill="#0f172a">Eliminar o reemplazar</text>
+<rect x="520" y="240" width="300" height="62" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="670" y="267" font-size="14" text-anchor="middle" fill="#0f172a">¿Hay otra forma de medirlo con menor</text>
+<text x="670" y="285" font-size="14" text-anchor="middle" fill="#0f172a">exclusión?</text>
+<rect x="80" y="368" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="230" y="395" font-size="14" text-anchor="middle" fill="#0f172a">Probar y comparar</text>
+<rect x="520" y="368" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="670" y="395" font-size="14" text-anchor="middle" fill="#0f172a">Documentar, apoyar y volver a revisar</text>
+<rect x="310" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="322" y="216" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="565" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="578" y="216" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="403" y="329" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="415" y="344" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="658" y="329" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="670" y="344" font-size="13" text-anchor="middle" fill="#334155">No</text>
+</svg>

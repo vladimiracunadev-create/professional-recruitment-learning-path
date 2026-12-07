@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Ensayo completo",
+    "definicion": "Prueba de equipo, programa, red y entorno funcionando juntos como el día real.",
+    "clase": "B12-C01"
+  },
+  {
+    "termino": "Dependencia común",
+    "definicion": "Elemento del que cuelgan dos opciones a la vez, de modo que un respaldo deja de ser independiente.",
+    "clase": "B12-C01"
+  },
+  {
+    "termino": "Disparador de respaldo",
+    "definicion": "Señal acordada que indica que hay que cambiar de camino.",
+    "clase": "B12-C01"
+  },
+  {
+    "termino": "Retardo",
+    "definicion": "Demora entre lo que alguien dice y lo que la otra parte oye; puede confundirse con lentitud al responder.",
+    "clase": "B12-C02"
+  },
+  {
+    "termino": "Autovista",
+    "definicion": "Ventana en la que te ves a ti mismo durante una videollamada.",
+    "clase": "B12-C03"
+  },
+  {
+    "termino": "Medio y método",
+    "definicion": "El medio es el canal y la herramienta de la interacción; el método, qué se pregunta y cómo se evalúa.",
+    "clase": "B12-C04"
+  },
+  {
+    "termino": "Equivalencia entre medios",
+    "definicion": "Que las calificaciones signifiquen lo mismo aunque cambie el canal.",
+    "clase": "B12-C04"
+  },
+  {
+    "termino": "Señalización",
+    "definicion": "Anunciar en voz alta la estructura de lo que se va a decir.",
+    "clase": "B12-C05"
+  },
+  {
+    "termino": "Criterio visible",
+    "definicion": "Lo que la organización informa que evaluará, distinto de lo que quien postula infiere.",
+    "clase": "B12-C06"
+  },
+  {
+    "termino": "Pregunta compuesta",
+    "definicion": "Un solo turno que contiene dos o más peticiones.",
+    "clase": "B12-C07"
+  },
+  {
+    "termino": "Cola de preguntas",
+    "definicion": "Registro ordenado de lo que quedó pendiente de responder.",
+    "clase": "B12-C07"
+  },
+  {
+    "termino": "Datos ficticios",
+    "definicion": "Datos inventados para una demostración; no son datos reales con el nombre borrado.",
+    "clase": "B12-C08"
+  },
+  {
+    "termino": "Vía alternativa",
+    "definicion": "Otra forma de rendir la misma etapa sin dejar de medir lo mismo.",
+    "clase": "B12-C09"
+  },
+  {
+    "termino": "Ajuste",
+    "definicion": "Adecuación para una necesidad específica que quita una barrera sin rebajar el estándar.",
+    "clase": "B12-C10"
+  },
+  {
+    "termino": "Exigencia esencial",
+    "definicion": "Lo que el trabajo requiere de verdad, distinto de la costumbre de hacerlo de cierta forma.",
+    "clase": "B12-C10"
+  },
+  {
+    "termino": "Desfase de interpretación",
+    "definicion": "Intervalo entre el mensaje original y su interpretación a otra lengua.",
+    "clase": "B12-C11"
+  },
+  {
+    "termino": "Interpretación consecutiva",
+    "definicion": "Modalidad en que se habla, se hace una pausa y luego se interpreta.",
+    "clase": "B12-C11"
+  },
+  {
+    "termino": "Inteligibilidad",
+    "definicion": "Que un mensaje pueda entenderse, sin necesidad de sonar como hablante nativo.",
+    "clase": "B12-C12"
+  },
+  {
+    "termino": "Enlace remoto",
+    "definicion": "Persona presente en la sala que atiende a quienes participan desde fuera.",
+    "clase": "B12-C13"
+  },
+  {
+    "termino": "Alerta de supervisión",
+    "definicion": "Marca que un sistema o persona genera para revisar; no es prueba de una falta.",
+    "clase": "B12-C14"
+  },
+  {
+    "termino": "Falso positivo",
+    "definicion": "Alerta que aparece sin que haya habido conducta indebida.",
+    "clase": "B12-C14"
+  }
+]

@@ -3,15 +3,15 @@ B01-C01,Fundamentos del proceso de selección,El ciclo de selección
 B01-C02,Fundamentos del proceso de selección,"Quién interviene: empleador, consultora, servicios transitorios y portal"
 B01-C03,Fundamentos del proceso de selección,Análisis de puesto
 B01-C04,Fundamentos del proceso de selección,Perfil de cargo
-B01-C05,Fundamentos del proceso de selección,Requisitos excluyentes
+B01-C05,Fundamentos del proceso de selección,Requisitos excluyentes y deseables
 B01-C06,Fundamentos del proceso de selección,Fuentes de candidatos y búsqueda de vacantes
 B01-C07,Fundamentos del proceso de selección,Preselección: del aviso a la lista corta
 B01-C08,Fundamentos del proceso de selección,La entrevista inicial
-B01-C09,Fundamentos del proceso de selección,Etapas eliminatorias
+B01-C09,Fundamentos del proceso de selección,Etapas eliminatorias y evaluaciones
 B01-C10,Fundamentos del proceso de selección,Decisión de selección
-B01-C11,Fundamentos del proceso de selección,Seguimiento del proceso
+B01-C11,Fundamentos del proceso de selección,"Comunicación, seguimiento y retroalimentación"
 B01-C12,Fundamentos del proceso de selección,"Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada"
-B01-C13,Fundamentos del proceso de selección,Validez y fiabilidad: la pregunta previa
+B01-C13,Fundamentos del proceso de selección,Validez y fiabilidad: cuánto creer en una evaluación
 B01-C14,Fundamentos del proceso de selección,"Equidad, accesibilidad y datos personales en el proceso"
 B01-C15,Fundamentos del proceso de selección,"Oferta, negociación e incorporación: cerrar el ciclo"
 B02-C01,Psicología laboral,Conducta laboral
@@ -22,9 +22,9 @@ B02-C05,Psicología laboral,Cultura organizacional
 B02-C06,Psicología laboral,Clima laboral
 B02-C07,Psicología laboral,Ajuste persona puesto
 B02-C08,Psicología laboral,Sesgos de evaluación
-B02-C09,Psicología laboral,Validez: construir un argumento
-B02-C10,Psicología laboral,Fiabilidad: de dónde viene el error
-B02-C11,Psicología laboral,Ética profesional
+B02-C09,Psicología laboral,Validez: construir y poner a prueba un argumento
+B02-C10,Psicología laboral,Fiabilidad: cuánto se mueve un puntaje
+B02-C11,Psicología laboral,Ética profesional: decidir cuando hay personas en juego
 B03-C01,Competencias,Definición de competencia
 B03-C02,Competencias,Competencias técnicas
 B03-C03,Competencias,Competencias conductuales
@@ -33,7 +33,7 @@ B03-C05,Competencias,Indicadores observables
 B03-C06,Competencias,Niveles de dominio
 B03-C07,Competencias,Rúbricas
 B03-C08,Competencias,Diccionario de competencias
-B03-C09,Competencias,Evidencias
+B03-C09,Competencias,Evidencias de competencias
 B03-C10,Competencias,Brechas
 B03-C11,Competencias,Potencial y capacidad de aprender
 B03-C12,Competencias,Mapa del cargo
@@ -66,7 +66,7 @@ B06-C04,CV y marca profesional,Palabras clave
 B06-C05,CV y marca profesional,Sistemas de seguimiento de postulaciones (ATS)
 B06-C06,CV y marca profesional,LinkedIn
 B06-C07,CV y marca profesional,Portafolio en línea para postular
-B06-C08,CV y marca profesional,Carta
+B06-C08,CV y marca profesional,Carta de presentación
 B06-C09,CV y marca profesional,Correo de seguimiento
 B06-C10,CV y marca profesional,Elegir y preparar referentes
 B06-C11,CV y marca profesional,Privacidad de la identidad profesional
@@ -89,7 +89,7 @@ B08-C02,Formatos de entrevista,Entrevista semiestructurada
 B08-C03,Formatos de entrevista,Entrevista no estructurada
 B08-C04,Formatos de entrevista,Entrevista conductual
 B08-C05,Formatos de entrevista,Entrevista situacional
-B08-C06,Formatos de entrevista,Panel
+B08-C06,Formatos de entrevista,Entrevista de panel
 B08-C07,Formatos de entrevista,Entrevista presencial y visita al lugar de trabajo
 B08-C08,Formatos de entrevista,Escucha activa
 B08-C09,Formatos de entrevista,Repreguntas: cómo formularlas
@@ -98,12 +98,12 @@ B09-C01,Métodos de respuesta,STAR
 B09-C02,Métodos de respuesta,STAR-L
 B09-C03,Métodos de respuesta,CAR
 B09-C04,Métodos de respuesta,PAR
-B09-C05,Métodos de respuesta,SOAR
-B09-C06,Métodos de respuesta,SAR
-B09-C07,Métodos de respuesta,PREP
+B09-C05,Métodos de respuesta,"SOAR (Situación, obstáculo, acción, resultado)"
+B09-C06,Métodos de respuesta,"SAR (Situación, acción, resultado)"
+B09-C07,Métodos de respuesta,"PREP (Punto, razón, ejemplo, punto)"
 B09-C08,Métodos de respuesta,5W2H
 B09-C09,Métodos de respuesta,Entrevista de incidentes conductuales (BEI)
-B09-C10,Métodos de respuesta,Técnica de incidentes críticos (CIT)
+B09-C10,Métodos de respuesta,CIT (técnica de incidentes críticos)
 B09-C11,Métodos de respuesta,"Motivación, por qué esta organización, salida y futuro"
 B09-C12,Métodos de respuesta,Cuando no tienes el ejemplo o no puedes contarlo
 B10-C01,Comunicación,Síntesis
@@ -148,18 +148,18 @@ B12-C11,Entrevistas remotas y accesibles,Entrevista con intérprete de señas o 
 B12-C12,Entrevistas remotas y accesibles,Entrevista en otro idioma
 B12-C13,Entrevistas remotas y accesibles,Entrevista híbrida
 B12-C14,Entrevistas remotas y accesibles,Evaluaciones en línea supervisadas
-B13-C01,Evaluaciones psicolaborales,Finalidad
-B13-C02,Evaluaciones psicolaborales,Psicometría
+B13-C01,Evaluaciones psicolaborales,Finalidad de la evaluación psicolaboral
+B13-C02,Evaluaciones psicolaborales,Psicometría: qué hay detrás de un puntaje
 B13-C03,Evaluaciones psicolaborales,Fiabilidad de instrumentos
 B13-C04,Evaluaciones psicolaborales,Validez de instrumentos
-B13-C05,Evaluaciones psicolaborales,Aptitudes
-B13-C06,Evaluaciones psicolaborales,Personalidad: inventarios
+B13-C05,Evaluaciones psicolaborales,Aptitudes: qué se mide cuando se mide razonar
+B13-C06,Evaluaciones psicolaborales,"Personalidad en la evaluación: formatos, fuentes e integración"
 B13-C07,Evaluaciones psicolaborales,La entrevista psicolaboral y el informe
 B13-C08,Evaluaciones psicolaborales,Técnicas proyectivas y de baja evidencia
 B13-C09,Evaluaciones psicolaborales,Pruebas de integridad y conducta contraproducente
 B13-C10,Evaluaciones psicolaborales,Adaptación de pruebas a otro idioma o país
 B13-C11,Evaluaciones psicolaborales,Aptitud física y psicosensométrica
-B13-C12,Evaluaciones psicolaborales,SJT
+B13-C12,Evaluaciones psicolaborales,SJT (juicio situacional)
 B13-C13,Evaluaciones psicolaborales,BARS
 B13-C14,Evaluaciones psicolaborales,Assessment center
 B13-C15,Evaluaciones psicolaborales,"Entrevista y dinámica grupal, desde ambas sillas"
@@ -219,7 +219,7 @@ B17-C11,Casos prácticos,Validación
 B17-C12,Casos prácticos,Urgencias y seguridad de las personas
 B17-C13,Casos prácticos,Lecciones
 B18-C01,Empleo público en Chile: el concurso,Institucionalidad
-B18-C02,Empleo público en Chile: el concurso,Empleos Públicos
+B18-C02,Empleo público en Chile: el concurso,Empleos Públicos (portal)
 B18-C03,Empleo público en Chile: el concurso,Bases concursales
 B18-C04,Empleo público en Chile: el concurso,Admisibilidad
 B18-C05,Empleo público en Chile: el concurso,Evaluación curricular
@@ -349,13 +349,13 @@ B29-C06,Diseño de selección,Anclajes conductuales
 B29-C07,Diseño de selección,Prueba de trabajo: diseñarla
 B29-C08,Diseño de selección,"Puntos de corte, ponderación y empates"
 B29-C09,Diseño de selección,Ajustes razonables desde el diseño
-B29-C10,Diseño de selección,Entrevistadores
-B29-C11,Diseño de selección,Consistencia
+B29-C10,Diseño de selección,Entrevistadores: formación y roles
+B29-C11,Diseño de selección,Consistencia: acuerdo entre evaluadores
 B29-C12,Diseño de selección,Decidir en comité: desacuerdo y recomendados
-B29-C13,Diseño de selección,Equidad
+B29-C13,Diseño de selección,Equidad: el impacto adverso se trabaja en el diseño
 B29-C14,Diseño de selección,Registro de decisiones
 B29-C15,Diseño de selección,Validar con pocos casos
-B29-C16,Diseño de selección,Auditoría
+B29-C16,Diseño de selección,Auditoría del proceso de selección
 B30-C01,IA y selección,IA como apoyo
 B30-C02,IA y selección,Prompts
 B30-C03,IA y selección,Verificación

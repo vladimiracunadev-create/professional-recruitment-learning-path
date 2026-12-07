@@ -1,5 +1,20 @@
 # Métodos
 
+![Qué estructura usar](../docs/img/metodos.svg)
+
+| Método | Orden | Clase completa |
+|---|---|---|
+| **STAR** | Situación, tarea, acción, resultado | [B09-C01](../01-learning-path/B09/B09-C01.md) |
+| **STAR-L** | STAR y aprendizaje | [B09-C02](../01-learning-path/B09/B09-C02.md) |
+| **CAR** | Desafío, acción, resultado | [B09-C03](../01-learning-path/B09/B09-C03.md) |
+| **PAR** | Problema, acción, resultado | [B09-C04](../01-learning-path/B09/B09-C04.md) |
+| **SOAR** | Situación, obstáculo, acción, resultado | [B09-C05](../01-learning-path/B09/B09-C05.md) |
+| **SAR** | Situación, acción, resultado | [B09-C06](../01-learning-path/B09/B09-C06.md) |
+| **PREP** | Punto, razón, ejemplo, punto | [B09-C07](../01-learning-path/B09/B09-C07.md) |
+| **5W2H** | Qué, por qué, dónde, cuándo, quién, cómo, cuánto | [B09-C08](../01-learning-path/B09/B09-C08.md) |
+| **BEI** | Entrevista de incidentes conductuales | [B09-C09](../01-learning-path/B09/B09-C09.md) |
+| **CIT** | Técnica de incidentes críticos | [B09-C10](../01-learning-path/B09/B09-C10.md) |
+
 ## STAR
 Situación, tarea, acción, resultado. Describe un episodio pasado, identifica tu responsabilidad y explica el resultado.
 

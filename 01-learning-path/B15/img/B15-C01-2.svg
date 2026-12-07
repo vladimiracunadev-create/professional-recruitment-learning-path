@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 524" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Programación</title>
+<desc>Aclarar → Proponer; Proponer → Programar; Programar → Probar; Probar → Mejorar; Probar → Programar (falla); Programar → Aclarar (duda del enunciado)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="524" fill="#f8fafc"/>
+<path d="M369 64L369 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M369 174L369 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M369 284L369 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M369 394L369 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M519 378H742V256H522" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<path d="M519 268H768V36H522" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="219" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="369" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Aclarar</text>
+<rect x="219" y="130" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="369" y="157" font-size="14" text-anchor="middle" fill="#0f172a">Proponer</text>
+<rect x="219" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="369" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Programar</text>
+<rect x="219" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="369" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Probar</text>
+<rect x="219" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="369" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Mejorar</text>
+<rect x="759" y="306" width="46" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="782" y="322" font-size="13" text-anchor="middle" fill="#334155">falla</text>
+<rect x="738" y="142" width="140" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="808" y="157" font-size="13" text-anchor="middle" fill="#334155">duda del enunciado</text>
+</svg>

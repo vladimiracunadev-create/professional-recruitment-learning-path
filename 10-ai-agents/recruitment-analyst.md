@@ -1,5 +1,5 @@
 # recruitment-analyst
-Especificación inicial, no agente conectado.
+Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: recruitment analyst; formular observaciones específicas según su función.
 Salida: recomendaciones pedagógicas, dudas y evidencias faltantes.

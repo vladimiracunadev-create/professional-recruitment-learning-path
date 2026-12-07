@@ -1,5 +1,7 @@
 # Contribuir
 
+![Antes de proponer un cambio](docs/img/contribuir.svg)
+
 ## Licencias
 Código: [MIT](LICENSE). Contenido educativo: [CC BY-NC-SA 4.0](LICENSE-CONTENT.md). Aporta solo material sobre el que tengas derechos.
 

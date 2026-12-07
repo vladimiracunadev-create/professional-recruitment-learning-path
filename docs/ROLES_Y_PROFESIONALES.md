@@ -2,6 +2,8 @@
 
 Un rol es una **responsabilidad**; en una organización pequeña una persona puede cubrir varios.
 
+![Quién interviene en cada etapa del proceso](img/roles.svg)
+
 ## En un proceso de selección
 | Rol | Responde por | No le corresponde |
 |---|---|---|

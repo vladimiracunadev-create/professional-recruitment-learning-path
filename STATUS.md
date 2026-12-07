@@ -2,11 +2,13 @@
 
 Generado por `tools/build.py`. No editar a mano.
 
+![De dónde sale cada página](docs/img/generacion.svg)
+
 | Indicador | Valor |
 |---|---|
 | Bloques en la malla | 32 |
 | Clases en la malla | 391 |
-| Clases desarrolladas | 391 |
-| Clases pendientes | 0 |
-| Palabras en clases desarrolladas | 1691763 |
+| Palabras en las clases | 1692515 |
+| Términos en el glosario | 604 |
+| Rutas por situación o rol | 25 |
 | Fuentes registradas | 1120 |

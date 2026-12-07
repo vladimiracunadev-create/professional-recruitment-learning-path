@@ -1,6 +1,16 @@
-# Revisión pendiente
+# Alcance de la verificación
 
-El curso está redactado completo, pero **no está revisado por especialistas**. Esta lista reúne lo que falta comprobar. No uses una cifra, un plazo ni una regla legal sin confirmarla en su fuente oficial vigente.
+![Cómo se contrasta una atribución](img/revision.svg)
+
+| Comprobación | Situación |
+|---|---|
+| Estructura, enlaces, extensión y diagramas | automática en cada cambio |
+| Datos bibliográficos | consultados, principalmente en Crossref |
+| Principales afirmaciones legales de B13, B18, B22, B24, B25, B26 y B30 | contrastadas con textos oficiales por un asistente de IA |
+| Revisión experta independiente | no realizada |
+
+No uses una cifra, un plazo ni una regla legal sin confirmarla en su fuente oficial vigente. Las tablas siguientes
+indican, punto por punto, lo que no quedó confirmado.
 
 ## Estado de las normas
 
@@ -11,9 +21,9 @@ El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirm
 - Se comprobaron datos bibliográficos (principalmente en Crossref), no el texto completo de las obras. Lo que cada clase atribuye a un estudio se redactó en buena parte de memoria y debe contrastarse.
 - Las normas, valores y plazos pueden cambiar después de la fecha de consulta.
 
-## Puntos abiertos
+## Puntos sin confirmar
 
-| Bloque | Qué falta confirmar | Quién conviene que lo revise |
+| Bloque | Punto no confirmado | Quién conviene que lo revise |
 |---|---|---|
 | B18 | Ley 18.883 (texto no leído), dictámenes y jurisprudencia; la correspondencia entre los artículos 154 y 160 del Estatuto Administrativo se sostiene por contenido, sin tabla oficial | Especialista en derecho administrativo |
 | B22 | Tutela laboral para postulantes fuera de las ofertas de trabajo (sin revisar jurisprudencia) y alcance del artículo 87 del DFL 4 de propiedad industrial | Especialista en derecho laboral y propiedad intelectual |
@@ -24,18 +34,18 @@ El 04-12-2026 se contrastaron con texto o tablas oficiales las principales afirm
 
 ## Cómo registrar una revisión
 
-Corrige la clase, anota la fecha y la fuente consultada, y quita aquí el punto resuelto.
+Corrige la clase, anota la fecha y la fuente consultada, y retira de esta lista el punto resuelto.
 
-## Clases nuevas de B01 a B03
-| Clase | Pendiente |
+## Notas · B01 a B03
+| Clase | Punto no confirmado |
 |---|---|
 | B01-C02, B01-C12 | Cotejar con el texto literal los arts. 183-F a 183-AB del Código del Trabajo (se leyeron mediante un extractor que resume); no se revisó jurisprudencia ni dictámenes, incluida la alerta sobre ofertas aceptadas sin firma. |
 | B02-C02 | Varias fuentes se leyeron solo en resumen; las lecturas web llegaron procesadas por un modelo intermedio. |
 | B03-C04 | La Ley 20.422 se menciona solo por su materia: no se pudo cargar su texto. |
 | B03-C11 | Sus fuentes se leyeron solo en resumen. |
 
-## Clases nuevas de B05 a B07
-| Clase | Pendiente |
+## Notas · B05 a B07
+| Clase | Punto no confirmado |
 |---|---|
 | B05-C11, B06-C03 | Las páginas de registros y licencias se leyeron resumidas. La Ley 20.267 se leyó en una copia de febrero de 2025: confirmar cambios posteriores. |
 | B05-C12 | Sigue con fuente pendiente: no se halló un método validado para documentar trabajo informal; el que presenta la clase es propuesta propia. |
@@ -43,10 +53,10 @@ Corrige la clase, anota la fecha y la fuente consultada, y quita aquí el punto 
 | B07-C07 | La Dirección del Trabajo indica 12 cotizaciones para el Fondo Solidario; la ley, la AFC y la Superintendencia indican 10. Los porcentajes de 50 % provienen solo de una noticia de 2021. No se leyó el reglamento sobre causas justificadas. Revisar la versión de la Ley 19.728 que rige desde abril de 2027. |
 | B07-C13, B07-C14 | Varias fuentes solo en resumen; sin revisión de jurisprudencia. No hay evidencia sobre qué estrategia de discreción o de extensión de plazo funciona mejor. |
 
-## Clases nuevas de B08 a B12
+## Notas · B08 a B12
 La mayoría de las fuentes de estas clases se leyó en resumen o procesada por una herramienta intermedia, no en texto completo.
 
-| Clase | Pendiente |
+| Clase | Punto no confirmado |
 |---|---|
 | B08-C07 | No cita normas de seguridad en visitas ni de cobertura de accidentes; las reglas son criterio propio. La atribución a Campion y colegas (1997) no se reabrió. |
 | B09-C11, B09-C12 | Dos fuentes son sustitutos débiles (un reportaje divulgativo y un documento de trabajo preliminar): reemplazarlas por los artículos originales. B09-C12 no cita normas sobre información reservada. |
@@ -55,10 +65,10 @@ La mayoría de las fuentes de estas clases se leyó en resumen o procesada por u
 | B11-C11, B11-C12 | El protocolo de la Ley 21.643 se resumió desde extractos; B11-C12 no trata normas chilenas sobre protección a denunciantes. |
 | B12-C09, B12-C11, B12-C13, B12-C14 | Datos y estudios de otros países o contextos educativos; no se verificaron normas chilenas nuevas. |
 
-## Clases nuevas de B13 a B17
+## Notas · B13 a B17
 La mayoría de las fuentes se leyó en resumen o procesada por una herramienta intermedia. Las normas necesitan una segunda lectura en su texto oficial.
 
-| Clase | Pendiente |
+| Clase | Punto no confirmado |
 |---|---|
 | B13-C07 a B13-C11 | Sin código de ética chileno vigente. B13-C11: confirmar los topes de carga junto con su reglamento; no se revisó el DS 63 ni protocolos de salud ocupacional. |
 | B13-C15 a B13-C18 | La fecha del Reglamento (UE) 2026/1744 se tomó de un considerando; contrastar el artículo modificado. Jacob y colegas se leyó en su versión previa. |
@@ -67,10 +77,10 @@ La mayoría de las fuentes se leyó en resumen o procesada por una herramienta i
 | B16 (todo el bloque) | Vacíos principales: inhabilidades para cuidar personas mayores o con discapacidad; denuncia y jardines infantiles; alcance del art. 38 N° 7 a centros de contacto; trabajo en altura y bloqueo de energías; vigencia y transición de la Ley 21.659; habilitaciones contables; jornada de conductores; Ley 20.423 y Ley 20.564 sin leer. |
 | B17-C12 | Normas leídas en la publicación de SUSESO, no en BCN. Sin números de emergencia ni protocolos propios. |
 
-## Clases nuevas de B18 a B23 (requieren revisión de abogado)
+## Notas · B18 a B23 (requieren revisión de abogado)
 Las normas se leyeron en fragmentos, resúmenes de herramienta o copias publicadas por otros organismos; varias no se contrastaron con el texto consolidado de BCN ni se revisaron vigencias diferidas.
 
-| Clase | Pendiente |
+| Clase | Punto no confirmado |
 |---|---|
 | B18-C11 a B18-C13 | Reglamento posterior a la Ley 21.690; etapa y precedencia de la preferencia por discapacidad frente al art. 57 del Estatuto; fallos de 2026 sobre confianza legítima; pronunciamientos antiguos sobre prácticas. |
 | B19-C01 a B19-C03 | Algunos artículos solo en resumen; Ley 19.664 leída en una copia; no se describe el concurso de la Ley 19.198. |
@@ -81,10 +91,10 @@ Las normas se leyeron en fragmentos, resúmenes de herramienta o copias publicad
 | B22 | Varios pronunciamientos solo en resumen; art. 6 bis del DL 645 sin lectura directa. B22-C13: confirmar los plazos de la denuncia de tutela y su tope cuando se suspende. |
 | B23 | Cuota calculada con 1 %: verificar si se activó el 2 %. Convenio 169 sin revisar; confirmar cambios a las Leyes 21.120 y 19.253. |
 
-## Clases nuevas de B24 a B27 (las normas requieren revisión de abogado)
+## Notas · B24 a B27 (las normas requieren revisión de abogado)
 Casi todo se leyó mediante una herramienta que resume o solo en el resumen del estudio. Los métodos y plantillas son propuesta del curso.
 
-| Clase | Pendiente |
+| Clase | Punto no confirmado |
 |---|---|
 | B24-C03, B24-C04 | Pronunciamientos sin revisar si fueron modificados. **Sala cuna universal:** despachada por el Congreso el 25-11-2026 y tratada como no vigente; comprobar su publicación. |
 | B24-C06, B24-C07 | Guía de la OIT y Directiva (UE) 2023/970 solo en extractos; no se hizo búsqueda exhaustiva sobre preguntar el historial salarial. |
@@ -95,9 +105,9 @@ Casi todo se leyó mediante una herramienta que resume o solo en el resumen del 
 | B26-C16, B26-C17 | Decreto 64 en copia antigua; no se leyeron el DL 409, el DL 3.500 ni la Ley 21.735. |
 
 
-## Clases nuevas de B28 a B32 (las normas requieren revisión de abogado)
+## Notas · B28 a B32 (las normas requieren revisión de abogado)
 
-| Clases | Qué falta confirmar |
+| Clases | Punto no confirmado |
 |---|---|
 | B28-C01 a B28-C04 | Normas leídas en resumen; confirmar la redacción del art. 32 y si un perfil de red profesional es fuente accesible al público (Ley 19.628). Los protocolos son propuestas del curso. |
 | B28-C05 a B28-C08 | Convenio 181 leído en copia en inglés, sin verificar ratificación por Chile; art. 183-Ñ y normas ISO sin revisar; el trato de registros sin autorización requiere abogado; estudios leídos solo en resumen. |
@@ -107,25 +117,25 @@ Casi todo se leyó mediante una herramienta que resume o solo en el resumen del 
 | B31-C05 a B31-C07 | El método de diagnóstico y la entrevista de salida no tienen fuente que los valide; C07 requiere abogado (otros fueros, seguro de cesantía, negociación colectiva); C06 menciona obligaciones sin leer las normas; revisar solapamiento con B28-C08. |
 | B32-C08, B32-C09 | Dinámicas propuestas por el curso, sin validación empírica. |
 
-## Mejoras de la etapa 1 (B01 a B03)
+## Notas de la etapa 1 (B01 a B03)
 
 Diagramas propios, consignas específicas y citas acotadas. Falta confirmar en el texto literal los artículos 2, 3, 9 y 10 del Código del Trabajo (el 2 y el 3 se vieron en resumen; el 9 y el 10 no se volvieron a revisar). En B03-C09 y B03-C10 el diagrama ilustra o reúne casos ficticios, y lo declara.
 
-## Mejoras de la etapa 2 (B04 a B07)
+## Notas de la etapa 2 (B04 a B07)
 
 Diagramas propios, 16 ampliaciones, consignas y citas. Las ampliaciones son recomendaciones del curso, sin fuente nueva. No se volvieron a verificar las normas en su texto oficial. Los diagramas de B05-C01 y B06-C11 completan sus ejemplos con datos ficticios o criterio propio. Quedan títulos distintos entre la malla y la clase en B04-C07, B04-C08, B05-C10 y B06-C07.
 
-## Mejoras de la etapa 3 (B08 a B12)
+## Notas de la etapa 3 (B08 a B12)
 
 Diagramas propios, 25 ampliaciones y consignas. Las ampliaciones son recomendaciones del curso, sin fuente nueva; las normas no se volvieron a verificar en su texto oficial. Pendiente de una pasada de coherencia: algunos «Requisitos» no coinciden con las dependencias de la malla (por ejemplo B11-C04, B12-C04 y B12-C06) y varios títulos difieren de la malla en B08, B09 y B12.
 
-## Mejoras de la etapa 4 (B13 a B17)
+## Notas de la etapa 4 (B13 a B17)
 
 Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliaciones van como propuestas del curso; las novedades sobre SQLite en B15-C02 se comprobaron ejecutando código o se escribieron sin releer la documentación; diferencias en diferencias y regresión a la media (B15-C03) no tienen fuente. B13-C19 cita artículos del Código del Trabajo sin relectura del texto oficial.
 
-## Mejoras de la etapa 5 (B18, B20 y B22; requieren revisión de abogado)
+## Notas de la etapa 5 (B18, B20 y B22; requieren revisión de abogado)
 
-| Clases | Qué falta confirmar |
+| Clases | Punto no confirmado |
 |---|---|
 | B18-C10 | Cómo se concilia la inadmisibilidad por «procedimientos no afinados» (Res. 922, art. 12) con el plazo contado desde que se conoce el hecho. |
 | B18-C08 | Cómo se arma la propuesta cuando se concursan varias vacantes iguales juntas. |
@@ -134,15 +144,15 @@ Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliac
 | B22-C06 | Se corrigió la redacción sobre el art. 2 según un resumen de LeyChile; confirmar en el texto literal. |
 | B22-C09 | La frase sobre consensualidad y escrituración (art. 9) no se contrastó con el texto. |
 
-## Mejoras de la etapa 6 (B24 a B27; las normas requieren revisión de abogado)
+## Notas de la etapa 6 (B24 a B27; las normas requieren revisión de abogado)
 
-| Clases | Qué falta confirmar |
+| Clases | Punto no confirmado |
 |---|---|
 | B24-C01, C05, C08, C12; B25-C01, C04; B26-C09 | Las citas del Código del Trabajo se acotaron según lo que las clases ya afirmaban, sin releer el texto oficial. |
 | B26-C10 | Menciona el art. 162 y no tiene fuente del Código registrada: verificar y registrar. |
 | B27-C05 a C07 | Las menciones a la Ley 21.643 no se contrastaron con el texto oficial. |
 | B24-C02, B24-C14 | Reservas ya declaradas en las clases: tope en UF anterior del SII y art. 11 sin releer. |
 
-## Mejoras de las etapas 7 y 8 (B29, B30 y B32)
+## Notas de la etapa 7 y 8 (B29, B30 y B32)
 
 Diagramas propios y 10 ampliaciones. Las normas no se volvieron a leer. B30-C04 suma una prepublicación leída solo en resumen; B30-C09 atribuye el diseño inverso a Wiggins y McTighe sin fuente registrada; el cálculo de intervalos de B29-C11 y C13 es aproximado y las reglas de cuánto medir son recomendación del curso.

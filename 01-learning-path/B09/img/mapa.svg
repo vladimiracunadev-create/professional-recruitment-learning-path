@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Mapa del bloque B09: qué estructura usar según la pregunta</title>
+<desc>Árbol de decisión. Experiencia pasada: C01 STAR, C02 STAR-L, C03 CAR, C04 PAR, C05 SOAR, C06 SAR. Opinión o postura: C07 PREP. Motivos y futuro: C11. Falta el ejemplo: C12. Herramientas aparte: C08 5W2H, C09 BEI, C10 CIT.</desc>
+<rect width="900" height="600" fill="#f7fafc"/>
+<path d="M450 64V92" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M165 92H795" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M165 92V116" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M495 92V116" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M645 92V116" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M795 92V116" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#17212b" stroke="#17212b" stroke-width="2"/>
+<text x="450.0" y="47.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700"></text>
+<text x="450" y="48" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">¿Qué te están pidiendo?</text>
+<rect x="30" y="116" width="380" height="48" rx="8" fill="#dcecfb" stroke="#2563a6" stroke-width="2"/>
+<text x="220.0" y="145.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">Algo que viviste</text>
+<rect x="430" y="116" width="130" height="64" rx="8" fill="#fdebd3" stroke="#b4690e" stroke-width="2"/>
+<text x="495.0" y="143.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">Opinión o</text>
+<text x="495.0" y="163.0" font-size="15" text-anchor="middle" fill="#17212b">postura</text>
+<rect x="580" y="116" width="130" height="64" rx="8" fill="#e9e2f7" stroke="#6b4fa8" stroke-width="2"/>
+<text x="645.0" y="143.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">Motivos y</text>
+<text x="645.0" y="163.0" font-size="15" text-anchor="middle" fill="#17212b">futuro</text>
+<rect x="730" y="116" width="140" height="64" rx="8" fill="#fbe0e0" stroke="#a63d3d" stroke-width="2"/>
+<text x="800.0" y="143.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">No hay o no</text>
+<text x="800.0" y="163.0" font-size="15" text-anchor="middle" fill="#17212b">puedo contar</text>
+<path d="M495 180V206" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M645 180V206" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M800 180V206" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="430" y="206" width="130" height="64" rx="8" fill="#ffffff" stroke="#b4690e" stroke-width="2"/>
+<text x="495.0" y="233.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C07 PREP</text>
+<text x="495.0" y="253.0" font-size="15" text-anchor="middle" fill="#17212b">con razón</text>
+<rect x="580" y="206" width="130" height="64" rx="8" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<text x="645.0" y="233.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C11 Hechos</text>
+<text x="645.0" y="253.0" font-size="15" text-anchor="middle" fill="#17212b">y límites</text>
+<rect x="730" y="206" width="140" height="64" rx="8" fill="#ffffff" stroke="#a63d3d" stroke-width="2"/>
+<text x="800.0" y="233.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C12 Salidas</text>
+<text x="800.0" y="253.0" font-size="15" text-anchor="middle" fill="#17212b">honestas</text>
+<path d="M45 164V448" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<path d="M45 200H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="180" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="205" font-size="15" font-weight="700" fill="#17212b">C01 STAR</text><text x="190" y="205" font-size="14" fill="#17212b">la base: mi tarea y mi acción</text>
+<path d="M45 248H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="228" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="253" font-size="15" font-weight="700" fill="#17212b">C02 STAR-L</text><text x="190" y="253" font-size="14" fill="#17212b">error o crítica: qué cambié</text>
+<path d="M45 296H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="276" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="301" font-size="15" font-weight="700" fill="#17212b">C03 CAR</text><text x="190" y="301" font-size="14" fill="#17212b">breve, con la dificultad</text>
+<path d="M45 344H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="324" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="349" font-size="15" font-weight="700" fill="#17212b">C04 PAR</text><text x="190" y="349" font-size="14" fill="#17212b">algo fallaba: brecha y causa</text>
+<path d="M45 392H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="372" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="397" font-size="15" font-weight="700" fill="#17212b">C05 SOAR</text><text x="190" y="397" font-size="14" fill="#17212b">un obstáculo se interponía</text>
+<path d="M45 440H70" fill="none" stroke="#5a6b7b" stroke-width="2"/>
+<rect x="70" y="420" width="340" height="40" rx="6" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="82" y="445" font-size="15" font-weight="700" fill="#17212b">C06 SAR</text><text x="190" y="445" font-size="14" fill="#17212b">lo mínimo: 30 a 60 segundos</text>
+<rect x="20" y="478" width="860" height="108" rx="10" fill="#e7f1ea"/>
+<text x="40" y="502" font-size="15" font-weight="700" fill="#17212b">No son formatos de respuesta: sirven para preparar, entrevistar y estudiar</text>
+<rect x="40" y="514" width="260" height="58" rx="8" fill="#ffffff" stroke="#2f7a4f" stroke-width="2"/>
+<text x="170.0" y="538.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C08 5W2H</text>
+<text x="170.0" y="558.0" font-size="15" text-anchor="middle" fill="#17212b">revisar qué dato falta</text>
+<rect x="320" y="514" width="260" height="58" rx="8" fill="#ffffff" stroke="#2f7a4f" stroke-width="2"/>
+<text x="450.0" y="538.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C09 BEI</text>
+<text x="450.0" y="558.0" font-size="15" text-anchor="middle" fill="#17212b">entrevistar en profundidad</text>
+<rect x="600" y="514" width="260" height="58" rx="8" fill="#ffffff" stroke="#2f7a4f" stroke-width="2"/>
+<text x="730.0" y="538.0" font-size="15" text-anchor="middle" fill="#17212b" font-weight="700">C10 CIT</text>
+<text x="730.0" y="558.0" font-size="15" text-anchor="middle" fill="#17212b">recoger y analizar incidentes</text>
+</svg>

@@ -1,0 +1,112 @@
+[
+  {
+    "termino": "Compensación total",
+    "definicion": "Conjunto de lo que se recibe a cambio del trabajo, en dinero y beneficios.",
+    "clase": "B24-C01"
+  },
+  {
+    "termino": "Asignación",
+    "definicion": "Suma destinada a un gasto o situación concreta, como colación o movilización.",
+    "clase": "B24-C01"
+  },
+  {
+    "termino": "Imponible",
+    "definicion": "Haberes sobre los que se calculan las cotizaciones, hasta un tope.",
+    "clase": "B24-C02"
+  },
+  {
+    "termino": "Líquido",
+    "definicion": "Lo que queda después de los descuentos.",
+    "clase": "B24-C02"
+  },
+  {
+    "termino": "Semana corrida",
+    "definicion": "Pago de domingos y festivos calculado sobre la remuneración que se devenga por día o variable.",
+    "clase": "B24-C03"
+  },
+  {
+    "termino": "Piso de ingreso variable",
+    "definicion": "Monto que se recibe aunque la parte variable sea cero, según lo pactado y la ley.",
+    "clase": "B24-C03"
+  },
+  {
+    "termino": "Gradualidad",
+    "definicion": "Aplicación de una regla por tramos o grupos a lo largo del tiempo.",
+    "clase": "B24-C04"
+  },
+  {
+    "termino": "Triangulación",
+    "definicion": "Contraste de fuentes de distinto origen para sostener un rango.",
+    "clase": "B24-C05"
+  },
+  {
+    "termino": "Mediana",
+    "definicion": "Valor que deja la mitad de los casos a cada lado.",
+    "clase": "B24-C05"
+  },
+  {
+    "termino": "Anclaje por historial",
+    "definicion": "Fijar una oferta a partir del sueldo anterior de la persona.",
+    "clase": "B24-C06"
+  },
+  {
+    "termino": "Banda salarial",
+    "definicion": "Piso, punto medio y techo definidos para un nivel de cargos.",
+    "clase": "B24-C07"
+  },
+  {
+    "termino": "Brecha cruda",
+    "definicion": "Diferencia entre medianas o promedios de dos grupos sin ajustar; por sí sola no prueba discriminación.",
+    "clase": "B24-C07"
+  },
+  {
+    "termino": "MAAN o BATNA",
+    "definicion": "Mejor alternativa a un acuerdo negociado: lo que harás si no hay acuerdo.",
+    "clase": "B24-C08"
+  },
+  {
+    "termino": "Ancla",
+    "definicion": "Primera referencia numérica que orienta los juicios siguientes.",
+    "clase": "B24-C09"
+  },
+  {
+    "termino": "Intercambio condicional",
+    "definicion": "Propuesta de ceder algo solo si se obtiene otra cosa a cambio.",
+    "clase": "B24-C10"
+  },
+  {
+    "termino": "Remisión",
+    "definicion": "Frase de un texto que envía a otro documento para completar una condición.",
+    "clase": "B24-C11"
+  },
+  {
+    "termino": "Contraoferta de retención",
+    "definicion": "Propuesta del empleador actual para que la persona no se vaya.",
+    "clase": "B24-C12"
+  },
+  {
+    "termino": "Rechazo condicionado",
+    "definicion": "Negativa que indica el cambio con el cual sí se aceptaría.",
+    "clase": "B24-C13"
+  },
+  {
+    "termino": "Cambio de alcance",
+    "definicion": "Responsabilidades estables que la persona antes no tenía; motivo posible de revisión salarial.",
+    "clase": "B24-C14"
+  },
+  {
+    "termino": "Hora facturable",
+    "definicion": "Hora atribuible a un encargo que alguien paga.",
+    "clase": "B24-C15"
+  },
+  {
+    "termino": "Tarifa mínima",
+    "definicion": "Valor bajo el cual el trabajo independiente de un año no cubre lo declarado como necesario.",
+    "clase": "B24-C15"
+  },
+  {
+    "termino": "Registro de concesiones",
+    "definicion": "Lista de lo cedido, lo recibido a cambio y el momento, durante una negociación.",
+    "clase": "B24-C16"
+  }
+]

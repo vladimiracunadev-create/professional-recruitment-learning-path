@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 524" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Revisión de estrategia</title>
+<desc>Evidencia del periodo → ¿Se ejecutó?; ¿Se ejecutó? → Corregir carga u obstáculo (No); ¿Se ejecutó? → ¿Hay señal suficiente? (Sí); ¿Hay señal suficiente? → Mantener y seguir observando (No); ¿Hay señal suficiente? → Mantener, cambiar o abandonar (Sí); Corregir carga u obstáculo → Fecha de revisión; Mantener y seguir observando → Fecha de revisión; Mantener, cambiar o abandonar → Fecha de revisión</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="524" fill="#f8fafc"/>
+<path d="M437 64L437 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 174L224 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 174L650 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M650 284L224 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M650 284L650 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M374 268H878V476H590" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M224 394L437 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M650 394L437 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="287" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="437" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Evidencia del periodo</text>
+<rect x="287" y="130" width="300" height="44" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="437" y="157" font-size="14" text-anchor="middle" fill="#0f172a">¿Se ejecutó?</text>
+<rect x="74" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="224" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Corregir carga u obstáculo</text>
+<rect x="500" y="240" width="300" height="44" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="650" y="267" font-size="14" text-anchor="middle" fill="#0f172a">¿Hay señal suficiente?</text>
+<rect x="74" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="224" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Mantener y seguir observando</text>
+<rect x="500" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="650" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Mantener, cambiar o abandonar</text>
+<rect x="287" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="437" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Fecha de revisión</text>
+<rect x="301" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="313" y="216" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="549" y="201" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="561" y="216" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+<rect x="391" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="403" y="326" font-size="13" text-anchor="middle" fill="#334155">No</text>
+<rect x="638" y="311" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="650" y="326" font-size="13" text-anchor="middle" fill="#334155">Sí</text>
+</svg>

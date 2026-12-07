@@ -1,10 +1,11 @@
-# Hoja de ruta
-Los bloques están numerados de forma consecutiva siguiendo las etapas de la [malla](01-learning-path/README.md).
+# Versiones
 
-- 0.2.0: primer bloque desarrollado, malla inicial de 26 bloques, validador y portal.
-- 0.3.0: 263 clases desarrolladas, con mínimo de 3.000 palabras por clase (redacción completa).
-- 0.3.1: malla de 391 clases en 32 bloques y 8 etapas; las 263 existentes quedan reubicadas.
-- 0.3.2: las 391 clases de la [malla](docs/PROPUESTA_MALLA.md) tienen diagrama propio y las ampliaciones previstas. Pendiente: coherencia de requisitos y títulos.
-- 0.4.0: revisión de las atribuciones de cada fuente y de los [puntos pendientes](docs/REVISION_PENDIENTE.md).
-- 0.5.0: 500 preguntas distintas, simulador web y exportaciones de estudio.
-- 0.6.0: agentes optativos y base vectorial local con fuentes autorizadas.
+![Entregas del programa](docs/img/hoja-de-ruta.svg)
+
+Qué incorporó cada versión. El detalle está en el [registro de cambios](CHANGELOG.md).
+
+| Versión | Contenido entregado |
+|---|---|
+| 0.1 | estructura del repositorio y simulador local |
+| 0.2 | clases de 3.000+ palabras con diagramas, validador, portal, licencias y CI |
+| 0.3 | 391 clases en 32 bloques y 8 etapas, guías de bloque, glosario, rutas por rol y PDF |

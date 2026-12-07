@@ -1,8 +1,13 @@
-# Fuentes y glosario
-- OPM: https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/
-- Servicio Civil: https://www.serviciocivil.cl/
-- CIPD: https://www.cipd.org/en/knowledge/factsheets/selection-factsheet/
+# Base de conocimiento
 
-STAR: estructura de respuesta conductual. Competencia: capacidad manifestada mediante conductas observables. Evidencia: hechos que respaldan una afirmación. Rúbrica: criterios explícitos de revisión.
+![Dónde está cada cosa](../docs/img/conocimiento.svg)
 
-La base vectorial está planificada, no implementada. Registrar fuente, fecha y licencia antes de incorporar materiales externos.
+| Recurso | Qué contiene |
+|---|---|
+| [Glosario](../docs/GLOSARIO.md) | términos del programa con la clase que los desarrolla |
+| [Catálogo de fuentes](../SOURCES.md) | referencias registradas |
+| [OPM · entrevistas estructuradas](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/) | guía oficial de Estados Unidos |
+| [Servicio Civil](https://www.serviciocivil.cl/) | empleo público en Chile |
+| [CIPD · selección](https://www.cipd.org/en/knowledge/factsheets/selection-factsheet/) | ficha profesional |
+
+Antes de incorporar material externo se registra su fuente, fecha y licencia.

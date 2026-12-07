@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Cambio de área</title>
+<desc></desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="120" fill="#f8fafc"/>
+<rect x="18" y="20" width="204" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="120" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Tengo evidencia y lo</text>
+<text x="120" y="65" font-size="14" text-anchor="middle" fill="#0f172a">piden: transferible o</text>
+<text x="120" y="83" font-size="14" text-anchor="middle" fill="#0f172a">adaptable</text>
+<rect x="238" y="20" width="204" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="340" y="56" font-size="14" text-anchor="middle" fill="#0f172a">No tengo evidencia y lo</text>
+<text x="340" y="74" font-size="14" text-anchor="middle" fill="#0f172a">piden: por aprender</text>
+<rect x="458" y="20" width="204" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="560" y="56" font-size="14" text-anchor="middle" fill="#0f172a">Tengo evidencia y no lo</text>
+<text x="560" y="74" font-size="14" text-anchor="middle" fill="#0f172a">piden: no pertinente aquí</text>
+<rect x="678" y="20" width="204" height="80" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="780" y="56" font-size="14" text-anchor="middle" fill="#0f172a">Sin evidencia y sin</text>
+<text x="780" y="74" font-size="14" text-anchor="middle" fill="#0f172a">demanda: ignorar</text>
+</svg>

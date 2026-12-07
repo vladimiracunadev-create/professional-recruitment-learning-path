@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>B16: qué se comprueba y qué se observa en cada familia</title>
+<desc>Tabla de las ocho clases: para cada familia ocupacional, lo que se verifica antes de actuar y la conducta que se observa en la evaluación.</desc>
+<rect width="900" height="660" fill="#faf7f2"/>
+<rect x="20" y="20" width="270" height="44" rx="8" fill="#1e293b"/>
+<text x="155.0" y="48" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Familia ocupacional</text>
+<rect x="300" y="20" width="285" height="44" rx="8" fill="#1e293b"/>
+<text x="442.5" y="48" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Se comprueba antes</text>
+<rect x="595" y="20" width="285" height="44" rx="8" fill="#1e293b"/>
+<text x="737.5" y="48" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Se observa al actuar</text>
+<rect x="20" y="76" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="76" width="58" height="58" rx="8" fill="#b91c1c"/>
+<text x="49" y="111" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C01</text>
+<text x="90" y="111" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Salud y cuidado</text>
+<path d="M295 84V126M590 84V126" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="111" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Habilitación y registro</text>
+<text x="737" y="111" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Proteger, avisar y anotar</text>
+<rect x="20" y="144" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="144" width="58" height="58" rx="8" fill="#7c3aed"/>
+<text x="49" y="179" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C02</text>
+<text x="90" y="179" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Educación y niñez</text>
+<path d="M295 152V194M590 152V194" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="179" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Idoneidad e inhabilidades</text>
+<text x="737" y="179" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Resguardos y derivación</text>
+<rect x="20" y="212" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="212" width="58" height="58" rx="8" fill="#0369a1"/>
+<text x="49" y="247" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C03</text>
+<text x="90" y="247" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Comercio y contacto</text>
+<path d="M295 220V262M590 220V262" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="247" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Base de cada indicador</text>
+<text x="737" y="247" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Informar sin presionar</text>
+<rect x="20" y="280" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="280" width="58" height="58" rx="8" fill="#b45309"/>
+<text x="49" y="315" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C04</text>
+<text x="90" y="315" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Obra, mina e industria</text>
+<path d="M295 288V330M590 288V330" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="315" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Acreditaciones y permiso</text>
+<text x="737" y="315" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Detener ante riesgo grave</text>
+<rect x="20" y="348" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="348" width="58" height="58" rx="8" fill="#047857"/>
+<text x="49" y="383" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C05</text>
+<text x="90" y="383" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Administración y finanzas</text>
+<path d="M295 356V398M590 356V398" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="383" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Respaldo de cada saldo</text>
+<text x="737" y="383" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Explicar sin forzar cuadres</text>
+<rect x="20" y="416" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="416" width="58" height="58" rx="8" fill="#4338ca"/>
+<text x="49" y="451" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C06</text>
+<text x="90" y="451" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Transporte y logística</text>
+<path d="M295 424V466M590 424V466" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="451" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Clase de licencia</text>
+<text x="737" y="451" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Contar y frenar el despacho</text>
+<rect x="20" y="484" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="484" width="58" height="58" rx="8" fill="#374151"/>
+<text x="49" y="519" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C07</text>
+<text x="90" y="519" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Seguridad y emergencias</text>
+<path d="M295 492V534M590 492V534" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="519" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Autorización y credencial</text>
+<text x="737" y="519" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Observar, escalar, registrar</text>
+<rect x="20" y="552" width="860" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="552" width="58" height="58" rx="8" fill="#be185d"/>
+<text x="49" y="587" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">C08</text>
+<text x="90" y="587" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Cocina, turismo y agro</text>
+<path d="M295 560V602M590 560V602" stroke="#cbd5e1" stroke-width="2"/>
+<text x="442" y="587" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Condiciones e higiene</text>
+<text x="737" y="587" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle">Cortar peligros y consultar</text>
+<text x="450" y="640" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Una columna no compensa la otra: poder hacerlo y hacerlo bien se evalúan por separado.</text>
+</svg>

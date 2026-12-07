@@ -1,5 +1,24 @@
 # Diccionario de 40 competencias
 
+![De una competencia a su evidencia](../docs/img/competencias.svg)
+
+## Índice
+
+| | | | |
+|---|---|---|---|
+| 01 Pensamiento analítico | 02 Pensamiento crítico | 03 Creatividad | 04 Pensamiento sistémico |
+| 05 Resolución de problemas | 06 Autonomía | 07 Responsabilidad | 08 Perseverancia |
+| 09 Adaptabilidad | 10 Autoconocimiento | 11 Comunicación | 12 Escucha activa |
+| 13 Empatía | 14 Colaboración | 15 Trabajo en equipo | 16 Planificación |
+| 17 Gestión del tiempo | 18 Priorización | 19 Orientación a resultados | 20 Calidad |
+| 21 Liderazgo | 22 Delegación | 23 Negociación | 24 Toma de decisiones |
+| 25 Gestión de conflictos | 26 Autocontrol | 27 Tolerancia a la presión | 28 Resiliencia |
+| 29 Manejo de frustración | 30 Regulación emocional | 31 Innovación | 32 Aprendizaje continuo |
+| 33 Pensamiento computacional | 34 Gestión del cambio | 35 Criterio técnico | 36 Probidad |
+| 37 Confidencialidad | 38 Orientación al servicio | 39 Compromiso organizacional | 40 Gestión de riesgos |
+
+Para modelarlas y puntuarlas con evidencia, estudia [B03 · Competencias](../01-learning-path/B03/README.md).
+
 ## 01. Pensamiento analítico
 Descomponer información y reconocer relaciones.
 

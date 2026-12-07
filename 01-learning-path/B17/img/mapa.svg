@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+<title id="t">Mapa del bloque B17: casos prácticos</title>
+<desc id="d">Recorrido en serpiente: C01 a C04 entender, C05 a C09 elegir, C10, C11 y C13 hacer y aprender, con retorno a C01. C12 interrumpe cuando hay riesgo para personas.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
+<rect width="900" height="500" fill="#fbfaf7"/>
+<text x="450" y="32" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle">Un caso, de la queja a la lección</text>
+<text x="20" y="66" font-size="15" font-weight="700" fill="#1d4e89" text-anchor="start">1. Entender</text>
+<rect x="20" y="78" width="180" height="60" rx="8" fill="#e3eefb" stroke="#1d4e89" stroke-width="1.5"/><text x="110.0" y="104.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C01</text><text x="110.0" y="122.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Definir el problema</text>
+<rect x="240" y="78" width="180" height="60" rx="8" fill="#e3eefb" stroke="#1d4e89" stroke-width="1.5"/><text x="330.0" y="104.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C02</text><text x="330.0" y="122.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Leer los datos</text>
+<rect x="460" y="78" width="180" height="60" rx="8" fill="#e3eefb" stroke="#1d4e89" stroke-width="1.5"/><text x="550.0" y="104.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C03</text><text x="550.0" y="122.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Estimar</text>
+<rect x="680" y="78" width="180" height="60" rx="8" fill="#e3eefb" stroke="#1d4e89" stroke-width="1.5"/><text x="770.0" y="104.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C04</text><text x="770.0" y="122.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Causa raíz</text>
+<path d="M200 108H238" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M420 108H458" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M640 108H678" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M770 138V196" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<text x="20" y="186" font-size="15" font-weight="700" fill="#7a4b00" text-anchor="start">2. Elegir (se lee de derecha a izquierda)</text>
+<rect x="728" y="198" width="152" height="60" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/><text x="804.0" y="224.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C05</text><text x="804.0" y="242.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Alternativas</text>
+<rect x="551" y="198" width="152" height="60" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/><text x="627.0" y="224.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C06</text><text x="627.0" y="242.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Restricciones</text>
+<rect x="374" y="198" width="152" height="60" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/><text x="450.0" y="224.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C07</text><text x="450.0" y="242.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Priorización</text>
+<rect x="197" y="198" width="152" height="60" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/><text x="273.0" y="224.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C08</text><text x="273.0" y="242.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Riesgos</text>
+<rect x="20" y="198" width="152" height="60" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5"/><text x="96.0" y="224.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C09</text><text x="96.0" y="242.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Decisión</text>
+<path d="M728 228H705" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M551 228H528" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M374 228H351" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M197 228H174" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M96 258V316" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<text x="130" y="306" font-size="15" font-weight="700" fill="#1e6b3a" text-anchor="start">3. Hacer y aprender</text>
+<rect x="20" y="318" width="180" height="60" rx="8" fill="#e0f2e5" stroke="#1e6b3a" stroke-width="1.5"/><text x="110.0" y="344.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C10</text><text x="110.0" y="362.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Implementación</text>
+<rect x="240" y="318" width="180" height="60" rx="8" fill="#e0f2e5" stroke="#1e6b3a" stroke-width="1.5"/><text x="330.0" y="344.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C11</text><text x="330.0" y="362.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Validación</text>
+<rect x="460" y="318" width="180" height="60" rx="8" fill="#e0f2e5" stroke="#1e6b3a" stroke-width="1.5"/><text x="550.0" y="344.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C13</text><text x="550.0" y="362.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Lecciones</text>
+<path d="M200 348H238" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M420 348H458" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)"/>
+<path d="M640 348H884V54H110V76" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<text x="762" y="372" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">redefinir si hace falta</text>
+<rect x="150" y="410" width="600" height="70" rx="8" fill="#fde4e4" stroke="#a61b1b" stroke-width="1.5" stroke-dasharray="6 4"/><text x="450.0" y="432.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C12 · Urgencias y seguridad de las personas</text><text x="450.0" y="450.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">Si alguien puede resultar herido, se detiene el análisis:</text><text x="450.0" y="468.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">proteger, avisar, asistir lo que corresponda y registrar</text>
+</svg>

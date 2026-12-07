@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Comunicación, seguimiento y retroalimentación</title>
+<desc>Recibida → En revisión; En revisión → No continúa: aviso de cierre; En revisión → Entrevista: fecha y formato; Entrevista: fecha y formato → Pendiente: nueva fecha si se atrasa; Pendiente: nueva fecha si se atrasa → Oferta; Pendiente: nueva fecha si se atrasa → No continúa: aviso de cierre</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="412" fill="#f8fafc"/>
+<path d="M437 64L437 100" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M587 130H878V364H376" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 146L437 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 228L437 264" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 310L650 346" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M437 310L224 346" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="287" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="437" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Recibida</text>
+<rect x="287" y="102" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="437" y="129" font-size="14" text-anchor="middle" fill="#0f172a">En revisión</text>
+<rect x="287" y="184" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="437" y="211" font-size="14" text-anchor="middle" fill="#0f172a">Entrevista: fecha y formato</text>
+<rect x="287" y="266" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="437" y="293" font-size="14" text-anchor="middle" fill="#0f172a">Pendiente: nueva fecha si se atrasa</text>
+<rect x="74" y="348" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="224" y="375" font-size="14" text-anchor="middle" fill="#0f172a">No continúa: aviso de cierre</text>
+<rect x="500" y="348" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="650" y="375" font-size="14" text-anchor="middle" fill="#0f172a">Oferta</text>
+</svg>

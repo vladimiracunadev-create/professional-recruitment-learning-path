@@ -1,5 +1,7 @@
 # Alcance, ética y límites
 
+![Alcance y límites](img/etica.svg)
+
 ## Qué sí es
 - Un programa para entender procesos de selección desde ambos lados de la mesa.
 - Práctica para comunicar experiencia real con evidencia.

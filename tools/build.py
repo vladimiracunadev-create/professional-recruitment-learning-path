@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,6 +68,121 @@ def render_class(path, previous, following, sources):
     return "\n".join(lines + ["", "---", "", " · ".join(nav), ""])
 
 
+GUIDE = ("<!-- guía: inicio -->", "<!-- guía: fin -->")
+
+
+def glossary():
+    """Términos de sources/glosario/*.json agrupados sin distinguir mayúsculas."""
+    terms = {}
+    for path in sorted((ROOT / "sources" / "glosario").glob("*.json")):
+        for item in json.loads(path.read_text(encoding="utf-8")):
+            entry = terms.setdefault(item["termino"].strip().casefold(),
+                                     {"termino": item["termino"].strip(), "definicion": item["definicion"].strip(), "clases": []})
+            if item["clase"] not in entry["clases"]:
+                entry["clases"].append(item["clase"])
+    return terms
+
+
+def render_glossary():
+    def plain(text):
+        return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().casefold()
+
+    entries = sorted(glossary().values(), key=lambda e: plain(e["termino"]))
+    letters = {}
+    for e in entries:
+        letters.setdefault((plain(e["termino"])[:1] or "#").upper(), []).append(e)
+    lines = ["# Glosario de términos", "",
+             f"{len(entries)} términos usados en el programa, con la clase donde se desarrollan. "
+             "Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.", "",
+             "![Cómo usar el glosario](img/glosario.svg)", "",
+             " · ".join(f"[{letter}](#{letter.lower()})" for letter in letters), ""]
+    for letter, items in letters.items():
+        lines += [f"## {letter}", ""]
+        for e in items:
+            links = ", ".join(f"[{c}](../01-learning-path/{c[:3]}/{c}.md)" for c in e["clases"])
+            lines += [f"**{e['termino']}** — {e['definicion']} _Ver {links}._", ""]
+    return chr(10).join(lines)
+
+
+def render_block(block, rows, written, names, stage, sources):
+    """Índice de bloque: conserva la guía escrita a mano entre las marcas y genera el resto."""
+    path = PATH / block / "README.md"
+    old = path.read_text(encoding="utf-8") if path.exists() else ""
+    guide = old.split(GUIDE[0], 1)[1].split(GUIDE[1], 1)[0].strip() if GUIDE[0] in old else ""
+    ids = [cid for cid in rows if cid.startswith(block + "-")]
+    order = list(names)
+    at = order.index(block)
+    lines = [f"# {block} — {names[block]}", "",
+             f"**Etapa {stage}** · {len(ids)} clases, de lo básico a lo avanzado.", "",
+             GUIDE[0], "", guide, "", GUIDE[1], "",
+             "## Índice de clases", "", "| Clase | Tema |", "|---|---|"]
+    for cid in ids:
+        title = title_of(written[cid]).split("— ", 1)[1]
+        lines.append(f"| [{cid}]({cid}.md) | {title} |")
+    found = re.search(r"<!-- fuentes: (.+?) -->", guide)
+    if found:
+        lines += ["", "## Fuentes del bloque", ""]
+        lines += [f"- {sources['fuentes'][k]['cita']} <{sources['fuentes'][k]['url']}>"
+                  for k in (k.strip() for k in found.group(1).split(","))]
+        lines += ["", "Cada clase tiene además su propia sección de fuentes."]
+    nav = [f"[← {order[at - 1]}](../{order[at - 1]}/README.md)" if at else "Primer bloque",
+           "[Malla](../README.md)", "[Glosario](../../docs/GLOSARIO.md)",
+           f"[{order[at + 1]} →](../{order[at + 1]}/README.md)" if at + 1 < len(order) else "Último bloque"]
+    return chr(10).join(lines + ["", "---", "", " · ".join(nav), ""])
+
+
+ROUTE_MARKS = ("<!-- rutas: inicio -->", "<!-- rutas: fin -->")
+
+
+def slug(text):
+    """Ancla como la genera GitHub para un encabezado."""
+    return re.sub(r"[^\w\- ]", "", text.lower()).replace(" ", "-")
+
+
+def route_blocks(route):
+    return sorted({c[:3] for _, ids in route["fases"] for c in ids})
+
+
+def render_routes(routes, rows):
+    """docs/RUTAS.md: cada ruta con para quién es, fases, clases y señal de avance."""
+    groups = {}
+    for r in routes:
+        groups.setdefault(r["grupo"], []).append(r)
+    lines = ["# Rutas según tu situación o tu rol", "",
+             f"{len(routes)} recorridos que reutilizan las mismas clases: no son cursos separados. Elige el más cercano, "
+             "haz sus tres fases en orden y vuelve a los fundamentos cuando algo no se entienda. "
+             "Puedes combinar dos rutas.", "", "![Cómo elegir una ruta](img/rutas.svg)", ""]
+    for group, items in groups.items():
+        lines += [f"## {group}", ""]
+        for r in items:
+            lines += [f"### {r['icono']} {r['nombre']}", "", f"**Para quién:** {r['para']}", "",
+                      f"**Error que conviene evitar:** {r['riesgo']}", "",
+                      "| Fase | Clases, en orden |", "|---|---|"]
+            for n, (phase, ids) in enumerate(r["fases"], 1):
+                links = " · ".join(f"[{c} {rows[c]['clase']}](../01-learning-path/{c[:3]}/{c}.md)" for c in ids)
+                lines.append(f"| {n}. {phase} | {links} |")
+            blocks = " · ".join(f"[{b}](../01-learning-path/{b}/README.md)" for b in route_blocks(r))
+            lines += ["", f"**Entregable:** {r['resultado']}", "", f"**Señal de que avanzaste:** {r['listo']}", "",
+                      f"**Para profundizar, bloques completos:** {blocks}", ""]
+    lines += ["---", "", "[← Portada](../README.md) · [Glosario](GLOSARIO.md) · [Malla](../01-learning-path/README.md)", ""]
+    return chr(10).join(lines)
+
+
+def route_summary(routes):
+    """Tabla resumida que se inserta en el README principal."""
+    lines, group = [], None
+    for r in routes:
+        if r["grupo"] != group:
+            group = r["grupo"]
+            lines += ["", f"### {group}", "", "| Si tu situación o rol es… | Empieza por | Bloques | Deberías poder mostrar |",
+                      "|---|---|---|---|"]
+        first = r["fases"][0][1][0]
+        link = f"docs/RUTAS.md#{slug(r['icono'] + ' ' + r['nombre'])}"
+        blocks = " · ".join(f"[{b}](01-learning-path/{b}/README.md)" for b in route_blocks(r))
+        lines.append(f"| {r['icono']} [**{r['nombre']}**]({link}) | [{first}](01-learning-path/{first[:3]}/{first}.md) | {blocks} | {r['resultado']} |")
+    return chr(10).join(lines)
+
+
 def outputs():
     """Devuelve {ruta: contenido} de todo lo generado."""
     rows, names = curriculum()
@@ -79,32 +195,21 @@ def outputs():
             out[f] = render_class(f, files[i - 1] if i else None,
                                   files[i + 1] if i + 1 < len(files) else None, sources)
     written = {p.stem: p for p in developed}
-    done, partial = set(), set()
-    for block, name in names.items():
-        ids = [cid for cid in rows if cid.startswith(block + "-")]
-        count = sum(cid in written for cid in ids)
-        if count == len(ids):
-            done.add(block)
-            state = f"**Estado: desarrollado** · {count} clases, de lo básico a lo avanzado."
-        else:
-            if count:
-                partial.add(block)
-            state = (f"**Estado: en construcción** · {count} de {len(ids)} clases desarrolladas. "
-                     "Las marcadas 🚧 tienen tema y objetivo, sin desarrollo todavía.")
-        index = [f"# {block} — {name}", "", state, "", "| Clase | Tema | Estado |", "|---|---|---|"]
-        for cid in ids:
-            if cid in written:
-                index.append(f"| [{cid}]({cid}.md) | {title_of(written[cid]).split('— ', 1)[1]} | ✅ |")
-            else:
-                index.append(f"| {cid} | {rows[cid]['clase']}. {rows[cid]['aporte'].rstrip('.')}. | 🚧 |")
-        out[PATH / block / "README.md"] = "\n".join(index + ["", "[← Malla](../README.md)", ""])
+    done = {block for block in names if all(cid in written for cid in rows if cid.startswith(block + "-"))}
+    stage_of = {block: stage for stage, blocks in STAGES for block in blocks}
+    for block in names:
+        out[PATH / block / "README.md"] = render_block(block, rows, written, names, stage_of[block], sources)
+    out[ROOT / "docs" / "GLOSARIO.md"] = render_glossary()
+    routes = load_json("tools/rutas.json")
+    out[ROOT / "docs" / "RUTAS.md"] = render_routes(routes, rows)
 
     index = ["# Malla curricular", "",
              f"{len(names)} bloques · {len(rows)} clases ordenadas en {len(STAGES)} etapas. "
-             "El número del bloque es su identificador; la etapa indica el orden recomendado.", ""]
+             "El número del bloque es su identificador; la etapa indica el orden recomendado.", "",
+             "![El programa en 8 etapas](../docs/img/programa.svg)", ""]
     for stage, blocks in STAGES:
-        index += [f"## Etapa {stage}", "", "| Bloque | Tema | Estado |", "|---|---|---|"]
-        index += [f"| [{b}]({b}/README.md) | {names[b]} | {'✅ desarrollado' if b in done else '🟡 parcial' if b in partial else '🚧 itinerario'} |"
+        index += [f"## Etapa {stage}", "", "| Bloque | Tema | Clases |", "|---|---|---:|"]
+        index += [f"| [{b}]({b}/README.md) | {names[b]} | {sum(c.startswith(b + '-') for c in rows)} |"
                   for b in blocks]
         index.append("")
     out[PATH / "README.md"] = "\n".join(index)
@@ -112,14 +217,16 @@ def outputs():
     words = sum(len(out[p].split()) for p in developed)
     out[ROOT / "STATUS.md"] = "\n".join([
         "# Estado verificable", "", "Generado por `tools/build.py`. No editar a mano.", "",
+        "![De dónde sale cada página](docs/img/generacion.svg)", "",
         "| Indicador | Valor |", "|---|---|",
         f"| Bloques en la malla | {len(names)} |",
         f"| Clases en la malla | {len(rows)} |",
-        f"| Clases desarrolladas | {len(developed)} |",
-        f"| Clases pendientes | {len(rows) - len(developed)} |",
-        f"| Palabras en clases desarrolladas | {words} |",
+        f"| Palabras en las clases | {words} |",
+        f"| Términos en el glosario | {len(glossary())} |",
+        f"| Rutas por situación o rol | {len(load_json('tools/rutas.json'))} |",
         f"| Fuentes registradas | {len(sources['fuentes'])} |", ""])
-    full = ["# Currículo completo", "", f"{len(rows)} clases. ✅ desarrollada · 🚧 itinerario.", ""]
+    full = ["# Currículo completo", "", f"{len(rows)} clases en orden de estudio.", "",
+            "![El programa en 8 etapas](docs/img/programa.svg)", ""]
     for stage, blocks in STAGES:
         full += [f"## Etapa {stage}", ""]
         for block in blocks:
@@ -128,7 +235,7 @@ def outputs():
                 if cid.split("-")[0] != block:
                     continue
                 target = f"01-learning-path/{block}/" + (f"{cid}.md" if cid in written else "README.md")
-                full.append(f"- {'✅' if cid in written else '🚧'} [{cid} · {row['clase']}]({target})")
+                full.append(f"- [{cid} · {row['clase']}]({target})")
             full.append("")
     table = "\n".join(["id,bloque,clase"] + [
         ",".join(f'"{v}"' if "," in v else v for v in (r["id"], r["bloque"], r["clase"])) for r in rows.values()])
@@ -141,26 +248,24 @@ def outputs():
                "**Estado de la verificación:** se comprobaron datos bibliográficos (principalmente en Crossref). "
                "No se leyó el texto completo de todas las obras: lo que cada clase atribuye a una fuente "
                "está pendiente de revisión experta.", "",
+               "![De la fuente a la clase](docs/img/fuentes.svg)", "",
                "| Id | Referencia | Enlace |", "|---|---|---|"]
     catalog += [f"| `{k}` | {v['cita']} | [abrir]({v['url']}) |" for k, v in sorted(sources["fuentes"].items())]
     out[ROOT / "SOURCES.md"] = "\n".join(catalog + [""])
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    readme = re.sub(r"desarrolladas-\d+-", f"desarrolladas-{len(developed)}-", readme)
+    readme = re.sub(r"clases-\d+-", f"clases-{len(developed)}-", readme)
     miles = f"{words:,}".replace(",", ".")
-    note = (f"> **En construcción.** {len(developed)} de {len(rows)} clases desarrolladas ({miles} palabras); "
-            f"{len(done)} de {len(names)} bloques completos. "
-            "Las demás tienen tema y objetivo, sin desarrollo todavía.")
-    if len(developed) == len(rows):
-        note = (f"> **Completo.** {len(developed)} clases desarrolladas, {miles} palabras. "
-                "Falta la [revisión experta](docs/REVISION_PENDIENTE.md).")
-    readme = re.sub(r"\d+ ya desarrolladas", f"{len(developed)} ya desarrolladas", readme)
-    readme = re.sub(r"\d+ de \d+ desarrolladas;", f"{len(developed)} de {len(rows)} desarrolladas;", readme)
+    note = (f"> **{len(rows)} clases · {miles} palabras.** Redactado por completo; "
+            "[qué se verificó y qué no](docs/REVISION_PENDIENTE.md).")
+    readme = re.sub(r"(\| 📖 términos de glosario \| )[^|]*( \|)", rf"\g<1>{len(glossary())}\g<2>", readme)
     for block in names:
-        ids = [cid for cid in rows if cid.startswith(block + "-")]
-        count = sum(cid in written for cid in ids)
-        readme = re.sub(rf"(?m)^(\| \[{block}\]\([^)]*\) \|[^|]*\| )\d+ de \d+( \|)",
-                        rf"\g<1>{count} de {len(ids)}\g<2>", readme)
-    out[ROOT / "README.md"] = re.sub(r"> \*\*(En construcción|Completo)\.\*\*.*", note, readme)
+        count = sum(cid.startswith(block + "-") for cid in rows)
+        readme = re.sub(rf"(?m)^(\| \[{block}\]\([^)]*\) \|[^|]*\| )[^|]*?( \|)",
+                        rf"\g<1>[{count} · C01–C{count:02d}]({'01-learning-path/' + block}/README.md#índice-de-clases)\g<2>", readme)
+    readme = readme.replace("| Bloque | Tema | Desarrolladas | Foco |", "| Bloque | Tema | Clases | Foco |")
+    head, rest = readme.split(ROUTE_MARKS[0], 1)
+    readme = head + ROUTE_MARKS[0] + chr(10) + route_summary(routes) + chr(10) * 2 + ROUTE_MARKS[1] + rest.split(ROUTE_MARKS[1], 1)[1]
+    out[ROOT / "README.md"] = re.sub(r"> \*\*(Completo\.|\d+ clases ·)[^\n]*", note, readme)
     return out
 
 

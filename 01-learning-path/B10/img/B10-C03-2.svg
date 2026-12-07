@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Comunicación no verbal</title>
+<desc>Observo → ¿Qué más podría explicarlo?; ¿Qué más podría explicarlo? → ¿Importa para el cargo?; ¿Importa para el cargo? → No lo registro (no); ¿Importa para el cargo? → Pregunto o evalúo la tarea (sí)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="196" fill="#f8fafc"/>
+<path d="M118 95L266 95" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M375 95L523 95" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M632 95L780 42" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M632 95L780 130" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="10" y="73" width="108" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="64" y="100" font-size="14" text-anchor="middle" fill="#0f172a">Observo</text>
+<rect x="268" y="55" width="108" height="80" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="321" y="82" font-size="14" text-anchor="middle" fill="#0f172a">¿Qué más</text>
+<text x="321" y="100" font-size="14" text-anchor="middle" fill="#0f172a">podría</text>
+<text x="321" y="118" font-size="14" text-anchor="middle" fill="#0f172a">explicarlo?</text>
+<rect x="525" y="64" width="108" height="62" rx="22" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="579" y="91" font-size="14" text-anchor="middle" fill="#0f172a">¿Importa para</text>
+<text x="579" y="109" font-size="14" text-anchor="middle" fill="#0f172a">el cargo?</text>
+<rect x="782" y="20" width="108" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="836" y="47" font-size="14" text-anchor="middle" fill="#0f172a">No lo registro</text>
+<rect x="782" y="90" width="108" height="80" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="836" y="117" font-size="14" text-anchor="middle" fill="#0f172a">Pregunto o</text>
+<text x="836" y="135" font-size="14" text-anchor="middle" fill="#0f172a">evalúo la</text>
+<text x="836" y="153" font-size="14" text-anchor="middle" fill="#0f172a">tarea</text>
+<rect x="706" y="54" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="718" y="69" font-size="13" text-anchor="middle" fill="#334155">no</text>
+<rect x="706" y="105" width="24" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="718" y="120" font-size="13" text-anchor="middle" fill="#334155">sí</text>
+</svg>

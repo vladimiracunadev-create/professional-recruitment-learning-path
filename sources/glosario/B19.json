@@ -1,0 +1,97 @@
+[
+ {
+  "termino": "Comité de selección municipal",
+  "definicion": "Órgano que prepara y realiza el concurso en una municipalidad.",
+  "clase": "B19-C01"
+ },
+ {
+  "termino": "Postulante idóneo municipal",
+  "definicion": "Quien alcanza el puntaje mínimo fijado para el concurso.",
+  "clase": "B19-C01"
+ },
+ {
+  "termino": "Entidad administradora",
+  "definicion": "Municipalidad o institución privada sin fines de lucro que administra la atención primaria.",
+  "clase": "B19-C02"
+ },
+ {
+  "termino": "Dotación en salud primaria",
+  "definicion": "Total de horas semanales de trabajo que la entidad requiere.",
+  "clase": "B19-C02"
+ },
+ {
+  "termino": "Categoría funcionaria",
+  "definicion": "Una de las seis clases en que la Ley 19.378 ordena al personal.",
+  "clase": "B19-C02"
+ },
+ {
+  "termino": "Comisión de concursos",
+  "definicion": "Órgano de salud primaria que recibe antecedentes y emite un informe fundado.",
+  "clase": "B19-C02"
+ },
+ {
+  "termino": "Etapa de Destinación y Formación",
+  "definicion": "Primera etapa de la carrera de la Ley 19.664, con empleos a contrata.",
+  "clase": "B19-C03"
+ },
+ {
+  "termino": "Etapa de Planta Superior",
+  "definicion": "Etapa con tres niveles a la que se ingresa por concurso como titular.",
+  "clase": "B19-C03"
+ },
+ {
+  "termino": "Cupo financiero",
+  "definicion": "Disponibilidad para pagar el nivel alcanzado; no basta con aprobar la acreditación.",
+  "clase": "B19-C03"
+ },
+ {
+  "termino": "Titular docente",
+  "definicion": "Profesional de la educación incorporado previo concurso público de antecedentes.",
+  "clase": "B19-C04"
+ },
+ {
+  "termino": "Comisión calificadora",
+  "definicion": "Órgano que interviene en los concursos docentes.",
+  "clase": "B19-C04"
+ },
+ {
+  "termino": "Tramo docente",
+  "definicion": "Etapa del desarrollo profesional docente; no es un cargo ni una jerarquía.",
+  "clase": "B19-C04"
+ },
+ {
+  "termino": "Servicio Local de Educación Pública",
+  "definicion": "Organismo del que dependen los establecimientos públicos traspasados.",
+  "clase": "B19-C05"
+ },
+ {
+  "termino": "Idoneidad psicológica",
+  "definicion": "Acreditación previa al contrato sobre la aptitud para relacionarse con menores.",
+  "clase": "B19-C05"
+ },
+ {
+  "termino": "Carrera académica",
+  "definicion": "Sistema universitario de ingreso, jerarquía, permanencia, promoción y cese.",
+  "clase": "B19-C06"
+ },
+ {
+  "termino": "Jerarquía académica",
+  "definicion": "Posición dentro de la carrera académica; no es un grado académico.",
+  "clase": "B19-C06"
+ },
+ {
+  "termino": "Concurso de oposición",
+  "definicion": "Concurso que agrega a los antecedentes una entrevista o actividad académica pública.",
+  "clase": "B19-C06"
+ },
+ {
+  "termino": "Etapa eliminatoria",
+  "definicion": "Etapa que, si no se aprueba, pone fin al proceso.",
+  "clase": "B19-C07"
+ },
+ {
+  "termino": "Orden de mérito",
+  "definicion": "Lista ordenada por rendimiento, que importa cuando hay más personas aptas que cupos.",
+  "clase": "B19-C07"
+ }
+]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 304" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: CIT (técnica de incidentes críticos)</title>
+<desc>¿Qué necesito? → CIT (Saber qué importa en un trabajo); ¿Qué necesito? → BEI (Evidencia profunda de una persona); ¿Qué necesito? → ¿Opinión o hecho? (Responder); ¿Opinión o hecho? → PREP (Opinión); ¿Opinión o hecho? → STAR, STAR-L, CAR, PAR, SOAR o SAR (Hecho); ¿Qué necesito? → 5W2H (No omitir datos)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="304" fill="#f8fafc"/>
+<path d="M450 64L120 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 64L340 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 64L560 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M560 174L230 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M560 174L670 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 64L780 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="22" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">¿Qué necesito?</text>
+<rect x="18" y="130" width="204" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="120" y="157" font-size="14" text-anchor="middle" fill="#0f172a">CIT</text>
+<rect x="238" y="130" width="204" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="340" y="157" font-size="14" text-anchor="middle" fill="#0f172a">BEI</text>
+<rect x="458" y="130" width="204" height="44" rx="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="560" y="157" font-size="14" text-anchor="middle" fill="#0f172a">¿Opinión o hecho?</text>
+<rect x="678" y="130" width="204" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="780" y="157" font-size="14" text-anchor="middle" fill="#0f172a">5W2H</text>
+<rect x="80" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="267" font-size="14" text-anchor="middle" fill="#0f172a">PREP</text>
+<rect x="520" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="670" y="267" font-size="14" text-anchor="middle" fill="#0f172a">STAR, STAR-L, CAR, PAR, SOAR o SAR</text>
+<rect x="182" y="82" width="154" height="38" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="259" y="97" font-size="13" text-anchor="middle" fill="#334155">Saber qué importa en</text>
+<text x="259" y="114" font-size="13" text-anchor="middle" fill="#334155">un trabajo</text>
+<rect x="306" y="82" width="161" height="38" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="386" y="97" font-size="13" text-anchor="middle" fill="#334155">Evidencia profunda de</text>
+<text x="386" y="114" font-size="13" text-anchor="middle" fill="#334155">una persona</text>
+<rect x="476" y="91" width="75" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="514" y="106" font-size="13" text-anchor="middle" fill="#334155">Responder</text>
+<rect x="338" y="201" width="60" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="369" y="216" font-size="13" text-anchor="middle" fill="#334155">Opinión</text>
+<rect x="601" y="201" width="46" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="624" y="216" font-size="13" text-anchor="middle" fill="#334155">Hecho</text>
+<rect x="582" y="91" width="118" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="641" y="106" font-size="13" text-anchor="middle" fill="#334155">No omitir datos</text>
+</svg>

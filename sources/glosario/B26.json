@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Muestra de trabajo",
+    "definicion": "Pieza o ejercicio que permite observar cómo haces una tarea.",
+    "clase": "B26-C01"
+  },
+  {
+    "termino": "Plan de práctica",
+    "definicion": "Documento que dice qué se aprenderá y hará en la práctica y cómo se evaluará.",
+    "clase": "B26-C02"
+  },
+  {
+    "termino": "Jornada parcial",
+    "definicion": "En Chile, jornada no superior a 30 horas semanales.",
+    "clase": "B26-C03"
+  },
+  {
+    "termino": "Colocación",
+    "definicion": "Egresados de un programa con empleo, según una definición y un plazo que deben declararse.",
+    "clase": "B26-C04"
+  },
+  {
+    "termino": "Competencia transferible",
+    "definicion": "Algo que sabes hacer y puede aplicarse en otro contexto, tras comparar las tareas.",
+    "clase": "B26-C05"
+  },
+  {
+    "termino": "Proyecto verificable",
+    "definicion": "Pieza que permite a otra persona comprobar lo que afirmas saber hacer.",
+    "clase": "B26-C06"
+  },
+  {
+    "termino": "Reserva",
+    "definicion": "Decidir no entregar un detalle, sin falsear los hechos.",
+    "clase": "B26-C07"
+  },
+  {
+    "termino": "Vigencia",
+    "definicion": "Grado en que un conocimiento, permiso o logro sigue siendo aplicable hoy.",
+    "clase": "B26-C08"
+  },
+  {
+    "termino": "Línea de servicio",
+    "definicion": "Grupo de encargos independientes que resuelven un mismo tipo de problema.",
+    "clase": "B26-C09"
+  },
+  {
+    "termino": "Causal",
+    "definicion": "Motivo legal que el empleador invoca al despedir; no es una verdad demostrada.",
+    "clase": "B26-C10"
+  },
+  {
+    "termino": "Pista financiera",
+    "definicion": "Meses que alcanzan los recursos con un nivel de gasto dado.",
+    "clase": "B26-C11"
+  },
+  {
+    "termino": "Trabajo puente",
+    "definicion": "Ingreso temporal que sostiene una búsqueda sin implicar renuncia al oficio.",
+    "clase": "B26-C11"
+  },
+  {
+    "termino": "Preparación para otro nivel",
+    "definicion": "Evidencia de que puedes asumir las exigencias del cargo siguiente, distinta del desempeño actual.",
+    "clase": "B26-C12"
+  },
+  {
+    "termino": "Apostilla",
+    "definicion": "Certificación que reemplaza la legalización de documentos entre países parte del convenio; no reconoce títulos.",
+    "clase": "B26-C13"
+  },
+  {
+    "termino": "Permanencia transitoria",
+    "definicion": "Estadía en Chile que, como regla, no permite actividades remuneradas.",
+    "clase": "B26-C14"
+  },
+  {
+    "termino": "Revelación parcial",
+    "definicion": "Contar la barrera o el apoyo requerido sin explicar su causa.",
+    "clase": "B26-C15"
+  },
+  {
+    "termino": "Omisión de antecedentes",
+    "definicion": "La anotación no aparece en ciertos certificados, sin quedar borrada.",
+    "clase": "B26-C16"
+  },
+  {
+    "termino": "Inhabilidad",
+    "definicion": "Prohibición de ejercer una función, impuesta o prevista por ley.",
+    "clase": "B26-C16"
+  },
+  {
+    "termino": "Pensión Garantizada Universal (PGU)",
+    "definicion": "Beneficio estatal con requisitos de edad, focalización y residencia.",
+    "clase": "B26-C17"
+  },
+  {
+    "termino": "Meta de conducta",
+    "definicion": "Acción que controlas, a diferencia de un resultado que depende en parte de terceros.",
+    "clase": "B26-C18"
+  }
+]

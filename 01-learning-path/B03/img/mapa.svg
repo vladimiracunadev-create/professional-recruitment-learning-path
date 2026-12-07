@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 722" role="img" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">
+<title>Mapa del bloque B03: de la definición al mapa del cargo</title>
+<desc>C01 se abre en C02, C03 y C04; convergen en C05, C06 y C07 con apoyo de C08; siguen C09, C10 y C11 y todo se integra en C12.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
+<rect width="900" height="722" fill="#f7f9fb"/>
+<rect x="330" y="24" width="240" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
+<text x="450.0" y="50.0" text-anchor="middle" font-weight="bold">C01</text>
+<text x="450.0" y="70.0" text-anchor="middle">Qué es una competencia</text>
+<rect x="60" y="134" width="210" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="165.0" y="160.0" text-anchor="middle" font-weight="bold">C02</text>
+<text x="165.0" y="180.0" text-anchor="middle">Técnicas</text>
+<path d="M450 86L165 132" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M165 196L450 244" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="345" y="134" width="210" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="450.0" y="160.0" text-anchor="middle" font-weight="bold">C03</text>
+<text x="450.0" y="180.0" text-anchor="middle">Conductuales</text>
+<path d="M450 86L450 132" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M450 196L450 244" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="134" width="210" height="62" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.6"/>
+<text x="735.0" y="160.0" text-anchor="middle" font-weight="bold">C04</text>
+<text x="735.0" y="180.0" text-anchor="middle">Básicas y digitales</text>
+<path d="M450 86L735 132" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M735 196L450 244" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="246" width="240" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="450.0" y="272.0" text-anchor="middle" font-weight="bold">C05</text>
+<text x="450.0" y="292.0" text-anchor="middle">Indicadores observables</text>
+<path d="M450 308V334" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="336" width="240" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="450.0" y="362.0" text-anchor="middle" font-weight="bold">C06</text>
+<text x="450.0" y="382.0" text-anchor="middle">Niveles de dominio</text>
+<path d="M450 398V424" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="426" width="240" height="62" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.6"/>
+<text x="450.0" y="452.0" text-anchor="middle" font-weight="bold">C07</text>
+<text x="450.0" y="472.0" text-anchor="middle">Rúbricas</text>
+<rect x="660" y="336" width="200" height="62" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="760.0" y="362.0" text-anchor="middle" font-weight="bold">C08</text>
+<text x="760.0" y="382.0" text-anchor="middle">Diccionario</text>
+<path d="M660 367H572" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="760" y="424" text-anchor="middle">nombres compartidos</text>
+<text x="40" y="360" text-anchor="start">De las palabras</text>
+<text x="40" y="382" text-anchor="start">a algo puntuable</text>
+<path d="M450 488V510H165V532" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="534" width="210" height="62" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.6"/>
+<text x="165.0" y="560.0" text-anchor="middle" font-weight="bold">C09</text>
+<text x="165.0" y="580.0" text-anchor="middle">Evidencias</text>
+<rect x="345" y="534" width="210" height="62" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.6"/>
+<text x="450.0" y="560.0" text-anchor="middle" font-weight="bold">C10</text>
+<text x="450.0" y="580.0" text-anchor="middle">Brechas</text>
+<rect x="630" y="534" width="210" height="62" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.6"/>
+<text x="735.0" y="560.0" text-anchor="middle" font-weight="bold">C11</text>
+<text x="735.0" y="580.0" text-anchor="middle">Potencial y aprendizaje</text>
+<path d="M270 565H343" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M555 565H628" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M165 596V634" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M450 596V634" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<path d="M735 596V634" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="636" width="780" height="66" rx="8" fill="#ece7f8" stroke="#5b4b8a" stroke-width="1.6"/>
+<text x="450.0" y="664.0" text-anchor="middle" font-weight="bold">C12 · Mapa del cargo</text>
+<text x="450.0" y="684.0" text-anchor="middle">cada requisito conectado con una tarea, una evidencia y una decisión</text>
+</svg>

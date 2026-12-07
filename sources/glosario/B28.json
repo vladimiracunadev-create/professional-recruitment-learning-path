@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Solicitud de contratación",
+    "definicion": "Documento interno que justifica abrir un cargo y fija presupuesto, criterios y condiciones. No es el aviso.",
+    "clase": "B28-C01"
+  },
+  {
+    "termino": "Capacidad",
+    "definicion": "Horas realmente disponibles para el trabajo del equipo, que no equivalen a las horas de contrato.",
+    "clase": "B28-C01"
+  },
+  {
+    "termino": "Brecha de capacidad",
+    "definicion": "Demanda de trabajo menos capacidad en un periodo; puede ser permanente, transitoria o eliminable.",
+    "clase": "B28-C01"
+  },
+  {
+    "termino": "Rediseño del trabajo",
+    "definicion": "Cambiar qué se hace, cómo o en qué orden, como alternativa a sumar personas.",
+    "clase": "B28-C01"
+  },
+  {
+    "termino": "Propuesta de empleo",
+    "definicion": "Conjunto de trabajo y condiciones que la organización ofrece y que debe sostenerse del aviso a la oferta.",
+    "clase": "B28-C02"
+  },
+  {
+    "termino": "Requisito excluyente",
+    "definicion": "Condición sin la cual no se puede hacer lo esencial del puesto; una preferencia no lo es.",
+    "clase": "B28-C02"
+  },
+  {
+    "termino": "Lenguaje claro",
+    "definicion": "Texto que el público previsto entiende y puede usar a la primera, sin perder información.",
+    "clase": "B28-C02"
+  },
+  {
+    "termino": "Búsqueda activa",
+    "definicion": "Identificar y contactar a posibles interesados, sin que eso equivalga a evaluarlos.",
+    "clase": "B28-C03"
+  },
+  {
+    "termino": "Precisión de una búsqueda",
+    "definicion": "Parte de los resultados de una consulta que realmente sirve.",
+    "clase": "B28-C03"
+  },
+  {
+    "termino": "Cobertura de una búsqueda",
+    "definicion": "Parte de las personas pertinentes que llega a aparecer en los resultados.",
+    "clase": "B28-C03"
+  },
+  {
+    "termino": "Lista de exclusión",
+    "definicion": "Constancia mínima de quienes pidieron no ser contactados.",
+    "clase": "B28-C03"
+  },
+  {
+    "termino": "Tasa de abandono",
+    "definicion": "Quienes dejan el proceso en un paso divididos por quienes podían continuar en él.",
+    "clase": "B28-C04"
+  },
+  {
+    "termino": "Hito de candidatura",
+    "definicion": "Momento definido que exige una acción y un mensaje, con responsable y plazo.",
+    "clase": "B28-C04"
+  },
+  {
+    "termino": "Plan de sucesión",
+    "definicion": "Preparación anticipada del relevo de puestos críticos, sin convertirla en una lista de herederos.",
+    "clase": "B28-C05"
+  },
+  {
+    "termino": "Movimiento lateral",
+    "definicion": "Cambio de funciones o de equipo a un nivel parecido de responsabilidad.",
+    "clase": "B28-C05"
+  },
+  {
+    "termino": "Base de talentos",
+    "definicion": "Registro de personas que autorizan ser contactadas para vacantes futuras, con finalidad y vigencia.",
+    "clase": "B28-C06"
+  },
+  {
+    "termino": "Dato caduco",
+    "definicion": "Dato que perdió actualidad según la definición legal, no simplemente un dato antiguo.",
+    "clase": "B28-C06"
+  },
+  {
+    "termino": "Hoja de encargo",
+    "definicion": "Acuerdo escrito con un tercero sobre entregables, criterios, plazos, prohibiciones y datos.",
+    "clase": "B28-C07"
+  },
+  {
+    "termino": "Servicios transitorios",
+    "definicion": "Figura en que una empresa contrata a la persona y la pone a disposición de otra.",
+    "clase": "B28-C07"
+  },
+  {
+    "termino": "Plazo de cobertura",
+    "definicion": "Días desde que se aprueba la vacante hasta que la oferta es aceptada, según la convención del curso.",
+    "clase": "B28-C08"
+  },
+  {
+    "termino": "Calidad de contratación",
+    "definicion": "Resultado observado después del ingreso, contrastado con criterios definidos antes.",
+    "clase": "B28-C08"
+  }
+]

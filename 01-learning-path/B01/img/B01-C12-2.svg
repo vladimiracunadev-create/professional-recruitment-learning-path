@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Cuando el proceso cambia: congelamiento, desierto, reapertura y oferta retirada</title>
+<desc>Hecho que altera el proceso → Cambia la necesidad o el presupuesto; Hecho que altera el proceso → La evaluación no produce elegible; Hecho que altera el proceso → Cae una oferta o un ingreso; Cambia la necesidad o el presupuesto → Congelar, cancelar o rediseñar; La evaluación no produce elegible → Desierto y revisar la búsqueda; Cae una oferta o un ingreso → Revisar compromisos antes de actuar</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="248" fill="#f8fafc"/>
+<path d="M450 64L157 100" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 64L450 100" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 64L743 100" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M157 146L157 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 146L450 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M743 146L743 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Hecho que altera el proceso</text>
+<rect x="18" y="102" width="277" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="157" y="129" font-size="14" text-anchor="middle" fill="#0f172a">Cambia la necesidad o el presupuesto</text>
+<rect x="311" y="102" width="277" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="129" font-size="14" text-anchor="middle" fill="#0f172a">La evaluación no produce elegible</text>
+<rect x="605" y="102" width="277" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="743" y="129" font-size="14" text-anchor="middle" fill="#0f172a">Cae una oferta o un ingreso</text>
+<rect x="18" y="184" width="277" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="157" y="211" font-size="14" text-anchor="middle" fill="#0f172a">Congelar, cancelar o rediseñar</text>
+<rect x="311" y="184" width="277" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="450" y="211" font-size="14" text-anchor="middle" fill="#0f172a">Desierto y revisar la búsqueda</text>
+<rect x="605" y="184" width="277" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="743" y="211" font-size="14" text-anchor="middle" fill="#0f172a">Revisar compromisos antes de actuar</text>
+</svg>

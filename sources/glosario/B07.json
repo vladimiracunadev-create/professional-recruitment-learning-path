@@ -1,0 +1,117 @@
+[
+  {
+    "termino": "Foco de búsqueda",
+    "definicion": "Conjunto de oportunidades que se perseguirán durante un período, definido y revisable.",
+    "clase": "B07-C01"
+  },
+  {
+    "termino": "Criterio de salida",
+    "definicion": "Regla escrita de antemano para mantener, ajustar o abandonar un foco.",
+    "clase": "B07-C01"
+  },
+  {
+    "termino": "Demanda observada",
+    "definicion": "Vacantes visibles en los lugares revisados, que no son toda la demanda existente.",
+    "clase": "B07-C02"
+  },
+  {
+    "termino": "Sesgo de cobertura",
+    "definicion": "Parte del mercado que el método de búsqueda no alcanza a ver.",
+    "clase": "B07-C02"
+  },
+  {
+    "termino": "Propuesta de valor",
+    "definicion": "Afirmación breve que une un problema del empleador, evidencia propia y su alcance.",
+    "clase": "B07-C03"
+  },
+  {
+    "termino": "Ancla de puntuación",
+    "definicion": "Descripción de lo que significa cada nota de un criterio.",
+    "clase": "B07-C04"
+  },
+  {
+    "termino": "Análisis de sensibilidad",
+    "definicion": "Revisión de cuánto cambia el orden o el resultado si cambia un supuesto.",
+    "clase": "B07-C04"
+  },
+  {
+    "termino": "Conversación informativa",
+    "definicion": "Charla breve para entender un trabajo, rubro u organización; no es una entrevista de selección.",
+    "clase": "B07-C05"
+  },
+  {
+    "termino": "Vínculo dormido",
+    "definicion": "Relación que existió y hoy está sin contacto.",
+    "clase": "B07-C05"
+  },
+  {
+    "termino": "Postulación espontánea",
+    "definicion": "Acercamiento a una organización sin un aviso que lo convoque.",
+    "clase": "B07-C06"
+  },
+  {
+    "termino": "BNE",
+    "definicion": "Bolsa Nacional de Empleo: plataforma chilena en línea de ofertas, perfiles y postulaciones.",
+    "clase": "B07-C07"
+  },
+  {
+    "termino": "OMIL",
+    "definicion": "Oficina municipal que orienta y vincula a las personas con empleos.",
+    "clase": "B07-C07"
+  },
+  {
+    "termino": "Fondo de Cesantía Solidario",
+    "definicion": "Fondo común del seguro de cesantía que puede complementar cuando la cuenta individual no alcanza.",
+    "clase": "B07-C07"
+  },
+  {
+    "termino": "Próxima acción",
+    "definicion": "Conducta concreta y fechada que le toca realizar a quien lleva el registro.",
+    "clase": "B07-C08"
+  },
+  {
+    "termino": "Cohorte",
+    "definicion": "Casos que comenzaron en un mismo período.",
+    "clase": "B07-C09"
+  },
+  {
+    "termino": "Intervalo de Wilson",
+    "definicion": "Método para calcular un rango de valores compatibles con una proporción observada.",
+    "clase": "B07-C09"
+  },
+  {
+    "termino": "Capacidad semanal",
+    "definicion": "Tiempo y atención realmente disponibles para buscar, no el tiempo libre teórico.",
+    "clase": "B07-C10"
+  },
+  {
+    "termino": "Suplantación",
+    "definicion": "Hacerse pasar por una organización o persona.",
+    "clase": "B07-C11"
+  },
+  {
+    "termino": "Reversibilidad",
+    "definicion": "Posibilidad de deshacer una acción, útil para decidir cuánto verificar antes.",
+    "clase": "B07-C11"
+  },
+  {
+    "termino": "Costo hundido",
+    "definicion": "Gasto ya hecho que no se recupera y que no debería decidir por sí solo.",
+    "clase": "B07-C12"
+  },
+  {
+    "termino": "Cortafuegos de búsqueda",
+    "definicion": "Separación deliberada de equipos, tiempo, información y personas entre el empleo actual y la búsqueda.",
+    "clase": "B07-C13"
+  },
+  {
+    "termino": "Fecha de decisión forzada",
+    "definicion": "Último momento en que se puede decidir sin perder una opción.",
+    "clase": "B07-C14"
+  },
+  {
+    "termino": "Oferta con plazo explosivo",
+    "definicion": "Oferta que exige responder antes de poder conocer otras alternativas.",
+    "clase": "B07-C14"
+  }
+]

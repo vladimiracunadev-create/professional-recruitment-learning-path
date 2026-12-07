@@ -1,0 +1,97 @@
+[
+  {
+    "termino": "Costo total de contratación",
+    "definicion": "Todo lo que emplear a alguien hace gastar o dejar de producir, más allá del sueldo.",
+    "clase": "B31-C01"
+  },
+  {
+    "termino": "Cotización de cargo del empleador",
+    "definicion": "Pago adicional que hace la empresa y no se descuenta de la remuneración de la persona.",
+    "clase": "B31-C01"
+  },
+  {
+    "termino": "Provisión",
+    "definicion": "Dinero que se aparta para un pago futuro o probable.",
+    "clase": "B31-C01"
+  },
+  {
+    "termino": "Presupuesto de horas",
+    "definicion": "Tiempo máximo asignado a cada paso de un proceso de selección.",
+    "clase": "B31-C02"
+  },
+  {
+    "termino": "Proceso mínimo defendible",
+    "definicion": "Selección breve en la que se puede mostrar qué se necesitaba, qué se observó y qué regla se aplicó.",
+    "clase": "B31-C02"
+  },
+  {
+    "termino": "Referido",
+    "definicion": "Candidatura que llega porque alguien de la organización la presenta; no es contratación asegurada.",
+    "clase": "B31-C03"
+  },
+  {
+    "termino": "Abstención",
+    "definicion": "No participar en una decisión específica en la que se tiene un vínculo o interés.",
+    "clase": "B31-C03"
+  },
+  {
+    "termino": "Nepotismo",
+    "definicion": "Favorecer a parientes por el solo hecho de serlo.",
+    "clase": "B31-C03"
+  },
+  {
+    "termino": "Criterio de continuidad",
+    "definicion": "Conducta o resultado esperado, anunciado antes, con que se decide si la relación sigue.",
+    "clase": "B31-C04"
+  },
+  {
+    "termino": "Período inicial",
+    "definicion": "Tramo acordado para aprender y observar, que no equivale a una salida libre.",
+    "clase": "B31-C04"
+  },
+  {
+    "termino": "Falla de inducción",
+    "definicion": "No haber entregado lo necesario para aprender el trabajo.",
+    "clase": "B31-C05"
+  },
+  {
+    "termino": "Falla de cargo",
+    "definicion": "Situación en que el trabajo no se puede hacer como existe o no es el que se ofreció.",
+    "clase": "B31-C05"
+  },
+  {
+    "termino": "Hipótesis rival",
+    "definicion": "Otra explicación que también produciría el mismo hecho observado.",
+    "clase": "B31-C05"
+  },
+  {
+    "termino": "Cohorte",
+    "definicion": "Grupo de personas que ingresaron en un mismo período.",
+    "clase": "B31-C06"
+  },
+  {
+    "termino": "Dato censurado",
+    "definicion": "Caso del que todavía no se puede saber si alcanzará el plazo que se mide.",
+    "clase": "B31-C06"
+  },
+  {
+    "termino": "Entrevista de salida",
+    "definicion": "Conversación para obtener explicaciones de quien se va, con límites sobre preguntas, lectores y uso.",
+    "clase": "B31-C06"
+  },
+  {
+    "termino": "Causal de término",
+    "definicion": "Motivo legal que se invoca para poner fin al contrato.",
+    "clase": "B31-C07"
+  },
+  {
+    "termino": "Fuero",
+    "definicion": "Protección que exige autorización judicial para terminar el contrato.",
+    "clase": "B31-C07"
+  },
+  {
+    "termino": "Finiquito",
+    "definicion": "Documento que da cuenta del término de la relación laboral y sus pagos.",
+    "clase": "B31-C07"
+  }
+]

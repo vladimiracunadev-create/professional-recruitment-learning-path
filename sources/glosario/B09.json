@@ -1,0 +1,102 @@
+[
+ {
+  "termino": "STAR",
+  "definicion": "Forma de ordenar un episodio en situación, tarea, acción y resultado. Es una técnica de comunicación, no un instrumento de medición.",
+  "clase": "B09-C01"
+ },
+ {
+  "termino": "STAR-L",
+  "definicion": "Variante de STAR que agrega el aprendizaje: qué se entendió y qué se hace distinto desde entonces.",
+  "clase": "B09-C02"
+ },
+ {
+  "termino": "Prueba posterior",
+  "definicion": "Ocasión siguiente en que se aplicó el cambio aprendido; es la evidencia más fuerte de una lección y no se debe fabricar.",
+  "clase": "B09-C02"
+ },
+ {
+  "termino": "CAR",
+  "definicion": "Orden compacto de desafío, acción y resultado, que funde contexto y responsabilidad en la dificultad enfrentada.",
+  "clase": "B09-C03"
+ },
+ {
+  "termino": "Respuesta en capas",
+  "definicion": "Un mismo episodio preparado en versiones de distinta duración, donde la más larga agrega sin contradecir.",
+  "clase": "B09-C03"
+ },
+ {
+  "termino": "PAR",
+  "definicion": "Orden de problema, acción y resultado, centrado en una brecha entre lo esperado y lo ocurrido.",
+  "clase": "B09-C04"
+ },
+ {
+  "termino": "Causa comprobada",
+  "definicion": "Explicación de un problema que se revisó con un hecho, a diferencia de la causa que solo se supone.",
+  "clase": "B09-C04"
+ },
+ {
+  "termino": "SOAR de entrevista",
+  "definicion": "Orden de situación, obstáculo, acción y resultado. No debe confundirse con el SOAR de planificación estratégica.",
+  "clase": "B09-C05"
+ },
+ {
+  "termino": "Restricción",
+  "definicion": "Límite que no se podía cambiar, como un plazo o una norma; solo cabía rodearlo.",
+  "clase": "B09-C05"
+ },
+ {
+  "termino": "SAR",
+  "definicion": "Forma breve de contar un episodio en situación, acción y resultado, integrando rol y objetivo en pocas palabras.",
+  "clase": "B09-C06"
+ },
+ {
+  "termino": "PREP",
+  "definicion": "Orden de punto, razón, ejemplo y punto para sostener una postura u opinión.",
+  "clase": "B09-C07"
+ },
+ {
+  "termino": "5W2H",
+  "definicion": "Lista de siete preguntas (qué, quién, cuándo, dónde, por qué, cómo y cuánto) para detectar datos que faltan.",
+  "clase": "B09-C08"
+ },
+ {
+  "termino": "Pregunta aclaratoria",
+  "definicion": "Pregunta que pide un dato necesario antes de responder un caso o encargo.",
+  "clase": "B09-C08"
+ },
+ {
+  "termino": "BEI",
+  "definicion": "Entrevista de eventos conductuales: reconstruye en profundidad pocos episodios vividos para analizarlos después.",
+  "clase": "B09-C09"
+ },
+ {
+  "termino": "Codificación",
+  "definicion": "Asignación de fragmentos de un relato a categorías de conducta definidas en un diccionario.",
+  "clase": "B09-C09"
+ },
+ {
+  "termino": "Técnica de incidentes críticos",
+  "definicion": "Procedimiento para recoger y analizar hechos en que una conducta ayudó o perjudicó claramente el logro de una actividad.",
+  "clase": "B09-C10"
+ },
+ {
+  "termino": "Motivo de salida",
+  "definicion": "Explicación breve de por qué terminó o se quiere terminar una relación laboral, sin relatar todo el conflicto.",
+  "clase": "B09-C11"
+ },
+ {
+  "termino": "Dirección profesional",
+  "definicion": "Tipo de problemas y capacidades hacia los que se quiere avanzar, sin que sea una promesa de permanencia.",
+  "clase": "B09-C11"
+ },
+ {
+  "termino": "Caso análogo",
+  "definicion": "Situación real distinta que exigió una conducta parecida, presentada declarando sus diferencias.",
+  "clase": "B09-C12"
+ },
+ {
+  "termino": "Hipótesis rotulada",
+  "definicion": "Explicación de lo que se haría, dicha expresamente como suposición y no como experiencia.",
+  "clase": "B09-C12"
+ }
+]

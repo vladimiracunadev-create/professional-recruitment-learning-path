@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 524" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Retención y entrevista de salida</title>
+<desc>Cohorte de ingreso → Permanencia a plazos iguales; Permanencia a plazos iguales → Entrevistas de salida y de permanencia; Entrevistas de salida y de permanencia → Hipótesis; Hipótesis → Cambio en cargo, selección o ingreso; Cambio en cargo, selección o ingreso → Cohorte de ingreso (se observa en)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="524" fill="#f8fafc"/>
+<path d="M382 64L382 128" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M382 174L382 238" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M382 284L382 348" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M382 394L382 458" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M532 488H768V36H535" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="232" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="382" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Cohorte de ingreso</text>
+<rect x="232" y="130" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="382" y="157" font-size="14" text-anchor="middle" fill="#0f172a">Permanencia a plazos iguales</text>
+<rect x="232" y="240" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="382" y="267" font-size="14" text-anchor="middle" fill="#0f172a">Entrevistas de salida y de permanencia</text>
+<rect x="232" y="350" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="382" y="377" font-size="14" text-anchor="middle" fill="#0f172a">Hipótesis</text>
+<rect x="232" y="460" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="382" y="487" font-size="14" text-anchor="middle" fill="#0f172a">Cambio en cargo, selección o ingreso</text>
+<rect x="756" y="252" width="104" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="808" y="267" font-size="13" text-anchor="middle" fill="#334155">se observa en</text>
+</svg>

@@ -1,0 +1,107 @@
+[
+ {
+  "termino": "Complejidad",
+  "definicion": "Forma en que crece el costo de una solución cuando crece la entrada; no es el tiempo medido en un computador.",
+  "clase": "B15-C01"
+ },
+ {
+  "termino": "Pensar en voz alta",
+  "definicion": "Hacer visibles hipótesis y decisiones mientras se resuelve, sin narrar cada tecla.",
+  "clase": "B15-C01"
+ },
+ {
+  "termino": "Normalización",
+  "definicion": "Organizar los datos para que cada hecho se guarde una sola vez.",
+  "clase": "B15-C02"
+ },
+ {
+  "termino": "Transacción",
+  "definicion": "Grupo de operaciones que se confirma o se deshace por completo.",
+  "clase": "B15-C02"
+ },
+ {
+  "termino": "Granularidad",
+  "definicion": "Lo que representa cada fila de un conjunto de datos.",
+  "clase": "B15-C03"
+ },
+ {
+  "termino": "Carga idempotente",
+  "definicion": "Carga de datos que, ejecutada de nuevo, no duplica resultados.",
+  "clase": "B15-C03"
+ },
+ {
+  "termino": "Dato derivado",
+  "definicion": "Valor que puede calcularse a partir de otros y que por eso no necesita guardarse aparte.",
+  "clase": "B15-C04"
+ },
+ {
+  "termino": "Severidad y prioridad de un defecto",
+  "definicion": "La severidad indica cuánto daño produce; la prioridad, el orden en que se atenderá.",
+  "clase": "B15-C05"
+ },
+ {
+  "termino": "Resolución de nombres",
+  "definicion": "Obtención de datos, como direcciones, a partir de un nombre; no demuestra que el destino se pueda alcanzar.",
+  "clase": "B15-C06"
+ },
+ {
+  "termino": "Solución temporal",
+  "definicion": "Forma de seguir trabajando sin haber eliminado la causa del problema.",
+  "clase": "B15-C07"
+ },
+ {
+  "termino": "Acoplamiento",
+  "definicion": "Cuánto obliga un cambio en una parte a cambiar otras.",
+  "clase": "B15-C08"
+ },
+ {
+  "termino": "Cuello de botella",
+  "definicion": "Recurso que limita primero al conjunto del sistema.",
+  "clase": "B15-C09"
+ },
+ {
+  "termino": "Autorización",
+  "definicion": "Decidir qué puede hacer una identidad y sobre qué; es distinto de comprobar quién es.",
+  "clase": "B15-C10"
+ },
+ {
+  "termino": "Entrega continua",
+  "definicion": "Mantener el software en estado desplegable, sin que cada cambio llegue necesariamente a producción.",
+  "clase": "B15-C11"
+ },
+ {
+  "termino": "Mitigación",
+  "definicion": "Acción que reduce ahora el daño de un incidente, sin ser todavía la corrección definitiva.",
+  "clase": "B15-C12"
+ },
+ {
+  "termino": "Fuga de información",
+  "definicion": "Acceso del modelo, al ajustarse o evaluarse, a algo que no tendrá cuando se use.",
+  "clase": "B15-C13"
+ },
+ {
+  "termino": "Línea base",
+  "definicion": "Solución simple contra la que se compara un modelo para saber si aporta.",
+  "clase": "B15-C13"
+ },
+ {
+  "termino": "Regla de negocio",
+  "definicion": "Condición que la organización aplica exista o no un sistema.",
+  "clase": "B15-C14"
+ },
+ {
+  "termino": "Métrica de resguardo",
+  "definicion": "Medida de algo que no debe empeorar mientras se busca mejorar la métrica principal.",
+  "clase": "B15-C15"
+ },
+ {
+  "termino": "Traducción a negocio",
+  "definicion": "Expresar lo técnico como consecuencias relevantes para una decisión, sin eliminar los detalles incómodos.",
+  "clase": "B15-C16"
+ },
+ {
+  "termino": "Influencia",
+  "definicion": "Lograr que otros consideren y adopten algo por razones y confianza, sin recurrir a presión ni depender de autoridad formal.",
+  "clase": "B15-C17"
+ }
+]

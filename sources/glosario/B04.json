@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Trayectoria",
+    "definicion": "Secuencia de actividades y cambios a lo largo del tiempo, distinta del relato que se hace de ella.",
+    "clase": "B04-C01"
+  },
+  {
+    "termino": "Hito",
+    "definicion": "Momento que cambió las responsabilidades, el contexto o la dirección de una trayectoria.",
+    "clase": "B04-C01"
+  },
+  {
+    "termino": "Inventario de habilidades",
+    "definicion": "Registro estructurado y revisable de lo que se sabe hacer, con evidencia, autonomía y vigencia.",
+    "clase": "B04-C02"
+  },
+  {
+    "termino": "Autonomía",
+    "definicion": "Cuánta guía o revisión necesita una persona para ejecutar una acción; no equivale a sus años de experiencia.",
+    "clase": "B04-C02"
+  },
+  {
+    "termino": "Vigencia de una habilidad",
+    "definicion": "Cuán reciente es su uso y cuánto ha cambiado el campo desde entonces.",
+    "clase": "B04-C02"
+  },
+  {
+    "termino": "Valor",
+    "definicion": "Meta deseable y amplia que sirve de criterio para elegir, sobre todo cuando dos cosas convenientes chocan.",
+    "clase": "B04-C03"
+  },
+  {
+    "termino": "Límite personal",
+    "definicion": "Condición que no se acepta aunque el resto de una opción convenga.",
+    "clase": "B04-C03"
+  },
+  {
+    "termino": "Interés",
+    "definicion": "Preferencia relativamente estable por actividades y entornos; no equivale a habilidad.",
+    "clase": "B04-C04"
+  },
+  {
+    "termino": "Congruencia",
+    "definicion": "Parecido entre los intereses de una persona y el entorno; no garantiza éxito.",
+    "clase": "B04-C04"
+  },
+  {
+    "termino": "Fortaleza",
+    "definicion": "Conducta o capacidad que se aplica bien y de forma repetida, con un efecto útil y observable.",
+    "clase": "B04-C05"
+  },
+  {
+    "termino": "Debilidad",
+    "definicion": "Conducta o capacidad que hoy limita en tareas relevantes, sin ser un defecto global de la persona.",
+    "clase": "B04-C06"
+  },
+  {
+    "termino": "Brecha",
+    "definicion": "Algo que el cargo pide y todavía no se ha aprendido o practicado.",
+    "clase": "B04-C06"
+  },
+  {
+    "termino": "Logro",
+    "definicion": "Resultado valioso en el que se puede explicar la contribución propia.",
+    "clase": "B04-C07"
+  },
+  {
+    "termino": "Contribución",
+    "definicion": "Parte de un resultado que se puede relacionar con las acciones de una persona, sin atribuirle toda la causa.",
+    "clase": "B04-C07"
+  },
+  {
+    "termino": "Error",
+    "definicion": "Desviación no buscada respecto de lo que se quería lograr, que podría haberse evitado.",
+    "clase": "B04-C08"
+  },
+  {
+    "termino": "Mal resultado",
+    "definicion": "Desenlace desfavorable que puede ocurrir con o sin falla de quien decidió.",
+    "clase": "B04-C08"
+  },
+  {
+    "termino": "Meta de proceso",
+    "definicion": "Conducta repetida que depende sobre todo de quien la realiza y que acerca a un resultado.",
+    "clase": "B04-C09"
+  },
+  {
+    "termino": "Plan si-entonces",
+    "definicion": "Respuesta decidida de antemano para cuando aparezca una situación u obstáculo previsible.",
+    "clase": "B04-C09"
+  },
+  {
+    "termino": "Mensaje central",
+    "definicion": "Idea principal que se quiere que la otra persona recuerde de una presentación.",
+    "clase": "B04-C10"
+  },
+  {
+    "termino": "Gestión de impresiones",
+    "definicion": "Conductas dirigidas a influir en cómo te perciben; no implica necesariamente mentir.",
+    "clase": "B04-C10"
+  }
+]

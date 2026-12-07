@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 606" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Mapa del bloque B22: derechos, ética e integridad</title>
+<desc>Tres momentos del proceso con sus clases, una franja de riesgos (C11, C12) y una base de reclamo y decisión (C13, C14).</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37474f"/></marker></defs>
+<rect width="900" height="606" fill="#f9fafb"/>
+<text x="450" y="32" font-size="20" text-anchor="middle" fill="#1c2730" font-weight="bold">Derechos e integridad a lo largo de una selección</text>
+<path d="M20 54 H282 L300 76 L282 98 H20 Z" fill="#1f5f8b"/>
+<text x="155" y="82" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Aviso y entrevista</text>
+<rect x="20" y="114" width="276" height="56" rx="8" fill="#fff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="34" y="148" font-size="17" text-anchor="start" fill="#1f5f8b" font-weight="bold">C01</text>
+<text x="88" y="138" font-size="14" text-anchor="start" fill="#1c2730">Antidiscrimi-</text>
+<text x="88" y="157" font-size="14" text-anchor="start" fill="#1c2730">nación</text>
+<rect x="20" y="180" width="276" height="56" rx="8" fill="#fff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="34" y="214" font-size="17" text-anchor="start" fill="#1f5f8b" font-weight="bold">C03</text>
+<text x="88" y="204" font-size="14" text-anchor="start" fill="#1c2730">Preguntas</text>
+<text x="88" y="223" font-size="14" text-anchor="start" fill="#1c2730">improcedentes</text>
+<path d="M312 54 H574 L592 76 L574 98 H312 Z" fill="#2e6b46"/>
+<text x="447" y="82" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Lo que entregas</text>
+<rect x="312" y="114" width="276" height="56" rx="8" fill="#fff" stroke="#2e6b46" stroke-width="1.5"/>
+<text x="326" y="148" font-size="17" text-anchor="start" fill="#2e6b46" font-weight="bold">C04</text>
+<text x="380" y="138" font-size="14" text-anchor="start" fill="#1c2730">Veracidad del</text>
+<text x="380" y="157" font-size="14" text-anchor="start" fill="#1c2730">currículum</text>
+<rect x="312" y="180" width="276" height="56" rx="8" fill="#fff" stroke="#2e6b46" stroke-width="1.5"/>
+<text x="326" y="214" font-size="17" text-anchor="start" fill="#2e6b46" font-weight="bold">C05</text>
+<text x="380" y="204" font-size="14" text-anchor="start" fill="#1c2730">Confidencia-</text>
+<text x="380" y="223" font-size="14" text-anchor="start" fill="#1c2730">lidad</text>
+<rect x="312" y="246" width="276" height="56" rx="8" fill="#fff" stroke="#2e6b46" stroke-width="1.5"/>
+<text x="326" y="280" font-size="17" text-anchor="start" fill="#2e6b46" font-weight="bold">C09</text>
+<text x="380" y="270" font-size="14" text-anchor="start" fill="#1c2730">Propiedad de</text>
+<text x="380" y="289" font-size="14" text-anchor="start" fill="#1c2730">las tareas</text>
+<rect x="312" y="312" width="276" height="56" rx="8" fill="#fff" stroke="#2e6b46" stroke-width="1.5"/>
+<text x="326" y="346" font-size="17" text-anchor="start" fill="#2e6b46" font-weight="bold">C10</text>
+<text x="380" y="336" font-size="14" text-anchor="start" fill="#1c2730">Uso de IA</text>
+<text x="380" y="355" font-size="14" text-anchor="start" fill="#1c2730">al postular</text>
+<path d="M604 54 H866 L884 76 L866 98 H604 Z" fill="#7a4a86"/>
+<text x="739" y="82" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="bold">Lo que averiguan</text>
+<rect x="604" y="114" width="276" height="56" rx="8" fill="#fff" stroke="#7a4a86" stroke-width="1.5"/>
+<text x="618" y="148" font-size="17" text-anchor="start" fill="#7a4a86" font-weight="bold">C02</text>
+<text x="672" y="138" font-size="14" text-anchor="start" fill="#1c2730">Datos</text>
+<text x="672" y="157" font-size="14" text-anchor="start" fill="#1c2730">personales</text>
+<rect x="604" y="180" width="276" height="56" rx="8" fill="#fff" stroke="#7a4a86" stroke-width="1.5"/>
+<text x="618" y="214" font-size="17" text-anchor="start" fill="#7a4a86" font-weight="bold">C06</text>
+<text x="672" y="204" font-size="14" text-anchor="start" fill="#1c2730">Referencias y</text>
+<text x="672" y="223" font-size="14" text-anchor="start" fill="#1c2730">verificaciones</text>
+<rect x="604" y="246" width="276" height="56" rx="8" fill="#fff" stroke="#7a4a86" stroke-width="1.5"/>
+<text x="618" y="280" font-size="17" text-anchor="start" fill="#7a4a86" font-weight="bold">C07</text>
+<text x="672" y="270" font-size="14" text-anchor="start" fill="#1c2730">Registros</text>
+<text x="672" y="289" font-size="14" text-anchor="start" fill="#1c2730">obligatorios</text>
+<rect x="604" y="312" width="276" height="56" rx="8" fill="#fff" stroke="#7a4a86" stroke-width="1.5"/>
+<text x="618" y="346" font-size="17" text-anchor="start" fill="#7a4a86" font-weight="bold">C08</text>
+<text x="672" y="336" font-size="14" text-anchor="start" fill="#1c2730">Exámenes de</text>
+<text x="672" y="355" font-size="14" text-anchor="start" fill="#1c2730">salud</text>
+<text x="158" y="280" font-size="14" text-anchor="middle" fill="#455a64">Primero entiende la regla</text>
+<text x="158" y="300" font-size="14" text-anchor="middle" fill="#455a64">y ensaya tus respuestas.</text>
+<rect x="20" y="392" width="860" height="76" rx="8" fill="#fde4d8" stroke="#b3472d" stroke-width="1.5"/>
+<text x="450" y="416" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">Riesgos que pueden aparecer en cualquier momento</text>
+<text x="235" y="448" font-size="15" text-anchor="middle" fill="#1c2730">C11 · Cobros y deudas condicionadas</text>
+<text x="668" y="448" font-size="15" text-anchor="middle" fill="#1c2730">C12 · Acoso y violencia</text>
+<path d="M450 468 L450 500" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="150" y="504" width="600" height="82" rx="8" fill="#fff3d6" stroke="#9a6b00" stroke-width="1.5"/>
+<text x="450" y="530" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">Si algo falla o no está claro</text>
+<text x="300" y="564" font-size="15" text-anchor="middle" fill="#1c2730">C13 · Canales de reclamo</text>
+<text x="600" y="564" font-size="15" text-anchor="middle" fill="#1c2730">C14 · Dilemas éticos</text>
+</svg>

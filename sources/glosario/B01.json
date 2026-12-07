@@ -1,0 +1,97 @@
+[
+ {
+  "termino": "Reclutamiento",
+  "definicion": "Actividades para atraer e informar a personas suficientes y adecuadas; amplía el grupo antes de que la selección lo reduzca.",
+  "clase": "B01-C01"
+ },
+ {
+  "termino": "Predictor",
+  "definicion": "Dato observado antes de contratar que intenta anticipar el desempeño, como una prueba práctica.",
+  "clase": "B01-C01"
+ },
+ {
+  "termino": "Embudo de selección",
+  "definicion": "Reducción del número de personas etapa tras etapa; permite calcular tasas de avance, pero no ordena a quienes quedan.",
+  "clase": "B01-C01"
+ },
+ {
+  "termino": "Empresa de servicios transitorios",
+  "definicion": "Persona jurídica registrada que pone trabajadores a disposición de empresas usuarias para tareas transitorias u ocasionales.",
+  "clase": "B01-C02"
+ },
+ {
+  "termino": "Análisis de puesto",
+  "definicion": "Investigación sobre qué se hace en un trabajo, en qué condiciones y qué se necesita para hacerlo bien.",
+  "clase": "B01-C03"
+ },
+ {
+  "termino": "Incidente crítico",
+  "definicion": "Episodio concreto de actuación muy eficaz o ineficaz que ayuda a descubrir qué distingue un buen desempeño.",
+  "clase": "B01-C03"
+ },
+ {
+  "termino": "Perfil de cargo",
+  "definicion": "Criterios de selección derivados del trabajo, con la forma en que se comprobará cada uno.",
+  "clase": "B01-C04"
+ },
+ {
+  "termino": "Requisito excluyente",
+  "definicion": "Condición legal o funcional cuya falta deja fuera una candidatura sin mirar lo demás.",
+  "clase": "B01-C05"
+ },
+ {
+  "termino": "Proxy",
+  "definicion": "Dato usado como sustituto de la capacidad que de verdad importa, como la universidad o el barrio.",
+  "clase": "B01-C05"
+ },
+ {
+  "termino": "Vista previa realista",
+  "definicion": "Información honesta, favorable y desfavorable, sobre el trabajo antes de que la persona decida.",
+  "clase": "B01-C06"
+ },
+ {
+  "termino": "Pauta de preselección",
+  "definicion": "Criterios, anclas y pesos fijados antes de revisar candidaturas.",
+  "clase": "B01-C07"
+ },
+ {
+  "termino": "Falso descarte",
+  "definicion": "Rechazo de alguien que habría podido desempeñar bien el cargo.",
+  "clase": "B01-C07"
+ },
+ {
+  "termino": "Filtro inicial",
+  "definicion": "Conversación breve que verifica interés, condiciones y requisitos antes de invertir más tiempo.",
+  "clase": "B01-C08"
+ },
+ {
+  "termino": "Valla",
+  "definicion": "Etapa con un mínimo que hay que superar para continuar, sin que otras fortalezas lo compensen.",
+  "clase": "B01-C09"
+ },
+ {
+  "termino": "Registro de decisión",
+  "definicion": "Documento con la evidencia, la regla aplicada, el resultado y los desacuerdos.",
+  "clase": "B01-C10"
+ },
+ {
+  "termino": "Proceso desierto",
+  "definicion": "Proceso en que se evaluó y nadie cumplió el mínimo definido.",
+  "clase": "B01-C12"
+ },
+ {
+  "termino": "Kappa",
+  "definicion": "Índice de acuerdo entre dos evaluadores que descuenta la coincidencia esperable por azar.",
+  "clase": "B01-C13"
+ },
+ {
+  "termino": "Razón de selección",
+  "definicion": "Comparación entre las tasas de avance de dos grupos; es una señal para revisar, no una prueba de causa.",
+  "clase": "B01-C14"
+ },
+ {
+  "termino": "Piso de negociación",
+  "definicion": "Mínimo bajo el cual se prefiere no aceptar una oferta.",
+  "clase": "B01-C15"
+ }
+]

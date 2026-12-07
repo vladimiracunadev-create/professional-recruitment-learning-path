@@ -8,6 +8,6 @@
 - Resultado verificable:
 - Aprendizaje:
 - Evidencia anonimizada:
-- Datos pendientes de confirmar:
+- Datos por confirmar:
 - Respuesta de 30 / 60 / 90 segundos:
 - Repreguntas:

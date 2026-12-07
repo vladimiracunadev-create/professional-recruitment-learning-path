@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Preingreso",
+    "definicion": "Intervalo entre aceptar una oferta y comenzar a trabajar.",
+    "clase": "B25-C01"
+  },
+  {
+    "termino": "Supuesto",
+    "definicion": "Lo que das por hecho sin que nadie lo haya dicho; no es una promesa.",
+    "clase": "B25-C01"
+  },
+  {
+    "termino": "Límite de decisión",
+    "definicion": "Lo que puedes decidir sin consultar, acordado con tu jefatura.",
+    "clase": "B25-C02"
+  },
+  {
+    "termino": "Resultado",
+    "definicion": "Cambio que le importa a alguien, distinto de la actividad hecha o el esfuerzo invertido.",
+    "clase": "B25-C02"
+  },
+  {
+    "termino": "Riesgo",
+    "definicion": "Posibilidad de daño al exponerte a un peligro en ciertas condiciones.",
+    "clase": "B25-C03"
+  },
+  {
+    "termino": "Peligro",
+    "definicion": "Algo que puede causar daño, como una máquina, un químico o una agresión.",
+    "clase": "B25-C03"
+  },
+  {
+    "termino": "Fuente de verdad",
+    "definicion": "Registro que prevalece cuando hay diferencias entre datos.",
+    "clase": "B25-C04"
+  },
+  {
+    "termino": "Punto único de fallo",
+    "definicion": "Elemento sin reemplazo conocido; describe un riesgo del proceso, no un juicio sobre una persona.",
+    "clase": "B25-C04"
+  },
+  {
+    "termino": "Dominio",
+    "definicion": "Conocimiento propio del problema que se trabaja, distinto de la herramienta que se usa.",
+    "clase": "B25-C05"
+  },
+  {
+    "termino": "Límite de intento",
+    "definicion": "Momento fijado de antemano para dejar de probar sin apoyo.",
+    "clase": "B25-C06"
+  },
+  {
+    "termino": "Reversibilidad",
+    "definicion": "Facilidad para volver al estado anterior sin daño relevante.",
+    "clase": "B25-C07"
+  },
+  {
+    "termino": "Monitoreo",
+    "definicion": "Observar señales y compararlas sin preguntar, como vía para saber cómo vas.",
+    "clase": "B25-C08"
+  },
+  {
+    "termino": "Contención",
+    "definicion": "Acción inmediata para que el daño de un error no crezca.",
+    "clase": "B25-C09"
+  },
+  {
+    "termino": "Casi error",
+    "definicion": "Algo que iba a salir mal y se detuvo a tiempo.",
+    "clase": "B25-C09"
+  },
+  {
+    "termino": "Ajuste necesario",
+    "definicion": "Adecuación definida en la Ley 20.422 para personas con discapacidad.",
+    "clase": "B25-C10"
+  },
+  {
+    "termino": "Habilitación por tarea",
+    "definicion": "Autorización para hacer una tarea con cierto grado de autonomía; haberla visto no basta.",
+    "clase": "B25-C11"
+  },
+  {
+    "termino": "Relevo",
+    "definicion": "Traspaso de estado y pendientes entre turnos.",
+    "clase": "B25-C11"
+  },
+  {
+    "termino": "Choque de entrada",
+    "definicion": "Sorpresa ante lo que difiere de lo esperado o conocido al ingresar.",
+    "clase": "B25-C12"
+  },
+  {
+    "termino": "Dossier de 90 días",
+    "definicion": "Documento breve con acuerdo de partida, logros comprobables, aprendizajes, brechas y plan siguiente.",
+    "clase": "B25-C13"
+  },
+  {
+    "termino": "Finiquito",
+    "definicion": "Documento que deja constancia del término del contrato, lo pagado y lo pendiente.",
+    "clase": "B25-C14"
+  },
+  {
+    "termino": "Reserva de derechos",
+    "definicion": "Indicación en el finiquito de que se conserva el derecho a reclamar.",
+    "clase": "B25-C14"
+  }
+]

@@ -77,7 +77,7 @@
       },
       {
        "id": "B01-C05",
-       "titulo": "Requisitos excluyentes",
+       "titulo": "Requisitos excluyentes y deseables",
        "aporte": "Someter cada requisito a la prueba de indispensable, deseable o entrenable",
        "depende_de": [
         "B01-C04"
@@ -133,10 +133,10 @@
       },
       {
        "id": "B01-C09",
-       "titulo": "Etapas eliminatorias",
+       "titulo": "Etapas eliminatorias y evaluaciones",
        "aporte": "Distinguir filtro de compensación y su efecto en el resultado",
        "depende_de": [
-        "B01-C07"
+        "B01-C08"
        ],
        "origen": [
         "B01-C08"
@@ -161,10 +161,10 @@
       },
       {
        "id": "B01-C11",
-       "titulo": "Seguimiento del proceso",
+       "titulo": "Comunicación, seguimiento y retroalimentación",
        "aporte": "Avisos, plazos y devolución desde quien conduce el proceso",
        "depende_de": [
-        "B01-C10"
+        "B01-C01"
        ],
        "origen": [
         "B01-C10"
@@ -187,10 +187,10 @@
       },
       {
        "id": "B01-C13",
-       "titulo": "Validez y fiabilidad: la pregunta previa",
+       "titulo": "Validez y fiabilidad: cuánto creer en una evaluación",
        "aporte": "Introducción conceptual sin cálculo para juzgar cualquier evaluación",
        "depende_de": [
-        "B01-C01"
+        "B01-C09"
        ],
        "origen": [
         "B01-C11"
@@ -239,7 +239,7 @@
        "titulo": "Conducta laboral",
        "aporte": "Distinguir conducta observada de interpretación y contexto",
        "depende_de": [
-        "B01-C01"
+        "B01-C03"
        ],
        "origen": [
         "B02-C01"
@@ -308,7 +308,8 @@
        "titulo": "Clima laboral",
        "aporte": "Percepciones medibles, justicia y satisfacción, distintas de cultura",
        "depende_de": [
-        "B02-C05"
+        "B01-C01",
+        "B01-C14"
        ],
        "origen": [
         "B02-C05"
@@ -322,8 +323,8 @@
        "titulo": "Ajuste persona puesto",
        "aporte": "Tipos de ajuste y riesgo de confundirlo con afinidad",
        "depende_de": [
-        "B02-C05",
-        "B01-C04"
+        "B01-C04",
+        "B02-C06"
        ],
        "origen": [
         "B02-C06"
@@ -337,7 +338,8 @@
        "titulo": "Sesgos de evaluación",
        "aporte": "Reconocer errores de juicio y contramedidas verificables",
        "depende_de": [
-        "B02-C01"
+        "B01-C10",
+        "B02-C07"
        ],
        "origen": [
         "B02-C07"
@@ -348,11 +350,10 @@
       },
       {
        "id": "B02-C09",
-       "titulo": "Validez: construir un argumento",
+       "titulo": "Validez: construir y poner a prueba un argumento",
        "aporte": "Lógica del argumento de validez para inferencias sobre conducta",
        "depende_de": [
-        "B01-C13",
-        "B02-C02"
+        "B01-C13"
        ],
        "origen": [
         "B02-C08"
@@ -363,7 +364,7 @@
       },
       {
        "id": "B02-C10",
-       "titulo": "Fiabilidad: de dónde viene el error",
+       "titulo": "Fiabilidad: cuánto se mueve un puntaje",
        "aporte": "Fuentes de inconsistencia en observadores, ocasiones e ítems",
        "depende_de": [
         "B01-C13"
@@ -377,10 +378,11 @@
       },
       {
        "id": "B02-C11",
-       "titulo": "Ética profesional",
+       "titulo": "Ética profesional: decidir cuando hay personas en juego",
        "aporte": "Principios y conflictos de interés de quien evalúa",
        "depende_de": [
-        "B02-C08"
+        "B02-C09",
+        "B02-C10"
        ],
        "origen": [
         "B02-C10"
@@ -401,8 +403,8 @@
        "titulo": "Definición de competencia",
        "aporte": "Definición operativa frente a rasgo, tarea y conocimiento",
        "depende_de": [
-        "B01-C04",
-        "B02-C01"
+        "B01-C03",
+        "B01-C04"
        ],
        "origen": [
         "B03-C01"
@@ -431,7 +433,7 @@
        "aporte": "Describir conducta sin juicios de carácter",
        "depende_de": [
         "B03-C01",
-        "B02-C01"
+        "B03-C02"
        ],
        "origen": [
         "B03-C03"
@@ -510,7 +512,7 @@
       },
       {
        "id": "B03-C09",
-       "titulo": "Evidencias",
+       "titulo": "Evidencias de competencias",
        "aporte": "Elegir qué prueba cada afirmación y con qué fuerza",
        "depende_de": [
         "B03-C05"
@@ -527,7 +529,6 @@
        "titulo": "Brechas",
        "aporte": "Estimar distancia entre perfil y evidencia y planificar cierre",
        "depende_de": [
-        "B03-C06",
         "B03-C09"
        ],
        "origen": [
@@ -555,8 +556,7 @@
        "titulo": "Mapa del cargo",
        "aporte": "Seleccionar y relacionar pocas competencias para un cargo",
        "depende_de": [
-        "B03-C08",
-        "B03-C10"
+        "B03-C07"
        ],
        "origen": [
         "B03-C10"
@@ -583,7 +583,8 @@
        "titulo": "Historia profesional",
        "aporte": "Reconstruir la trayectoria como materia prima",
        "depende_de": [
-        "B03-C01"
+        "B01-C01",
+        "B03-C09"
        ],
        "origen": [
         "B04-C01"
@@ -597,8 +598,8 @@
        "titulo": "Inventario de habilidades",
        "aporte": "Listar habilidades con respaldo y vigencia",
        "depende_de": [
-        "B04-C01",
-        "B03-C09"
+        "B03-C06",
+        "B04-C01"
        ],
        "origen": [
         "B04-C02"
@@ -626,7 +627,8 @@
        "titulo": "Intereses",
        "aporte": "Explorar intereses sin confundirlos con capacidad",
        "depende_de": [
-        "B04-C01"
+        "B04-C02",
+        "B04-C03"
        ],
        "origen": [
         "B04-C04"
@@ -669,7 +671,7 @@
        "titulo": "Logros: encontrarlos",
        "aporte": "Descubrir logros no evidentes en la propia historia; la medición queda en B05",
        "depende_de": [
-        "B04-C01"
+        "B04-C05"
        ],
        "origen": [
         "B04-C07"
@@ -683,7 +685,8 @@
        "titulo": "Errores: el inventario personal",
        "aporte": "Seleccionar qué errores son narrables y qué se aprendió; el relato queda en B05",
        "depende_de": [
-        "B04-C01"
+        "B04-C06",
+        "B04-C07"
        ],
        "origen": [
         "B04-C08"
@@ -699,7 +702,7 @@
        "depende_de": [
         "B04-C03",
         "B04-C04",
-        "B04-C05"
+        "B04-C08"
        ],
        "origen": [
         "B04-C09"
@@ -909,8 +912,7 @@
        "titulo": "CV por cargo",
        "aporte": "Un CV ficticio completo construido contra un aviso",
        "depende_de": [
-        "B05-C07",
-        "B01-C04"
+        "B01-C07"
        ],
        "origen": [
         "B06-C01"
@@ -1005,7 +1007,7 @@
       },
       {
        "id": "B06-C08",
-       "titulo": "Carta",
+       "titulo": "Carta de presentación",
        "aporte": "Argumentar el ajuste en un texto de postulación",
        "depende_de": [
         "B06-C01"
@@ -1022,7 +1024,6 @@
        "titulo": "Correo de seguimiento",
        "aporte": "Mensajes del postulante según momento; el proceso queda en B01",
        "depende_de": [
-        "B06-C08",
         "B01-C11"
        ],
        "origen": [
@@ -1037,7 +1038,7 @@
        "titulo": "Elegir y preparar referentes",
        "aporte": "Lado del postulante antes de la consulta",
        "depende_de": [
-        "B05-C02"
+        "B01-C14"
        ],
        "origen": [
         "B06-C09"
@@ -1051,7 +1052,7 @@
        "titulo": "Privacidad de la identidad profesional",
        "aporte": "Controlar datos expuestos en documentos y redes",
        "depende_de": [
-        "B06-C06"
+        "B01-C14"
        ],
        "origen": [
         "B06-C10"
@@ -1100,8 +1101,7 @@
        "titulo": "Propuesta de valor",
        "aporte": "Conectar evidencia con problemas del empleador",
        "depende_de": [
-        "B07-C02",
-        "B05-C07"
+        "B07-C02"
        ],
        "origen": [
         "B07-C03"
@@ -1115,7 +1115,8 @@
        "titulo": "Priorización de vacantes",
        "aporte": "Decidir dónde invertir tiempo sin probabilidades inventadas",
        "depende_de": [
-        "B07-C02"
+        "B07-C01",
+        "B07-C03"
        ],
        "origen": [
         "B07-C04"
@@ -1129,7 +1130,9 @@
        "titulo": "Redes de contacto",
        "aporte": "Pedir información sin presionar ni inflar vínculos",
        "depende_de": [
-        "B07-C03"
+        "B01-C06",
+        "B07-C01",
+        "B07-C04"
        ],
        "origen": [
         "B07-C05"
@@ -1167,7 +1170,9 @@
        "titulo": "Sistema de seguimiento",
        "aporte": "Registrar estados, fechas y próximas acciones propias",
        "depende_de": [
-        "B07-C04"
+        "B01-C01",
+        "B01-C11",
+        "B07-C05"
        ],
        "origen": [
         "B07-C06"
@@ -1209,7 +1214,7 @@
        "titulo": "Fraudes laborales",
        "aporte": "Verificar una oferta antes de entregar datos o dinero",
        "depende_de": [
-        "B07-C05"
+        "B01-C06"
        ],
        "origen": [
         "B07-C09"
@@ -1223,8 +1228,8 @@
        "titulo": "Revisión de estrategia",
        "aporte": "Decidir qué mantener, cambiar o abandonar",
        "depende_de": [
-        "B07-C09",
-        "B07-C10"
+        "B07-C01",
+        "B07-C11"
        ],
        "origen": [
         "B07-C10"
@@ -1277,8 +1282,8 @@
        "titulo": "Entrevista estructurada",
        "aporte": "Preguntas iguales, anclas y puntuación independiente",
        "depende_de": [
-        "B03-C07",
-        "B01-C08"
+        "B01-C09",
+        "B01-C10"
        ],
        "origen": [
         "B08-C01"
@@ -1320,8 +1325,7 @@
        "titulo": "Entrevista conductual",
        "aporte": "Indagar conducta pasada como formato",
        "depende_de": [
-        "B08-C01",
-        "B05-C02"
+        "B08-C01"
        ],
        "origen": [
         "B08-C04"
@@ -1346,7 +1350,7 @@
       },
       {
        "id": "B08-C06",
-       "titulo": "Panel",
+       "titulo": "Entrevista de panel",
        "aporte": "Diseñar roles, turnos e independencia",
        "depende_de": [
         "B08-C01"
@@ -1389,8 +1393,9 @@
        "titulo": "Repreguntas: cómo formularlas",
        "aporte": "Dueña del sondeo neutro desde quien entrevista",
        "depende_de": [
+        "B08-C01",
         "B08-C04",
-        "B08-C08"
+        "B08-C05"
        ],
        "origen": [
         "B08-C08"
@@ -1479,7 +1484,7 @@
       },
       {
        "id": "B09-C05",
-       "titulo": "SOAR",
+       "titulo": "SOAR (Situación, obstáculo, acción, resultado)",
        "aporte": "Relatos donde pesa el obstáculo",
        "depende_de": [
         "B09-C01"
@@ -1493,10 +1498,10 @@
       },
       {
        "id": "B09-C06",
-       "titulo": "SAR",
+       "titulo": "SAR (Situación, acción, resultado)",
        "aporte": "Convención mínima para respuestas muy cortas y sus omisiones",
        "depende_de": [
-        "B09-C03"
+        "B09-C01"
        ],
        "origen": [
         "B09-C06"
@@ -1507,7 +1512,7 @@
       },
       {
        "id": "B09-C07",
-       "titulo": "PREP",
+       "titulo": "PREP (Punto, razón, ejemplo, punto)",
        "aporte": "Argumentar opiniones sin episodio",
        "depende_de": [
         "B09-C01"
@@ -1524,7 +1529,7 @@
        "titulo": "5W2H",
        "aporte": "Revisar completitud de un relato con preguntas",
        "depende_de": [
-        "B09-C01"
+        "B08-C04"
        ],
        "origen": [
         "B09-C08"
@@ -1550,11 +1555,12 @@
       },
       {
        "id": "B09-C10",
-       "titulo": "Técnica de incidentes críticos (CIT)",
+       "titulo": "CIT (técnica de incidentes críticos)",
        "aporte": "Recoger incidentes para estudiar un puesto, no para responder",
        "depende_de": [
         "B01-C03",
-        "B05-C02"
+        "B08-C04",
+        "B09-C01"
        ],
        "origen": [
         "B09-C10"
@@ -1642,7 +1648,8 @@
        "titulo": "Pausas",
        "aporte": "Usar silencios para pensar y ordenar",
        "depende_de": [
-        "B10-C02"
+        "B10-C01",
+        "B10-C03"
        ],
        "origen": [
         "B10-C04"
@@ -1776,7 +1783,8 @@
        "titulo": "Retroalimentación",
        "aporte": "Pedir y recibir devolución en una conversación",
        "depende_de": [
-        "B10-C02"
+        "B01-C11",
+        "B10-C13"
        ],
        "origen": [
         "B10-C10"
@@ -1837,7 +1845,7 @@
        "titulo": "Frustración",
        "aporte": "Manejar la reacción inmediata ante un bloqueo",
        "depende_de": [
-        "B11-C01"
+        "B01-C01"
        ],
        "origen": [
         "B11-C05"
@@ -1851,7 +1859,7 @@
        "titulo": "Resiliencia",
        "aporte": "Recuperación sostenida y recursos, sin culpar a la persona",
        "depende_de": [
-        "B11-C04"
+        "B11-C01"
        ],
        "origen": [
         "B11-C03"
@@ -1879,7 +1887,8 @@
        "titulo": "Asertividad",
        "aporte": "Pedir y opinar con claridad",
        "depende_de": [
-        "B11-C02"
+        "B01-C01",
+        "B11-C04"
        ],
        "origen": [
         "B11-C06"
@@ -1907,7 +1916,9 @@
        "titulo": "Adaptación",
        "aporte": "Tipos de adaptación y su evidencia",
        "depende_de": [
-        "B11-C01"
+        "B01-C01",
+        "B11-C04",
+        "B11-C07"
        ],
        "origen": [
         "B11-C07"
@@ -1974,7 +1985,7 @@
        "titulo": "Reflexión",
        "aporte": "Revisar una interacción propia con datos",
        "depende_de": [
-        "B11-C05",
+        "B11-C08",
         "B11-C10"
        ],
        "origen": [
@@ -2038,8 +2049,7 @@
        "titulo": "Entrevista remota: diseño y equivalencia",
        "aporte": "Qué cambia en validez y trato; lado de quien evalúa",
        "depende_de": [
-        "B08-C01",
-        "B12-C01"
+        "B08-C01"
        ],
        "origen": [
         "B08-C07"
@@ -2053,7 +2063,7 @@
        "titulo": "Entrevista telefónica",
        "aporte": "Estructurar sin apoyo visual",
        "depende_de": [
-        "B10-C06"
+        "B12-C03"
        ],
        "origen": [
         "B12-C03"
@@ -2067,8 +2077,7 @@
        "titulo": "Video asíncrono",
        "aporte": "Responder con límite y criterios visibles",
        "depende_de": [
-        "B12-C03",
-        "B10-C07"
+        "B12-C05"
        ],
        "origen": [
         "B12-C04"
@@ -2083,7 +2092,7 @@
        "aporte": "Atender y registrar cuando el panel está en pantalla",
        "depende_de": [
         "B08-C06",
-        "B12-C03"
+        "B12-C04"
        ],
        "origen": [
         "B12-C05"
@@ -2097,7 +2106,8 @@
        "titulo": "Pantalla compartida",
        "aporte": "Mostrar trabajo sin exponer información ajena",
        "depende_de": [
-        "B12-C01"
+        "B05-C10",
+        "B12-C04"
        ],
        "origen": [
         "B12-C06"
@@ -2123,8 +2133,8 @@
        "titulo": "Ajustes de accesibilidad",
        "aporte": "Pedir y ofrecer apoyos proporcionales",
        "depende_de": [
-        "B12-C01",
-        "B01-C14"
+        "B01-C14",
+        "B12-C04"
        ],
        "origen": [
         "B12-C07"
@@ -2198,11 +2208,11 @@
      "clases": [
       {
        "id": "B13-C01",
-       "titulo": "Finalidad",
+       "titulo": "Finalidad de la evaluación psicolaboral",
        "aporte": "Para qué se evalúa y qué decisión alimenta",
        "depende_de": [
-        "B01-C13",
-        "B03-C01"
+        "B01-C04",
+        "B01-C09"
        ],
        "origen": [
         "B13-C01"
@@ -2213,7 +2223,7 @@
       },
       {
        "id": "B13-C02",
-       "titulo": "Psicometría",
+       "titulo": "Psicometría: qué hay detrás de un puntaje",
        "aporte": "Interpretar puntajes respecto de un grupo normativo",
        "depende_de": [
         "B13-C01"
@@ -2245,8 +2255,7 @@
        "titulo": "Validez de instrumentos",
        "aporte": "Evidencia y utilidad de un instrumento concreto",
        "depende_de": [
-        "B13-C03",
-        "B02-C09"
+        "B01-C13"
        ],
        "origen": [
         "B13-C05"
@@ -2257,10 +2266,11 @@
       },
       {
        "id": "B13-C05",
-       "titulo": "Aptitudes",
+       "titulo": "Aptitudes: qué se mide cuando se mide razonar",
        "aporte": "Qué miden las pruebas cognitivas y su impacto",
        "depende_de": [
-        "B13-C04"
+        "B13-C01",
+        "B13-C02"
        ],
        "origen": [
         "B13-C03"
@@ -2271,11 +2281,12 @@
       },
       {
        "id": "B13-C06",
-       "titulo": "Personalidad: inventarios",
+       "titulo": "Personalidad en la evaluación: formatos, fuentes e integración",
        "aporte": "Instrumentos, falseamiento y alcance",
        "depende_de": [
-        "B13-C04",
-        "B02-C04"
+        "B02-C04",
+        "B13-C01",
+        "B13-C02"
        ],
        "origen": [
         "B13-C04"
@@ -2349,10 +2360,10 @@
       },
       {
        "id": "B13-C12",
-       "titulo": "SJT",
+       "titulo": "SJT (juicio situacional)",
        "aporte": "Pruebas de juicio situacional: formato y claves",
        "depende_de": [
-        "B08-C05",
+        "B13-C03",
         "B13-C04"
        ],
        "origen": [
@@ -2382,8 +2393,9 @@
        "titulo": "Assessment center",
        "aporte": "Matriz de dimensiones, ejercicios y evaluadores",
        "depende_de": [
-        "B13-C13",
-        "B03-C05"
+        "B13-C01",
+        "B13-C03",
+        "B13-C04"
        ],
        "origen": [
         "B13-C08"
@@ -2467,7 +2479,7 @@
        "titulo": "Lectura del enunciado",
        "aporte": "Convertir un encargo en requisitos y preguntas",
        "depende_de": [
-        "B03-C02"
+        "B01-C04"
        ],
        "origen": [
         "B14-C01"
@@ -2549,7 +2561,8 @@
        "titulo": "Calidad de datos",
        "aporte": "Detectar datos defectuosos antes de concluir",
        "depende_de": [
-        "B14-C01"
+        "B14-C04",
+        "B14-C06"
        ],
        "origen": [
         "B14-C06"
@@ -2616,8 +2629,7 @@
        "titulo": "Defensa oral",
        "aporte": "Explicar decisiones y límites ante preguntas",
        "depende_de": [
-        "B14-C09",
-        "B10-C13"
+        "B14-C09"
        ],
        "origen": [
         "B14-C09"
@@ -2801,7 +2813,7 @@
        "titulo": "Incidentes",
        "aporte": "Responder y revisar sin culpa; dueña del presupuesto de error",
        "depende_de": [
-        "B15-C11"
+        "B15-C09"
        ],
        "origen": [
         "B15-C09"
@@ -2854,8 +2866,7 @@
        "titulo": "Comunicación con negocio",
        "aporte": "Traducir compromisos técnicos a decisiones de negocio",
        "depende_de": [
-        "B10-C08",
-        "B15-C08"
+        "B15-C09"
        ],
        "origen": [
         "B15-C10"
@@ -3000,7 +3011,7 @@
        "titulo": "Definición del problema",
        "aporte": "Delimitar antes de resolver",
        "depende_de": [
-        "B14-C01"
+        "B01-C01"
        ],
        "origen": [
         "B16-C01"
@@ -3095,7 +3106,7 @@
        "titulo": "Riesgos",
        "aporte": "Identificar, valorar y responder riesgos",
        "depende_de": [
-        "B17-C05"
+        "B17-C07"
        ],
        "origen": [
         "B16-C06"
@@ -3202,7 +3213,7 @@
       },
       {
        "id": "B18-C02",
-       "titulo": "Empleos Públicos",
+       "titulo": "Empleos Públicos (portal)",
        "aporte": "Usar el portal y armar la postulación",
        "depende_de": [
         "B18-C01"
@@ -3261,8 +3272,7 @@
        "titulo": "Prueba técnica",
        "aporte": "Reglas de la etapa y preparación",
        "depende_de": [
-        "B18-C05",
-        "B14-C03"
+        "B18-C05"
        ],
        "origen": [
         "B17-C06"
@@ -3276,8 +3286,8 @@
        "titulo": "Entrevista por competencias",
        "aporte": "Particularidades de la entrevista de concurso",
        "depende_de": [
-        "B18-C06",
-        "B08-C01"
+        "B18-C05",
+        "B18-C06"
        ],
        "origen": [
         "B17-C07"
@@ -3291,7 +3301,7 @@
        "titulo": "Comisión",
        "aporte": "Integración, quórum, nómina y desierto",
        "depende_de": [
-        "B18-C07"
+        "B01-C01"
        ],
        "origen": [
         "B17-C08"
@@ -3305,8 +3315,7 @@
        "titulo": "Probidad",
        "aporte": "Conflictos de interés y abstención",
        "depende_de": [
-        "B18-C01",
-        "B02-C11"
+        "B18-C08"
        ],
        "origen": [
         "B17-C09"
@@ -3469,7 +3478,8 @@
        "titulo": "Investigación de empresa",
        "aporte": "Reunir hechos verificables antes de postular",
        "depende_de": [
-        "B07-C02"
+        "B01-C01",
+        "B07-C04"
        ],
        "origen": [
         "B18-C01"
@@ -3512,7 +3522,9 @@
        "titulo": "Reclutador",
        "aporte": "Conducir la relación y el consentimiento de envío",
        "depende_de": [
-        "B01-C02"
+        "B20-C01",
+        "B20-C02",
+        "B20-C03"
        ],
        "origen": [
         "B18-C04"
@@ -3526,7 +3538,7 @@
        "titulo": "Jefatura técnica",
        "aporte": "Conversar con quien dirige el trabajo",
        "depende_de": [
-        "B20-C04"
+        "B01-C01"
        ],
        "origen": [
         "B18-C05"
@@ -3605,7 +3617,6 @@
        "titulo": "Oferta en el sector privado",
        "aporte": "Recorrido interno de una oferta y condiciones que la retienen",
        "depende_de": [
-        "B20-C07",
         "B01-C15"
        ],
        "origen": [
@@ -3753,7 +3764,7 @@
        "titulo": "Veracidad del currículum",
        "aporte": "Distinguir resumir de inventar",
        "depende_de": [
-        "B06-C02"
+        "B22-C02"
        ],
        "origen": [
         "B19-C04"
@@ -3767,7 +3778,8 @@
        "titulo": "Confidencialidad",
        "aporte": "Deberes sobre información de empleadores",
        "depende_de": [
-        "B05-C09"
+        "B06-C10",
+        "B20-C06"
        ],
        "origen": [
         "B19-C05"
@@ -3835,7 +3847,8 @@
        "titulo": "Uso de IA al postular",
        "aporte": "Declarar apoyo, seguir reglas y poder defender",
        "depende_de": [
-        "B14-C09"
+        "B22-C04",
+        "B22-C05"
        ],
        "origen": [
         "B19-C08"
@@ -3889,8 +3902,8 @@
        "titulo": "Dilemas éticos",
        "aporte": "Integrar las normas anteriores en casos con respuestas defendibles distintas",
        "depende_de": [
-        "B22-C13",
-        "B02-C11"
+        "B22-C01",
+        "B22-C13"
        ],
        "origen": [
         "B19-C10"
@@ -3974,7 +3987,7 @@
        "titulo": "Componentes de la compensación",
        "aporte": "Distinguir fijo, variable y beneficios",
        "depende_de": [
-        "B01-C15"
+        "B20-C11"
        ],
        "origen": [
         "B24-C01"
@@ -4027,7 +4040,7 @@
        "aporte": "Triangular fuentes fechadas",
        "depende_de": [
         "B24-C01",
-        "B20-C01"
+        "B24-C02"
        ],
        "origen": [
         "B24-C03"
@@ -4107,8 +4120,8 @@
        "titulo": "Oferta por escrito",
        "aporte": "Cotejar lo hablado y lo escrito",
        "depende_de": [
-        "B24-C10",
-        "B21-C01"
+        "B20-C11",
+        "B24-C10"
        ],
        "origen": [
         "B24-C07"
@@ -4295,7 +4308,8 @@
        "aporte": "Solicitarla y convertirla en acciones",
        "depende_de": [
         "B25-C02",
-        "B10-C14"
+        "B25-C06",
+        "B25-C07"
        ],
        "origen": [
         "B25-C07"
@@ -4309,8 +4323,8 @@
        "titulo": "Errores tempranos",
        "aporte": "Informar, contener y aprender",
        "depende_de": [
-        "B25-C07",
-        "B05-C04"
+        "B25-C06",
+        "B25-C08"
        ],
        "origen": [
         "B25-C08"
@@ -4398,7 +4412,8 @@
        "titulo": "Primer empleo",
        "aporte": "Mostrar evidencia sin historial",
        "depende_de": [
-        "B05-C10",
+        "B04-C01",
+        "B04-C02",
         "B06-C01"
        ],
        "origen": [
@@ -4450,8 +4465,9 @@
        "titulo": "Cambio de área",
        "aporte": "Traducir competencias transferibles",
        "depende_de": [
-        "B03-C10",
-        "B05-C10"
+        "B04-C02",
+        "B04-C10",
+        "B26-C01"
        ],
        "origen": [
         "B26-C02"
@@ -4465,8 +4481,9 @@
        "titulo": "Reconversión tecnológica",
        "aporte": "Construir una pieza técnica verificable para el nuevo rol",
        "depende_de": [
-        "B26-C05",
-        "B14-C09"
+        "B05-C10",
+        "B06-C07",
+        "B26-C05"
        ],
        "origen": [
         "B26-C04"
@@ -4480,8 +4497,9 @@
        "titulo": "Pausas laborales",
        "aporte": "Explicar una pausa, incluida cuidado o salud, sin datos de más",
        "depende_de": [
-        "B09-C01",
-        "B22-C03"
+        "B04-C01",
+        "B06-C01",
+        "B06-C11"
        ],
        "origen": [
         "B26-C03"
@@ -4495,7 +4513,8 @@
        "titulo": "Trayectoria senior",
        "aporte": "Seleccionar evidencia pertinente al nivel",
        "depende_de": [
-        "B05-C10"
+        "B04-C01",
+        "B05-C01"
        ],
        "origen": [
         "B26-C05"
@@ -4509,8 +4528,8 @@
        "titulo": "Trabajo independiente",
        "aporte": "Presentar encargos y resultados",
        "depende_de": [
-        "B21-C01",
-        "B05-C12"
+        "B04-C07",
+        "B05-C09"
        ],
        "origen": [
         "B26-C06"
@@ -4525,7 +4544,7 @@
        "aporte": "Narrar hechos y revisar documentos",
        "depende_de": [
         "B05-C04",
-        "B25-C14"
+        "B07-C10"
        ],
        "origen": [
         "B26-C07"
@@ -4567,8 +4586,7 @@
        "titulo": "Trabajo internacional",
        "aporte": "Verificar requisitos y condiciones oficiales",
        "depende_de": [
-        "B07-C02",
-        "B24-C02"
+        "B07-C11"
        ],
        "origen": [
         "B26-C09"
@@ -4655,7 +4673,7 @@
        "titulo": "Liderazgo",
        "aporte": "Conductas de liderazgo observables",
        "depende_de": [
-        "B11-C10"
+        "B09-C01"
        ],
        "origen": [
         "B20-C01"
@@ -4712,8 +4730,9 @@
        "titulo": "Desacuerdos",
        "aporte": "Discrepar y cerrar sin romper la relación",
        "depende_de": [
-        "B27-C04",
-        "B05-C05"
+        "B11-C07",
+        "B27-C01",
+        "B27-C04"
        ],
        "origen": [
         "B20-C04"
@@ -4753,8 +4772,7 @@
        "titulo": "Feedback y bajo desempeño",
        "aporte": "Gestionar desempeño con plan y plazos",
        "depende_de": [
-        "B10-C14",
-        "B02-C02"
+        "B10-C14"
        ],
        "origen": [
         "B20-C07"
@@ -4782,8 +4800,10 @@
        "titulo": "Decisiones difíciles",
        "aporte": "Decidir con costos para alguien",
        "depende_de": [
+        "B27-C03",
         "B27-C07",
-        "B02-C11"
+        "B27-C08",
+        "B27-C09"
        ],
        "origen": [
         "B20-C09"
@@ -4936,8 +4956,7 @@
        "titulo": "Análisis de cargo para diseñar la selección",
        "aporte": "Del análisis a especificaciones de evaluación",
        "depende_de": [
-        "B01-C03",
-        "B28-C01"
+        "B01-C03"
        ],
        "origen": [
         "B22-C01"
@@ -4992,8 +5011,7 @@
        "titulo": "Banco de preguntas",
        "aporte": "Redactar y probar preguntas",
        "depende_de": [
-        "B29-C02",
-        "B08-C01"
+        "B29-C02"
        ],
        "origen": [
         "B22-C03"
@@ -5060,11 +5078,11 @@
       },
       {
        "id": "B29-C10",
-       "titulo": "Entrevistadores",
+       "titulo": "Entrevistadores: formación y roles",
        "aporte": "Habilitar y seguir a quien puntúa",
        "depende_de": [
-        "B29-C06",
-        "B02-C08"
+        "B08-C06",
+        "B29-C06"
        ],
        "origen": [
         "B22-C05"
@@ -5075,7 +5093,7 @@
       },
       {
        "id": "B29-C11",
-       "titulo": "Consistencia",
+       "titulo": "Consistencia: acuerdo entre evaluadores",
        "aporte": "Medir acuerdo entre evaluadores con proporción",
        "depende_de": [
         "B29-C10",
@@ -5103,10 +5121,12 @@
       },
       {
        "id": "B29-C13",
-       "titulo": "Equidad",
+       "titulo": "Equidad: el impacto adverso se trabaja en el diseño",
        "aporte": "Analizar impacto adverso y reducir barreras",
        "depende_de": [
-        "B29-C08"
+        "B01-C14",
+        "B22-C01",
+        "B29-C07"
        ],
        "origen": [
         "B22-C08"
@@ -5120,7 +5140,9 @@
        "titulo": "Registro de decisiones",
        "aporte": "Dejar un acta reconstruible",
        "depende_de": [
-        "B29-C12"
+        "B29-C06",
+        "B29-C11",
+        "B29-C13"
        ],
        "origen": [
         "B22-C09"
@@ -5144,10 +5166,10 @@
       },
       {
        "id": "B29-C16",
-       "titulo": "Auditoría",
+       "titulo": "Auditoría del proceso de selección",
        "aporte": "Muestrear trazabilidad y priorizar hallazgos",
        "depende_de": [
-        "B29-C13",
+        "B29-C01",
         "B29-C14"
        ],
        "origen": [
@@ -5169,7 +5191,7 @@
        "titulo": "IA como apoyo",
        "aporte": "Decidir qué tareas delegar",
        "depende_de": [
-        "B22-C10"
+        "B01-C01"
        ],
        "origen": [
         "B21-C01"
@@ -5225,7 +5247,7 @@
        "titulo": "Privacidad al usar IA",
        "aporte": "Minimizar los datos enviados",
        "depende_de": [
-        "B30-C01",
+        "B01-C14",
         "B22-C02"
        ],
        "origen": [
@@ -5240,8 +5262,9 @@
        "titulo": "Sesgos de la IA",
        "aporte": "Probar diferencias por grupo",
        "depende_de": [
-        "B30-C01",
-        "B29-C13"
+        "B01-C05",
+        "B22-C01",
+        "B30-C05"
        ],
        "origen": [
         "B21-C06"
@@ -5298,8 +5321,9 @@
        "titulo": "Control humano",
        "aporte": "Revisión que pueda cambiar el resultado",
        "depende_de": [
+        "B30-C03",
         "B30-C06",
-        "B29-C14"
+        "B30-C07"
        ],
        "origen": [
         "B21-C10"
@@ -5372,7 +5396,6 @@
        "titulo": "Contratar a la primera persona",
        "aporte": "Modalidad, costo total y obligaciones",
        "depende_de": [
-        "B28-C01",
         "B21-C01"
        ],
        "origen": [],
@@ -5385,8 +5408,7 @@
        "titulo": "Proceso mínimo defendible sin área de personas",
        "aporte": "Aviso, filtro, entrevista y prueba en pocas horas",
        "depende_de": [
-        "B29-C04",
-        "B28-C02"
+        "B31-C01"
        ],
        "origen": [],
        "accion": "nueva",
@@ -5410,9 +5432,9 @@
        "titulo": "Cierre del período inicial: decidir continuidad",
        "aporte": "Decisión con evidencia sobre quien ingresó",
        "depende_de": [
-        "B29-C14",
         "B20-C13",
-        "B25-C13"
+        "B29-C14",
+        "B31-C02"
        ],
        "origen": [],
        "accion": "nueva",
@@ -5476,8 +5498,9 @@
        "titulo": "Diagnóstico",
        "aporte": "Medir el punto de partida",
        "depende_de": [
-        "B11-C14",
-        "B09-C01"
+        "B08-C04",
+        "B09-C01",
+        "B10-C14"
        ],
        "origen": [
         "B23-C01"
@@ -5505,8 +5528,10 @@
        "titulo": "Simulación conductual",
        "aporte": "Ensayar una entrevista conductual completa",
        "depende_de": [
-        "B32-C02",
-        "B09-C09"
+        "B08-C04",
+        "B08-C09",
+        "B09-C01",
+        "B32-C02"
        ],
        "origen": [
         "B23-C03"
@@ -5520,7 +5545,8 @@
        "titulo": "Simulación de repreguntas",
        "aporte": "Aislar y entrenar el sondeo en ambos roles",
        "depende_de": [
-        "B32-C03",
+        "B08-C09",
+        "B09-C01",
         "B10-C13"
        ],
        "origen": [
@@ -5535,8 +5561,10 @@
        "titulo": "Simulación técnica",
        "aporte": "Ensayar resolución en voz alta",
        "depende_de": [
-        "B32-C02",
-        "B14-C12"
+        "B14-C01",
+        "B15-C01",
+        "B17-C01",
+        "B32-C02"
        ],
        "origen": [
         "B23-C04"
@@ -5550,7 +5578,8 @@
        "titulo": "Simulación pública",
        "aporte": "Ensayar etapas, puntajes y acta de concurso",
        "depende_de": [
-        "B32-C02",
+        "B18-C03",
+        "B18-C07",
         "B18-C08"
        ],
        "origen": [
@@ -5565,8 +5594,9 @@
        "titulo": "Simulación de panel",
        "aporte": "Practicar panel y calibrar puntajes",
        "depende_de": [
-        "B32-C03",
-        "B29-C11"
+        "B08-C06",
+        "B12-C07",
+        "B32-C04"
        ],
        "origen": [
         "B23-C07"
@@ -5623,7 +5653,9 @@
        "titulo": "Autoevaluación",
        "aporte": "Contrastar juicio propio con observadores",
        "depende_de": [
-        "B32-C03"
+        "B03-C07",
+        "B32-C02",
+        "B32-C07"
        ],
        "origen": [
         "B23-C08"
@@ -5651,9 +5683,8 @@
        "titulo": "Proyecto final",
        "aporte": "Recorrer un proceso ficticio completo desde ambos lados",
        "depende_de": [
-        "B32-C12",
-        "B29-C16",
-        "B24-C16"
+        "B32-C01",
+        "B32-C12"
        ],
        "origen": [
         "B23-C10"

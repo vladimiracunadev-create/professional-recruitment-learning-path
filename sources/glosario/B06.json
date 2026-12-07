@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Documento maestro",
+    "definicion": "Registro privado y completo de hechos, logros y fechas del que se derivan las versiones.",
+    "clase": "B06-C01"
+  },
+  {
+    "termino": "Matriz de pertinencia",
+    "definicion": "Cruce entre las tareas de un aviso y la evidencia propia para decidir qué incluir.",
+    "clase": "B06-C01"
+  },
+  {
+    "termino": "Viñeta",
+    "definicion": "Línea breve de un currículum que presenta una responsabilidad o un logro.",
+    "clase": "B06-C02"
+  },
+  {
+    "termino": "Afirmación huérfana",
+    "definicion": "Línea que no se puede ampliar ni respaldar.",
+    "clase": "B06-C02"
+  },
+  {
+    "termino": "Ficha breve",
+    "definicion": "Resumen de una página orientado a una tarea, con habilitaciones, equipos, turnos y un ejemplo verificable.",
+    "clase": "B06-C03"
+  },
+  {
+    "termino": "Nivel de manejo",
+    "definicion": "Cuánta guía se necesita para usar un equipo o herramienta.",
+    "clase": "B06-C03"
+  },
+  {
+    "termino": "Palabra clave",
+    "definicion": "Término que identifica una tarea, conocimiento, herramienta, credencial o cargo.",
+    "clase": "B06-C04"
+  },
+  {
+    "termino": "Texto oculto",
+    "definicion": "Contenido invisible para quien lee pero legible por una máquina.",
+    "clase": "B06-C04"
+  },
+  {
+    "termino": "ATS",
+    "definicion": "Sistema de seguimiento de postulantes: software para gestionar postulaciones y etapas.",
+    "clase": "B06-C05"
+  },
+  {
+    "termino": "Pregunta eliminatoria",
+    "definicion": "Pregunta de formulario cuya respuesta impide avanzar según una regla.",
+    "clase": "B06-C05"
+  },
+  {
+    "termino": "Falso descarte",
+    "definicion": "Exclusión de alguien que cumplía lo que se buscaba.",
+    "clase": "B06-C05"
+  },
+  {
+    "termino": "Titular del perfil",
+    "definicion": "Línea breve que acompaña tu nombre en un perfil profesional.",
+    "clase": "B06-C06"
+  },
+  {
+    "termino": "Lazo débil",
+    "definicion": "Relación de trato poco frecuente, que no equivale a un desconocido.",
+    "clase": "B06-C06"
+  },
+  {
+    "termino": "Promesa profesional",
+    "definicion": "Frase que dice qué haces y para qué, y que las piezas del portafolio pueden respaldar.",
+    "clase": "B06-C07"
+  },
+  {
+    "termino": "Carta de presentación",
+    "definicion": "Texto breve que argumenta el ajuste con un cargo relacionando sus necesidades con evidencia.",
+    "clase": "B06-C08"
+  },
+  {
+    "termino": "Condición de salida",
+    "definicion": "Hecho que pone fin a una secuencia de seguimiento.",
+    "clase": "B06-C09"
+  },
+  {
+    "termino": "Referencia",
+    "definicion": "Información de un tercero sobre desempeño o conducta laboral observada.",
+    "clase": "B06-C10"
+  },
+  {
+    "termino": "Consulta informal",
+    "definicion": "Averiguación hecha fuera del proceso y sin aviso a la persona candidata.",
+    "clase": "B06-C10"
+  },
+  {
+    "termino": "Metadatos",
+    "definicion": "Datos que un archivo guarda sobre sí mismo, fuera del contenido visible.",
+    "clase": "B06-C11"
+  },
+  {
+    "termino": "Agregación",
+    "definicion": "Unión de datos sueltos que, juntos, revelan más sobre una persona.",
+    "clase": "B06-C11"
+  }
+]

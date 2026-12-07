@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Diccionario de competencias</title>
+<desc>Catálogo amplio → Selección para el cargo; Selección para el cargo → Ficha contextualizada; Ficha contextualizada → Catálogo amplio (revisión)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="140" fill="#f8fafc"/>
+<path d="M203 42L351 42" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M547 42L695 42" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M793 64C793 138 107 138 107 66" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#f)"/>
+<rect x="10" y="20" width="193" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="107" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Catálogo amplio</text>
+<rect x="353" y="20" width="193" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Selección para el cargo</text>
+<rect x="697" y="20" width="193" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="793" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Ficha contextualizada</text>
+<rect x="416" y="108" width="68" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="450" y="123" font-size="13" text-anchor="middle" fill="#334155">revisión</text>
+</svg>

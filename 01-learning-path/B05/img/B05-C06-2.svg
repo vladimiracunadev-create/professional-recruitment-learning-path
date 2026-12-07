@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Coordinación</title>
+<desc>Recursos humanos → Bodega (lista de tallas); Bodega → Compras (pedido consolidado); Compras → Bodega (fecha de llegada); Bodega → Jefaturas (aviso de retiro)</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="210" fill="#f8fafc"/>
+<path d="M203 77L351 77" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M547 77L695 42" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M793 64C793 208 450 208 450 101" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M547 77L695 112" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="10" y="55" width="193" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="107" y="82" font-size="14" text-anchor="middle" fill="#0f172a">Recursos humanos</text>
+<rect x="353" y="55" width="193" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="82" font-size="14" text-anchor="middle" fill="#0f172a">Bodega</text>
+<rect x="697" y="20" width="193" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="793" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Compras</text>
+<rect x="697" y="90" width="193" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="793" y="117" font-size="14" text-anchor="middle" fill="#0f172a">Jefaturas</text>
+<rect x="230" y="66" width="118" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="289" y="82" font-size="13" text-anchor="middle" fill="#334155">lista de tallas</text>
+<rect x="563" y="46" width="140" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="633" y="61" font-size="13" text-anchor="middle" fill="#334155">pedido consolidado</text>
+<rect x="559" y="178" width="125" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="622" y="193" font-size="13" text-anchor="middle" fill="#334155">fecha de llegada</text>
+<rect x="574" y="87" width="118" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="633" y="102" font-size="13" text-anchor="middle" fill="#334155">aviso de retiro</text>
+</svg>

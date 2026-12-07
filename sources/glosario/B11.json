@@ -1,0 +1,102 @@
+[
+  {
+    "termino": "Regulación emocional",
+    "definicion": "Influir en qué emoción se tiene, cuándo y cómo se expresa; no equivale a esconderla.",
+    "clase": "B11-C01"
+  },
+  {
+    "termino": "Supresión expresiva",
+    "definicion": "Inhibir las señales visibles de una emoción ya activada. Parecer calmado no significa estarlo.",
+    "clase": "B11-C01"
+  },
+  {
+    "termino": "Trabajo emocional",
+    "definicion": "Gestionar la propia expresión como parte de las exigencias del puesto.",
+    "clase": "B11-C01"
+  },
+  {
+    "termino": "Toma de perspectiva",
+    "definicion": "Intentar considerar cómo se ve la situación desde la otra persona, sin dar por averiguado lo que siente.",
+    "clase": "B11-C02"
+  },
+  {
+    "termino": "Preocupación empática",
+    "definicion": "Interés y consideración orientados a la otra persona; no implica estar de acuerdo con ella.",
+    "clase": "B11-C02"
+  },
+  {
+    "termino": "Rumiación",
+    "definicion": "Volver una y otra vez sobre lo ocurrido sin extraer nada nuevo.",
+    "clase": "B11-C03"
+  },
+  {
+    "termino": "Desenganche de metas",
+    "definicion": "Dejar de invertir en una meta que ya no es alcanzable, distinto de rendirse antes de tiempo.",
+    "clase": "B11-C04"
+  },
+  {
+    "termino": "Resiliencia",
+    "definicion": "Mantener o recuperar un funcionamiento adecuado frente a la adversidad; no es lo mismo que no sufrir ni que aguantar.",
+    "clase": "B11-C05"
+  },
+  {
+    "termino": "Control o autonomía",
+    "definicion": "Margen para decidir cómo y cuándo hacer el trabajo, que modifica el efecto de las demandas.",
+    "clase": "B11-C06"
+  },
+  {
+    "termino": "Asertividad",
+    "definicion": "Expresar posición y necesidades con claridad y respeto, sin imponer ni desaparecer.",
+    "clase": "B11-C07"
+  },
+  {
+    "termino": "Límite firme",
+    "definicion": "Lo que no harás por razones de seguridad, ley, ética o salud.",
+    "clase": "B11-C08"
+  },
+  {
+    "termino": "Canal formal",
+    "definicion": "Vía establecida para denunciar, que impone deberes a quien la recibe.",
+    "clase": "B11-C08"
+  },
+  {
+    "termino": "Desempeño adaptativo",
+    "definicion": "Conductas con que se responde en el trabajo a situaciones nuevas o cambiantes.",
+    "clase": "B11-C09"
+  },
+  {
+    "termino": "Interdependencia",
+    "definicion": "Grado en que una tarea no puede avanzar sin el trabajo de otra persona.",
+    "clase": "B11-C10"
+  },
+  {
+    "termino": "Seguridad psicológica",
+    "definicion": "Creencia compartida de que en el equipo se pueden asumir riesgos interpersonales, como preguntar o disentir.",
+    "clase": "B11-C07"
+  },
+  {
+    "termino": "Contención conversacional",
+    "definicion": "Conductas para que una situación no escale y se pueda seguir conversando; no es contención física ni clínica.",
+    "clase": "B11-C11"
+  },
+  {
+    "termino": "Derivación",
+    "definicion": "Traspasar un caso, con la información necesaria, a quien corresponde resolverlo.",
+    "clase": "B11-C11"
+  },
+  {
+    "termino": "Desconexión moral",
+    "definicion": "Formas de razonar que permiten actuar contra los propios criterios sin vivirlo así.",
+    "clase": "B11-C12"
+  },
+  {
+    "termino": "Norma explícita",
+    "definicion": "Regla de trabajo dicha, observable y revisable que reemplaza supuestos distintos.",
+    "clase": "B11-C13"
+  },
+  {
+    "termino": "Sesgo retrospectivo",
+    "definicion": "Tendencia a ver como previsible lo que antes de ocurrir no se sabía.",
+    "clase": "B11-C14"
+  }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "termino": "Estructura de la entrevista",
+  "definicion": "Grado en que el contenido de las preguntas y la forma de evaluarlas están fijados de antemano. No equivale a trato formal o frío.",
+  "clase": "B08-C01"
+ },
+ {
+  "termino": "Guía de entrevista",
+  "definicion": "Documento operativo con criterios, preguntas, sondeos permitidos, escalas y tiempos.",
+  "clase": "B08-C01"
+ },
+ {
+  "termino": "Calibración",
+  "definicion": "Práctica conjunta, con respuestas de ensayo, para que los evaluadores interpreten igual las anclas antes de entrevistar.",
+  "clase": "B08-C01"
+ },
+ {
+  "termino": "Entrevista semiestructurada",
+  "definicion": "Entrevista que combina un núcleo común de temas y escalas con una adaptación delimitada por reglas.",
+  "clase": "B08-C02"
+ },
+ {
+  "termino": "Condición de salida",
+  "definicion": "Señal acordada de que un tema ya reunió evidencia suficiente y se puede pasar al siguiente.",
+  "clase": "B08-C02"
+ },
+ {
+  "termino": "Deriva del guion",
+  "definicion": "Cambio gradual y no decidido de las preguntas, los tiempos o el estándar a lo largo de un proceso.",
+  "clase": "B08-C02"
+ },
+ {
+  "termino": "Hoja de cobertura",
+  "definicion": "Tabla de temas por candidatura que registra cuánta evidencia hubo y distingue lo no preguntado de lo no demostrado.",
+  "clase": "B08-C02"
+ },
+ {
+  "termino": "Entrevista no estructurada",
+  "definicion": "Conversación sin preguntas comunes ni escalas fijadas, cuyo resultado es una impresión global.",
+  "clase": "B08-C03"
+ },
+ {
+  "termino": "Dilución",
+  "definicion": "Efecto por el que información poco útil resta peso a la información que sí ayuda a predecir.",
+  "clase": "B08-C03"
+ },
+ {
+  "termino": "Pregunta conductual",
+  "definicion": "Pregunta que pide una ocasión concreta del pasado, con lo que la persona hizo y lo que ocurrió.",
+  "clase": "B08-C04"
+ },
+ {
+  "termino": "Incidente crítico",
+  "definicion": "Situación concreta del trabajo en que una conducta marcó una diferencia en el resultado; sirve de materia prima para preguntas.",
+  "clase": "B08-C04"
+ },
+ {
+  "termino": "Pregunta situacional",
+  "definicion": "Pregunta que plantea un escenario hipotético del puesto y pide explicar qué se haría.",
+  "clase": "B08-C05"
+ },
+ {
+  "termino": "Dilema",
+  "definicion": "Escenario en que dos cosas valiosas compiten, de modo que ninguna respuesta es gratis.",
+  "clase": "B08-C05"
+ },
+ {
+  "termino": "Entrevista de panel",
+  "definicion": "Dos o más personas entrevistan a la vez a una misma candidatura.",
+  "clase": "B08-C06"
+ },
+ {
+  "termino": "Puntuación independiente",
+  "definicion": "Cada evaluador califica y registra su evidencia antes de conocer la opinión de los demás.",
+  "clase": "B08-C06"
+ },
+ {
+  "termino": "Vista previa realista",
+  "definicion": "Descripción o muestra del trabajo que incluye tanto lo atractivo como lo difícil.",
+  "clase": "B08-C07"
+ },
+ {
+  "termino": "Punto de control",
+  "definicion": "Momento del recorrido de una visita donde se comprueba una condición antes de seguir.",
+  "clase": "B08-C07"
+ },
+ {
+  "termino": "Paráfrasis",
+  "definicion": "Devolver con palabras propias una idea recibida para que la otra persona la confirme o la corrija.",
+  "clase": "B08-C08"
+ },
+ {
+  "termino": "Sonda neutral",
+  "definicion": "Repregunta que amplía o precisa una respuesta sin indicar lo que se espera oír.",
+  "clase": "B08-C09"
+ },
+ {
+  "termino": "Regla de sondeo",
+  "definicion": "Acuerdo previo sobre cuándo, cómo y cuánto repreguntar, igual para quienes compiten.",
+  "clase": "B08-C09"
+ },
+ {
+  "termino": "Señal de resultado",
+  "definicion": "Gesto o frase que sugiere aprobación o rechazo sin que sea información autorizada sobre el proceso.",
+  "clase": "B08-C10"
+ }
+]

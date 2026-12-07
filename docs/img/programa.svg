@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>El programa en 8 etapas</title>
+<desc>Ocho etapas consecutivas: comprender (B01–B03), conocerse (B04–B07), comunicar (B08–B12), demostrar (B13–B17), contextos y derechos (B18–B23), decidir (B24–B27), seleccionar (B28–B31) e integrar (B32).</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="420" fill="#f8fafc"/>
+<text x="450" y="34" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="700">El programa en 8 etapas</text>
+<rect x="20" y="60" width="195" height="125" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="117" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">1 · Comprender</text>
+<text x="117" y="116" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">B01–B03</text>
+<text x="117" y="144" font-size="15" text-anchor="middle" fill="#0f172a">proceso, psicología,</text>
+<text x="117" y="164" font-size="15" text-anchor="middle" fill="#0f172a">competencias</text>
+<path d="M217 122H238" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="240" y="60" width="195" height="125" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="337" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">2 · Conocerse</text>
+<text x="337" y="116" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="700">B04–B07</text>
+<text x="337" y="144" font-size="15" text-anchor="middle" fill="#0f172a">evidencia, CV,</text>
+<text x="337" y="164" font-size="15" text-anchor="middle" fill="#0f172a">búsqueda</text>
+<path d="M437 122H458" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="460" y="60" width="195" height="125" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="557" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">3 · Comunicar</text>
+<text x="557" y="116" font-size="15" text-anchor="middle" fill="#0d9488" font-weight="700">B08–B12</text>
+<text x="557" y="144" font-size="15" text-anchor="middle" fill="#0f172a">entrevistas y</text>
+<text x="557" y="164" font-size="15" text-anchor="middle" fill="#0f172a">respuestas</text>
+<path d="M657 122H678" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="680" y="60" width="195" height="125" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="777" y="90" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">4 · Demostrar</text>
+<text x="777" y="116" font-size="15" text-anchor="middle" fill="#d97706" font-weight="700">B13–B17</text>
+<text x="777" y="144" font-size="15" text-anchor="middle" fill="#0f172a">evaluaciones</text>
+<text x="777" y="164" font-size="15" text-anchor="middle" fill="#0f172a">y casos</text>
+<rect x="20" y="240" width="195" height="125" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="117" y="270" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">5 · Contextos</text>
+<text x="117" y="296" font-size="15" text-anchor="middle" fill="#7c3aed" font-weight="700">B18–B23</text>
+<text x="117" y="324" font-size="15" text-anchor="middle" fill="#0f172a">público, privado,</text>
+<text x="117" y="344" font-size="15" text-anchor="middle" fill="#0f172a">derechos</text>
+<path d="M217 302H238" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="240" y="240" width="195" height="125" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="337" y="270" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">6 · Decidir</text>
+<text x="337" y="296" font-size="15" text-anchor="middle" fill="#2563eb" font-weight="700">B24–B27</text>
+<text x="337" y="324" font-size="15" text-anchor="middle" fill="#0f172a">negociar, ingresar,</text>
+<text x="337" y="344" font-size="15" text-anchor="middle" fill="#0f172a">evolucionar</text>
+<path d="M437 302H458" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="460" y="240" width="195" height="125" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="557" y="270" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">7 · Seleccionar</text>
+<text x="557" y="296" font-size="15" text-anchor="middle" fill="#0d9488" font-weight="700">B28–B31</text>
+<text x="557" y="324" font-size="15" text-anchor="middle" fill="#0f172a">diseñar y conducir</text>
+<text x="557" y="344" font-size="15" text-anchor="middle" fill="#0f172a">el proceso</text>
+<path d="M657 302H678" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="680" y="240" width="195" height="125" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="777" y="270" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">8 · Integrar</text>
+<text x="777" y="296" font-size="15" text-anchor="middle" fill="#d97706" font-weight="700">B32</text>
+<text x="777" y="324" font-size="15" text-anchor="middle" fill="#0f172a">simulación y</text>
+<text x="777" y="344" font-size="15" text-anchor="middle" fill="#0f172a">mejora</text>
+<path d="M777 187V212H117V237" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<text x="450" y="395" font-size="15" text-anchor="middle" fill="#0f172a">Etapas 1 a 6: mirada de quien postula · 7: quien selecciona · 8: integración para ambos</text>
+</svg>

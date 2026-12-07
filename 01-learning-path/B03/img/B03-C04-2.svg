@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Esquema: Competencias básicas y digitales: el piso que se da por supuesto</title>
+<desc>Tarea visible del cargo → Registrar y avisar en un medio digital; Registrar y avisar en un medio digital → Calcular o medir una cantidad; Calcular o medir una cantidad → Leer etiquetas, órdenes y señales</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="330" fill="#f8fafc"/>
+<path d="M450 64L450 100" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 146L450 182" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M450 228L450 264" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#f)"/>
+<rect x="300" y="20" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="47" font-size="14" text-anchor="middle" fill="#0f172a">Tarea visible del cargo</text>
+<rect x="300" y="102" width="300" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450" y="129" font-size="14" text-anchor="middle" fill="#0f172a">Registrar y avisar en un medio digital</text>
+<rect x="300" y="184" width="300" height="44" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="450" y="211" font-size="14" text-anchor="middle" fill="#0f172a">Calcular o medir una cantidad</text>
+<rect x="300" y="266" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="450" y="293" font-size="14" text-anchor="middle" fill="#0f172a">Leer etiquetas, órdenes y señales</text>
+</svg>

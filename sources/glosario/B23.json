@@ -1,0 +1,77 @@
+[
+  {
+    "termino": "Cuota o reserva legal",
+    "definicion": "Porcentaje mínimo de personas computables respecto del total de trabajadores de una empresa obligada.",
+    "clase": "B23-C01"
+  },
+  {
+    "termino": "Empresa obligada",
+    "definicion": "En la cuota de inclusión, la que tiene 100 o más trabajadores.",
+    "clase": "B23-C01"
+  },
+  {
+    "termino": "Persona computable",
+    "definicion": "Persona con discapacidad calificada y certificada, o asignataria de pensión de invalidez.",
+    "clase": "B23-C01"
+  },
+  {
+    "termino": "Medida subsidiaria",
+    "definicion": "Contrato de servicios o donación usados, con razón fundada, en lugar de la contratación directa.",
+    "clase": "B23-C01"
+  },
+  {
+    "termino": "Ajuste necesario",
+    "definicion": "Adecuación del mecanismo de selección que no rebaja la exigencia esencial del cargo.",
+    "clase": "B23-C01"
+  },
+  {
+    "termino": "Estereotipo de edad",
+    "definicion": "Rasgo atribuido a alguien por pertenecer a un tramo de edad.",
+    "clase": "B23-C02"
+  },
+  {
+    "termino": "Señal indirecta de edad",
+    "definicion": "Dato desde el que se infiere la edad, como un año de egreso.",
+    "clase": "B23-C02"
+  },
+  {
+    "termino": "Discriminación estadística",
+    "definicion": "Decidir sobre una persona usando promedios supuestos de su grupo.",
+    "clase": "B23-C02"
+  },
+  {
+    "termino": "Identidad de género",
+    "definicion": "Convicción personal e interna de ser hombre o mujer, según la define la Ley 21.120.",
+    "clase": "B23-C03"
+  },
+  {
+    "termino": "Expresión de género",
+    "definicion": "Manifestación externa, como formas de hablar, vestir o comportarse.",
+    "clase": "B23-C03"
+  },
+  {
+    "termino": "Nombre social",
+    "definicion": "Nombre que la persona usa y pide que se use.",
+    "clase": "B23-C03"
+  },
+  {
+    "termino": "Exposición no consentida",
+    "definicion": "Información que llega a quien la persona no eligió.",
+    "clase": "B23-C03"
+  },
+  {
+    "termino": "Adolescente con edad para trabajar",
+    "definicion": "Persona de 15 años cumplidos y menor de 18, contratable solo con condiciones especiales.",
+    "clase": "B23-C04"
+  },
+  {
+    "termino": "Trabajo adolescente protegido",
+    "definicion": "Trabajo no peligroso que no perjudica la asistencia a clases ni la formación.",
+    "clase": "B23-C04"
+  },
+  {
+    "termino": "Trabajo peligroso",
+    "definicion": "El que probablemente dañe la salud, seguridad o desarrollo del adolescente por su naturaleza o condiciones.",
+    "clase": "B23-C04"
+  }
+]

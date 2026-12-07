@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 538" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Mapa de B26: transiciones de carrera</title>
+<desc>Cinco familias de transición convergen en C18, el plan de evolución. Empezar: C01 primer empleo, C02 práctica, C03 estudiar y trabajar, C04 capacitación. Contar lo recorrido: C05 cambio de área, C06 reconversión tecnológica, C07 pausas, C08 trayectoria senior, C09 trabajo independiente. Quiebres: C10 retorno tras un despido, C11 búsqueda sin ingresos. Moverse: C12 promoción interna, C13 trabajo internacional. Condiciones propias: C14 personas extranjeras en Chile, C15 discapacidad, C16 reinserción tras condena, C17 cerca de la jubilación. C18 reúne metas, evidencia, acciones, fechas y revisión trimestral.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="538" fill="#fafaf9"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Distintos puntos de partida, un mismo plan que se revisa</text>
+<rect x="20" y="58" width="640" height="84" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="34" y="105.0" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">Empezar</text>
+<rect x="210" y="68" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="87" font-size="14" text-anchor="start" fill="#0f172a">C01 Primer empleo</text>
+<rect x="432" y="68" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="87" font-size="14" text-anchor="start" fill="#0f172a">C02 Práctica</text>
+<rect x="210" y="102" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="121" font-size="14" text-anchor="start" fill="#0f172a">C03 Estudiar y trabajar</text>
+<rect x="432" y="102" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="121" font-size="14" text-anchor="start" fill="#0f172a">C04 Capacitación</text>
+<rect x="20" y="154" width="640" height="118" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="34" y="218.0" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">Contar lo recorrido</text>
+<rect x="210" y="164" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="183" font-size="14" text-anchor="start" fill="#0f172a">C05 Cambio de área</text>
+<rect x="432" y="164" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="183" font-size="14" text-anchor="start" fill="#0f172a">C06 Reconversión tecnológica</text>
+<rect x="210" y="198" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="217" font-size="14" text-anchor="start" fill="#0f172a">C07 Pausas laborales</text>
+<rect x="432" y="198" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="217" font-size="14" text-anchor="start" fill="#0f172a">C08 Trayectoria senior</text>
+<rect x="210" y="232" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="251" font-size="14" text-anchor="start" fill="#0f172a">C09 Trabajo independiente</text>
+<rect x="20" y="284" width="640" height="50" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+<text x="34" y="314.0" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">Quiebres</text>
+<rect x="210" y="294" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="313" font-size="14" text-anchor="start" fill="#0f172a">C10 Tras un despido</text>
+<rect x="432" y="294" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="313" font-size="14" text-anchor="start" fill="#0f172a">C11 Búsqueda sin ingresos</text>
+<rect x="20" y="346" width="640" height="50" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<text x="34" y="376.0" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">Moverse</text>
+<rect x="210" y="356" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="375" font-size="14" text-anchor="start" fill="#0f172a">C12 Promoción interna</text>
+<rect x="432" y="356" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="375" font-size="14" text-anchor="start" fill="#0f172a">C13 Trabajo internacional</text>
+<rect x="20" y="408" width="640" height="84" rx="8" fill="#ede9fe" stroke="#334155" stroke-width="1.5"/>
+<text x="34" y="455.0" font-size="15" text-anchor="start" fill="#0f172a" font-weight="bold">Condiciones propias</text>
+<rect x="210" y="418" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="437" font-size="14" text-anchor="start" fill="#0f172a">C14 Extranjeros en Chile</text>
+<rect x="432" y="418" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="437" font-size="14" text-anchor="start" fill="#0f172a">C15 Con discapacidad</text>
+<rect x="210" y="452" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="220" y="471" font-size="14" text-anchor="start" fill="#0f172a">C16 Tras una condena</text>
+<rect x="432" y="452" width="212" height="28" rx="6" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="442" y="471" font-size="14" text-anchor="start" fill="#0f172a">C17 Cerca de jubilar</text>
+<path d="M660 100.0C690 100.0 690 275.0 716 275.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M660 213.0C690 213.0 690 275.0 716 275.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M660 309.0C690 309.0 690 275.0 716 275.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M660 371.0C690 371.0 690 275.0 716 275.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M660 450.0C690 450.0 690 275.0 716 275.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="190.0" width="160" height="170" rx="14" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="800" y="225.0" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold">C18</text>
+<text x="800" y="253.0" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">Plan de evolución</text>
+<text x="800" y="281.0" font-size="14" text-anchor="middle" fill="#ffffff">metas y evidencia</text>
+<text x="800" y="309.0" font-size="14" text-anchor="middle" fill="#ffffff">acciones y fechas</text>
+<text x="800" y="337.0" font-size="14" text-anchor="middle" fill="#ffffff">revisión trimestral</text>
+<text x="450" y="518" font-size="14" text-anchor="middle" fill="#0f172a">Elige la fila que describe tu momento; puedes estar en más de una.</text>
+</svg>

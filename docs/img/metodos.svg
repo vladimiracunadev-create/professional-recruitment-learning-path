@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Qué estructura usar</title>
+<desc>STAR: episodio pasado completo; STAR-L: cuando importa el aprendizaje; CAR / PAR: respuesta breve; SOAR / SAR: obstáculos o versión simple; PREP: defender una opinión; 5W2H: reconstruir hechos; BEI: te exploran con repreguntas; CIT: descubrir qué importa en un trabajo</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="275" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Qué estructura usar</text>
+<rect x="20" y="60" width="204" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="122" y="88" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">STAR</text>
+<text x="122" y="125" font-size="14" text-anchor="middle" fill="#0f172a">episodio pasado completo</text>
+<rect x="239" y="60" width="204" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="341" y="88" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">STAR-L</text>
+<text x="341" y="116" font-size="14" text-anchor="middle" fill="#0f172a">cuando importa el</text>
+<text x="341" y="134" font-size="14" text-anchor="middle" fill="#0f172a">aprendizaje</text>
+<rect x="458" y="60" width="204" height="90" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="559" y="88" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">CAR / PAR</text>
+<text x="559" y="125" font-size="14" text-anchor="middle" fill="#0f172a">respuesta breve</text>
+<rect x="676" y="60" width="204" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="778" y="88" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">SOAR / SAR</text>
+<text x="778" y="116" font-size="14" text-anchor="middle" fill="#0f172a">obstáculos o versión</text>
+<text x="778" y="134" font-size="14" text-anchor="middle" fill="#0f172a">simple</text>
+<rect x="20" y="165" width="204" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="122" y="193" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">PREP</text>
+<text x="122" y="230" font-size="14" text-anchor="middle" fill="#0f172a">defender una opinión</text>
+<rect x="239" y="165" width="204" height="90" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="341" y="193" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">5W2H</text>
+<text x="341" y="230" font-size="14" text-anchor="middle" fill="#0f172a">reconstruir hechos</text>
+<rect x="458" y="165" width="204" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="559" y="193" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">BEI</text>
+<text x="559" y="220" font-size="14" text-anchor="middle" fill="#0f172a">te exploran con</text>
+<text x="559" y="240" font-size="14" text-anchor="middle" fill="#0f172a">repreguntas</text>
+<rect x="676" y="165" width="204" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="778" y="193" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">CIT</text>
+<text x="778" y="220" font-size="14" text-anchor="middle" fill="#0f172a">descubrir qué importa en</text>
+<text x="778" y="240" font-size="14" text-anchor="middle" fill="#0f172a">un trabajo</text>
+</svg>

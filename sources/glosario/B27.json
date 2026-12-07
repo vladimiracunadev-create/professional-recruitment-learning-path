@@ -1,0 +1,107 @@
+[
+  {
+    "termino": "Liderazgo",
+    "definicion": "Influir para que un grupo avance hacia un fin compartido, con o sin cargo.",
+    "clase": "B27-C01"
+  },
+  {
+    "termino": "Autoridad formal",
+    "definicion": "Facultad reconocida para decidir, asignar o evaluar.",
+    "clase": "B27-C01"
+  },
+  {
+    "termino": "Delegar",
+    "definicion": "Entregar una tarea junto con un margen de decisión acordado, conservando la responsabilidad final.",
+    "clase": "B27-C02"
+  },
+  {
+    "termino": "Punto de control",
+    "definicion": "Momento pactado para mirar el avance, distinto de la vigilancia continua.",
+    "clase": "B27-C02"
+  },
+  {
+    "termino": "Capacidad",
+    "definicion": "Horas efectivamente disponibles para trabajo planificable, no las de la jornada.",
+    "clase": "B27-C03"
+  },
+  {
+    "termino": "Trabajo en curso",
+    "definicion": "Lo empezado y todavía no terminado.",
+    "clase": "B27-C03"
+  },
+  {
+    "termino": "Interés",
+    "definicion": "Razón o necesidad que hay detrás de lo que una parte pide.",
+    "clase": "B27-C04"
+  },
+  {
+    "termino": "Alternativa",
+    "definicion": "Lo que harás si no hay acuerdo.",
+    "clase": "B27-C04"
+  },
+  {
+    "termino": "Conflicto de tarea",
+    "definicion": "Diferencias sobre el contenido o las decisiones del trabajo.",
+    "clase": "B27-C05"
+  },
+  {
+    "termino": "Conflicto de relación",
+    "definicion": "Tensión y rechazo entre personas.",
+    "clase": "B27-C05"
+  },
+  {
+    "termino": "Voz",
+    "definicion": "Expresar ideas o preocupaciones para mejorar algo.",
+    "clase": "B27-C05"
+  },
+  {
+    "termino": "Mediación",
+    "definicion": "Un tercero imparcial ayuda a las partes a llegar a una solución que acepten, sin decidir por ellas.",
+    "clase": "B27-C06"
+  },
+  {
+    "termino": "Escalamiento",
+    "definicion": "Pedir decisión o apoyo a quien tiene la autoridad, con la información necesaria.",
+    "clase": "B27-C07"
+  },
+  {
+    "termino": "Umbral de escalamiento",
+    "definicion": "Condición acordada que obliga a subir un asunto.",
+    "clase": "B27-C07"
+  },
+  {
+    "termino": "Observación",
+    "definicion": "Lo que se vio u oyó, con su contexto, antes de interpretarlo.",
+    "clase": "B27-C08"
+  },
+  {
+    "termino": "Implantación",
+    "definicion": "Grado en que lo nuevo se usa como se diseñó.",
+    "clase": "B27-C09"
+  },
+  {
+    "termino": "Patrocinio del cambio",
+    "definicion": "Respaldo visible de quien tiene autoridad y recursos.",
+    "clase": "B27-C09"
+  },
+  {
+    "termino": "Escalada de compromiso",
+    "definicion": "Seguir invirtiendo en un curso de acción por lo ya puesto en él.",
+    "clase": "B27-C10"
+  },
+  {
+    "termino": "Calidad de la decisión",
+    "definicion": "Cuán bien se decidió con lo disponible, con independencia de cómo resultó.",
+    "clase": "B27-C10"
+  },
+  {
+    "termino": "Rendición de cuentas",
+    "definicion": "Explicar y justificar lo hecho ante quien puede pedirlo.",
+    "clase": "B27-C11"
+  },
+  {
+    "termino": "Contribución",
+    "definicion": "Parte de las causas que pasa por una conducta propia; no equivale a culpa total.",
+    "clase": "B27-C11"
+  }
+]

@@ -2,6 +2,8 @@
 
 Se aplica junto con el [estándar pedagógico](PEDAGOGICAL_STANDARD.md). Modelo de referencia: [B01-C01](../01-learning-path/B01/B01-C01.md).
 
+![De dónde sale cada página](img/generacion.svg)
+
 ## Archivos por clase
 1. `01-learning-path/BNN/BNN-CNN.md`
 2. `01-learning-path/BNN/img/BNN-CNN.svg` (diagrama propio)
@@ -29,4 +31,4 @@ No escribas la sección Fuentes, la navegación ni la imagen: se generan. Mínim
 ## Diagrama
 Cada clase lleva un SVG escrito a mano en `01-learning-path/BNN/img/BNN-CNN.svg`.
 Dibuja lo que describe el campo `diagrama` de [la malla](../tools/malla.json): la forma sale del contenido, no de una plantilla.
-Requisitos: `viewBox` de 900 de ancho, `<title>` descriptivo, fondo blanco, texto de 12 px o más que no se salga de su caja ni se superponga.
+Requisitos: `viewBox` de 900 de ancho, `<title>` descriptivo, fondo blanco, texto de 12 px o más (14 px en los mapas de bloque) que no se salga de su caja ni se superponga.
