@@ -1,1 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Consentimiento y alcance</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Consentimiento y alcance</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Preguntar y acotar</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Dato pertinente que requiere permiso informado</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Verificar</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Dato pertinente, autorizado y con fuente</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">No pedir</text><text x="250" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Dato ajeno al cargo y sin permiso</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Revisar sustento</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Permiso firmado sin relación demostrada</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Autorización →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Pertinencia →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Formulario de consentimiento auditado campo a campo</title>
+<desc>Ocho elementos de un formulario ficticio con su hallazgo y la corrección propuesta.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="480" fill="#fff"/>
+<text x="450" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">Formulario de consentimiento ficticio, auditado campo a campo</text>
+<text x="30" y="60" font-size="13" font-weight="700" text-anchor="start" fill="#1f2328">Lo que pide el formulario</text>
+<text x="420" y="60" font-size="13" font-weight="700" text-anchor="start" fill="#1f2328">Hallazgo</text>
+<text x="680" y="60" font-size="13" font-weight="700" text-anchor="start" fill="#1f2328">Corrección</text>
+<rect x="20" y="72" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="96" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Autorizo verificar mis antecedentes»</text>
+<path d="M370 91L408 91" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="72" width="240" height="38" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="420" y="96" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Sin datos ni fuentes</text>
+<path d="M650 91L668 91" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="72" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="96" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Título y dos referencias</text>
+<rect x="20" y="118" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="142" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Consultar a quien se estime»</text>
+<path d="M370 137L408 137" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="118" width="240" height="38" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="420" y="142" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Alcance abierto</text>
+<path d="M650 137L668 137" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="118" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="142" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Nombrar a quién; excluir</text>
+<rect x="20" y="164" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="188" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Adjunto informe comercial»</text>
+<path d="M370 183L408 183" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="164" width="240" height="38" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="420" y="188" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Cargo sin manejo de fondos</text>
+<path d="M650 183L668 183" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="164" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="188" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Retirar (art. 2 CT)</text>
+<rect x="20" y="210" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="234" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Certificado de antecedentes»</text>
+<path d="M370 229L408 229" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="210" width="240" height="38" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+<text x="420" y="234" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Sin función ni norma citada</text>
+<path d="M650 229L668 229" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="210" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="234" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Pedir sustento o retirar</text>
+<rect x="20" y="256" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="280" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Para el proceso de selección»</text>
+<path d="M370 275L408 275" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="256" width="240" height="38" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+<text x="420" y="280" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Falta qué cargo y quién ve</text>
+<path d="M650 275L668 275" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="256" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="280" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Cargo y dos lectores</text>
+<rect x="20" y="302" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="326" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">«Vigencia indefinida»</text>
+<path d="M370 321L408 321" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="302" width="240" height="38" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="420" y="326" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Sin plazo ni revocación</text>
+<path d="M650 321L668 321" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="302" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="326" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Fechas y cómo revocar</text>
+<rect x="20" y="348" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="372" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">Casilla única, ya marcada</text>
+<path d="M370 367L408 367" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="348" width="240" height="38" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+<text x="420" y="372" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Mezcla necesario y opcional</text>
+<path d="M650 367L668 367" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="348" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="372" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Casillas separadas, vacías</text>
+<rect x="20" y="394" width="350" height="38" rx="3" fill="#fff" stroke="#8c959f"/>
+<text x="30" y="418" font-size="13" font-weight="400" text-anchor="start" fill="#1f2328">(no existe el campo)</text>
+<path d="M370 413L408 413" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="394" width="240" height="38" rx="8" fill="#ffebe9" stroke="#cf222e"/>
+<text x="420" y="418" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">No hay vía para corregir</text>
+<path d="M650 413L668 413" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="394" width="210" height="38" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="680" y="418" font-size="12" font-weight="400" text-anchor="start" fill="#1f2328">Canal y responsable</text>
+<text x="20" y="464" font-size="13" font-weight="700" text-anchor="start" fill="#1f2328">Rojo: no firmar así. Amarillo: preguntar antes. Una firma no vuelve pertinente un dato.</text>
+</svg>

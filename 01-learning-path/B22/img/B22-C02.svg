@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>La vida de un dato</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">La vida de un dato</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Finalidad</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Para qué se pide y con qué</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">respaldo</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Uso y acceso</text><text x="690" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Quién lo ve y a quién se comunica</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Plazo</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Cuándo deja de ser necesario y qué</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">se hace</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Derechos</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Qué puede pedir la persona y cómo</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">se responde</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 418" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ciclo de vida de un currículum con los derechos del titular</title>
+<desc>Cinco pasos, de recoger a cerrar, cada uno con la obligación de quien trata el dato y el derecho de la persona.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="418" fill="#fff"/>
+<text x="450" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">Ciclo de vida de un currículum y derechos en cada paso (Ley 19.628)</text>
+<rect x="20" y="60" width="156" height="100" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="98" y="82" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">1. Recoger</text>
+<text x="98" y="106" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Informar propósito</text>
+<text x="98" y="124" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Autorización escrita</text>
+<text x="98" y="142" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">(art. 4)</text>
+<path d="M176 110L195 110" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M98 160L98 191" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="192" width="156" height="86" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="98" y="216" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Revocar por escrito,</text>
+<text x="98" y="234" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">sin efecto</text>
+<text x="98" y="252" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">retroactivo</text>
+<rect x="196" y="60" width="156" height="100" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="274" y="82" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">2. Usar</text>
+<text x="274" y="106" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Solo para el fin</text>
+<text x="274" y="124" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">con que se recogió</text>
+<text x="274" y="142" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">(art. 9)</text>
+<path d="M352 110L371 110" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M274 160L274 191" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="196" y="192" width="156" height="86" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="274" y="216" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Pedir información:</text>
+<text x="274" y="234" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">qué datos y con</text>
+<text x="274" y="252" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">qué propósito</text>
+<rect x="372" y="60" width="156" height="100" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="450" y="82" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">3. Comunicar</text>
+<text x="450" y="106" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Saber quién lo</text>
+<text x="450" y="124" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">recibe: consultora,</text>
+<text x="450" y="142" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">portal, jefatura</text>
+<path d="M528 110L547 110" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M450 160L450 191" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="372" y="192" width="156" height="86" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="450" y="216" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Pedir procedencia</text>
+<text x="450" y="234" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">y destinatarios</text>
+<text x="450" y="252" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">(art. 12)</text>
+<rect x="548" y="60" width="156" height="100" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="626" y="82" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">4. Conservar</text>
+<text x="626" y="106" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Plazo propio e</text>
+<text x="626" y="124" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">informado; no hay</text>
+<text x="626" y="142" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">plazo legal hallado</text>
+<path d="M704 110L723 110" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M626 160L626 191" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="548" y="192" width="156" height="86" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="626" y="216" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Modificar si es</text>
+<text x="626" y="234" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">erróneo, inexacto</text>
+<text x="626" y="252" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">o incompleto</text>
+<rect x="724" y="60" width="156" height="100" rx="8" fill="#ddf4ff" stroke="#0969da"/>
+<text x="802" y="82" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">5. Cerrar</text>
+<text x="802" y="106" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Borrar también</text>
+<text x="802" y="124" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">adjuntos, planillas</text>
+<text x="802" y="142" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">y descargas</text>
+<path d="M802 160L802 191" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="724" y="192" width="156" height="86" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="802" y="216" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Eliminar o bloquear</text>
+<text x="802" y="234" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">en los casos del</text>
+<text x="802" y="252" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">art. 12, sin costo</text>
+<path d="M802 278L802 312L98 312L98 282" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="450" y="332" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">Una solicitud puede obligar a revisar finalidad, acceso o plazo</text>
+<rect x="20" y="350" width="860" height="52" rx="8" fill="#fff8c5" stroke="#9a6700"/>
+<text x="450" y="371" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Art. 16: reclamo ante juez civil si no hay pronunciamiento en dos días hábiles o se deniega por otra causa.</text>
+<text x="450" y="391" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">Ley 21.719: diferida por la Ley 21.855 al 15-10-2027; sus plazos y la Agencia aún no se aplican.</text>
+</svg>

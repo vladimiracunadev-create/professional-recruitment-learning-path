@@ -1,1 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Del aviso al resultado</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Del aviso al resultado</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Registrar</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Cuenta, currículum y</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">documentos al día</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Leer</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Aviso y bases completas</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">antes de decidir</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Postular</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Revisar adjuntos: el envío</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">es definitivo</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Seguir</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Preguntar a la institución</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">que convoca</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Recorrido ficticio de pantallas del portal hasta el comprobante de postulación</title>
+<desc id="d">Seis pantallas inventadas en dos filas: perfil, aviso y bases, documentos, preguntas al postulante, confirmación de envío definitivo y comprobante guardado. Debajo de cada una se indica qué revisar.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">Pantallas inventadas: no reproducen el diseño real del portal</text>
+<rect x="30" y="50" width="250" height="190" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<rect x="30" y="50" width="250" height="32" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="44" y="71" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">1. Mi perfil</text>
+<rect x="44" y="94" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="110" font-size="12" text-anchor="start" fill="#1f2937">Nombre como en la cédula</text>
+<rect x="44" y="124" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="140" font-size="12" text-anchor="start" fill="#1f2937">Título: profesional ficticio</text>
+<rect x="44" y="154" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="170" font-size="12" text-anchor="start" fill="#1f2937">Experiencia: mes y año</text>
+<rect x="90" y="192" width="130" height="30" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="155" y="212" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Guardar</text>
+<rect x="325" y="50" width="250" height="190" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<rect x="325" y="50" width="250" height="32" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="339" y="71" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">2. Aviso A (ficticio)</text>
+<rect x="339" y="94" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="110" font-size="12" text-anchor="start" fill="#1f2937">Contrata · analista</text>
+<rect x="339" y="124" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="140" font-size="12" text-anchor="start" fill="#1f2937">Excluyente: título del área</text>
+<rect x="339" y="154" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="170" font-size="12" text-anchor="start" fill="#1f2937">Cierre: día 20, 17:00</text>
+<rect x="385" y="192" width="130" height="30" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="450" y="212" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Abrir bases</text>
+<rect x="620" y="50" width="250" height="190" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<rect x="620" y="50" width="250" height="32" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="634" y="71" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">3. Documentos</text>
+<rect x="634" y="94" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="110" font-size="12" text-anchor="start" fill="#1f2937">titulo.pdf  · cargado</text>
+<rect x="634" y="124" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="140" font-size="12" text-anchor="start" fill="#1f2937">experiencia.pdf (2 unidos)</text>
+<rect x="634" y="154" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="170" font-size="12" text-anchor="start" fill="#1f2937">capacitacion.pdf: sin horas</text>
+<rect x="680" y="192" width="130" height="30" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="745" y="212" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Reemplazar</text>
+<rect x="620" y="300" width="250" height="190" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+<rect x="620" y="300" width="250" height="32" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="634" y="321" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">4. Preguntas al postulante</text>
+<rect x="634" y="344" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="360" font-size="12" text-anchor="start" fill="#1f2937">¿Meses en el área?  20</text>
+<rect x="634" y="374" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="390" font-size="12" text-anchor="start" fill="#1f2937">Coincide con certificados</text>
+<rect x="634" y="404" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="642" y="420" font-size="12" text-anchor="start" fill="#1f2937">Cuestionario obligatorio</text>
+<rect x="680" y="442" width="130" height="30" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="745" y="462" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Responder</text>
+<rect x="325" y="300" width="250" height="190" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
+<rect x="325" y="300" width="250" height="32" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="339" y="321" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">5. Confirmar envío</text>
+<rect x="339" y="344" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="360" font-size="12" text-anchor="start" fill="#1f2937">Revisé los 3 archivos</text>
+<rect x="339" y="374" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="390" font-size="12" text-anchor="start" fill="#1f2937">El envío es definitivo</text>
+<rect x="339" y="404" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="347" y="420" font-size="12" text-anchor="start" fill="#1f2937">No admite cambios</text>
+<rect x="385" y="442" width="130" height="30" rx="15" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="450" y="462" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Enviar</text>
+<rect x="30" y="300" width="250" height="190" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="1.5" />
+<rect x="30" y="300" width="250" height="32" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="44" y="321" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">6. Comprobante</text>
+<rect x="44" y="344" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="360" font-size="12" text-anchor="start" fill="#1f2937">Convocatoria FICT-001</text>
+<rect x="44" y="374" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="390" font-size="12" text-anchor="start" fill="#1f2937">Fecha y hora de envío</text>
+<rect x="44" y="404" width="222" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5" />
+<text x="52" y="420" font-size="12" text-anchor="start" fill="#1f2937">Lista de archivos</text>
+<rect x="90" y="442" width="130" height="30" rx="15" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="155" y="462" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Guardar copia</text>
+<path d="M280,145 L325,145" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M575,145 L620,145" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M745,240 L745,300" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M620,395 L575,395" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M325,395 L280,395" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="450" y="523" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">Antes de la pantalla 5 todo se puede corregir; después, solo consultar a la institución convocante.</text>
+<text x="450" y="546" font-size="13" text-anchor="middle" fill="#4b5563">Guarda además copia de las bases tal como estaban al postular.</text>
+</svg>

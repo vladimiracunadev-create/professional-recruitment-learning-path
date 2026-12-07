@@ -1,1 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Ciclo de incorporación</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Ciclo de incorporación</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Preparar</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Accesos, apoyo y expectativas</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">antes del primer día</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Informar</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Riesgos, reglas y contrato al</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">comenzar</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Acompañar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Tareas graduadas, apoyo del equipo</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">y de la jefatura</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Revisar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Contrastar lo prometido con lo</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">ocurrido y corregir</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Plan de acogida con responsables y circuito de retorno hacia la selección</title>
+<desc>Cinco momentos con responsable y evidencia; la revisión de los tres meses devuelve correcciones al aviso, la evaluación, la oferta y la preparación del siguiente ingreso.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker></defs>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Acogida con responsables y retorno a la selección</text>
+<text x="450" y="55" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Noor, atención a clientes (caso ficticio)</text>
+<rect x="20" y="80" width="156" height="40" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="98.0" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Antes</text>
+<rect x="20" y="150" width="156" height="66" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="98.0" y="179" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Soporte</text>
+<text x="98.0" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">prueba cuentas</text>
+<rect x="20" y="246" width="156" height="66" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="98.0" y="275" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">ingreso de</text>
+<text x="98.0" y="293" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">prueba correcto</text>
+<path d="M98 120L98 150" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<path d="M98 216L98 244" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M176 100L194 100" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="196" y="80" width="156" height="40" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="274.0" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Antes de operar</text>
+<rect x="196" y="150" width="156" height="66" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="274.0" y="179" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Prevención o</text>
+<text x="274.0" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">jefatura informa</text>
+<rect x="196" y="246" width="156" height="66" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="274.0" y="275" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">la persona</text>
+<text x="274.0" y="293" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">lo explica</text>
+<path d="M274 120L274 150" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<path d="M274 216L274 244" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M352 100L370 100" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="372" y="80" width="156" height="40" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Semanas 1 a 3</text>
+<rect x="372" y="150" width="156" height="66" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="179" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Persona de</text>
+<text x="450.0" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">apoyo guía</text>
+<rect x="372" y="246" width="156" height="66" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="275" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">lista de casos</text>
+<text x="450.0" y="293" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">resueltos</text>
+<path d="M450 120L450 150" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<path d="M450 216L450 244" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M528 100L546 100" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="548" y="80" width="156" height="40" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="626.0" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Semanas 3, 6, 10</text>
+<rect x="548" y="150" width="156" height="66" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="626.0" y="179" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Jefatura</text>
+<text x="626.0" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">conversa</text>
+<rect x="548" y="246" width="156" height="66" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="626.0" y="275" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">acuerdos</text>
+<text x="626.0" y="293" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">con fecha</text>
+<path d="M626 120L626 150" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<path d="M626 216L626 244" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M704 100L722 100" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="724" y="80" width="156" height="40" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="802.0" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Mes 3</text>
+<rect x="724" y="150" width="156" height="66" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="802.0" y="179" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Selección y</text>
+<text x="802.0" y="197" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">jefatura revisan</text>
+<rect x="724" y="246" width="156" height="66" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="802.0" y="275" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">opinión de</text>
+<text x="802.0" y="293" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">quien ingresó</text>
+<path d="M802 120L802 150" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<path d="M802 216L802 244" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M802 312L802 358" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="250" y="360" width="620" height="50" rx="8" fill="#fff8c5" stroke="#57606a" stroke-width="2"/>
+<text x="560.0" y="390" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">¿Qué falló: aviso, perfil, evaluación, oferta o acogida?</text>
+<path d="M330 410L150 448" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M470 410L370 448" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M640 410L590 448" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M790 410L790 448" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="40" y="450" width="190" height="60" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="2"/>
+<text x="135.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Aviso y perfil</text>
+<text x="135.0" y="494" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">tareas y requisitos</text>
+<rect x="270" y="450" width="190" height="60" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="2"/>
+<text x="365.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Evaluación</text>
+<text x="365.0" y="494" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">pauta y pruebas</text>
+<rect x="500" y="450" width="170" height="60" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="2"/>
+<text x="585.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Oferta</text>
+<text x="585.0" y="494" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">promesas</text>
+<rect x="710" y="450" width="170" height="60" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="795.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Lista previa</text>
+<text x="795.0" y="494" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">permiso omitido</text>
+<text x="450" y="540" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Lo corregido se aplica al siguiente proceso y al siguiente ingreso, con responsable y fecha.</text>
+</svg>

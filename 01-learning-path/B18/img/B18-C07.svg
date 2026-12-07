@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>De respuesta a acta</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="400" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">De respuesta a acta</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Respuesta</text><text x="720" y="87.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo que la persona relata ante la</text><text x="720" y="104.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">comisión</text><rect x="76.0" y="132" width="448.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evidencia</text><text x="720" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Conductas anotadas, sin adjetivos</text><rect x="112.0" y="194" width="376.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Nivel</text><text x="720" y="211.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Se compara con anclas escritas de</text><text x="720" y="228.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">antemano</text><rect x="148.0" y="256" width="304.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Puntaje</text><text x="720" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Se convierte con la fórmula prevista</text><rect x="184.0" y="318" width="232.0" height="52" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="300" y="344.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Acta</text><text x="720" y="335.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Resultado y fundamento por</text><text x="720" y="352.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">competencia</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pauta de comisión con puntajes individuales de tres integrantes</title>
+<desc id="d">Tabla de la entrevista ficticia de P01: tres competencias, el nivel que dio por separado cada integrante, la diferencia máxima, el promedio, el peso y el aporte. El total ponderado 3,367 se convierte en 13,47 puntos de 20.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="450" y="28" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">Entrevista de P01 (ficticia): primero cada quien puntúa solo</text>
+<rect x="20" y="48" width="860" height="34" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="30" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Competencia</text>
+<text x="250" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Integr. 1</text>
+<text x="350" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Integr. 2</text>
+<text x="450" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Integr. 3</text>
+<text x="550" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Diferencia</text>
+<text x="650" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Promedio</text>
+<text x="750" y="70" font-size="13" text-anchor="start" fill="#1f2937" font-weight="700">Peso</text>
+<rect x="20" y="92" width="860" height="82" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" />
+<text x="30" y="122" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">Cuidado</text>
+<circle cx="280" cy="118" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="280" y="123" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">4</text>
+<circle cx="380" cy="118" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="380" y="123" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">4</text>
+<circle cx="480" cy="118" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="480" y="123" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">4</text>
+<text x="550" y="123" font-size="14" text-anchor="start" fill="#1f2937">0</text>
+<text x="650" y="123" font-size="14" text-anchor="start" fill="#1f2937">4,000</text>
+<text x="750" y="123" font-size="14" text-anchor="start" fill="#1f2937">0,40</text>
+<text x="30" y="158" font-size="12" text-anchor="start" fill="#4b5563">Evidencia anotada: Detuvo envío, quitó columna, avisó y registró</text>
+<rect x="20" y="184" width="860" height="82" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" />
+<text x="30" y="214" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">Coordinación</text>
+<circle cx="280" cy="210" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="280" y="215" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">3</text>
+<circle cx="380" cy="210" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="380" y="215" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">3</text>
+<circle cx="480" cy="210" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="480" y="215" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">2</text>
+<text x="550" y="215" font-size="14" text-anchor="start" fill="#1f2937">1</text>
+<text x="650" y="215" font-size="14" text-anchor="start" fill="#1f2937">2,667</text>
+<text x="750" y="215" font-size="14" text-anchor="start" fill="#1f2937">0,35</text>
+<text x="30" y="250" font-size="12" text-anchor="start" fill="#4b5563">Evidencia anotada: Acordó fecha e insistió; no resolvió formatos</text>
+<rect x="20" y="276" width="860" height="82" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5" />
+<text x="30" y="306" font-size="14" text-anchor="start" fill="#1f2937" font-weight="700">Comunicación</text>
+<circle cx="280" cy="302" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="280" y="307" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">3</text>
+<circle cx="380" cy="302" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="380" y="307" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">4</text>
+<circle cx="480" cy="302" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="480" y="307" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="700">3</text>
+<text x="550" y="307" font-size="14" text-anchor="start" fill="#1f2937">1</text>
+<text x="650" y="307" font-size="14" text-anchor="start" fill="#1f2937">3,333</text>
+<text x="750" y="307" font-size="14" text-anchor="start" fill="#1f2937">0,25</text>
+<text x="30" y="342" font-size="12" text-anchor="start" fill="#4b5563">Evidencia anotada: Ordenó el hallazgo; separó dato de lectura</text>
+<rect x="20" y="374" width="270" height="64" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="155.0" y="401.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Alerta de conversación</text>
+<text x="155.0" y="419.55" font-size="13" text-anchor="middle" fill="#1f2937">Diferencia de 2 o más: ninguna</text>
+<path d="M290,406 L320,406" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="320" y="374" width="250" height="64" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="445.0" y="401.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Total ponderado: 3,367</text>
+<text x="445.0" y="419.55" font-size="13" text-anchor="middle" fill="#1f2937">sobre un máximo de 5</text>
+<path d="M570,406 L600,406" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="600" y="374" width="280" height="64" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="740.0" y="401.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">3,367 / 5 × 20 = 13,47</text>
+<text x="740.0" y="419.55" font-size="13" text-anchor="middle" fill="#1f2937">Mínimo 12 · total 66,47 ≥ 65</text>
+<text x="450" y="472" font-size="13" text-anchor="middle" fill="#4b5563">Idónea no es nombrada: falta el orden de puntajes, la propuesta y la decisión de la autoridad.</text>
+</svg>

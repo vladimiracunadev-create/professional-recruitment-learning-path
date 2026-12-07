@@ -1,1 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Filtro de admisibilidad</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="338" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Filtro de admisibilidad</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Recepción</text><text x="720" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Llegó en plazo y por la vía indicada</text><rect x="85.0" y="132" width="430.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Requisitos legales</text><text x="720" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Condiciones generales de ingreso e</text><text x="720" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">inhabilidades</text><rect x="130.0" y="194" width="340.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Reglas del cargo</text><text x="720" y="211.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Título, experiencia u otros que</text><text x="720" y="228.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">exijan las bases</text><rect x="175.0" y="256" width="250.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evaluación</text><text x="720" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Solo aquí empiezan los puntajes</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Compuertas de admisión: cada filtro con su causal de salida</title>
+<desc id="d">Cinco candidaturas ficticias pasan por las compuertas de recepción, título y experiencia. Quien presenta fuera de plazo, no acredita título o no alcanza los meses sale con su causal; un certificado sin fechas queda por determinar y una candidatura resulta admisible.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2937" font-weight="700">Cinco candidaturas ficticias, tres compuertas y una causal escrita por salida</text>
+<rect x="20" y="100" width="110" height="70" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="75.0" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Llegan</text>
+<text x="75.0" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">Q1 a Q5</text>
+<rect x="190" y="80" width="150" height="110" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="265.0" y="121.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">1. Recepción</text>
+<text x="265.0" y="139.55" font-size="13" text-anchor="middle" fill="#1f2937">Plazo y vía</text>
+<text x="265.0" y="157.55" font-size="13" text-anchor="middle" fill="#1f2937">Cierre 20/11, 17:00</text>
+<rect x="400" y="80" width="150" height="110" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="475.0" y="121.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">2. Título</text>
+<text x="475.0" y="139.55" font-size="13" text-anchor="middle" fill="#1f2937">Área exigida,</text>
+<text x="475.0" y="157.55" font-size="13" text-anchor="middle" fill="#1f2937">acreditado</text>
+<rect x="610" y="80" width="150" height="110" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="685.0" y="121.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">3. Experiencia</text>
+<text x="685.0" y="139.55" font-size="13" text-anchor="middle" fill="#1f2937">24 meses tras</text>
+<text x="685.0" y="157.55" font-size="13" text-anchor="middle" fill="#1f2937">el título, con fechas</text>
+<rect x="800" y="100" width="85" height="70" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="842.5" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Admisible</text>
+<text x="842.5" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">Q1</text>
+<path d="M130,135 L190,135" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M340,135 L400,135" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M550,135 L610,135" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M760,135 L800,135" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="165" y="125" font-size="13" text-anchor="middle" fill="#1f2937">5</text>
+<text x="370" y="125" font-size="13" text-anchor="middle" fill="#1f2937">4</text>
+<text x="580" y="125" font-size="13" text-anchor="middle" fill="#1f2937">3</text>
+<text x="780" y="125" font-size="13" text-anchor="middle" fill="#1f2937">1</text>
+<path d="M265,190 L265,260" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="190" y="260" width="150" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+<text x="265.0" y="295.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Q5 no se recibe</text>
+<text x="265.0" y="313.55" font-size="13" text-anchor="middle" fill="#1f2937">Llegó a las 17:25</text>
+<path d="M475,190 L475,260" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="400" y="260" width="150" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+<text x="475.0" y="286.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Q2 no admisible</text>
+<text x="475.0" y="304.55" font-size="13" text-anchor="middle" fill="#1f2937">Adjuntó egreso,</text>
+<text x="475.0" y="322.55" font-size="13" text-anchor="middle" fill="#1f2937">no el título</text>
+<path d="M650,190 L650,260" fill="none" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="575" y="260" width="145" height="80" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" />
+<text x="647.5" y="286.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Q3 no cumple</text>
+<text x="647.5" y="304.55" font-size="13" text-anchor="middle" fill="#1f2937">Unos 16 meses</text>
+<text x="647.5" y="322.55" font-size="13" text-anchor="middle" fill="#1f2937">desde el título</text>
+<path d="M735,190 L735,225 L810,225 L810,260" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<rect x="735" y="260" width="150" height="80" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="810.0" y="286.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Q4 por determinar</text>
+<text x="810.0" y="304.55" font-size="13" text-anchor="middle" fill="#1f2937">Certificado sin</text>
+<text x="810.0" y="322.55" font-size="13" text-anchor="middle" fill="#1f2937">fechas</text>
+<rect x="575" y="390" width="310" height="70" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
+<text x="730.0" y="420.55" font-size="13" text-anchor="middle" fill="#1f2937">Aclarar un antecedente ya presentado</text>
+<text x="730.0" y="438.55" font-size="13" text-anchor="middle" fill="#1f2937">(art. 14, D.69) no es agregar uno nuevo</text>
+<path d="M810,340 L810,390" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<rect x="20" y="390" width="520" height="70" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="280.0" y="420.55" font-size="13" text-anchor="middle" fill="#1f2937">En cada salida queda en el acta: punto de las bases, archivo</text>
+<text x="280.0" y="438.55" font-size="13" text-anchor="middle" fill="#1f2937">revisado, razón, responsable y fecha</text>
+<text x="450" y="497" font-size="13" text-anchor="middle" fill="#4b5563">Admisible no significa puntuado ni idóneo: recién empieza la evaluación.</text>
+</svg>

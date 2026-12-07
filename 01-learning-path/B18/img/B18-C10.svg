@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Seguimiento de un concurso</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Seguimiento de un concurso</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Registrar</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Bases, comprobante y</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">fechas guardadas</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Observar</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Estado publicado y</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">avisos recibidos</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Contar plazos</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Hecho, fecha de</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">conocimiento y norma</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Actuar</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Consultar, pedir</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">datos o reclamar</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cerrar</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Archivar resultado y</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">aprendizaje</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Línea de plazos ante cada instancia de reclamo del concurso</title>
+<desc id="d">Tres carriles. En el reclamo del artículo 160: diez días hábiles desde que se conoce el hecho, informe del servicio en diez, veinte para resolver y cinco para reposición. En Alta Dirección Pública: cinco días hábiles ante el Consejo, diez para que resuelva y luego Contraloría. En el comienzo, la consulta o solicitud de antecedentes no detiene el reloj.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<rect width="900" height="600" fill="#ffffff"/>
+<text x="450" y="28" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">Cada instancia tiene su punto de partida y su reloj</text>
+<text x="20" y="66" font-size="14" text-anchor="start" fill="#1d4ed8" font-weight="700">Estatuto Administrativo: Contraloría (art. 160 y Res. 922)</text>
+<rect x="20.0" y="80" width="144.8" height="92" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="92.4" y="112.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Día 0</text>
+<text x="92.4" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937">Conoces el hecho</text>
+<text x="92.4" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">que sería vicio</text>
+<path d="M164.8,126 L198.8,126" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="198.8" y="80" width="144.8" height="92" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="271.20000000000005" y="112.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">10 días hábiles</text>
+<text x="271.20000000000005" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937">para reclamar</text>
+<text x="271.20000000000005" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">(postulante)</text>
+<path d="M343.6,126 L377.6,126" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="377.6" y="80" width="144.8" height="92" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="450.0" y="112.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">10 días hábiles</text>
+<text x="450.0" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937">para el informe</text>
+<text x="450.0" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">del servicio</text>
+<path d="M522.4000000000001,126 L556.4000000000001,126" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="556.4000000000001" y="80" width="144.8" height="92" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="628.8000000000001" y="121.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">20 días hábiles</text>
+<text x="628.8000000000001" y="139.55" font-size="13" text-anchor="middle" fill="#1f2937">para resolver</text>
+<path d="M701.2,126 L735.2,126" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="735.2" y="80" width="144.8" height="92" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="807.6" y="112.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">5 días</text>
+<text x="807.6" y="130.55" font-size="13" text-anchor="middle" fill="#1f2937">reposición contra</text>
+<text x="807.6" y="148.55" font-size="13" text-anchor="middle" fill="#1f2937">resolución final</text>
+<text x="20" y="208" font-size="14" text-anchor="start" fill="#6d28d9" font-weight="700">Alta Dirección Pública: Consejo y después Contraloría (Ley 19.882)</text>
+<rect x="20.0" y="222" width="189.5" height="92" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" />
+<text x="114.75" y="254.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Cierre notificado</text>
+<text x="114.75" y="272.55" font-size="13" text-anchor="middle" fill="#1f2937">por correo; el</text>
+<text x="114.75" y="290.55" font-size="13" text-anchor="middle" fill="#1f2937">proceso concluyó</text>
+<path d="M209.5,268 L243.5,268" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="243.5" y="222" width="189.5" height="92" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" />
+<text x="338.25" y="254.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">5 días hábiles</text>
+<text x="338.25" y="272.55" font-size="13" text-anchor="middle" fill="#1f2937">para reclamar</text>
+<text x="338.25" y="290.55" font-size="13" text-anchor="middle" fill="#1f2937">ante el Consejo</text>
+<path d="M433.0,268 L467.0,268" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="467.0" y="222" width="189.5" height="92" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" />
+<text x="561.75" y="254.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">10 días</text>
+<text x="561.75" y="272.55" font-size="13" text-anchor="middle" fill="#1f2937">el Consejo acoge</text>
+<text x="561.75" y="290.55" font-size="13" text-anchor="middle" fill="#1f2937">o desestima</text>
+<path d="M656.5,268 L690.5,268" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="690.5" y="222" width="189.5" height="92" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" />
+<text x="785.25" y="254.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Contraloría</text>
+<text x="785.25" y="272.55" font-size="13" text-anchor="middle" fill="#1f2937">solo tras resolver</text>
+<text x="785.25" y="290.55" font-size="13" text-anchor="middle" fill="#1f2937">el Consejo</text>
+<text x="20" y="350" font-size="14" text-anchor="start" fill="#15803d" font-weight="700">Dentro del trámite ante Contraloría (Res. 922)</text>
+<rect x="20.0" y="364" width="264.0" height="92" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="152.0" y="396.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Ingreso</text>
+<text x="152.0" y="414.55" font-size="13" text-anchor="middle" fill="#1f2937">Portal de reclamos</text>
+<text x="152.0" y="432.55" font-size="13" text-anchor="middle" fill="#1f2937">o, excepción, oficina</text>
+<path d="M284.0,410 L318.0,410" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="318.0" y="364" width="264.0" height="92" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="450.0" y="396.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Si faltan datos</text>
+<text x="450.0" y="414.55" font-size="13" text-anchor="middle" fill="#1f2937">5 días para</text>
+<text x="450.0" y="432.55" font-size="13" text-anchor="middle" fill="#1f2937">subsanar</text>
+<path d="M582.0,410 L616.0,410" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="616.0" y="364" width="264.0" height="92" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="748.0" y="396.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">20 días</text>
+<text x="748.0" y="414.55" font-size="13" text-anchor="middle" fill="#1f2937">resolución sobre</text>
+<text x="748.0" y="432.55" font-size="13" text-anchor="middle" fill="#1f2937">admisibilidad</text>
+<rect x="20" y="486" width="860" height="92" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="450.0" y="518.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Consulta y solicitud de antecedentes van en paralelo</text>
+<text x="450.0" y="536.55" font-size="13" text-anchor="middle" fill="#1f2937">Las disposiciones leídas no las presentan como causa de suspensión del plazo</text>
+<text x="450.0" y="554.55" font-size="13" text-anchor="middle" fill="#1f2937">El recurso en ADP no suspende el nombramiento</text>
+</svg>

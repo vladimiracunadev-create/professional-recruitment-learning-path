@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Anatomía de una oferta</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="372" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Anatomía de una oferta</text><rect x="24.0" y="222" width="160.0" height="130" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="104.0" y="252.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Aprobada</text><text x="104.0" y="293.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">La empresa confirma</text><text x="104.0" y="310.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">presupuesto, nivel y</text><text x="104.0" y="326.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">quién puede ofrecer</text><rect x="192.0" y="184" width="160.0" height="168" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="272.0" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Comunicada</text><text x="272.0" y="255.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">La persona escucha</text><text x="272.0" y="272.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">las condiciones y</text><text x="272.0" y="288.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">pregunta lo que falta</text><rect x="360.0" y="146" width="160.0" height="206" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="176.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Escrita</text><text x="440.0" y="217.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Un documento fija</text><text x="440.0" y="234.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">montos, funciones,</text><text x="440.0" y="250.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">plazos y condiciones</text><rect x="528.0" y="108" width="160.0" height="244" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="608.0" y="138.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Aceptada</text><text x="608.0" y="179.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Respuesta expresa</text><text x="608.0" y="196.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">sobre una versión</text><text x="608.0" y="212.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">identificada</text><rect x="696.0" y="70" width="160.0" height="282" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="776.0" y="100.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cumplida</text><text x="776.0" y="141.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">El contrato y el</text><text x="776.0" y="158.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">primer mes coinciden</text><text x="776.0" y="174.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">con lo ofrecido</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Aprobaciones internas de una oferta, con elementos en estado firme o condicionado</title>
+<desc>La oferta pasa por jefatura, personas, finanzas, gerencia y área legal. Abajo, cada elemento aparece firme o condicionado según lo que todavía lo retiene.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker></defs>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Qué retiene una oferta antes de ser firme</text>
+<text x="450" y="55" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Reparto orientativo de una empresa ficticia de logística</text>
+<rect x="20" y="85" width="150" height="80" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="95.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Jefatura</text>
+<text x="95.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">pide el cargo y</text>
+<text x="95.0" y="148" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">elige persona</text>
+<path d="M170 125L194 125" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="196" y="85" width="150" height="80" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="271.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Personas</text>
+<text x="271.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">arma rango</text>
+<text x="271.0" y="148" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y beneficios</text>
+<path d="M346 125L370 125" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="372" y="85" width="150" height="80" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="447.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Finanzas</text>
+<text x="447.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">confirma cupo</text>
+<text x="447.0" y="148" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y presupuesto</text>
+<path d="M522 125L546 125" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="548" y="85" width="150" height="80" rx="8" fill="#fff8c5" stroke="#57606a" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="623.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Gerencia</text>
+<text x="623.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">aprueba las</text>
+<text x="623.0" y="148" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">excepciones</text>
+<path d="M698 125L722 125" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="724" y="85" width="150" height="80" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="799.0" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Legal o admin.</text>
+<text x="799.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">redacta contrato</text>
+<text x="799.0" y="148" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y anexos</text>
+<text x="623" y="188" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">solo si excede el rango</text>
+<path d="M799 165L799 205L450 205L450 233" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="290" y="235" width="320" height="52" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="266" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Documento escrito con fecha de versión</text>
+<path d="M370 287L235 322" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M530 287L665 322" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="235" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">FIRME: se entrega al firmar</text>
+<text x="665" y="342" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">CONDICIONADO: algo lo retiene</text>
+<rect x="70" y="356" width="330" height="40" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="235.0" y="381" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Sueldo base bruto escrito</text>
+<rect x="70" y="408" width="330" height="40" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="235.0" y="433" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Cargo y fecha de inicio</text>
+<rect x="70" y="460" width="330" height="40" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="235.0" y="485" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Días remotos incluidos en anexo</text>
+<rect x="500" y="356" width="330" height="40" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="665.0" y="381" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Bono: meta que debe cumplirse</text>
+<rect x="500" y="408" width="330" height="40" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="665.0" y="433" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Ingreso: referencias pendientes</text>
+<rect x="500" y="460" width="330" height="40" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="665.0" y="485" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Excepción: firma de gerencia</text>
+<text x="450" y="526" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Para cada condicionado: qué falta, quién lo despeja, en qué plazo y qué pasa si no.</text>
+</svg>

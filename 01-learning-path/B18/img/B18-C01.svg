@@ -1,1 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cuatro preguntas del marco</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cuatro preguntas del marco</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Organismo</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué institución es y qué</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">estatuto la rige</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Vínculo</text><text x="331.5" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Planta, contrata,</text><text x="331.5" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">honorarios o Código del</text><text x="331.5" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Trabajo</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Vía de ingreso</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Concurso, proceso de</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">selección, ADP u otra</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Control</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Quién decide, qué queda</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">escrito y dónde reclamar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Mapa jurídico: el organismo decide el estatuto y el vínculo decide el régimen</title>
+<desc id="d">Un organismo público se separa en ámbito del Estatuto Administrativo, municipios y otros estatutos. Dentro del primero, cada vínculo (planta, contrata, honorarios, Código del Trabajo) tiene su regla, su vía de ingreso y una advertencia. La Alta Dirección Pública aparece aparte.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="28" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">¿Quién convoca? Primero el organismo, después el vínculo</text>
+<rect x="330" y="45" width="240" height="44" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="450.0" y="71.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Organismo que convoca</text>
+<rect x="40" y="125" width="220" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="150.0" y="146.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Servicio en el ámbito del</text>
+<text x="150.0" y="164.55" font-size="13" text-anchor="middle" fill="#1f2937">Estatuto Administrativo</text>
+<text x="150.0" y="182.55" font-size="13" text-anchor="middle" fill="#1f2937">Ley 18.834 (DFL 29)</text>
+<path d="M450,89 L450,107 L150,107 L150,125" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="340" y="125" width="220" height="70" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="450.0" y="146.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Municipalidad</text>
+<text x="450.0" y="164.55" font-size="13" text-anchor="middle" fill="#1f2937">Estatuto propio:</text>
+<text x="450.0" y="182.55" font-size="13" text-anchor="middle" fill="#1f2937">Ley 18.883</text>
+<path d="M450,89 L450,107 L450,107 L450,125" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="640" y="125" width="220" height="70" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="750.0" y="146.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Otros: autónomos, empresas</text>
+<text x="750.0" y="164.55" font-size="13" text-anchor="middle" fill="#1f2937">públicas, estatutos especiales</text>
+<text x="750.0" y="182.55" font-size="13" text-anchor="middle" fill="#1f2937">Revisar la ley propia</text>
+<path d="M450,89 L450,107 L750,107 L750,125" fill="none" stroke="#4b5563" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="168" y="232" font-size="14" text-anchor="start" fill="#1d4ed8" font-weight="700">Régimen por tipo de vínculo (dentro del primer ámbito)</text>
+<path d="M150,195 L150,243" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+<path d="M121,243 L778,243" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+<path d="M121,243 L121,258" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="24" y="258" width="195" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="121.5" y="279.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Planta (titular)</text>
+<text x="121.5" y="297.55" font-size="13" text-anchor="middle" fill="#1f2937">Cargo permanente</text>
+<text x="121.5" y="315.55" font-size="13" text-anchor="middle" fill="#1f2937">Regla: Estatuto</text>
+<rect x="24" y="340" width="195" height="56" rx="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5" />
+<text x="121.5" y="363.55" font-size="13" text-anchor="middle" fill="#1f2937">Concurso público</text>
+<text x="121.5" y="381.55" font-size="13" text-anchor="middle" fill="#1f2937">(art. 17)</text>
+<rect x="24" y="408" width="195" height="56" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="121.5" y="431.55" font-size="13" text-anchor="middle" fill="#1f2937">Carrera funcionaria</text>
+<text x="121.5" y="449.55" font-size="13" text-anchor="middle" fill="#1f2937">desde el ingreso</text>
+<path d="M340,243 L340,258" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="243" y="258" width="195" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="340.5" y="279.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Contrata</text>
+<text x="340.5" y="297.55" font-size="13" text-anchor="middle" fill="#1f2937">Empleo transitorio</text>
+<text x="340.5" y="315.55" font-size="13" text-anchor="middle" fill="#1f2937">Regla: Estatuto</text>
+<rect x="243" y="340" width="195" height="56" rx="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5" />
+<text x="340.5" y="363.55" font-size="13" text-anchor="middle" fill="#1f2937">Selección según</text>
+<text x="340.5" y="381.55" font-size="13" text-anchor="middle" fill="#1f2937">Res. 1/2017 (alcance)</text>
+<rect x="243" y="408" width="195" height="56" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="340.5" y="431.55" font-size="13" text-anchor="middle" fill="#1f2937">Máximo hasta el 31/12,</text>
+<text x="340.5" y="449.55" font-size="13" text-anchor="middle" fill="#1f2937">salvo prórroga (art. 10)</text>
+<path d="M559,243 L559,258" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="462" y="258" width="195" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="559.5" y="279.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Honorarios</text>
+<text x="559.5" y="297.55" font-size="13" text-anchor="middle" fill="#1f2937">Cometido o labor</text>
+<text x="559.5" y="315.55" font-size="13" text-anchor="middle" fill="#1f2937">Regla: el contrato</text>
+<rect x="462" y="340" width="195" height="56" rx="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5" />
+<text x="559.5" y="363.55" font-size="13" text-anchor="middle" fill="#1f2937">Según el llamado;</text>
+<text x="559.5" y="381.55" font-size="13" text-anchor="middle" fill="#1f2937">leer el cometido</text>
+<rect x="462" y="408" width="195" height="56" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="559.5" y="431.55" font-size="13" text-anchor="middle" fill="#1f2937">No se aplica el</text>
+<text x="559.5" y="449.55" font-size="13" text-anchor="middle" fill="#1f2937">Estatuto (art. 11)</text>
+<path d="M778,243 L778,258" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="681" y="258" width="195" height="70" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />
+<text x="778.5" y="279.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Código del Trabajo</text>
+<text x="778.5" y="297.55" font-size="13" text-anchor="middle" fill="#1f2937">Solo si una ley</text>
+<text x="778.5" y="315.55" font-size="13" text-anchor="middle" fill="#1f2937">lo habilita</text>
+<rect x="681" y="340" width="195" height="56" rx="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5" />
+<text x="778.5" y="363.55" font-size="13" text-anchor="middle" fill="#1f2937">Selección según</text>
+<text x="778.5" y="381.55" font-size="13" text-anchor="middle" fill="#1f2937">Res. 1/2017 (alcance)</text>
+<rect x="681" y="408" width="195" height="56" rx="6" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5" />
+<text x="778.5" y="431.55" font-size="13" text-anchor="middle" fill="#1f2937">Revisar ley que habilita</text>
+<text x="778.5" y="449.55" font-size="13" text-anchor="middle" fill="#1f2937">y reglas del organismo</text>
+<text x="14" y="372" font-size="12" text-anchor="start" fill="#1f2937"></text>
+<rect x="24" y="484" width="420" height="60" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5" />
+<text x="234.0" y="509.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Alta Dirección Pública (Ley 19.882)</text>
+<text x="234.0" y="527.55" font-size="13" text-anchor="middle" fill="#1f2937">Ciertas jefaturas de servicios que la ley delimita</text>
+<rect x="462" y="484" width="414" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" />
+<text x="669.0" y="509.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="700">Control: institución que convoca · Servicio Civil</text>
+<text x="669.0" y="527.55" font-size="13" text-anchor="middle" fill="#1f2937">Contraloría: vicios de legalidad (art. 160)</text>
+</svg>

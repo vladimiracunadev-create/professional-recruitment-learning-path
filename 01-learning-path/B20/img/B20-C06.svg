@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Antes de aceptar una prueba</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Antes de aceptar una prueba</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Alcance</text><text x="92.8" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué se pide, cuánto</text><text x="92.8" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">tiempo y qué queda</text><text x="92.8" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">fuera</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pago</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Si se paga, cuánto,</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">cuándo y contra qué</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Uso</text><text x="440.0" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Para qué servirá el</text><text x="440.0" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">entregable y quién</text><text x="440.0" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">lo verá</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decisión</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Aceptar, proponer un</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">ajuste o declinar</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Registro</text><text x="787.1999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Dejar por escrito lo</text><text x="787.1999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">acordado y lo</text><text x="787.1999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">enviado</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Acuerdo de encargo con límites fijados antes de empezar la prueba</title>
+<desc>Ficha del encargo de Dani, ficticio, con alcance, pago, uso, decisión y registro; el trabajo comienza solo después de confirmarlos.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker></defs>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Acuerdo de encargo: los límites van antes del trabajo</text>
+<text x="450" y="55" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Dani y Cafés Arrayán (ficticios), versión reducida aceptada</text>
+<text x="190" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Pedido original</text>
+<rect x="30" y="105" width="320" height="120" rx="8" fill="#ffebe9" stroke="#57606a" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="190.0" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Campaña completa</text>
+<text x="190.0" y="152" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">concepto, calendario de un mes</text>
+<text x="190.0" y="170" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y doce publicaciones</text>
+<text x="190.0" y="188" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">estimación: unas 15 horas</text>
+<text x="190.0" y="206" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">sin pago ni uso declarado</text>
+<path d="M190 225L190 268" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="30" y="270" width="320" height="80" rx="8" fill="#fff8c5" stroke="#57606a" stroke-width="2"/>
+<text x="190.0" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Consulta antes de empezar</text>
+<text x="190.0" y="315" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">¿pago? ¿uso? alternativa</text>
+<text x="190.0" y="333" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">de cuatro horas</text>
+<path d="M350 310L418 310" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="420" y="80" width="455" height="345" rx="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="647" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Límites confirmados por escrito</text>
+<path d="M435 125L860 125" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<text x="440" y="159" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Alcance</text>
+<text x="532" y="159" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">concepto, esquema y 2 muestras; 4 horas</text>
+<path d="M435 183L860 183" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<text x="440" y="217" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Pago</text>
+<text x="532" y="217" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">no hay; se aceptó sabiéndolo</text>
+<path d="M435 241L860 241" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<text x="440" y="275" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Uso</text>
+<text x="532" y="275" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">solo evaluar; no se publica</text>
+<path d="M435 299L860 299" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<text x="440" y="333" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Decisión</text>
+<text x="532" y="333" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">participa; portafolio sin la marca</text>
+<path d="M435 357L860 357" fill="none" stroke="#8c959f" stroke-width="1.5"/>
+<text x="440" y="391" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Registro</text>
+<text x="532" y="391" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">mensajes, versión enviada y fecha</text>
+<path d="M647 425L647 458" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="497" y="460" width="300" height="56" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="647.0" y="484" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Recién ahora se trabaja</text>
+<text x="647.0" y="502" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y se entrega con la nota de alcance</text>
+<text x="235" y="480" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Si cambia el alcance o el uso,</text>
+<text x="235" y="500" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">se vuelve a acordar.</text>
+</svg>

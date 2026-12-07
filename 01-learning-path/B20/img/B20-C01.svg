@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>De la pregunta a la ficha</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="400" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">De la pregunta a la ficha</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Preguntas</text><text x="720" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué decisión necesitas tomar</text><rect x="76.0" y="132" width="448.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Fuentes</text><text x="720" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Quién publica cada dato y con qué</text><text x="720" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">interés</text><rect x="112.0" y="194" width="376.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Hechos fechados</text><text x="720" y="211.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo comprobado, separado de lo</text><text x="720" y="228.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">inferido</text><rect x="148.0" y="256" width="304.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Hipótesis</text><text x="720" y="273.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué falta confirmar y a quién</text><text x="720" y="290.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">preguntar</text><rect x="184.0" y="318" width="232.0" height="52" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="300" y="344.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decisión</text><text x="720" y="344.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Postular, preguntar o descartar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Triangulación de fuentes sobre una empresa ficticia, Frutales del Estero</title>
+<desc>Tres fuentes de origen distinto o repetido se contrastan para saber si la línea de exportación está en marcha. El sitio y la prensa comparten emisor y cuentan como una sola.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">Triangular: ¿está en marcha la línea de exportación?</text>
+<text x="450" y="55" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Frutales del Estero (empresa ficticia)</text>
+<rect x="40" y="85" width="230" height="74" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="155.0" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Sitio de la empresa</text>
+<text x="155.0" y="127" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">anuncia la línea</text>
+<text x="155.0" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">origen: la empresa</text>
+<rect x="330" y="85" width="240" height="74" rx="8" fill="#ddf4ff" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Nota de prensa</text>
+<text x="450.0" y="127" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">cita a la empresa (4 meses)</text>
+<text x="450.0" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">origen: la empresa</text>
+<rect x="28" y="73" width="554" height="100" rx="12" fill="none" stroke="#0969da" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="305" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Mismo primer emisor: cuentan como UNA declaración</text>
+<rect x="630" y="85" width="230" height="74" rx="8" fill="#fff8c5" stroke="#57606a" stroke-width="2"/>
+<text x="745.0" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Registro público</text>
+<text x="745.0" y="127" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">confirma la identidad;</text>
+<text x="745.0" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">no informa la línea</text>
+<rect x="290" y="255" width="320" height="74" rx="8" fill="#fff8c5" stroke="#57606a" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="450.0" y="279" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Hipótesis, no hecho</text>
+<text x="450.0" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">«exporta y la planificación</text>
+<text x="450.0" y="315" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">tiene plazos más rígidos»</text>
+<path d="M305 200L400 253" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<path d="M745 159L612 263" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)" stroke-dasharray="6 4"/>
+<rect x="30" y="255" width="200" height="74" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="130.0" y="279" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">La conversación</text>
+<text x="130.0" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">fuente con origen</text>
+<text x="130.0" y="315" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">distinto y fecha de hoy</text>
+<path d="M230 292L288 292" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<text x="130" y="350" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">«¿Está en marcha?»</text>
+<path d="M450 329L450 383" fill="none" stroke="#1f2328" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="250" y="385" width="400" height="60" rx="8" fill="#dafbe1" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="411" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Respuesta: la línea se pospuso</text>
+<text x="450.0" y="429" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">se tacha la hipótesis y se fecha el cambio</text>
+<text x="450" y="478" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Contrastar no es sumar copias: se rastrea cada afirmación hasta quien la dijo primero.</text>
+<text x="450" y="500" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">El registro responde otra pregunta; su silencio no confirma ni desmiente.</text>
+</svg>

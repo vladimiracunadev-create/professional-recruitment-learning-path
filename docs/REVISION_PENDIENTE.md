@@ -122,3 +122,14 @@ Diagramas propios, 25 ampliaciones y consignas. Las ampliaciones son recomendaci
 ## Mejoras de la etapa 4 (B13 a B17)
 
 Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliaciones van como propuestas del curso; las novedades sobre SQLite en B15-C02 se comprobaron ejecutando código o se escribieron sin releer la documentación; diferencias en diferencias y regresión a la media (B15-C03) no tienen fuente. B13-C19 cita artículos del Código del Trabajo sin relectura del texto oficial.
+
+## Mejoras de la etapa 5 (B18, B20 y B22; requieren revisión de abogado)
+
+| Clases | Qué falta confirmar |
+|---|---|
+| B18-C10 | Cómo se concilia la inadmisibilidad por «procedimientos no afinados» (Res. 922, art. 12) con el plazo contado desde que se conoce el hecho. |
+| B18-C08 | Cómo se arma la propuesta cuando se concursan varias vacantes iguales juntas. |
+| B18, B22 | Las normas no se volvieron a leer: LeyChile no entregó el texto o rechazó la consulta. |
+| B20 | Los artículos del Código del Trabajo se leyeron en resumen. |
+| B22-C06 | Se corrigió la redacción sobre el art. 2 según un resumen de LeyChile; confirmar en el texto literal. |
+| B22-C09 | La frase sobre consensualidad y escrituración (art. 9) no se contrastó con el texto. |
