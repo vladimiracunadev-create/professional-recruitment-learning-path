@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Hitos del proyecto final</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Hitos del proyecto final</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cargo</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Tareas, requisitos y</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">etapas del proceso</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evidencia</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Matriz, brechas y</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">documentos</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Simulación</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Preguntas, caso práctico y</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">registros</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Cierre</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Plan, derechos, informe y</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">defensa</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Mapa que enlaza los entregables del proyecto final</title>
+<desc>Nueve entregables ordenados en los hitos cargo, evidencia, simulación y cierre, con los bloques del curso que alimentan cada uno.</desc>
+<rect width="900" height="540" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Nueve entregables, cuatro hitos</text>
+<rect x="20" y="46" width="185" height="36" rx="8" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="112.5" y="68.5" text-anchor="middle" font-size="13" font-weight="bold">Cargo · 1,5 h</text>
+<rect x="245" y="46" width="185" height="36" rx="8" fill="#f0fdf4" stroke="#15803d"/>
+<text x="337.5" y="68.5" text-anchor="middle" font-size="13" font-weight="bold">Evidencia · 3 h</text>
+<rect x="470" y="46" width="185" height="36" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="562.5" y="68.5" text-anchor="middle" font-size="13" font-weight="bold">Simulación · 4 h</text>
+<rect x="695" y="46" width="185" height="36" rx="8" fill="#f5f3ff" stroke="#6d28d9"/>
+<text x="787.5" y="68.5" text-anchor="middle" font-size="13" font-weight="bold">Cierre · 3,5 h</text>
+<rect x="20" y="110" width="185" height="70" rx="8" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="112.5" y="140.7" text-anchor="middle" font-size="12" font-weight="bold">E1 Cargo y proceso</text>
+<text x="112.5" y="157.7" text-anchor="middle" font-size="12">B01, B18 o B20</text>
+<rect x="245" y="110" width="185" height="70" rx="8" fill="#f0fdf4" stroke="#15803d"/>
+<text x="337.5" y="140.7" text-anchor="middle" font-size="12" font-weight="bold">E2 Matriz de evidencia</text>
+<text x="337.5" y="157.7" text-anchor="middle" font-size="12">B03, B04, B05</text>
+<rect x="245" y="220" width="185" height="70" rx="8" fill="#f0fdf4" stroke="#15803d"/>
+<text x="337.5" y="250.7" text-anchor="middle" font-size="12" font-weight="bold">E3 Postulación</text>
+<text x="337.5" y="267.7" text-anchor="middle" font-size="12">B06, B07</text>
+<rect x="470" y="110" width="185" height="70" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="562.5" y="140.7" text-anchor="middle" font-size="12" font-weight="bold">E4 Preguntas</text>
+<text x="562.5" y="157.7" text-anchor="middle" font-size="12">B08, B09, B10</text>
+<rect x="470" y="220" width="185" height="70" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="562.5" y="250.7" text-anchor="middle" font-size="12" font-weight="bold">E5 Caso práctico</text>
+<text x="562.5" y="267.7" text-anchor="middle" font-size="12">B13 a B17</text>
+<rect x="470" y="330" width="185" height="70" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="562.5" y="360.7" text-anchor="middle" font-size="12" font-weight="bold">E6 Simulaciones</text>
+<text x="562.5" y="377.7" text-anchor="middle" font-size="12">B11, B12, B32</text>
+<rect x="695" y="110" width="185" height="70" rx="8" fill="#f5f3ff" stroke="#6d28d9"/>
+<text x="787.5" y="140.7" text-anchor="middle" font-size="12" font-weight="bold">E7 Mejora</text>
+<text x="787.5" y="157.7" text-anchor="middle" font-size="12">B32-C11 y C12</text>
+<rect x="695" y="220" width="185" height="70" rx="8" fill="#f5f3ff" stroke="#6d28d9"/>
+<text x="787.5" y="250.7" text-anchor="middle" font-size="12" font-weight="bold">E8 Derechos e IA</text>
+<text x="787.5" y="267.7" text-anchor="middle" font-size="12">B22, B30</text>
+<rect x="695" y="330" width="185" height="70" rx="8" fill="#f5f3ff" stroke="#6d28d9"/>
+<text x="787.5" y="360.7" text-anchor="middle" font-size="12" font-weight="bold">E9 Informe y defensa</text>
+<text x="787.5" y="377.7" text-anchor="middle" font-size="12">B02, B27, B29</text>
+<path d="M205 145H244" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M337 180V219" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M430 145H469" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M430 255H450V385H469" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M562 180V219" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M562 290V329" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M655 365H675V145H694" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M787 180V219" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M787 290V329" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="448" width="860" height="40" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="450.0" y="472.6" text-anchor="middle" font-size="13" font-weight="bold">Trazabilidad: toda afirmación de E9 se puede rastrear hacia atrás hasta E1 o E2</text>
+<path d="M787 400V447" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M112 447V181" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="450" y="520" text-anchor="middle" font-size="13">Después de E9: negociar (B24), incorporarse (B25) o preparar una transición (B26), según el resultado</text>
+</svg>

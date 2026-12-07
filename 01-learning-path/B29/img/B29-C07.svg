@@ -1,1 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Diseñar una prueba de trabajo</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Diseñar una prueba de trabajo</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Tarea</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Elegir del análisis</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">de cargo</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Escenario</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Material inventado y</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">consigna clara</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pauta</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Criterios, niveles y</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">pesos</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Piloto</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Medir tiempo y dudas</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">antes de usar</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Aplicación</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Mismas condiciones y</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">ajustes pedidos</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 545" width="900" height="545" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Pilotaje con tiempos y ajustes del encargo</title>
+<desc>Seis tiempos ficticios de 38 a 66 minutos, con mediana 49 y límite 60. Cuatro problemas observados se convierten en cuatro ajustes y llevan a un nuevo piloto.</desc>
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="a1d4e89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4e89"/></marker><marker id="a1b6b45" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b6b45"/></marker><marker id="aa45a09" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a45a09"/></marker><marker id="a6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="aa32626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a32626"/></marker></defs>
+<rect width="900" height="545" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2933" font-weight="bold">Pilotaje de la prueba de Alerce (ficticio): tiempos, dudas y ajustes</text>
+<polyline points="80,150 800,150" fill="none" stroke="#1f2933" stroke-width="2"/>
+<polyline points="80,150 80,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="80" y="174" font-size="12" text-anchor="middle" fill="#1f2933">30</text>
+<polyline points="170,150 170,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="170" y="174" font-size="12" text-anchor="middle" fill="#1f2933">35</text>
+<polyline points="260,150 260,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="260" y="174" font-size="12" text-anchor="middle" fill="#1f2933">40</text>
+<polyline points="350,150 350,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="350" y="174" font-size="12" text-anchor="middle" fill="#1f2933">45</text>
+<polyline points="440,150 440,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="440" y="174" font-size="12" text-anchor="middle" fill="#1f2933">50</text>
+<polyline points="530,150 530,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="530" y="174" font-size="12" text-anchor="middle" fill="#1f2933">55</text>
+<polyline points="620,150 620,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="620" y="174" font-size="12" text-anchor="middle" fill="#1f2933">60</text>
+<polyline points="710,150 710,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="710" y="174" font-size="12" text-anchor="middle" fill="#1f2933">65</text>
+<polyline points="800,150 800,157" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<text x="800" y="174" font-size="12" text-anchor="middle" fill="#1f2933">70</text>
+<text x="815" y="155" font-size="12" text-anchor="start" fill="#1f2933">minutos</text>
+<circle cx="224" cy="130" r="13" fill="#1d4e89" stroke="#1f2933" stroke-width="1.5"/>
+<text x="224" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<text x="224" y="108" font-size="12" text-anchor="middle" fill="#52606d">38</text>
+<circle cx="296" cy="130" r="13" fill="#1d4e89" stroke="#1f2933" stroke-width="1.5"/>
+<text x="296" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="296" y="108" font-size="12" text-anchor="middle" fill="#52606d">42</text>
+<circle cx="386" cy="130" r="13" fill="#1d4e89" stroke="#1f2933" stroke-width="1.5"/>
+<text x="386" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="386" y="108" font-size="12" text-anchor="middle" fill="#52606d">47</text>
+<circle cx="458" cy="130" r="13" fill="#1d4e89" stroke="#1f2933" stroke-width="1.5"/>
+<text x="458" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<text x="458" y="108" font-size="12" text-anchor="middle" fill="#52606d">51</text>
+<circle cx="530" cy="130" r="13" fill="#1d4e89" stroke="#1f2933" stroke-width="1.5"/>
+<text x="530" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">5</text>
+<text x="530" y="108" font-size="12" text-anchor="middle" fill="#52606d">55</text>
+<circle cx="728" cy="130" r="13" fill="#a32626" stroke="#1f2933" stroke-width="1.5"/>
+<text x="728" y="135" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">6</text>
+<text x="728" y="108" font-size="12" text-anchor="middle" fill="#52606d">66</text>
+<polyline points="422,62 422,150" fill="none" stroke="#1b6b45" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="422" y="56" font-size="13" text-anchor="middle" fill="#1b6b45" font-weight="bold">mediana 49</text>
+<polyline points="620,62 620,150" fill="none" stroke="#a32626" stroke-width="2.5"/>
+<text x="620" y="56" font-size="13" text-anchor="middle" fill="#a32626" font-weight="bold">límite previsto 60</text>
+<text x="20" y="212" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Dudas observadas</text>
+<text x="500" y="212" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Ajuste del encargo</text>
+<rect x="20" y="226" width="390" height="40" rx="6" fill="#fff7ec" stroke="#a45a09" stroke-width="1.5"/>
+<text x="34" y="251" font-size="13" text-anchor="start" fill="#1f2933">«¿Puedo llamar a la dirección?» (3 personas)</text>
+<rect x="500" y="226" width="380" height="40" rx="6" fill="#eef7f1" stroke="#1b6b45" stroke-width="1.5"/>
+<text x="514" y="251" font-size="13" text-anchor="start" fill="#1f2933">Dejar mensaje; responde a las 12:00</text>
+<polyline points="410,246 500,246" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<rect x="20" y="278" width="390" height="40" rx="6" fill="#fff7ec" stroke="#a45a09" stroke-width="1.5"/>
+<text x="34" y="303" font-size="13" text-anchor="start" fill="#1f2933">«¿La conversación es presencial o telefónica?»</text>
+<rect x="500" y="278" width="380" height="40" rx="6" fill="#eef7f1" stroke="#1b6b45" stroke-width="1.5"/>
+<text x="514" y="303" font-size="13" text-anchor="start" fill="#1f2933">Decir que es presencial</text>
+<polyline points="410,298 500,298" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<rect x="20" y="330" width="390" height="40" rx="6" fill="#fff7ec" stroke="#a45a09" stroke-width="1.5"/>
+<text x="34" y="355" font-size="13" text-anchor="start" fill="#1f2933">«¿Desde cuándo está la segunda persona?»</text>
+<rect x="500" y="330" width="380" height="40" rx="6" fill="#eef7f1" stroke="#1b6b45" stroke-width="1.5"/>
+<text x="514" y="355" font-size="13" text-anchor="start" fill="#1f2933">Precisar su hora de llegada</text>
+<polyline points="410,350 500,350" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<rect x="20" y="382" width="390" height="40" rx="6" fill="#fff7ec" stroke="#a45a09" stroke-width="1.5"/>
+<text x="34" y="407" font-size="13" text-anchor="start" fill="#1f2933">Una de seis no habría terminado</text>
+<rect x="500" y="382" width="380" height="40" rx="6" fill="#eef7f1" stroke="#1b6b45" stroke-width="1.5"/>
+<text x="514" y="407" font-size="13" text-anchor="start" fill="#1f2933">Acortar el material</text>
+<polyline points="410,402 500,402" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<rect x="250" y="460" width="400" height="44" rx="6" fill="#eef4fb" stroke="#1d4e89" stroke-width="2"/>
+<text x="450" y="487" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Nuevo piloto con personas que no vieron la versión anterior</text>
+<polyline points="690,422 690,482 650,482" fill="none" stroke="#1d4e89" stroke-width="2" marker-end="url(#a1d4e89)"/>
+<text x="450" y="528" font-size="12" text-anchor="middle" fill="#52606d">Seis personas detectan problemas visibles; no estiman dificultad ni validez.</text>
+</svg>

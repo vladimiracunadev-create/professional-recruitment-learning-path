@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Ciclo del diagnóstico</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Ciclo del diagnóstico</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Muestra</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Responder como en un proceso, sin</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">ayudas</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Registro</text><text x="690" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Anotar minuto, hecho y cita breve</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Contraste</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Comparar percepción propia con</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">evidencia</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Prioridad</text><text x="190" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Una brecha, una prueba y una fecha</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Radar de línea base con evidencia por eje</title>
+<desc>Caso ficticio de Dani: puntaje propio y puntaje observado de 1 a 4 en cinco criterios, cada eje con el minuto del registro que lo sostiene.</desc>
+<rect width="900" height="500" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Línea base de Dani (ficticio): lo que creyó y lo que quedó registrado</text>
+<polygon points="450.0,227.5 485.7,253.4 472.0,295.3 428.0,295.3 414.3,253.4" fill="none" stroke="#cbd5e1"/>
+<polygon points="450.0,190.0 521.3,241.8 494.1,325.7 405.9,325.7 378.7,241.8" fill="none" stroke="#cbd5e1"/>
+<polygon points="450.0,152.5 557.0,230.2 516.1,356.0 383.9,356.0 343.0,230.2" fill="none" stroke="#cbd5e1"/>
+<polygon points="450.0,115.0 592.7,218.6 538.2,386.4 361.8,386.4 307.3,218.6" fill="none" stroke="#cbd5e1"/>
+<path d="M450 265 L450.0 115.0" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M450 265 L592.7 218.6" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M450 265 L538.2 386.4" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M450 265 L361.8 386.4" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M450 265 L307.3 218.6" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="442" y="231.5" text-anchor="end" font-size="12" fill="#64748b">1</text>
+<text x="442" y="194.0" text-anchor="end" font-size="12" fill="#64748b">2</text>
+<text x="442" y="156.5" text-anchor="end" font-size="12" fill="#64748b">3</text>
+<text x="442" y="119.0" text-anchor="end" font-size="12" fill="#64748b">4</text>
+<polygon points="450.0,152.5 557.0,230.2 494.1,325.7 405.9,325.7 343.0,230.2" fill="#fde68a" fill-opacity="0.25" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 4"/>
+<polygon points="450.0,190.0 521.3,241.8 516.1,356.0 383.9,356.0 378.7,241.8" fill="#93c5fd" fill-opacity="0.25" stroke="#1d4ed8" stroke-width="2.5"/>
+<rect x="330" y="45" width="240" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="450.0" y="66.7" text-anchor="middle" font-size="12" font-weight="bold">Pertinencia: 2 (propio 3)</text>
+<text x="450.0" y="83.7" text-anchor="middle" font-size="12">4:10 no nombra tareas</text>
+<rect x="620" y="170" width="250" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="745.0" y="191.7" text-anchor="middle" font-size="12" font-weight="bold">Evidencia: 2 (propio 3)</text>
+<text x="745.0" y="208.7" text-anchor="middle" font-size="12">7:30 dice "nos organizamos"</text>
+<rect x="570" y="390" width="270" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="705.0" y="411.7" text-anchor="middle" font-size="12" font-weight="bold">Razonamiento: 3 (propio 2)</text>
+<text x="705.0" y="428.7" text-anchor="middle" font-size="12">12:15 pregunta hora comprometida</text>
+<rect x="60" y="390" width="270" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="195.0" y="411.7" text-anchor="middle" font-size="12" font-weight="bold">Claridad: 3 (propio 2)</text>
+<text x="195.0" y="428.7" text-anchor="middle" font-size="12">sin minuto propio en el registro</text>
+<rect x="30" y="170" width="250" height="52" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="155.0" y="191.7" text-anchor="middle" font-size="12" font-weight="bold">Tiempo: 2 (propio 3)</text>
+<text x="155.0" y="208.7" text-anchor="middle" font-size="12">21:30 se acaba el tramo</text>
+<path d="M300 468H340" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<text x="348" y="472" text-anchor="start" font-size="12">observado</text>
+<path d="M460 468H500" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="508" y="472" text-anchor="start" font-size="12">autoevaluación</text>
+<text x="450" y="492" text-anchor="middle" font-size="13" font-weight="bold">Prioridad elegida: Evidencia, porque pesa en las tres tareas y apareció dos veces</text>
+</svg>

@@ -27,7 +27,6 @@ No escribas la sección Fuentes, la navegación ni la imagen: se generan. Mínim
 - Casos y datos inventados van rotulados como ficticios. Sin datos personales. No reproduzcas tests ni claves.
 
 ## Diagrama
-Las clases nuevas llevan un SVG escrito a mano en `01-learning-path/BNN/img/BNN-CNN.svg`, sin archivo en `tools/specs`.
+Cada clase lleva un SVG escrito a mano en `01-learning-path/BNN/img/BNN-CNN.svg`.
 Dibuja lo que describe el campo `diagrama` de [la malla](../tools/malla.json): la forma sale del contenido, no de una plantilla.
 Requisitos: `viewBox` de 900 de ancho, `<title>` descriptivo, fondo blanco, texto de 12 px o más que no se salga de su caja ni se superponga.
-Los diagramas anteriores definidos en `tools/specs` se reemplazarán de la misma manera.

@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Embudo de verificación</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="338" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Embudo de verificación</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Separar</text><text x="720" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Una afirmación comprobable por fila</text><rect x="85.0" y="132" width="430.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Priorizar</text><text x="720" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Primero lo que más daño haría si es</text><text x="720" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">falso</text><rect x="130.0" y="194" width="340.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Contrastar</text><text x="720" y="211.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Fuente original o evidencia</text><text x="720" y="228.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">independiente</text><rect x="175.0" y="256" width="250.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decidir</text><text x="720" y="273.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Mantener, corregir, acotar o</text><text x="720" y="290.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">eliminar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Rastreo de cada frase hasta su fuente</title>
+<desc>Seis frases de un texto ficticio sobre la Fundación Faro Sur unidas a la evidencia que se buscó y a la decisión tomada con cada una.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">Rastreo de cada frase hasta su fuente</text>
+<text x="150" y="66" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Frase del texto generado</text>
+<text x="460" y="66" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Dónde se rastrea</text>
+<text x="760" y="66" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Decisión</text>
+<rect x="20" y="82" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="111.5" font-size="13" text-anchor="middle" fill="#1f2933">Cierra el viernes</text>
+<rect x="340" y="82" width="240" height="50" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="460.0" y="111.5" font-size="13" text-anchor="middle" fill="#1f2933">Bases publicadas</text>
+<rect x="640" y="82" width="240" height="50" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="760.0" y="111.5" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Cierra el jueves: corregir</text>
+<path d="M280,107 L338,107" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,107 L638,107" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="150" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="179.6" font-size="13" text-anchor="middle" fill="#1f2933">Exige antecedentes al postular</text>
+<rect x="340" y="150" width="240" height="50" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="460.0" y="179.6" font-size="13" text-anchor="middle" fill="#1f2933">Bases publicadas</text>
+<rect x="640" y="150" width="240" height="50" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="760.0" y="179.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Solo a seleccionados</text>
+<path d="M280,175 L338,175" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,175 L638,175" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="218" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="247.6" font-size="13" text-anchor="middle" fill="#1f2933">Opera en tres comunas</text>
+<rect x="340" y="218" width="240" height="50" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="460.0" y="247.6" font-size="13" text-anchor="middle" fill="#1f2933">Sitio: hoy dice dos</text>
+<rect x="640" y="218" width="240" height="50" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="760.0" y="247.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Usar lo vigente o preguntar</text>
+<path d="M280,243 L338,243" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,243 L638,243" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="286" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="315.6" font-size="13" text-anchor="middle" fill="#1f2933">Programa principal: mayores</text>
+<rect x="340" y="286" width="240" height="50" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="460.0" y="315.6" font-size="13" text-anchor="middle" fill="#1f2933">Sitio: hay dos programas</text>
+<rect x="640" y="286" width="240" height="50" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="760.0" y="315.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Describir ambos</text>
+<path d="M280,311 L338,311" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,311 L638,311" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="354" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="383.6" font-size="13" text-anchor="middle" fill="#1f2933">Ganó un reconocimiento nacional</text>
+<rect x="340" y="354" width="240" height="50" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="460.0" y="383.6" font-size="13" text-anchor="middle" fill="#1f2933">No se halló evidencia</text>
+<rect x="640" y="354" width="240" height="50" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="760.0" y="383.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">No mencionarlo</text>
+<path d="M280,379 L338,379" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,379 L638,379" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="422" width="260" height="50" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="150.0" y="451.6" font-size="13" text-anchor="middle" fill="#1f2933">Nació hace doce años</text>
+<rect x="340" y="422" width="240" height="50" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="460.0" y="451.6" font-size="13" text-anchor="middle" fill="#1f2933">Prioridad baja: no se rastreó</text>
+<rect x="640" y="422" width="240" height="50" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="760.0" y="451.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">No mencionarlo</text>
+<path d="M280,447 L338,447" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M580,447 L638,447" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="508" font-size="13" text-anchor="middle" fill="#52606d">Una frase sin camino hasta una fuente no se usa como hecho.</text>
+</svg>

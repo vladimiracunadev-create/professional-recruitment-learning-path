@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Ciclo de consistencia</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Ciclo de consistencia</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Puntuar</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Cada persona anota sola, sin</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">comentar</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Medir</text><text x="690" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Tabla cruzada, acuerdo y kappa</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Diagnosticar</text><text x="440" y="368.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Dónde y hacia dónde discrepan</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Corregir</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Anclas, guion o práctica, y volver</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">a medir</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 485" width="900" height="485" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Acuerdo observado frente a esperado</title>
+<desc>Barras ficticias por nivel: coincidencias observadas 4, 7, 5 y 4 frente a esperadas 1,0, 4,0, 2,4 y 0,8. En proporciones, 0,667 observado frente a 0,273 esperado da una kappa de 0,54.</desc>
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="a1d4e89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4e89"/></marker><marker id="a1b6b45" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b6b45"/></marker><marker id="aa45a09" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a45a09"/></marker><marker id="a6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="aa32626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a32626"/></marker></defs>
+<rect width="900" height="485" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2933" font-weight="bold">Acuerdo observado frente al esperado por azar (30 respuestas ficticias)</text>
+<text x="20" y="62" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Coincidencias en cada nivel de la escala</text>
+<polyline points="80,280 860,280" fill="none" stroke="#1f2933" stroke-width="2"/>
+<rect x="140" y="180" width="50" height="100" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="196" y="255.0" width="50" height="25.0" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="165" y="172" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<text x="221" y="247.0" font-size="13" text-anchor="middle" fill="#1f2933">1,0</text>
+<text x="193" y="300" font-size="13" text-anchor="middle" fill="#1f2933">nivel 1</text>
+<rect x="330" y="105" width="50" height="175" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="386" y="180.0" width="50" height="100.0" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="355" y="97" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">7</text>
+<text x="411" y="172.0" font-size="13" text-anchor="middle" fill="#1f2933">4,0</text>
+<text x="383" y="300" font-size="13" text-anchor="middle" fill="#1f2933">nivel 2</text>
+<rect x="520" y="155" width="50" height="125" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="576" y="220.0" width="50" height="60.0" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="545" y="147" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">5</text>
+<text x="601" y="212.0" font-size="13" text-anchor="middle" fill="#1f2933">2,4</text>
+<text x="573" y="300" font-size="13" text-anchor="middle" fill="#1f2933">nivel 3</text>
+<rect x="710" y="180" width="50" height="100" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="766" y="260.0" width="50" height="20.0" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="735" y="172" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<text x="791" y="252.0" font-size="13" text-anchor="middle" fill="#1f2933">0,8</text>
+<text x="763" y="300" font-size="13" text-anchor="middle" fill="#1f2933">nivel 4</text>
+<rect x="600" y="50" width="14" height="14" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="620" y="62" font-size="12" text-anchor="start" fill="#1f2933">observado (suma 20)</text>
+<rect x="750" y="50" width="14" height="14" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<text x="770" y="62" font-size="12" text-anchor="start" fill="#1f2933">azar (suma 8,2)</text>
+<text x="20" y="336" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Escala de proporciones</text>
+<rect x="60" y="372" width="212.94000000000005" height="34" rx="0" fill="#d9dee6" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="272.94000000000005" y="372" width="307.31999999999994" height="34" rx="0" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<rect x="580.26" y="372" width="259.74" height="34" rx="0" fill="#ffffff" stroke="#1f2933" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="166.08" y="394" font-size="13" text-anchor="middle" fill="#1f2933">esperado 0,273</text>
+<text x="426.59999999999997" y="394" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">ganado sobre el azar 0,393</text>
+<text x="709.74" y="394" font-size="13" text-anchor="middle" fill="#1f2933">sin cubrir 0,333</text>
+<text x="60" y="424" font-size="12" text-anchor="middle" fill="#1f2933">0</text>
+<text x="272.94000000000005" y="424" font-size="12" text-anchor="middle" fill="#1f2933">pe</text>
+<text x="580.26" y="424" font-size="12" text-anchor="middle" fill="#1f2933">po = 0,667</text>
+<text x="840" y="424" font-size="12" text-anchor="middle" fill="#1f2933">1</text>
+<polyline points="272.94000000000005,440 840,440" fill="none" stroke="#52606d" stroke-width="1.5"/>
+<polyline points="272.94000000000005,434 272.94000000000005,446" fill="none" stroke="#52606d" stroke-width="1.8"/>
+<polyline points="840,434 840,446" fill="none" stroke="#52606d" stroke-width="1.8"/>
+<text x="556.0799999999999" y="464" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">kappa = 0,393 / 0,727 = 0,54 del margen disponible</text>
+</svg>

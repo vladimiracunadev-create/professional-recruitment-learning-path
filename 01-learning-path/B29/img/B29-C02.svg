@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cobertura y consecuencia</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cobertura y consecuencia</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Vacío peligroso</text><text x="250" y="137.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Crítica y sin ocasión de observarla: agregar</text><text x="250" y="154.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">fuente</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Núcleo</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Crítica y cubierta: fuente primaria y mínimo</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Enseñar</text><text x="250" y="267.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Poco crítica y sin cubrir: dejar a la</text><text x="250" y="284.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">inducción</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Exceso</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Poco crítica y muy medida: recortar</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Cobertura de evidencia →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Consecuencia si falla →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 445" width="900" height="445" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Matriz de competencia por etapa sin duplicaciones</title>
+<desc>Cuatro competencias ficticias cruzadas con antecedentes, entrevista, ejercicio de casos y conversación simulada. Cada una tiene una sola fuente primaria; C1 a C3 tienen además la entrevista como secundaria.</desc>
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="a1d4e89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4e89"/></marker><marker id="a1b6b45" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b6b45"/></marker><marker id="aa45a09" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a45a09"/></marker><marker id="a6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="aa32626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a32626"/></marker></defs>
+<rect width="900" height="445" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2933" font-weight="bold">Matriz de Alerce (ficticia): una fuente primaria por competencia</text>
+<text x="330" y="66" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Antecedentes</text>
+<text x="450" y="66" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Entrevista</text>
+<text x="590" y="66" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Ejercicio de casos</text>
+<text x="730" y="66" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Conversación sim.</text>
+<text x="842" y="66" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Regla</text>
+<text x="30" y="66" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Competencia y peso</text>
+<rect x="20" y="82" width="860" height="60" rx="6" fill="#f7f9fc" stroke="#c3cad5" stroke-width="1"/>
+<text x="30" y="109" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">C1 Priorización · 30</text>
+<text x="30" y="128" font-size="12" text-anchor="start" fill="#52606d">tareas T1, T2, T6</text>
+<polyline points="321,112 339,112" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="450" cy="112" r="19" fill="#ffffff" stroke="#1d4e89" stroke-width="2.5"/>
+<text x="450" y="117" font-size="15" text-anchor="middle" fill="#1d4e89" font-weight="bold">S</text>
+<circle cx="590" cy="112" r="19" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="590" y="117" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">P</text>
+<polyline points="721,112 739,112" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<text x="842" y="117" font-size="13" text-anchor="middle" fill="#1f2933">mín. 2</text>
+<rect x="20" y="150" width="860" height="60" rx="6" fill="#ffffff" stroke="#c3cad5" stroke-width="1"/>
+<text x="30" y="177" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">C2 Conversación difícil · 30</text>
+<text x="30" y="196" font-size="12" text-anchor="start" fill="#52606d">tareas T2, T5</text>
+<polyline points="321,180 339,180" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="450" cy="180" r="19" fill="#ffffff" stroke="#1d4e89" stroke-width="2.5"/>
+<text x="450" y="185" font-size="15" text-anchor="middle" fill="#1d4e89" font-weight="bold">S</text>
+<polyline points="581,180 599,180" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="730" cy="180" r="19" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="730" y="185" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">P</text>
+<text x="842" y="185" font-size="13" text-anchor="middle" fill="#1f2933">mín. 2</text>
+<rect x="20" y="218" width="860" height="60" rx="6" fill="#f7f9fc" stroke="#c3cad5" stroke-width="1"/>
+<text x="30" y="245" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">C3 Resguardo y derivación · 25</text>
+<text x="30" y="264" font-size="12" text-anchor="start" fill="#52606d">tareas T3, T4</text>
+<polyline points="321,248 339,248" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="450" cy="248" r="19" fill="#ffffff" stroke="#1d4e89" stroke-width="2.5"/>
+<text x="450" y="253" font-size="15" text-anchor="middle" fill="#1d4e89" font-weight="bold">S</text>
+<circle cx="590" cy="248" r="19" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="590" y="253" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">P</text>
+<polyline points="721,248 739,248" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<text x="842" y="253" font-size="13" text-anchor="middle" fill="#a32626" font-weight="bold">mín. 3</text>
+<rect x="20" y="286" width="860" height="60" rx="6" fill="#ffffff" stroke="#c3cad5" stroke-width="1"/>
+<text x="30" y="313" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">C4 Desarrollo del equipo · 15</text>
+<text x="30" y="332" font-size="12" text-anchor="start" fill="#52606d">tareas T5</text>
+<polyline points="321,316 339,316" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<circle cx="450" cy="316" r="19" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="450" y="321" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">P</text>
+<polyline points="581,316 599,316" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<polyline points="721,316 739,316" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+<text x="842" y="321" font-size="13" text-anchor="middle" fill="#1f2933">mín. 2</text>
+<text x="20" y="382" font-size="13" text-anchor="start" fill="#1f2933">P = fuente primaria (2/3 de la nota de la fila) · S = secundaria (1/3) · raya = no se puntúa allí</text>
+<text x="20" y="404" font-size="13" text-anchor="start" fill="#1f2933">Si P y S difieren en 2 puntos o más, se revisan los registros antes de combinar.</text>
+<text x="20" y="426" font-size="13" text-anchor="start" fill="#1f2933">C4 tiene una sola fuente: debilidad declarada. Antecedentes solo verifica condiciones.</text>
+</svg>

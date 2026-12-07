@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cuánto delegar</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cuánto delegar</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Delegar y mirar</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Error leve y fácil de comprobar</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Borrador revisado</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Error grave pero comprobable línea a línea</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Explorar</text><text x="250" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Error leve y difícil de comprobar: solo ideas</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">No delegar</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Error grave y difícil de comprobar</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Facilidad de comprobar →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Gravedad del error →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Reparto de tareas por riesgo y facilidad de comprobar</title>
+<desc>Plano de cuatro zonas con tareas de preparación y selección ubicadas según el daño de un error no detectado y el costo de comprobar la salida.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">Reparto de tareas por riesgo y facilidad de comprobar</text>
+<text x="265" y="68" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Fácil de comprobar</text>
+<text x="665" y="68" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Difícil de comprobar</text>
+<text x="37" y="186" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Error leve</text>
+<text x="37" y="396" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Error</text>
+<text x="37" y="414" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">grave</text>
+<rect x="70" y="82" width="390" height="206" rx="8" fill="#e7f5ec" stroke="#2f8f55" stroke-width="1.5"/>
+<text x="265" y="110" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">Delegar y mirar</text>
+<rect x="90" y="130" width="350" height="38" rx="8" fill="#ffffff" stroke="#2f8f55" stroke-width="1.5"/>
+<text x="265.0" y="153.6" font-size="13" text-anchor="middle" fill="#1f2933">Corregir tildes de una nota propia</text>
+<rect x="90" y="178" width="350" height="38" rx="8" fill="#ffffff" stroke="#2f8f55" stroke-width="1.5"/>
+<text x="265.0" y="201.6" font-size="13" text-anchor="middle" fill="#1f2933">Cambiar el formato de una lista</text>
+<rect x="470" y="82" width="390" height="206" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="665" y="110" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">Explorar: solo como ideas</text>
+<rect x="490" y="130" width="350" height="38" rx="8" fill="#ffffff" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="665.0" y="153.6" font-size="13" text-anchor="middle" fill="#1f2933">Temas posibles para repasar</text>
+<rect x="490" y="178" width="350" height="38" rx="8" fill="#ffffff" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="665.0" y="201.6" font-size="13" text-anchor="middle" fill="#1f2933">Repreguntas para practicar</text>
+<rect x="70" y="298" width="390" height="206" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="265" y="326" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">Borrador con revisión completa</text>
+<rect x="90" y="346" width="350" height="38" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="1.5"/>
+<text x="265.0" y="369.6" font-size="13" text-anchor="middle" fill="#1f2933">Resumir bases de un concurso (original)</text>
+<rect x="90" y="394" width="350" height="38" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="1.5"/>
+<text x="265.0" y="417.6" font-size="13" text-anchor="middle" fill="#1f2933">Listar tareas del aviso (aviso)</text>
+<rect x="90" y="442" width="350" height="38" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="1.5"/>
+<text x="265.0" y="465.6" font-size="13" text-anchor="middle" fill="#1f2933">Redactar aviso (hoja de datos acordada)</text>
+<rect x="470" y="298" width="390" height="206" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="665" y="326" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">No delegar</text>
+<rect x="490" y="346" width="350" height="38" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="665.0" y="369.6" font-size="13" text-anchor="middle" fill="#1f2933">Decidir quién pasa a entrevista</text>
+<rect x="490" y="394" width="350" height="38" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="665.0" y="417.6" font-size="13" text-anchor="middle" fill="#1f2933">Juzgar si alguien «encaja»</text>
+<rect x="490" y="442" width="350" height="38" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/>
+<text x="665.0" y="465.6" font-size="13" text-anchor="middle" fill="#1f2933">Completar hechos de tu experiencia</text>
+<text x="450" y="528" font-size="13" text-anchor="middle" fill="#52606d">Para cada tarea: ¿qué pasa si está mal y nadie lo nota? ¿Cuánto cuesta comprobarla?</text>
+</svg>

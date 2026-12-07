@@ -142,3 +142,7 @@ Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliac
 | B26-C10 | Menciona el art. 162 y no tiene fuente del Código registrada: verificar y registrar. |
 | B27-C05 a C07 | Las menciones a la Ley 21.643 no se contrastaron con el texto oficial. |
 | B24-C02, B24-C14 | Reservas ya declaradas en las clases: tope en UF anterior del SII y art. 11 sin releer. |
+
+## Mejoras de las etapas 7 y 8 (B29, B30 y B32)
+
+Diagramas propios y 10 ampliaciones. Las normas no se volvieron a leer. B30-C04 suma una prepublicación leída solo en resumen; B30-C09 atribuye el diseño inverso a Wiggins y McTighe sin fuente registrada; el cálculo de intervalos de B29-C11 y C13 es aproximado y las reglas de cuánto medir son recomendación del curso.

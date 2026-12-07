@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cadena de un concurso simulado</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cadena de un concurso simulado</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Reglas</text><text x="92.8" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Bases ficticias</text><text x="92.8" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">leídas antes de</text><text x="92.8" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">responder</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Antecedentes</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Admisibilidad y</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">puntaje curricular</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Prueba breve</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Caso escrito con</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">pauta y mínimo</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Entrevista</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Preguntas iguales y</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">puntuación a solas</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Acta</text><text x="787.1999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Cálculo que un</text><text x="787.1999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">tercero puede</text><text x="787.1999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">rehacer</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Sala de concurso ficticio con documentos en circulación</title>
+<desc>Presidencia, dos integrantes evaluadores, postulante y observador; bases, carpeta, prueba escrita, fichas individuales y acta numeradas según circulan.</desc>
+<rect width="900" height="540" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Quién tiene cada papel y cuándo (ensayo ficticio)</text>
+<rect x="330" y="60" width="240" height="56" rx="8" fill="#f5f3ff" stroke="#6d28d9"/>
+<text x="450.0" y="83.5" text-anchor="middle" font-size="13" font-weight="bold">Presidencia</text>
+<text x="450.0" y="101.5" text-anchor="middle" font-size="13">abre, cuida turnos, cierra</text>
+<rect x="40" y="225" width="200" height="60" rx="8" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="140.0" y="250.6" text-anchor="middle" font-size="13" font-weight="bold">Evaluador 1</text>
+<text x="140.0" y="268.6" text-anchor="middle" font-size="13">pregunta y puntúa solo</text>
+<rect x="660" y="225" width="200" height="60" rx="8" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="760.0" y="250.6" text-anchor="middle" font-size="13" font-weight="bold">Evaluador 2</text>
+<text x="760.0" y="268.6" text-anchor="middle" font-size="13">pregunta y puntúa solo</text>
+<rect x="330" y="420" width="240" height="56" rx="8" fill="#f0fdf4" stroke="#15803d"/>
+<text x="450.0" y="443.6" text-anchor="middle" font-size="13" font-weight="bold">Postulante</text>
+<text x="450.0" y="461.6" text-anchor="middle" font-size="13">carpeta, prueba, entrevista</text>
+<rect x="40" y="420" width="200" height="56" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="140.0" y="443.6" text-anchor="middle" font-size="13" font-weight="bold">Observador</text>
+<text x="140.0" y="461.6" text-anchor="middle" font-size="13">reloj y desviaciones</text>
+<rect x="330" y="225" width="240" height="60" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="450.0" y="250.6" text-anchor="middle" font-size="13" font-weight="bold">Mesa del comité</text>
+<text x="450.0" y="268.6" text-anchor="middle" font-size="13">acta: reglas, puntajes, motivos</text>
+<path d="M450 116V224" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="375" y="150" width="150" height="44" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="450.0" y="167.7" text-anchor="middle" font-size="12" font-weight="bold">1 · Bases</text>
+<text x="450.0" y="184.7" text-anchor="middle" font-size="12">antes de todo</text>
+<path d="M420 420V286" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="262" y="338" width="150" height="44" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="337.0" y="355.7" text-anchor="middle" font-size="12" font-weight="bold">2 · Carpeta</text>
+<text x="337.0" y="372.7" text-anchor="middle" font-size="12">antecedentes</text>
+<path d="M480 420V286" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="466" y="338" width="136" height="44" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="534.0" y="355.7" text-anchor="middle" font-size="12" font-weight="bold">3 · Prueba escrita</text>
+<text x="534.0" y="372.7" text-anchor="middle" font-size="12">15 minutos</text>
+<path d="M240 255H329" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M660 255H571" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="285" y="215" text-anchor="middle" font-size="12">4 · ficha cerrada</text>
+<text x="615" y="215" text-anchor="middle" font-size="12">4 · ficha cerrada</text>
+<path d="M140 285L329 435" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="130" y="335" text-anchor="middle" font-size="12">entrevista: preguntas</text>
+<path d="M760 285L571 435" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="770" y="335" text-anchor="middle" font-size="12">y repreguntas</text>
+<rect x="660" y="420" width="200" height="56" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="760.0" y="443.6" text-anchor="middle" font-size="13" font-weight="bold">5 · Acta de ensayo</text>
+<text x="760.0" y="461.6" text-anchor="middle" font-size="13">copia y un ajuste</text>
+<path d="M571 285L680 419" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M140 476V510H760V477" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="450" y="528" text-anchor="middle" font-size="13">6 · el observador entrega sus desviaciones para el acta</text>
+</svg>

@@ -1,1 +1,0 @@
-{"titulo": "Cobertura y consecuencia", "forma": "matrix", "ejes": ["Cobertura de evidencia", "Consecuencia si falla"], "items": [["Vacío peligroso", "Crítica y sin ocasión de observarla: agregar fuente"], ["Núcleo", "Crítica y cubierta: fuente primaria y mínimo"], ["Enseñar", "Poco crítica y sin cubrir: dejar a la inducción"], ["Exceso", "Poco crítica y muy medida: recortar"]]}

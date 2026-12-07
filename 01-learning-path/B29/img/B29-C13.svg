@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Equidad desde diseño</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Equidad desde diseño</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Necesidad</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué exige el trabajo y</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">cómo se sabe</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Alternativas</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Otras formas de medir lo</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">mismo</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Simular</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Quién quedaría fuera y con</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">qué margen</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Elegir</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Decidir, justificar y</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">fijar revisión</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 378" width="900" height="378" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Razones de selección con intervalo en grupos ficticios</title>
+<desc>Regla A: razón 0,57 con intervalo aproximado de 0,27 a 1,23. Regla B: 0,86 con intervalo de 0,54 a 1,35. Ambos incluyen 0,80 y 1,00.</desc>
+<defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a52606d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker><marker id="a1d4e89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d4e89"/></marker><marker id="a1b6b45" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b6b45"/></marker><marker id="aa45a09" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a45a09"/></marker><marker id="a6b3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="aa32626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a32626"/></marker></defs>
+<rect width="900" height="378" fill="#ffffff"/>
+<text x="450" y="28" font-size="17" text-anchor="middle" fill="#1f2933" font-weight="bold">Razón de selección S/R con intervalo aproximado del 95 % (ficticio)</text>
+<polyline points="230.0,280 830.0,280" fill="none" stroke="#1f2933" stroke-width="2"/>
+<polyline points="230.0,280 230.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="230.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">0,2</text>
+<polyline points="330.0,280 330.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="330.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">0,4</text>
+<polyline points="430.0,280 430.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="430.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">0,6</text>
+<polyline points="530.0,280 530.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="530.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">0,8</text>
+<polyline points="630.0,280 630.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="630.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">1,0</text>
+<polyline points="730.0,280 730.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="730.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">1,2</text>
+<polyline points="830.0,280 830.0,287" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<text x="830.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933">1,4</text>
+<polyline points="530.0,72 530.0,280" fill="none" stroke="#a32626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="530.0" y="64" font-size="13" text-anchor="middle" fill="#a32626" font-weight="bold">0,80</text>
+<polyline points="630.0,72 630.0,280" fill="none" stroke="#52606d" stroke-width="1.5"/>
+<text x="630.0" y="64" font-size="13" text-anchor="middle" fill="#52606d">1,00 (igualdad)</text>
+<text x="20" y="121" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Regla A: título y 3 años</text>
+<text x="20" y="140" font-size="12" text-anchor="start" fill="#52606d">R 15/24 · S 5/14</text>
+<polyline points="262.5,125 746.0,125" fill="none" stroke="#a45a09" stroke-width="3"/>
+<polyline points="262.5,116 262.5,134" fill="none" stroke="#a45a09" stroke-width="2.5"/>
+<polyline points="746.0,116 746.0,134" fill="none" stroke="#a45a09" stroke-width="2.5"/>
+<circle cx="415.5" cy="125" r="9" fill="#a45a09" stroke="#a45a09" stroke-width="1.5"/>
+<text x="415.5" y="155" font-size="13" text-anchor="middle" fill="#a45a09" font-weight="bold">0,57 [0,27 a 1,23]</text>
+<text x="20" y="211" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold">Regla B: coordinación</text>
+<text x="20" y="230" font-size="12" text-anchor="start" fill="#52606d">R 18/24 · S 9/14</text>
+<polyline points="402.5,215 804.0000000000001,215" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<polyline points="402.5,206 402.5,224" fill="none" stroke="#1d4e89" stroke-width="2.5"/>
+<polyline points="804.0000000000001,206 804.0000000000001,224" fill="none" stroke="#1d4e89" stroke-width="2.5"/>
+<circle cx="558.5" cy="215" r="9" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.5"/>
+<text x="653.5" y="245" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold">0,86 [0,54 a 1,35]</text>
+<text x="450" y="338" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Ambos intervalos cruzan 0,80 y 1,00: con estos tamaños no se establece ni se descarta una diferencia.</text>
+<text x="450" y="360" font-size="12" text-anchor="middle" fill="#52606d">Grupos R y S abstractos. 0,80 es una referencia de Estados Unidos, no un criterio chileno.</text>
+</svg>

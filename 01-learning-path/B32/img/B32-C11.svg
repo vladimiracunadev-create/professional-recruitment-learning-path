@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Autoevaluar con evidencia</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Autoevaluar con evidencia</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Predecir</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Anotar el nivel esperado antes de</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">revisar</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Observar</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Registrar hechos, citas, tiempos y</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">ausencias</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Puntuar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Asignar niveles con descriptores y</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">una cita</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Contrastar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Comparar con la predicción y otra</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">mirada</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Puntaje propio contra ajeno por criterio</title>
+<desc>Brecha entre la predicción de Dani y el puntaje con evidencia, y desacuerdo entre Sam y Ari sobre verificación antes y después de corregir el descriptor; datos ficticios.</desc>
+<rect width="900" height="480" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Dos contrastes: contra la evidencia y contra otra persona (ficticio)</text>
+<path d="M230 62V375" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="230" y="58" text-anchor="middle" font-size="12">nivel 1</text>
+<path d="M400 62V375" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="400" y="58" text-anchor="middle" font-size="12">nivel 2</text>
+<path d="M570 62V375" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="570" y="58" text-anchor="middle" font-size="12">nivel 3</text>
+<path d="M740 62V375" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="740" y="58" text-anchor="middle" font-size="12">nivel 4</text>
+<text x="200" y="99" text-anchor="end" font-size="13">Responde lo preguntado</text>
+<path d="M730 95H581" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="740" cy="95" r="9" fill="#b45309"/>
+<circle cx="570" cy="95" r="9" fill="#1d4ed8"/>
+<text x="655.0" y="86" text-anchor="middle" font-size="12">brecha +1</text>
+<text x="200" y="154" text-anchor="end" font-size="13">Aporte propio</text>
+<path d="M560 150H241" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="570" cy="150" r="9" fill="#b45309"/>
+<circle cx="230" cy="150" r="9" fill="#1d4ed8"/>
+<text x="400.0" y="141" text-anchor="middle" font-size="12">brecha +2</text>
+<text x="200" y="209" text-anchor="end" font-size="13">Resultado</text>
+<path d="M730 205H411" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="740" cy="205" r="9" fill="#b45309"/>
+<circle cx="400" cy="205" r="9" fill="#1d4ed8"/>
+<text x="570.0" y="196" text-anchor="middle" font-size="12">brecha +2</text>
+<path d="M30 240H870" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="200" y="284" text-anchor="end" font-size="13">Verificación: antes</text>
+<path d="M410 280H730" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="740" cy="280" r="9" fill="#b45309"/>
+<circle cx="400" cy="280" r="9" fill="#6d28d9"/>
+<text x="570" y="270" text-anchor="middle" font-size="12">misma cita, otra lectura</text>
+<text x="200" y="349" text-anchor="end" font-size="13">Verificación: después</text>
+<circle cx="400" cy="345" r="9" fill="#6d28d9"/>
+<circle cx="400" cy="345" r="15" fill="none" stroke="#b45309" stroke-width="3"/>
+<text x="428" y="349" text-anchor="start" font-size="12">ambos 2, con el descriptor reescrito</text>
+<circle cx="140" cy="410" r="8" fill="#b45309"/>
+<text x="156" y="414" text-anchor="start" font-size="13">propio (predicción o Sam)</text>
+<circle cx="380" cy="410" r="8" fill="#1d4ed8"/>
+<text x="396" y="414" text-anchor="start" font-size="13">con evidencia (Dani)</text>
+<circle cx="600" cy="410" r="8" fill="#6d28d9"/>
+<text x="616" y="414" text-anchor="start" font-size="13">ajeno (Ari)</text>
+<text x="450" y="455" text-anchor="middle" font-size="13" font-weight="bold">No se promedian las brechas: cada criterio lleva a una cita y a una prueba</text>
+</svg>

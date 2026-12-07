@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Control humano según riesgo</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Control humano según riesgo</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Revisar muestra</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Poco daño posible y error fácil de revertir</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Revisar cada caso</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Mucho daño posible, aunque se pueda revertir</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Probar y vigilar</text><text x="250" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Poco daño posible, pero difícil de deshacer</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Decide la persona</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Mucho daño posible y difícil de revertir</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Daño posible →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Dificultad de revertir →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Bucle de revisión con autoridad de anular</title>
+<desc>La salida de la herramienta pasa por una persona que mira la fuente y puede aceptar, cambiar, descartar o detener; reclamos y registro devuelven información al diseño.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#1f2933" font-weight="bold">Bucle de revisión con autoridad de anular</text>
+<rect x="30" y="80" width="230" height="70" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="145.0" y="110.5" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Herramienta propone</text>
+<text x="145.0" y="128.6" font-size="13" text-anchor="middle" fill="#1f2933">resumen por requisito</text>
+<rect x="335" y="80" width="230" height="70" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="450.0" y="110.5" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Persona marca primero</text>
+<text x="450.0" y="128.6" font-size="13" text-anchor="middle" fill="#1f2933">con los criterios</text>
+<rect x="640" y="80" width="230" height="70" rx="8" fill="#e8f0fb" stroke="#2f6fb0" stroke-width="1.5"/>
+<text x="755.0" y="110.5" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Contrasta con la fuente</text>
+<text x="755.0" y="128.6" font-size="13" text-anchor="middle" fill="#1f2933">postulación completa</text>
+<path d="M260,115 L333,115" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M565,115 L638,115" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="200" width="230" height="60" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="755.0" y="225.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Decide</text>
+<text x="755.0" y="243.6" font-size="13" text-anchor="middle" fill="#1f2933">con tiempo y autoridad</text>
+<path d="M755,150 L755,198" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="320" width="195" height="64" rx="8" fill="#e7f5ec" stroke="#2f8f55" stroke-width="1.5"/>
+<text x="127.5" y="347.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Aceptar</text>
+<text x="127.5" y="365.6" font-size="13" text-anchor="middle" fill="#1f2933">con razón breve</text>
+<path d="M755,260 L755,288 L127,288 L127,318" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="245" y="320" width="195" height="64" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="342.5" y="347.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Cambiar</text>
+<text x="342.5" y="365.6" font-size="13" text-anchor="middle" fill="#1f2933">anula la salida</text>
+<path d="M755,260 L755,288 L342,288 L342,318" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="460" y="320" width="195" height="64" rx="8" fill="#fff4de" stroke="#b7791f" stroke-width="1.5"/>
+<text x="557.5" y="347.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Descartar</text>
+<text x="557.5" y="365.6" font-size="13" text-anchor="middle" fill="#1f2933">usa la vía manual</text>
+<path d="M755,260 L755,288 L557,288 L557,318" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="675" y="320" width="195" height="64" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="772.5" y="347.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Detener</text>
+<text x="772.5" y="365.6" font-size="13" text-anchor="middle" fill="#1f2933">suspende el uso</text>
+<path d="M755,260 L755,288 L772,288 L772,318" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="245" y="440" width="410" height="64" rx="8" fill="#f1ecfa" stroke="#6b4fb3" stroke-width="1.5"/>
+<text x="450.0" y="467.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Registro de la decisión</text>
+<text x="450.0" y="485.6" font-size="13" text-anchor="middle" fill="#1f2933">qué se vio, qué se decidió, por qué y qué rol</text>
+<path d="M127,384 L127,412 L300,412 L300,438" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M342,384 L342,412 L342,412 L342,438" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M557,384 L557,412 L557,412 L557,438" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M772,384 L772,412 L600,412 L600,438" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="675" y="440" width="195" height="64" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="772.5" y="467.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Reclamo</text>
+<text x="772.5" y="485.6" font-size="13" text-anchor="middle" fill="#1f2933">de la persona afectada</text>
+<path d="M870,472 L888,472 L888,230 L872,230" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="440" width="160" height="64" rx="8" fill="#f3f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="110.0" y="467.6" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Revisar diseño</text>
+<text x="110.0" y="485.6" font-size="13" text-anchor="middle" fill="#1f2933">y criterios</text>
+<path d="M245,472 L192,472" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+<path d="M30,472 L12,472 L12,115 L28,115" fill="none" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+</svg>

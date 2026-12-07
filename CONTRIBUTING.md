@@ -8,7 +8,6 @@ Cumple el [estándar pedagógico](docs/PEDAGOGICAL_STANDARD.md): mínimo 3.000 p
 
 ## Antes de proponer un cambio
 ```bash
-python tools/diagrams.py
 python tools/build.py
 python tools/validate.py
 python -m unittest discover -s 15-tests

@@ -1,6 +1,6 @@
 # Cambios
 ## Sin publicar
-- Nueva [malla](docs/PROPUESTA_MALLA.md): 391 clases en 32 bloques y 8 etapas. Las 263 clases escritas se conservan y se renumeran; las 128 nuevas ya están escritas. Quedan pendientes las ampliaciones previstas en la malla, los diagramas propios de las clases anteriores, las repeticiones entre ellas y la revisión experta.
+- Nueva [malla](docs/PROPUESTA_MALLA.md): 391 clases en 32 bloques y 8 etapas. Las 263 clases escritas se conservan y se renumeran; las 128 nuevas ya están escritas. Se hicieron las ampliaciones previstas en la malla, cada clase tiene diagrama propio y se reescribieron las consignas y citas repetidas. Queda la revisión experta y una pasada de coherencia de requisitos y títulos.
 - **Enlaces:** los identificadores de bloque y clase anteriores a este cambio ya no sirven.
 - Desarrollados los 26 bloques (263 clases).
 - Lista de [revisión pendiente](docs/REVISION_PENDIENTE.md).
