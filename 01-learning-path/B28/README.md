@@ -97,7 +97,7 @@ Sigue el orden la primera vez, con un mismo cargo ficticio de principio a fin: l
 
 El bloque no enseña a evaluar ni a elegir entre candidaturas; eso corresponde al B29. Las fichas, plantillas, plazos, pautas e índices son recomendaciones propias del curso, no procedimientos validados ni estándares. Las referencias legales son chilenas, varias se leyeron mediante resumen de herramienta y no son asesoría legal; el empleo público tiene reglas propias que prevalecen. De buena parte de la investigación citada solo se usó el resumen, y las cifras de los ejemplos son inventadas: no sirven como referencia de mercado.
 
-<!-- fuentes: breaugh2008, breaugh2013, hausknecht2004, wcag22, b28m_keller2018, b28m_bidwell2011, b28m_carlson2002, b28m_kerr1975, b28m_ley19628 -->
+<!-- fuentes: breaugh2008, breaugh2013, hausknecht2004, wcag22, b26c_keller2018, b26c_bidwell2011, b28m_carlson2002, b28m_kerr1975, b28m_ley19628 -->
 
 <!-- guía: fin -->
 
@@ -118,7 +118,7 @@ El bloque no enseña a evaluar ni a elegir entre candidaturas; eso corresponde a
 
 - Breaugh, J. A. (2008). Employee recruitment: Current knowledge and important areas for future research. Human Resource Management Review, 18, 103–118. <https://doi.org/10.1016/j.hrmr.2008.07.003>
 - Breaugh, J. A. (2013). Employee recruitment. Annual Review of Psychology, 64, 389–416. <https://doi.org/10.1146/annurev-psych-113011-143757>
-- Hausknecht, J. P., Day, D. V., & Thomas, S. C. (2004). Applicant reactions to selection procedures. Personnel Psychology, 57, 639–683. <https://doi.org/10.1111/j.1744-6570.2004.00003.x>
+- Hausknecht, J. P., Day, D. V., & Thomas, S. C. (2004). Applicant reactions to selection procedures: An updated model and meta-analysis. Personnel Psychology, 57(3), 639–683. <https://doi.org/10.1111/j.1744-6570.2004.00003.x>
 - World Wide Web Consortium (W3C). Web Content Accessibility Guidelines (WCAG) 2.2. Recomendación. <https://www.w3.org/TR/WCAG22/>
 - Keller, J. R. (2018). Posting and slotting: How hiring processes shape the quality of hire and compensation in internal labor markets. Administrative Science Quarterly, 63(4), 848–878. <https://doi.org/10.1177/0001839217736045>
 - Bidwell, M. (2011). Paying more to get less: The effects of external hiring versus internal mobility. Administrative Science Quarterly, 56(3), 369–407. <https://doi.org/10.1177/0001839211433562>

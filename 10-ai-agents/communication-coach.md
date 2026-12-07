@@ -1,4 +1,7 @@
 # communication-coach
+
+![communication-coach](../docs/img/agente-communication-coach.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: communication coach; formular observaciones específicas según su función.

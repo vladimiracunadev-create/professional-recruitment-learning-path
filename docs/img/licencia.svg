@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Qué licencia cubre qué</title>
+<desc>MIT: generadores, validador, simulador, pruebas y workflows; CC BY-NC-SA 4.0: clases y guías, diagramas, rúbricas y plantillas, banco de preguntas; De sus titulares: normas, artículos y libros, nombres y marcas, software externo</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="286" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Qué licencia cubre qué</text>
+<rect x="20" y="55" width="273" height="216" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="157" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">MIT</text>
+<text x="157" y="127" font-size="14" text-anchor="middle" fill="#0f172a">generadores</text>
+<text x="157" y="171" font-size="14" text-anchor="middle" fill="#0f172a">validador</text>
+<text x="157" y="215" font-size="14" text-anchor="middle" fill="#0f172a">simulador</text>
+<text x="157" y="259" font-size="14" text-anchor="middle" fill="#0f172a">pruebas y workflows</text>
+<rect x="313" y="55" width="273" height="216" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="450" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">CC BY-NC-SA 4.0</text>
+<text x="450" y="127" font-size="14" text-anchor="middle" fill="#0f172a">clases y guías</text>
+<text x="450" y="171" font-size="14" text-anchor="middle" fill="#0f172a">diagramas</text>
+<text x="450" y="215" font-size="14" text-anchor="middle" fill="#0f172a">rúbricas y plantillas</text>
+<text x="450" y="259" font-size="14" text-anchor="middle" fill="#0f172a">banco de preguntas</text>
+<rect x="607" y="55" width="273" height="216" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="743" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">De sus titulares</text>
+<text x="743" y="127" font-size="14" text-anchor="middle" fill="#0f172a">normas</text>
+<text x="743" y="171" font-size="14" text-anchor="middle" fill="#0f172a">artículos y libros</text>
+<text x="743" y="215" font-size="14" text-anchor="middle" fill="#0f172a">nombres y marcas</text>
+<text x="743" y="259" font-size="14" text-anchor="middle" fill="#0f172a">software externo</text>
+</svg>

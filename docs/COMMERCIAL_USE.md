@@ -1,5 +1,7 @@
 # Uso comercial
 
+![¿Necesito autorización?](img/comercial.svg)
+
 **Código abierto no significa currículo libre para explotación comercial.** El software usa [MIT](../LICENSE); el contenido, [CC BY-NC-SA 4.0](../LICENSE-CONTENT.md).
 
 | Uso | ¿Permitido? |

@@ -168,7 +168,7 @@ Las normas citadas son chilenas, se revisaron en diciembre de 2026 (algunas medi
 
 ## Fuentes del bloque
 
-- Bauer, T. N., et al. (2007). Newcomer adjustment during organizational socialization. Journal of Applied Psychology, 92, 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
+- Bauer, T. N., Bodner, T., Erdogan, B., Truxillo, D. M., & Tucker, J. S. (2007). Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods. Journal of Applied Psychology, 92(3), 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
 - Louis, M. R. (1980). Surprise and sense making: What newcomers experience in entering unfamiliar organizational settings. Administrative Science Quarterly, 25(2), 226. <https://doi.org/10.2307/2392453>
 - Morrison, E. W. (1993). Longitudinal study of the effects of information seeking on newcomer socialization. Journal of Applied Psychology, 78(2), 173–183. <https://doi.org/10.1037/0021-9010.78.2.173>
 - Chao, G. T., O'Leary-Kelly, A. M., Wolf, S., Klein, H. J., & Gardner, P. D. (1994). Organizational socialization: Its content and consequences. Journal of Applied Psychology, 79(5), 730–743. <https://doi.org/10.1037/0021-9010.79.5.730>

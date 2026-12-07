@@ -1,5 +1,7 @@
 # Cambios
 
+![Qué sumó cada versión](docs/img/cambios.svg)
+
 ## 0.3.0
 | Área | Entrega |
 |---|---|

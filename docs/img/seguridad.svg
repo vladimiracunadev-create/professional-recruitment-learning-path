@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 205" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Barreras antes de publicar</title>
+<desc>private/ fuera de Git → Validación de correos y RUT → CI con permisos mínimos → Acciones fijadas por SHA</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="205" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Barreras antes de publicar</text>
+<rect x="20" y="60" width="192" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="116" y="110" font-size="15" text-anchor="middle" fill="#0f172a">private/ fuera de Git</text>
+<path d="M214.5 105H240.5" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="242" y="60" width="192" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="339" y="100" font-size="15" text-anchor="middle" fill="#0f172a">Validación de correos</text>
+<text x="339" y="120" font-size="15" text-anchor="middle" fill="#0f172a">y RUT</text>
+<path d="M437.0 105H463.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="465" y="60" width="192" height="90" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="561" y="100" font-size="15" text-anchor="middle" fill="#0f172a">CI con permisos</text>
+<text x="561" y="120" font-size="15" text-anchor="middle" fill="#0f172a">mínimos</text>
+<path d="M659.5 105H685.5" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="688" y="60" width="192" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="784" y="100" font-size="15" text-anchor="middle" fill="#0f172a">Acciones fijadas por</text>
+<text x="784" y="120" font-size="15" text-anchor="middle" fill="#0f172a">SHA</text>
+<text x="450" y="185" font-size="14" text-anchor="middle" fill="#0f172a">Una vulnerabilidad se reporta en privado desde la pestaña Security</text>
+</svg>

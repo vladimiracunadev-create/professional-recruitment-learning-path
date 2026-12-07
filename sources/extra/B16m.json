@@ -1,15 +1,46 @@
 {
-  "b16m_gao_greenbook2025": {"cita": "U.S. Government Accountability Office. (2025). Standards for Internal Control in the Federal Government (GAO-25-107721). Consultado el 04-12-2026.", "url": "https://www.gao.gov/products/gao-25-107721"},
-  "b16m_roth2005": {"cita": "Roth, P. L., Bobko, P., & McFarland, L. A. (2005). A meta-analysis of work sample test validity: Updating and integrating some classic literature. Personnel Psychology, 58(4), 1009–1037.", "url": "https://doi.org/10.1111/j.1744-6570.2005.00714.x"},
-  "b16m_ley_transito": {"cita": "Chile. DFL 1 (2007, publicado el 29-10-2009), texto refundido de la Ley de Tránsito 18.290, arts. 5, 12, 13 y 19. LeyChile, BCN, versión del 22-10-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1007469"},
-  "b16m_dehoratius2008": {"cita": "DeHoratius, N., & Raman, A. (2008). Inventory record inaccuracy: An empirical analysis. Management Science, 54(4), 627–641.", "url": "https://doi.org/10.1287/mnsc.1070.0789"},
-  "b16m_ley21659": {"cita": "Chile. Ley 21.659 sobre seguridad privada (arts. 46 a 50 y primero transitorio). LeyChile, BCN, versión del 17-10-2026; consultada el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=21659"},
-  "b16m_ds209": {"cita": "Chile. Ministerio de Seguridad Pública. Decreto 209, reglamento de seguridad privada de la Ley 21.659 (publicado el 27-05-2025). LeyChile, BCN, versión del 17-09-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1213672"},
-  "b16m_warm2008": {"cita": "Warm, J. S., Parasuraman, R., & Matthews, G. (2008). Vigilance requires hard mental work and is stressful. Human Factors, 50(3), 433–441.", "url": "https://doi.org/10.1518/001872008X312152"},
-  "b16m_rsa977": {"cita": "Chile. Ministerio de Salud. Decreto 977, Reglamento Sanitario de los Alimentos (arts. 52 a 56 y 69). LeyChile, BCN, versión del 19-06-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=71271"},
-  "b16m_oms_cinco_claves": {"cita": "World Health Organization. (2006). Five keys to safer food manual. Consultada la ficha de la publicación el 04-12-2026.", "url": "https://www.who.int/publications/i/item/9789241594639"},
-  "b16m_ct_temporada": {"cita": "Chile. Código del Trabajo, arts. 93 a 95 (trabajadores agrícolas de temporada). LeyChile, BCN, versión del 23-07-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436"},
-  "b16m_sernatur_registro": {"cita": "SERNATUR (Chile). (2024, 9 de agosto). Sernatur Biobío presenta denuncias contra empresas turísticas que incumplen con la obligatoriedad del registro. Consultado el 04-12-2026.", "url": "https://www.sernatur.cl/sernatur-biobio-presenta-denuncias-contra-empresas-turisticas-que-incumplen-con-la-obligatoriedad-del-registro-que-exige-la-ley/"},
-  "b16m_ct_comercio": {"cita": "Chile. Código del Trabajo, arts. 38 N° 7 y 38 bis (descanso dominical en comercio y servicios de atención al público), 42 letra c) (definición de comisión) y 54 bis (remuneraciones devengadas). Texto de LeyChile, BCN. Consultado el 04-12-2026.", "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"},
-  "b16m_ct_faena": {"cita": "Chile. Código del Trabajo, arts. 183-E (deber de protección de la empresa principal), 184 (deber de protección del empleador) y 184 bis (riesgo grave e inminente). Texto de LeyChile, BCN. Consultado el 04-12-2026.", "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"}
+  "b16m_gao_greenbook2025": {
+    "cita": "U.S. Government Accountability Office. (2025). Standards for Internal Control in the Federal Government (GAO-25-107721). Consultado el 04-12-2026.",
+    "url": "https://www.gao.gov/products/gao-25-107721"
+  },
+  "b16m_ley_transito": {
+    "cita": "Chile. DFL 1 (2007, publicado el 29-10-2009), texto refundido de la Ley de Tránsito 18.290, arts. 5, 12, 13 y 19. LeyChile, BCN, versión del 22-10-2026; consultado el 04-12-2026.",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1007469"
+  },
+  "b16m_dehoratius2008": {
+    "cita": "DeHoratius, N., & Raman, A. (2008). Inventory record inaccuracy: An empirical analysis. Management Science, 54(4), 627–641.",
+    "url": "https://doi.org/10.1287/mnsc.1070.0789"
+  },
+  "b16m_ley21659": {
+    "cita": "Chile. Ley 21.659 sobre seguridad privada (arts. 46 a 50 y primero transitorio). LeyChile, BCN, versión del 17-10-2026; consultada el 04-12-2026.",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=21659"
+  },
+  "b16m_ds209": {
+    "cita": "Chile. Ministerio de Seguridad Pública. Decreto 209, reglamento de seguridad privada de la Ley 21.659 (publicado el 27-05-2025). LeyChile, BCN, versión del 17-09-2026; consultado el 04-12-2026.",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1213672"
+  },
+  "b16m_warm2008": {
+    "cita": "Warm, J. S., Parasuraman, R., & Matthews, G. (2008). Vigilance requires hard mental work and is stressful. Human Factors, 50(3), 433–441.",
+    "url": "https://doi.org/10.1518/001872008X312152"
+  },
+  "b16m_rsa977": {
+    "cita": "Chile. Ministerio de Salud. Decreto 977, Reglamento Sanitario de los Alimentos (arts. 52 a 56 y 69). LeyChile, BCN, versión del 19-06-2026; consultado el 04-12-2026.",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=71271"
+  },
+  "b16m_oms_cinco_claves": {
+    "cita": "World Health Organization. (2006). Five keys to safer food manual. Consultada la ficha de la publicación el 04-12-2026.",
+    "url": "https://www.who.int/publications/i/item/9789241594639"
+  },
+  "b16m_sernatur_registro": {
+    "cita": "SERNATUR (Chile). (2024, 9 de agosto). Sernatur Biobío presenta denuncias contra empresas turísticas que incumplen con la obligatoriedad del registro. Consultado el 04-12-2026.",
+    "url": "https://www.sernatur.cl/sernatur-biobio-presenta-denuncias-contra-empresas-turisticas-que-incumplen-con-la-obligatoriedad-del-registro-que-exige-la-ley/"
+  },
+  "b16m_ct_comercio": {
+    "cita": "Chile. Código del Trabajo, arts. 38 N° 7 y 38 bis (descanso dominical en comercio y servicios de atención al público), 42 letra c) (definición de comisión) y 54 bis (remuneraciones devengadas). Texto de LeyChile, BCN. Consultado el 04-12-2026.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+  },
+  "b16m_ct_faena": {
+    "cita": "Chile. Código del Trabajo, arts. 183-E (deber de protección de la empresa principal), 184 (deber de protección del empleador) y 184 bis (riesgo grave e inminente). Texto de LeyChile, BCN. Consultado el 04-12-2026.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+  }
 }

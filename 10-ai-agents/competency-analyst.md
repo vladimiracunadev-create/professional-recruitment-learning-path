@@ -1,4 +1,7 @@
 # competency-analyst
+
+![competency-analyst](../docs/img/agente-competency-analyst.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: competency analyst; formular observaciones específicas según su función.

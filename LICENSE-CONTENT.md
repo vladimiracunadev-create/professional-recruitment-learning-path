@@ -1,5 +1,7 @@
 # Licencia del contenido
 
+![Qué licencia cubre qué](docs/img/licencia.svg)
+
 Copyright © 2026 Vladimir Acuña (`vladimiracunadev-create`).
 
 Salvo las exclusiones indicadas, el contenido educativo original se ofrece bajo

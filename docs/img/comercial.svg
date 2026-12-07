@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>¿Necesito autorización?</title>
+<desc>Sin cobro: atribuir y compartir igual: estudio individual, grupo o enseñanza gratuita, adaptación no comercial; Con cobro: permiso escrito: curso, taller o certificación, academia, consultoría o producto, promoción de un servicio pagado</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="242" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">¿Necesito autorización?</text>
+<rect x="20" y="55" width="420" height="172" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="230" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">Sin cobro: atribuir y compartir igual</text>
+<text x="230" y="127" font-size="14" text-anchor="middle" fill="#0f172a">estudio individual</text>
+<text x="230" y="171" font-size="14" text-anchor="middle" fill="#0f172a">grupo o enseñanza gratuita</text>
+<text x="230" y="215" font-size="14" text-anchor="middle" fill="#0f172a">adaptación no comercial</text>
+<rect x="460" y="55" width="420" height="172" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="670" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">Con cobro: permiso escrito</text>
+<text x="670" y="127" font-size="14" text-anchor="middle" fill="#0f172a">curso, taller o certificación</text>
+<text x="670" y="171" font-size="14" text-anchor="middle" fill="#0f172a">academia, consultoría o producto</text>
+<text x="670" y="215" font-size="14" text-anchor="middle" fill="#0f172a">promoción de un servicio pagado</text>
+</svg>

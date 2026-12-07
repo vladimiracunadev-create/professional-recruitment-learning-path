@@ -1,5 +1,7 @@
 # Política de seguridad
 
+![Barreras antes de publicar](docs/img/seguridad.svg)
+
 Repositorio de contenido y scripts de Python; no ejecuta servicios ni recibe datos.
 
 ## Nunca debe entrar

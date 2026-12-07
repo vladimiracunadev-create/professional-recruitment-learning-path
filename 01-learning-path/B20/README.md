@@ -150,7 +150,7 @@ Las prácticas privadas varían mucho; el bloque no describe cómo funciona una 
 - Barber, A. E., Wesson, M. J., Roberson, Q. M., & Taylor, M. S. (1999). A tale of two job markets: Organizational size and its effects on hiring practices and job search behavior. Personnel Psychology, 52(4), 841–868. <https://doi.org/10.1111/j.1744-6570.1999.tb00182.x>
 - Hansmann, H. B. (1980). The role of nonprofit enterprise. The Yale Law Journal, 89(5), 835. <https://doi.org/10.2307/796089>
 - Little, J. D. C. (1961). A proof for the queuing formula: L = λW. Operations Research, 9(3), 383–387. <https://doi.org/10.1287/opre.9.3.383>
-- Bauer, T. N., et al. (2007). Newcomer adjustment during organizational socialization. Journal of Applied Psychology, 92, 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
+- Bauer, T. N., Bodner, T., Erdogan, B., Truxillo, D. M., & Tucker, J. S. (2007). Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods. Journal of Applied Psychology, 92(3), 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
 
 Cada clase tiene además su propia sección de fuentes.
 

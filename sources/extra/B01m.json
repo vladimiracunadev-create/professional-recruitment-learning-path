@@ -1,4 +1,10 @@
 {
-  "b01m_ct_art3": {"cita": "Chile. Código del Trabajo, art. 3 (definición de empleador; se cita para distinguir quién contrata). LeyChile (BCN), versión del artículo del 30-11-2021, leído mediante resumen de herramienta el 07-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436"},
-  "b01m_ct_contrato": {"cita": "Chile. Código del Trabajo, arts. 9 (consensualidad y escrituración del contrato) y 10 (estipulaciones del contrato). BCN LeyChile.", "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"}
+  "b01m_ct_art3": {
+    "cita": "Chile. Código del Trabajo, arts. 183-A y siguientes, en particular 183-F a 183-AC (servicios transitorios). Texto de LeyChile, BCN, consultado el 04-12-2026.",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436"
+  },
+  "b01m_ct_contrato": {
+    "cita": "Chile. Código del Trabajo, arts. 9 (consensualidad y escrituración del contrato) y 10 (estipulaciones del contrato). BCN LeyChile.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+  }
 }

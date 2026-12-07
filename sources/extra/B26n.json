@@ -1,90 +1,86 @@
 {
- "b26n_dt_practica": {
-  "cita": "Dirección del Trabajo (Chile). Escrituración de contrato a alumnos en práctica profesional (art. 8 del Código del Trabajo). Última modificación 07-10-2021. Consulta 07-12-2026.",
-  "url": "https://www.dt.gob.cl/portal/1628/w3-article-60783.html"
- },
- "b26n_suseso_73340": {
-  "cita": "Superintendencia de Seguridad Social (Chile). Dictamen 73340-2024, de 07-05-2024, sobre seguro escolar y práctica (D.S. 313). Consulta 07-12-2026.",
-  "url": "https://www.suseso.gob.cl/612/w3-article-729912.html"
- },
- "b26n_mineduc_emtp": {
-  "cita": "Ayuda Mineduc (Chile). Educación Media Técnico Profesional: especialidades y práctica profesional. Consulta 07-12-2026.",
-  "url": "https://www.ayudamineduc.cl/ficha/educacion-media-tecnico-profesional-5"
- },
- "b26n_mineduc_normativa": {
-  "cita": "Ministerio de Educación (Chile). Actualización normativa TP (Decreto Exento 2516 de 2007 y modificaciones). Consulta 07-12-2026.",
-  "url": "https://www.tecnicoprofesional.mineduc.cl/actualizacion-normativa-tp/"
- },
- "b26n_mineduc_beca": {
-  "cita": "Ayuda Mineduc (Chile). Beca Práctica Técnico Profesional. Consulta 07-12-2026.",
-  "url": "https://www.ayudamineduc.cl/ficha/beca-practica-tecnico-profesional-bptp"
- },
- "b26n_narayanan2010": {
-  "cita": "Narayanan, V. K., Olk, P. M., & Fukami, C. V. (2010). Determinants of internship effectiveness: An exploratory model. Academy of Management Learning & Education, 9(1), 61–80.",
-  "url": "https://doi.org/10.5465/amle.9.1.zqr61"
- },
- "b26n_dt_4533": {
-  "cita": "Dirección del Trabajo (Chile). Ord. 4533/28, de 24-09-2019, sobre la Ley 21.165 y el art. 40 bis E del Código del Trabajo. Consulta 07-12-2026.",
-  "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-117561.html"
- },
- "b26n_dt_316": {
-  "cita": "Dirección del Trabajo (Chile). Ord. 316/3, de 16-01-2020, complementa el Ord. 4533/28 sobre estudiantes trabajadores. Consulta 07-12-2026.",
-  "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-118160.html"
- },
- "b26n_dt_81": {
-  "cita": "Dirección del Trabajo (Chile). Ord. 81/2, de 01-02-2024, sobre la Ley 21.561. Consulta 07-12-2026.",
-  "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-125559.html"
- },
- "b26n_mintrab_40": {
-  "cita": "Ministerio del Trabajo y Previsión Social (Chile). Ley 40 horas: calendario de vigencia. Consulta 07-12-2026.",
-  "url": "https://www.mintrab.gob.cl/40horas/"
- },
- "b26n_butler2007": {
-  "cita": "Butler, A. B. (2007). Job characteristics and college performance and attitudes: A model of work-school conflict and facilitation. Journal of Applied Psychology, 92(2), 500–510.",
-  "url": "https://doi.org/10.1037/0021-9010.92.2.500"
- },
- "b26n_neyt2019": {
-  "cita": "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2019). Does student work really affect educational outcomes? A review of the literature. Journal of Economic Surveys, 33(3), 896–921.",
-  "url": "https://doi.org/10.1111/joes.12301"
- },
- "b26n_sence_becas": {
-  "cita": "SENCE (Chile). Programa Becas Laborales. Consulta 07-12-2026.",
-  "url": "https://sence.gob.cl/organismos/programa-becas-laborales"
- },
- "b26n_sii_21850": {
-  "cita": "Servicio de Impuestos Internos (Chile). Noticia de 19-10-2026 sobre la publicación de la Ley 21.850. Consulta 07-12-2026.",
-  "url": "https://www.sii.cl/noticias/2026/191026noti01pcr.htm"
- },
- "b26n_dipres_eval": {
-  "cita": "Dirección de Presupuestos (Chile). Informes de evaluación de programas. Consulta 07-12-2026.",
-  "url": "https://www.dipres.gob.cl/597/w3-propertyvalue-23076.html"
- },
- "b26n_mckenzie2017": {
-  "cita": "McKenzie, D. (2017). How effective are active labor market policies in developing countries? A critical review of recent evidence. The World Bank Research Observer, 32(2), 127–154.",
-  "url": "https://doi.org/10.1093/wbro/lkx001"
- },
- "b26n_attanasio2011": {
-  "cita": "Attanasio, O., Kugler, A., & Meghir, C. (2011). Subsidizing vocational training for disadvantaged youth in Colombia: Evidence from a randomized trial. American Economic Journal: Applied Economics, 3(3), 188–220.",
-  "url": "https://doi.org/10.1257/app.3.3.188"
- },
- "b26n_wanberg2012": {
-  "cita": "Wanberg, C. R. (2012). The individual experience of unemployment. Annual Review of Psychology, 63, 369–396.",
-  "url": "https://doi.org/10.1146/annurev-psych-120710-100500"
- },
- "b26n_farber2019": {
-  "cita": "Farber, H. S., Herbst, C. M., Silverman, D., & von Wachter, T. (2019). Whom do employers want? The role of recent employment and unemployment status and age. Journal of Labor Economics, 37(2), 323–349.",
-  "url": "https://doi.org/10.1086/700184"
- },
- "b26n_mani2013": {
-  "cita": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976–980.",
-  "url": "https://doi.org/10.1126/science.1238041"
- },
- "b26n_vus_4141": {
-  "cita": "Ventanilla Única Social (Chile). Línea de prevención del suicidio *4141. Ficha actualizada el 28-09-2026. Consulta 07-12-2026.",
-  "url": "https://www.ventanillaunicasocial.gob.cl/ficha/310/fono-prevencion-suicidio"
- },
- "b26n_superir": {
-  "cita": "Superintendencia de Insolvencia y Reemprendimiento (Chile). Requisitos de la renegociación de la persona deudora. Consulta 07-12-2026.",
-  "url": "https://www.superir.gob.cl/perfil-deudor-requisito-renegociacion/"
- }
+  "b26n_dt_practica": {
+    "cita": "Dirección del Trabajo (Chile). Escrituración de contrato a alumnos en práctica profesional (art. 8 del Código del Trabajo). Última modificación 07-10-2021. Consulta 07-12-2026.",
+    "url": "https://www.dt.gob.cl/portal/1628/w3-article-60783.html"
+  },
+  "b26n_suseso_73340": {
+    "cita": "Superintendencia de Seguridad Social (Chile). Dictamen 73340-2024, de 07-05-2024, sobre seguro escolar y práctica (D.S. 313). Consulta 07-12-2026.",
+    "url": "https://www.suseso.gob.cl/612/w3-article-729912.html"
+  },
+  "b26n_mineduc_emtp": {
+    "cita": "Ayuda Mineduc (Chile). Educación Media Técnico Profesional: especialidades y práctica profesional. Consulta 07-12-2026.",
+    "url": "https://www.ayudamineduc.cl/ficha/educacion-media-tecnico-profesional-5"
+  },
+  "b26n_mineduc_normativa": {
+    "cita": "Ministerio de Educación (Chile). Actualización normativa TP (Decreto Exento 2516 de 2007 y modificaciones). Consulta 07-12-2026.",
+    "url": "https://www.tecnicoprofesional.mineduc.cl/actualizacion-normativa-tp/"
+  },
+  "b26n_mineduc_beca": {
+    "cita": "Ayuda Mineduc (Chile). Beca Práctica Técnico Profesional. Consulta 07-12-2026.",
+    "url": "https://www.ayudamineduc.cl/ficha/beca-practica-tecnico-profesional-bptp"
+  },
+  "b26n_narayanan2010": {
+    "cita": "Narayanan, V. K., Olk, P. M., & Fukami, C. V. (2010). Determinants of internship effectiveness: An exploratory model. Academy of Management Learning & Education, 9(1), 61–80.",
+    "url": "https://doi.org/10.5465/amle.9.1.zqr61"
+  },
+  "b26n_dt_4533": {
+    "cita": "Dirección del Trabajo (Chile). Ord. 4533/28, de 24-09-2019, sobre la Ley 21.165 y el art. 40 bis E del Código del Trabajo. Consulta 07-12-2026.",
+    "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-117561.html"
+  },
+  "b26n_dt_316": {
+    "cita": "Dirección del Trabajo (Chile). Ord. 316/3, de 16-01-2020, complementa el Ord. 4533/28 sobre estudiantes trabajadores. Consulta 07-12-2026.",
+    "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-118160.html"
+  },
+  "b26n_dt_81": {
+    "cita": "Dirección del Trabajo (Chile). Ord. 81/2, de 01-02-2024, sobre la Ley 21.561. Consulta 07-12-2026.",
+    "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-125559.html"
+  },
+  "b26n_mintrab_40": {
+    "cita": "Ministerio del Trabajo y Previsión Social (Chile). Ley 40 horas: calendario de vigencia. Consulta 07-12-2026.",
+    "url": "https://www.mintrab.gob.cl/40horas/"
+  },
+  "b26n_butler2007": {
+    "cita": "Butler, A. B. (2007). Job characteristics and college performance and attitudes: A model of work-school conflict and facilitation. Journal of Applied Psychology, 92(2), 500–510.",
+    "url": "https://doi.org/10.1037/0021-9010.92.2.500"
+  },
+  "b26n_neyt2019": {
+    "cita": "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2019). Does student work really affect educational outcomes? A review of the literature. Journal of Economic Surveys, 33(3), 896–921.",
+    "url": "https://doi.org/10.1111/joes.12301"
+  },
+  "b26n_sence_becas": {
+    "cita": "SENCE (Chile). Programa Becas Laborales. Consulta 07-12-2026.",
+    "url": "https://sence.gob.cl/organismos/programa-becas-laborales"
+  },
+  "b26n_sii_21850": {
+    "cita": "Servicio de Impuestos Internos (Chile). Noticia de 19-10-2026 sobre la publicación de la Ley 21.850. Consulta 07-12-2026.",
+    "url": "https://www.sii.cl/noticias/2026/191026noti01pcr.htm"
+  },
+  "b26n_dipres_eval": {
+    "cita": "Dirección de Presupuestos (Chile). Informes de evaluación de programas. Consulta 07-12-2026.",
+    "url": "https://www.dipres.gob.cl/597/w3-propertyvalue-23076.html"
+  },
+  "b26n_mckenzie2017": {
+    "cita": "McKenzie, D. (2017). How effective are active labor market policies in developing countries? A critical review of recent evidence. The World Bank Research Observer, 32(2), 127–154.",
+    "url": "https://doi.org/10.1093/wbro/lkx001"
+  },
+  "b26n_attanasio2011": {
+    "cita": "Attanasio, O., Kugler, A., & Meghir, C. (2011). Subsidizing vocational training for disadvantaged youth in Colombia: Evidence from a randomized trial. American Economic Journal: Applied Economics, 3(3), 188–220.",
+    "url": "https://doi.org/10.1257/app.3.3.188"
+  },
+  "b26n_farber2019": {
+    "cita": "Farber, H. S., Herbst, C. M., Silverman, D., & von Wachter, T. (2019). Whom do employers want? The role of recent employment and unemployment status and age. Journal of Labor Economics, 37(2), 323–349.",
+    "url": "https://doi.org/10.1086/700184"
+  },
+  "b26n_mani2013": {
+    "cita": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976–980.",
+    "url": "https://doi.org/10.1126/science.1238041"
+  },
+  "b26n_vus_4141": {
+    "cita": "Ventanilla Única Social (Chile). Línea de prevención del suicidio *4141. Ficha actualizada el 28-09-2026. Consulta 07-12-2026.",
+    "url": "https://www.ventanillaunicasocial.gob.cl/ficha/310/fono-prevencion-suicidio"
+  },
+  "b26n_superir": {
+    "cita": "Superintendencia de Insolvencia y Reemprendimiento (Chile). Requisitos de la renegociación de la persona deudora. Consulta 07-12-2026.",
+    "url": "https://www.superir.gob.cl/perfil-deudor-requisito-renegociacion/"
+  }
 }

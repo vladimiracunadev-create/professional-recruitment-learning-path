@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **391 clases · 1.692.515 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
+> **391 clases · 1.692.768 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.

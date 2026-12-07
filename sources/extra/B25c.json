@@ -1,38 +1,30 @@
 {
- "b25c_zhao2011": {
-  "cita": "Zhao, B. (2011). Learning from errors: The role of context, emotion, and personality. Journal of Organizational Behavior, 32(3), 435–463.",
-  "url": "https://doi.org/10.1002/job.696"
- },
- "b25c_vandyck2005": {
-  "cita": "van Dyck, C., Frese, M., Baer, M., & Sonnentag, S. (2005). Organizational error management culture and its impact on performance: A two-study replication. Journal of Applied Psychology, 90(6), 1228–1240.",
-  "url": "https://doi.org/10.1037/0021-9010.90.6.1228"
- },
- "b25c_louis1980": {
-  "cita": "Louis, M. R. (1980). Surprise and sense making: What newcomers experience in entering unfamiliar organizational settings. Administrative Science Quarterly, 25(2), 226.",
-  "url": "https://doi.org/10.2307/2392453"
- },
- "b25c_wanous1992": {
-  "cita": "Wanous, J. P., Poland, T. D., Premack, S. L., & Davis, K. S. (1992). The effects of met expectations on newcomer attitudes and behaviors: A review and meta-analysis. Journal of Applied Psychology, 77(3), 288–297.",
-  "url": "https://doi.org/10.1037/0021-9010.77.3.288"
- },
- "b25c_ashford1996": {
-  "cita": "Ashford, S. J., & Black, J. S. (1996). Proactivity during organizational entry: The role of desire for control. Journal of Applied Psychology, 81(2), 199–214.",
-  "url": "https://doi.org/10.1037/0021-9010.81.2.199"
- },
- "b25c_denisi2017": {
-  "cita": "DeNisi, A. S., & Murphy, K. R. (2017). Performance appraisal and performance management: 100 years of progress? Journal of Applied Psychology, 102(3), 421–433.",
-  "url": "https://doi.org/10.1037/apl0000085"
- },
- "b25c_dt_casaparticular": {
-  "cita": "Dirección del Trabajo (Chile). Trabajadores(as) de casa particular (incluye el período de prueba de las dos primeras semanas; página fechada el 16-03-2011). Consultada el 04-12-2026.",
-  "url": "https://dt.gob.cl/portal/1626/w3-article-98984.html"
- },
- "b25c_dt_plazofijo": {
-  "cita": "Dirección del Trabajo (Chile). Consulta sobre cuándo un contrato de plazo fijo se transforma en indefinido; última modificación 07-10-2021. Consultada el 04-12-2026.",
-  "url": "https://www.dt.gob.cl/portal/1628/w3-article-60797.html"
- },
- "b25c_dt_ord65": {
-  "cita": "Dirección del Trabajo (Chile). Dictamen ORD. N° 65/1, de 07-01-2014, sobre duración máxima del contrato a plazo fijo (art. 159 N° 4 del Código del Trabajo). Consultado el 04-12-2026.",
-  "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-102862.html"
- }
+  "b25c_zhao2011": {
+    "cita": "Zhao, B. (2011). Learning from errors: The role of context, emotion, and personality. Journal of Organizational Behavior, 32(3), 435–463.",
+    "url": "https://doi.org/10.1002/job.696"
+  },
+  "b25c_vandyck2005": {
+    "cita": "van Dyck, C., Frese, M., Baer, M., & Sonnentag, S. (2005). Organizational error management culture and its impact on performance: A two-study replication. Journal of Applied Psychology, 90(6), 1228–1240.",
+    "url": "https://doi.org/10.1037/0021-9010.90.6.1228"
+  },
+  "b25c_wanous1992": {
+    "cita": "Wanous, J. P., Poland, T. D., Premack, S. L., & Davis, K. S. (1992). The effects of met expectations on newcomer attitudes and behaviors: A review and meta-analysis. Journal of Applied Psychology, 77(3), 288–297.",
+    "url": "https://doi.org/10.1037/0021-9010.77.3.288"
+  },
+  "b25c_denisi2017": {
+    "cita": "DeNisi, A. S., & Murphy, K. R. (2017). Performance appraisal and performance management: 100 years of progress? Journal of Applied Psychology, 102(3), 421–433.",
+    "url": "https://doi.org/10.1037/apl0000085"
+  },
+  "b25c_dt_casaparticular": {
+    "cita": "Dirección del Trabajo (Chile). Trabajadores(as) de casa particular (incluye el período de prueba de las dos primeras semanas; página fechada el 16-03-2011). Consultada el 04-12-2026.",
+    "url": "https://dt.gob.cl/portal/1626/w3-article-98984.html"
+  },
+  "b25c_dt_plazofijo": {
+    "cita": "Dirección del Trabajo (Chile). Consulta sobre cuándo un contrato de plazo fijo se transforma en indefinido; última modificación 07-10-2021. Consultada el 04-12-2026.",
+    "url": "https://www.dt.gob.cl/portal/1628/w3-article-60797.html"
+  },
+  "b25c_dt_ord65": {
+    "cita": "Dirección del Trabajo (Chile). Dictamen ORD. N° 65/1, de 07-01-2014, sobre duración máxima del contrato a plazo fijo (art. 159 N° 4 del Código del Trabajo). Consultado el 04-12-2026.",
+    "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-102862.html"
+  }
 }

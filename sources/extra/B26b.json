@@ -1,18 +1,46 @@
 {
- "b26b_ng2008": {"cita": "Ng, T. W. H., & Feldman, D. C. (2008). The relationship of age to ten dimensions of job performance. Journal of Applied Psychology, 93(2), 392–423.", "url": "https://doi.org/10.1037/0021-9010.93.2.392"},
- "b26b_posthuma2009": {"cita": "Posthuma, R. A., & Campion, M. A. (2009). Age stereotypes in the workplace: Common stereotypes, moderators, and future research directions. Journal of Management, 35(1), 158–188.", "url": "https://doi.org/10.1177/0149206308318617"},
- "b26b_neumark2019": {"cita": "Neumark, D., Burn, I., Button, P., & Chehras, N. (2019). Do state laws protecting older workers from discrimination reduce age discrimination in hiring? Evidence from a field experiment. The Journal of Law and Economics, 62(2), 373–402.", "url": "https://doi.org/10.1086/704008"},
- "b26b_petriglieri2019": {"cita": "Petriglieri, G., Ashford, S. J., & Wrzesniewski, A. (2019). Agony and ecstasy in the gig economy: Cultivating holding environments for precarious and personalized work identities. Administrative Science Quarterly, 64(1), 124–170.", "url": "https://doi.org/10.1177/0001839218759646"},
- "b26b_gibbons1991": {"cita": "Gibbons, R., & Katz, L. F. (1991). Layoffs and lemons. Journal of Labor Economics, 9(4), 351–380.", "url": "https://doi.org/10.1086/298273"},
- "b26b_karren2012": {"cita": "Karren, R., & Sherman, K. (2012). Layoffs and unemployment discrimination: A new stigma. Journal of Managerial Psychology, 27(8), 848–863.", "url": "https://doi.org/10.1108/02683941211280193"},
- "b26b_mckeeryan2005": {"cita": "McKee-Ryan, F., Song, Z., Wanberg, C. R., & Kinicki, A. J. (2005). Psychological and physical well-being during unemployment: A meta-analytic study. Journal of Applied Psychology, 90(1), 53–76.", "url": "https://doi.org/10.1037/0021-9010.90.1.53"},
- "b26b_dt_edad": {"cita": "Dirección del Trabajo (Chile). Consulta sobre exigir una determinada edad para postular a un empleo. Revisada el 04-12-2026.", "url": "https://www.dt.gob.cl/portal/1628/w3-article-60781.html"},
- "b26b_dt_ofertas": {"cita": "Dirección del Trabajo (Chile). Condiciones de ofertas de trabajo que pueden estimarse discriminatorias. Última modificación 14-06-2024; consulta 04-12-2026.", "url": "https://www.dt.gob.cl/portal/1628/w3-article-95023.html"},
- "b26b_dt_subordinacion": {"cita": "Dirección del Trabajo (Chile). Cómo se manifiesta el vínculo de subordinación y dependencia. Revisada el 04-12-2026.", "url": "https://www.dt.gob.cl/portal/1628/w3-article-128658.html"},
- "b26b_sii_boleta": {"cita": "Servicio de Impuestos Internos (Chile). Boletas de honorarios: retención 2026. Consulta 04-12-2026.", "url": "https://www.sii.cl/destacados/boletas_honorarios/"},
- "b26b_sii_cotizaciones": {"cita": "Servicio de Impuestos Internos (Chile). Cotizaciones previsionales de trabajadores independientes (Operación Renta 2025). Consulta 04-12-2026.", "url": "https://www.sii.cl/destacados/renta/2025/cotizaciones_previsionales_informacion_general.html"},
- "b26b_dt_despido": {"cita": "Dirección del Trabajo (Chile). Qué hacer en caso de despido. Página fechada en 2009; consulta 04-12-2026 (contrastar con el texto vigente).", "url": "https://www.dt.gob.cl/portal/1626/w3-article-96287.html"},
- "b26b_dt_plazo_reclamo": {"cita": "Dirección del Trabajo (Chile). Plazo para demandar por un despido que se estima injustificado. Última modificación 30-05-2024; consulta 04-12-2026.", "url": "https://www.dt.gob.cl/portal/1628/w3-article-60507.html"},
- "b26b_dt_finiquito_e": {"cita": "Dirección del Trabajo (Chile). Plazo para aceptar la propuesta de finiquito laboral electrónico. Última modificación 31-05-2023; consulta 04-12-2026.", "url": "https://www.dt.gob.cl/portal/1628/w3-article-118108.html"},
- "b26b_afc_requisitos": {"cita": "AFC Chile. Seguro de Cesantía: requisitos y documentos. Consulta 04-12-2026.", "url": "https://www.afc.cl/mi-seguro-de-cesantia/requisitos-y-documentos/"}
+ "b26b_ng2008": {
+  "cita": "Ng, T. W. H., & Feldman, D. C. (2008). The relationship of age to ten dimensions of job performance. Journal of Applied Psychology, 93(2), 392–423.",
+  "url": "https://doi.org/10.1037/0021-9010.93.2.392"
+ },
+ "b26b_posthuma2009": {
+  "cita": "Posthuma, R. A., & Campion, M. A. (2009). Age stereotypes in the workplace: Common stereotypes, moderators, and future research directions. Journal of Management, 35(1), 158–188.",
+  "url": "https://doi.org/10.1177/0149206308318617"
+ },
+ "b26b_neumark2019": {
+  "cita": "Neumark, D., Burn, I., Button, P., & Chehras, N. (2019). Do state laws protecting older workers from discrimination reduce age discrimination in hiring? Evidence from a field experiment. The Journal of Law and Economics, 62(2), 373–402.",
+  "url": "https://doi.org/10.1086/704008"
+ },
+ "b26b_petriglieri2019": {
+  "cita": "Petriglieri, G., Ashford, S. J., & Wrzesniewski, A. (2019). Agony and ecstasy in the gig economy: Cultivating holding environments for precarious and personalized work identities. Administrative Science Quarterly, 64(1), 124–170.",
+  "url": "https://doi.org/10.1177/0001839218759646"
+ },
+ "b26b_gibbons1991": {
+  "cita": "Gibbons, R., & Katz, L. F. (1991). Layoffs and lemons. Journal of Labor Economics, 9(4), 351–380.",
+  "url": "https://doi.org/10.1086/298273"
+ },
+ "b26b_karren2012": {
+  "cita": "Karren, R., & Sherman, K. (2012). Layoffs and unemployment discrimination: A new stigma. Journal of Managerial Psychology, 27(8), 848–863.",
+  "url": "https://doi.org/10.1108/02683941211280193"
+ },
+ "b26b_mckeeryan2005": {
+  "cita": "McKee-Ryan, F., Song, Z., Wanberg, C. R., & Kinicki, A. J. (2005). Psychological and physical well-being during unemployment: A meta-analytic study. Journal of Applied Psychology, 90(1), 53–76.",
+  "url": "https://doi.org/10.1037/0021-9010.90.1.53"
+ },
+ "b26b_dt_despido": {
+  "cita": "Dirección del Trabajo (Chile). Qué hacer en caso de despido. Página fechada en 2009; consulta 04-12-2026 (contrastar con el texto vigente).",
+  "url": "https://www.dt.gob.cl/portal/1626/w3-article-96287.html"
+ },
+ "b26b_dt_plazo_reclamo": {
+  "cita": "Dirección del Trabajo (Chile). Plazo para demandar por un despido que se estima injustificado. Última modificación 30-05-2024; consulta 04-12-2026.",
+  "url": "https://www.dt.gob.cl/portal/1628/w3-article-60507.html"
+ },
+ "b26b_dt_finiquito_e": {
+  "cita": "Dirección del Trabajo (Chile). Plazo para aceptar la propuesta de finiquito laboral electrónico. Última modificación 31-05-2023; consulta 04-12-2026.",
+  "url": "https://www.dt.gob.cl/portal/1628/w3-article-118108.html"
+ },
+ "b26b_afc_requisitos": {
+  "cita": "AFC Chile. Seguro de Cesantía: requisitos y documentos. Consulta 04-12-2026.",
+  "url": "https://www.afc.cl/mi-seguro-de-cesantia/requisitos-y-documentos/"
+ }
 }

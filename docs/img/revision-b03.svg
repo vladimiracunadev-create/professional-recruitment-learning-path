@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Contraste de atribuciones de B03</title>
+<desc>Texto completo 20, solo resumen 26, no verificables 11, erróneas 0.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="260" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">B03: qué se pudo leer de 57 atribuciones</text>
+<text x="200" y="82" font-size="15" text-anchor="end" fill="#0f172a">Texto completo</text>
+<rect x="215" y="60" width="181" height="32" rx="5" fill="#0d9488"/>
+<text x="409" y="82" font-size="15" text-anchor="start" fill="#0f172a" font-weight="700">20</text>
+<text x="200" y="128" font-size="15" text-anchor="end" fill="#0f172a">Solo resumen</text>
+<rect x="215" y="106" width="235" height="32" rx="5" fill="#2563eb"/>
+<text x="463" y="128" font-size="15" text-anchor="start" fill="#0f172a" font-weight="700">26</text>
+<text x="200" y="174" font-size="15" text-anchor="end" fill="#0f172a">No verificables</text>
+<rect x="215" y="152" width="99" height="32" rx="5" fill="#d97706"/>
+<text x="327" y="174" font-size="15" text-anchor="start" fill="#0f172a" font-weight="700">11</text>
+<text x="200" y="220" font-size="15" text-anchor="end" fill="#0f172a">Erróneas</text>
+<rect x="215" y="198" width="2" height="32" rx="5" fill="#dc2626"/>
+<text x="230" y="220" font-size="15" text-anchor="start" fill="#0f172a" font-weight="700">0</text>
+</svg>

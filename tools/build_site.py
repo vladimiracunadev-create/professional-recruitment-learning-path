@@ -39,8 +39,6 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <link rel="stylesheet" href="{base}style.css"></head><body>
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
 <a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
-<script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-m.initialize({{startOnLoad:true,theme:matchMedia("(prefers-color-scheme:dark)").matches?"dark":"default"}});</script>
 </body></html>"""
 
 
@@ -49,7 +47,7 @@ def page_name(path):
 
 
 def convert(source):
-    """Markdown a HTML: enlaces internos a .html y bloques mermaid renderizables."""
+    """Markdown a HTML: enlaces internos a .html."""
     text = source.read_text(encoding="utf-8")
     text = re.sub(r"<details>", '<details markdown="1">', text)
     text = text.replace('<div align="center">', '<div align="center" markdown="1">')
@@ -58,8 +56,6 @@ def convert(source):
     text = re.sub(r"> \[!(NOTE|IMPORTANT)\]", lambda m: "> **" + labels[m.group(1)] + "**\n>", text)
     body = markdown.markdown(text, extensions=["tables", "fenced_code", "md_in_html", "toc"],
                              extension_configs={"toc": {"slugify": lambda value, separator: slug(value)}})
-    body = re.sub(r'<pre><code class="language-mermaid">(.*?)</code></pre>',
-                  r'<pre class="mermaid">\1</pre>', body, flags=re.S)
 
     def fix(match):
         link = match.group(1)

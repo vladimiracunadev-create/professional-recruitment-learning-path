@@ -1,12 +1,42 @@
 {
-  "b18n_ds65": {"cita": "Chile. Ministerio del Trabajo y Previsión Social. Decreto 65, reglamento del artículo 45 de la Ley 20.422 (publicado el 01-02-2018; versión vigente desde el 01-04-2018; impresión de LeyChile generada el 16-04-2024, alojada por SENDA). Consultado el 04-12-2026.", "url": "https://www.senda.gob.cl/wp-content/uploads/2025/04/Decreto-65_01-FEB-2018.pdf"},
-  "b18n_ley21690": {"cita": "Chile. Ley 21.690, en materia de inclusión laboral de personas con discapacidad y asignatarias de pensión de invalidez (publicada el 24-08-2024; impresión de LeyChile generada el 08-09-2024, alojada por la USM). Consultado el 04-12-2026.", "url": "https://dgdp.usm.cl/wp-content/uploads/sites/27/2024/10/3.-Ley-21690_24-AGO-2024.pdf"},
-  "b18n_suseso_art45": {"cita": "Superintendencia de Seguridad Social. Ley 20.422, artículo 45 (página de normativa; leída mediante resumen de herramienta). Consultado el 04-12-2026.", "url": "https://www.suseso.gob.cl/612/w3-propertyvalue-129390.html"},
-  "b18n_senadis21690": {"cita": "SENADIS. Inclusión laboral de personas con discapacidad, Ley 21.690 (presentación publicada en el sitio del Servicio Civil). Consultado el 04-12-2026.", "url": "https://www.serviciocivil.cl/wp-content/uploads/2026/01/PPT-Senadis-NUEVA-LEY-INCLUSION-LABORAL.pdf"},
-  "b18n_protocolo_adp": {"cita": "Servicio Civil. Protocolo para la aplicación de la selección preferente de personas con discapacidad en procesos de Alta Dirección Pública y de los ajustes para garantizar su inclusión. Consultado el 04-12-2026.", "url": "https://www.serviciocivil.cl/wp-content/uploads/2024/07/Protocolo-para-la-Aplicacion-de-la-Seleccion-Preferente-de-Personas-con-Discapacidad-en-procesos-ADP.pdf"},
-  "b18n_ea_cgr": {"cita": "Contraloría General de la República. Estatuto Administrativo interpretado y concordado, Ley 18.834, texto refundido por DFL 29 de 2004 (actualizado a diciembre de 2023). Consultado el 04-12-2026.", "url": "https://www.contraloria.cl/portalweb/documents/451102/20081703/ESTATUTO_2024-2.pdf/55903fb7-6645-b1ec-6321-d95c91eca259"},
-  "b18n_cgr_e561358": {"cita": "Contraloría General de la República. Dictamen E561358 de 2024, sobre confianza legítima en las contratas (leído mediante resumen de herramienta). Consultado el 04-12-2026.", "url": "https://www.contraloria.cl/pdfbuscador/dictamenes/E561358N24/html"},
-  "b18n_orient1314": {"cita": "Servicio Civil. Orientaciones para la aplicación de los artículos 13 y 14 de la Resolución 1 de 2017, reclutamiento y selección (actualización de 2025). Consultado el 04-12-2026.", "url": "https://www.serviciocivil.cl/wp-content/uploads/2025/07/nuevas_orientaciones_13-14-2025.pdf"},
-  "b18n_cgr3453": {"cita": "Contraloría General de la República. Dictamen 3.453 de 22-01-2007, sobre alumnos en práctica profesional en organismos públicos (leído mediante resumen de herramienta). Consultado el 04-12-2026.", "url": "https://contraloria.cl/appinf/LegisJuri/jurisprudencia.nsf/2c14219fb5bc2941042570990075ce9f/94ca01e802daff4d8425726d0053a609?OpenDocument="},
-  "b18n_dt1983": {"cita": "Dirección del Trabajo. Ordinario 1983/100 de 28-03-1995, sobre práctica profesional y artículo 8 del Código del Trabajo (leído mediante resumen de herramienta). Consultado el 04-12-2026.", "url": "http://www.dt.gob.cl/legislacion/1624/w3-article-89001.html"}
+  "b18n_ds65": {
+    "cita": "Chile. Ministerio del Trabajo y Previsión Social. Decreto 65, reglamento del artículo 45 de la Ley 20.422 (publicado el 01-02-2018; versión vigente desde el 01-04-2018; impresión de LeyChile generada el 16-04-2024, alojada por SENDA). Consultado el 04-12-2026.",
+    "url": "https://www.senda.gob.cl/wp-content/uploads/2025/04/Decreto-65_01-FEB-2018.pdf"
+  },
+  "b18n_ley21690": {
+    "cita": "Chile. Ley 21.690, en materia de inclusión laboral de personas con discapacidad y asignatarias de pensión de invalidez (publicada el 24-08-2024; impresión de LeyChile generada el 08-09-2024, alojada por la USM). Consultado el 04-12-2026.",
+    "url": "https://dgdp.usm.cl/wp-content/uploads/sites/27/2024/10/3.-Ley-21690_24-AGO-2024.pdf"
+  },
+  "b18n_suseso_art45": {
+    "cita": "Superintendencia de Seguridad Social. Ley 20.422, artículo 45 (página de normativa; leída mediante resumen de herramienta). Consultado el 04-12-2026.",
+    "url": "https://www.suseso.gob.cl/612/w3-propertyvalue-129390.html"
+  },
+  "b18n_senadis21690": {
+    "cita": "Servicio Nacional de la Discapacidad (Chile). Presentación sobre la Ley 21.690, nueva ley de inclusión laboral, publicada en el sitio del Servicio Civil (2026). Consultada el 04-12-2026.",
+    "url": "https://www.serviciocivil.cl/wp-content/uploads/2026/01/PPT-Senadis-NUEVA-LEY-INCLUSION-LABORAL.pdf"
+  },
+  "b18n_protocolo_adp": {
+    "cita": "Servicio Civil. Protocolo para la aplicación de la selección preferente de personas con discapacidad en procesos de Alta Dirección Pública y de los ajustes para garantizar su inclusión. Consultado el 04-12-2026.",
+    "url": "https://www.serviciocivil.cl/wp-content/uploads/2024/07/Protocolo-para-la-Aplicacion-de-la-Seleccion-Preferente-de-Personas-con-Discapacidad-en-procesos-ADP.pdf"
+  },
+  "b18n_ea_cgr": {
+    "cita": "Contraloría General de la República. Estatuto Administrativo interpretado y concordado, Ley 18.834, texto refundido por DFL 29 de 2004 (actualizado a diciembre de 2023). Consultado el 04-12-2026.",
+    "url": "https://www.contraloria.cl/portalweb/documents/451102/20081703/ESTATUTO_2024-2.pdf/55903fb7-6645-b1ec-6321-d95c91eca259"
+  },
+  "b18n_cgr_e561358": {
+    "cita": "Contraloría General de la República. Dictamen E561358 de 2024, sobre confianza legítima en las contratas (leído mediante resumen de herramienta). Consultado el 04-12-2026.",
+    "url": "https://www.contraloria.cl/pdfbuscador/dictamenes/E561358N24/html"
+  },
+  "b18n_orient1314": {
+    "cita": "Servicio Civil. Orientaciones para la aplicación de los artículos 13 y 14 de la Resolución 1 de 2017, reclutamiento y selección (actualización de 2025). Consultado el 04-12-2026.",
+    "url": "https://www.serviciocivil.cl/wp-content/uploads/2025/07/nuevas_orientaciones_13-14-2025.pdf"
+  },
+  "b18n_cgr3453": {
+    "cita": "Contraloría General de la República. Dictamen 3.453 de 22-01-2007, sobre alumnos en práctica profesional en organismos públicos (leído mediante resumen de herramienta). Consultado el 04-12-2026.",
+    "url": "https://contraloria.cl/appinf/LegisJuri/jurisprudencia.nsf/2c14219fb5bc2941042570990075ce9f/94ca01e802daff4d8425726d0053a609?OpenDocument="
+  },
+  "b18n_dt1983": {
+    "cita": "Dirección del Trabajo. Ordinario 1983/100 de 28-03-1995, sobre práctica profesional y artículo 8 del Código del Trabajo (leído mediante resumen de herramienta). Consultado el 04-12-2026.",
+    "url": "http://www.dt.gob.cl/legislacion/1624/w3-article-89001.html"
+  }
 }

@@ -1,18 +1,58 @@
 {
- "b20n_barber1999": {"cita": "Barber, A. E., Wesson, M. J., Roberson, Q. M., & Taylor, M. S. (1999). A tale of two job markets: Organizational size and its effects on hiring practices and job search behavior. Personnel Psychology, 52(4), 841–868.", "url": "https://doi.org/10.1111/j.1744-6570.1999.tb00182.x"},
- "b20n_tagiuri1996": {"cita": "Tagiuri, R., & Davis, J. (1996). Bivalent attributes of the family firm. Family Business Review, 9(2), 199–208.", "url": "https://doi.org/10.1111/j.1741-6248.1996.00199.x"},
- "b20n_barnett2006": {"cita": "Barnett, T., & Kellermanns, F. W. (2006). Are we family and are we treated as family? Nonfamily employees' perceptions of justice in the family firm. Entrepreneurship Theory and Practice, 30(6), 837–854.", "url": "https://doi.org/10.1111/j.1540-6520.2006.00155.x"},
- "b20n_verbeke2012": {"cita": "Verbeke, A., & Kano, L. (2012). The transaction cost economics theory of the family firm: Family-based human asset specificity and the bifurcation bias. Entrepreneurship Theory and Practice, 36(6), 1183–1205.", "url": "https://doi.org/10.1111/j.1540-6520.2012.00545.x"},
- "b20n_ley20416": {"cita": "Chile. Ley 20.416, fija normas especiales para las empresas de menor tamaño (art. segundo). LeyChile, BCN, versión del 29-09-2025; consultada el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1010668"},
- "b20n_ct_contrato": {"cita": "Chile. Código del Trabajo, arts. 9 y 10 (versiones de artículo del 23-11-2009 y 30-04-2021). LeyChile, BCN, versión del 23-07-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436"},
- "b20n_ct_plazo": {"cita": "Chile. Código del Trabajo, arts. 9 y 159 números 4 y 5. LeyChile, BCN, versión del 23-07-2026; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436"},
- "b20n_hansmann1980": {"cita": "Hansmann, H. B. (1980). The role of nonprofit enterprise. The Yale Law Journal, 89(5), 835.", "url": "https://doi.org/10.2307/796089"},
- "b20n_froelich1999": {"cita": "Froelich, K. A. (1999). Diversification of revenue strategies: Evolving resource dependence in nonprofit organizations. Nonprofit and Voluntary Sector Quarterly, 28(3), 246–268.", "url": "https://doi.org/10.1177/0899764099283002"},
- "b20n_codigocivil": {"cita": "Chile. Código Civil, Libro I, Título XXXIII (arts. 545, 551, 551-1, 556, 557-1 y 557-2; versión de artículo del 16-02-2011). LeyChile, BCN; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986"},
- "b20n_ley20500": {"cita": "Chile. Ley 20.500 sobre asociaciones y participación ciudadana en la gestión pública (art. 38 y arts. 545 y 548 que modifica). LeyChile, BCN, versión del 16-02-2011; consultada el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023143"},
- "b20n_dfl5_coop": {"cita": "Chile. DFL 5, Ley General de Cooperativas, texto refundido (arts. 1, 23, 24, 28 y 38). LeyChile, BCN, archivo con encabezado de versión 01-04-2027; consultado el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=221322"},
- "b20n_ica": {"cita": "International Cooperative Alliance. Cooperative identity, values and principles. Consultado el 04-12-2026.", "url": "https://ica.coop/en/cooperatives/cooperative-identity"},
- "b20n_ley19862": {"cita": "Chile. Ley 19.862, establece registros de las personas jurídicas receptoras de fondos públicos (arts. 1 a 4 y 8). LeyChile, BCN, versión del 08-02-2003; consultada el 04-12-2026.", "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=19862"},
- "b20n_becker2010": {"cita": "Becker, W. J., Connolly, T., & Slaughter, J. E. (2010). The effect of job offer timing on offer acceptance, performance, and turnover. Personnel Psychology, 63(1), 223–241.", "url": "https://doi.org/10.1111/j.1744-6570.2009.01167.x"},
- "b20n_ryan2000": {"cita": "Ryan, A. M., & Ployhart, R. E. (2000). Applicants' perceptions of selection procedures and decisions: A critical review and agenda for the future. Journal of Management, 26(3), 565–606.", "url": "https://doi.org/10.1177/014920630002600308"}
+ "b20n_barber1999": {
+  "cita": "Barber, A. E., Wesson, M. J., Roberson, Q. M., & Taylor, M. S. (1999). A tale of two job markets: Organizational size and its effects on hiring practices and job search behavior. Personnel Psychology, 52(4), 841–868.",
+  "url": "https://doi.org/10.1111/j.1744-6570.1999.tb00182.x"
+ },
+ "b20n_tagiuri1996": {
+  "cita": "Tagiuri, R., & Davis, J. (1996). Bivalent attributes of the family firm. Family Business Review, 9(2), 199–208.",
+  "url": "https://doi.org/10.1111/j.1741-6248.1996.00199.x"
+ },
+ "b20n_barnett2006": {
+  "cita": "Barnett, T., & Kellermanns, F. W. (2006). Are we family and are we treated as family? Nonfamily employees' perceptions of justice in the family firm. Entrepreneurship Theory and Practice, 30(6), 837–854.",
+  "url": "https://doi.org/10.1111/j.1540-6520.2006.00155.x"
+ },
+ "b20n_verbeke2012": {
+  "cita": "Verbeke, A., & Kano, L. (2012). The transaction cost economics theory of the family firm: Family-based human asset specificity and the bifurcation bias. Entrepreneurship Theory and Practice, 36(6), 1183–1205.",
+  "url": "https://doi.org/10.1111/j.1540-6520.2012.00545.x"
+ },
+ "b20n_ley20416": {
+  "cita": "Chile. Ley 20.416, fija normas especiales para las empresas de menor tamaño (art. segundo). LeyChile, BCN, versión del 29-09-2025; consultada el 04-12-2026.",
+  "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1010668"
+ },
+ "b20n_hansmann1980": {
+  "cita": "Hansmann, H. B. (1980). The role of nonprofit enterprise. The Yale Law Journal, 89(5), 835.",
+  "url": "https://doi.org/10.2307/796089"
+ },
+ "b20n_froelich1999": {
+  "cita": "Froelich, K. A. (1999). Diversification of revenue strategies: Evolving resource dependence in nonprofit organizations. Nonprofit and Voluntary Sector Quarterly, 28(3), 246–268.",
+  "url": "https://doi.org/10.1177/0899764099283002"
+ },
+ "b20n_codigocivil": {
+  "cita": "Chile. Código Civil, Libro I, Título XXXIII (arts. 545, 551, 551-1, 556, 557-1 y 557-2; versión de artículo del 16-02-2011). LeyChile, BCN; consultado el 04-12-2026.",
+  "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986"
+ },
+ "b20n_ley20500": {
+  "cita": "Chile. Ley 20.500 sobre asociaciones y participación ciudadana en la gestión pública (art. 38 y arts. 545 y 548 que modifica). LeyChile, BCN, versión del 16-02-2011; consultada el 04-12-2026.",
+  "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023143"
+ },
+ "b20n_dfl5_coop": {
+  "cita": "Chile. DFL 5, Ley General de Cooperativas, texto refundido (arts. 1, 23, 24, 28 y 38). LeyChile, BCN, archivo con encabezado de versión 01-04-2027; consultado el 04-12-2026.",
+  "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=221322"
+ },
+ "b20n_ica": {
+  "cita": "International Cooperative Alliance. Cooperative identity, values and principles. Consultado el 04-12-2026.",
+  "url": "https://ica.coop/en/cooperatives/cooperative-identity"
+ },
+ "b20n_ley19862": {
+  "cita": "Chile. Ley 19.862, establece registros de las personas jurídicas receptoras de fondos públicos (arts. 1 a 4 y 8). LeyChile, BCN, versión del 08-02-2003; consultada el 04-12-2026.",
+  "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idLey=19862"
+ },
+ "b20n_becker2010": {
+  "cita": "Becker, W. J., Connolly, T., & Slaughter, J. E. (2010). The effect of job offer timing on offer acceptance, performance, and turnover. Personnel Psychology, 63(1), 223–241.",
+  "url": "https://doi.org/10.1111/j.1744-6570.2009.01167.x"
+ },
+ "b20n_ryan2000": {
+  "cita": "Ryan, A. M., & Ployhart, R. E. (2000). Applicants' perceptions of selection procedures and decisions: A critical review and agenda for the future. Journal of Management, 26(3), 565–606.",
+  "url": "https://doi.org/10.1177/014920630002600308"
+ }
 }

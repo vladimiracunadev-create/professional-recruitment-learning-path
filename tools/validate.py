@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from build import GUIDE, MARK, ROOT, bibliography, glossary
+from build import GUIDE, MARK, ROOT, bibliography, glossary, works
 
 SECTIONS = ["Propósito", "Resultados de aprendizaje", "Antes de empezar", "Conceptos centrales",
             "Modelo mental", "Desarrollo", "Ejemplo trabajado", "Práctica y entregable",
@@ -56,6 +56,11 @@ def main():
     classes = sorted((ROOT / "01-learning-path").glob("B*/B*-C*.md"))
     for path in classes:
         problems += [f"{path.name}: {e}" for e in check_class(path, sources)]
+    # Una obra, una clave. Las normas y códigos admiten varias: cada una cita artículos distintos.
+    for work in works(bibliography()).values():
+        url = work["url"].lower()
+        if len(work["claves"]) > 1 and "bcn.cl" not in url and "articles-95516" not in url:
+            problems.append(f"fuente duplicada: {', '.join(work['claves'])}")
     terms = list(glossary().values())
     for folder in sorted((ROOT / "01-learning-path").glob("B*")):
         problems += [f"{folder.name}/README.md: {e}" for e in check_guide(folder, sources, terms)]

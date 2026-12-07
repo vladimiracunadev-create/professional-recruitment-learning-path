@@ -1,9 +1,26 @@
 {
- "dunning2004": {"cita": "Dunning, D., Heath, C., & Suls, J. M. (2004). Flawed self-assessment. Psychological Science in the Public Interest, 5(3), 69–106.", "url": "https://doi.org/10.1111/j.1529-1006.2004.00018.x"},
- "zell2014": {"cita": "Zell, E., & Krizan, Z. (2014). Do people have insight into their abilities? A metasynthesis. Perspectives on Psychological Science, 9(2), 111–125.", "url": "https://doi.org/10.1177/1745691613518075"},
- "kluger1996": {"cita": "Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284.", "url": "https://doi.org/10.1037/0033-2909.119.2.254"},
- "hough1984": {"cita": "Hough, L. M. (1984). Development and evaluation of the \"accomplishment record\" method of selecting and promoting professionals. Journal of Applied Psychology, 69(1), 135–146.", "url": "https://doi.org/10.1037/0021-9010.69.1.135"},
- "ross1979": {"cita": "Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. Journal of Personality and Social Psychology, 37(3), 322–336.", "url": "https://doi.org/10.1037/0022-3514.37.3.322"},
- "pierce2013": {"cita": "Pierce, J. R., & Aguinis, H. (2013). The too-much-of-a-good-thing effect in management. Journal of Management, 39(2), 313–338.", "url": "https://doi.org/10.1177/0149206311410060"},
- "barrick2009": {"cita": "Barrick, M. R., Shaffer, J. A., & DeGrassi, S. W. (2009). What you see may not be what you get: Relationships among self-presentation tactics and ratings of interview and job performance. Journal of Applied Psychology, 94(6), 1394–1411.", "url": "https://doi.org/10.1037/a0016532"}
+ "dunning2004": {
+  "cita": "Dunning, D., Heath, C., & Suls, J. M. (2004). Flawed self-assessment. Psychological Science in the Public Interest, 5(3), 69–106.",
+  "url": "https://doi.org/10.1111/j.1529-1006.2004.00018.x"
+ },
+ "kluger1996": {
+  "cita": "Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284.",
+  "url": "https://doi.org/10.1037/0033-2909.119.2.254"
+ },
+ "hough1984": {
+  "cita": "Hough, L. M. (1984). Development and evaluation of the \"accomplishment record\" method of selecting and promoting professionals. Journal of Applied Psychology, 69(1), 135–146.",
+  "url": "https://doi.org/10.1037/0021-9010.69.1.135"
+ },
+ "ross1979": {
+  "cita": "Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. Journal of Personality and Social Psychology, 37(3), 322–336.",
+  "url": "https://doi.org/10.1037/0022-3514.37.3.322"
+ },
+ "pierce2013": {
+  "cita": "Pierce, J. R., & Aguinis, H. (2013). The too-much-of-a-good-thing effect in management. Journal of Management, 39(2), 313–338.",
+  "url": "https://doi.org/10.1177/0149206311410060"
+ },
+ "barrick2009": {
+  "cita": "Barrick, M. R., Shaffer, J. A., & DeGrassi, S. W. (2009). What you see may not be what you get: Relationships among self-presentation tactics and ratings of interview and job performance. Journal of Applied Psychology, 94(6), 1394–1411.",
+  "url": "https://doi.org/10.1037/a0016532"
+ }
 }

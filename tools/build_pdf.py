@@ -25,6 +25,9 @@ h2{font-size:13.5pt;border-bottom:1px solid #bbb;padding-bottom:3px} h2,h3{break
 a{color:#4c1d95;text-decoration:none} img{max-width:100%;break-inside:avoid}
 table{border-collapse:collapse;width:100%;font-size:9pt} th,td{border:1px solid #bbb;padding:4px 6px;text-align:left;vertical-align:top}
 tr{break-inside:avoid} pre{background:#f4f4f5;padding:8px;white-space:pre-wrap}
+/* Evita que la última línea de una sección quede sola en una hoja. */
+p,li{orphans:3;widows:3} li{break-inside:avoid}
+section>:last-child,section>:nth-last-child(2),li:last-child,li:nth-last-child(2),tr:last-child{break-before:avoid}
 .portada{break-before:auto;padding-top:60mm;text-align:center} .portada h1{font-size:28pt}
 """
 

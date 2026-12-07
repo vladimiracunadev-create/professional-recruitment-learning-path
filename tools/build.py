@@ -183,6 +183,23 @@ def route_summary(routes):
     return chr(10).join(lines)
 
 
+def works(sources):
+    """Agrupa las claves por obra (mismo enlace) y da a las normas un título sin artículos."""
+    found = {}
+    for key, value in sources["fuentes"].items():
+        url = value["url"].lower().rstrip("/").replace("//www.", "//")
+        law = re.search(r"bcn\.cl.*?(?:idnorma|idley)=(\d+)", url)
+        identity = law.group(1) if law else url
+        title = value["cita"]
+        if law or "articles-95516" in url:
+            title = re.split(r",? (?=arts?\. |en particular|\(versi|Libro )|: arts\.|\. (?=BCN|LeyChile|Texto)", title)[0].rstrip(" ,.:") + "."
+        work = found.setdefault(identity, {"titulo": title, "url": value["url"], "claves": []})
+        work["claves"].append(key)
+        if len(title) < len(work["titulo"]):
+            work["titulo"] = title
+    return found
+
+
 def outputs():
     """Devuelve {ruta: contenido} de todo lo generado."""
     rows, names = curriculum()
@@ -224,7 +241,7 @@ def outputs():
         f"| Palabras en las clases | {words} |",
         f"| Términos en el glosario | {len(glossary())} |",
         f"| Rutas por situación o rol | {len(load_json('tools/rutas.json'))} |",
-        f"| Fuentes registradas | {len(sources['fuentes'])} |", ""])
+        f"| Obras registradas como fuente | {len(works(sources))} |", ""])
     full = ["# Currículo completo", "", f"{len(rows)} clases en orden de estudio.", "",
             "![El programa en 8 etapas](docs/img/programa.svg)", ""]
     for stage, blocks in STAGES:
@@ -249,8 +266,12 @@ def outputs():
                "No se leyó el texto completo de todas las obras: lo que cada clase atribuye a una fuente "
                "está pendiente de revisión experta.", "",
                "![De la fuente a la clase](docs/img/fuentes.svg)", "",
-               "| Id | Referencia | Enlace |", "|---|---|---|"]
-    catalog += [f"| `{k}` | {v['cita']} | [abrir]({v['url']}) |" for k, v in sorted(sources["fuentes"].items())]
+               f"{len(works(sources))} obras. Una norma citada por distintos artículos aparece una sola vez; "
+               "cada clase indica los artículos que usa.", "",
+               "| Obra | Enlace | Claves |", "|---|---|---|"]
+    for key, value in sorted(works(sources).items(), key=lambda item: item[1]["titulo"].casefold()):
+        ids = " ".join(f"`{k}`" for k in value["claves"])
+        catalog.append(f"| {value['titulo']} | [abrir]({value['url']}) | {ids} |")
     out[ROOT / "SOURCES.md"] = "\n".join(catalog + [""])
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     readme = re.sub(r"clases-\d+-", f"clases-{len(developed)}-", readme)

@@ -1,4 +1,7 @@
 # recruitment-analyst
+
+![recruitment-analyst](../docs/img/agente-recruitment-analyst.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: recruitment analyst; formular observaciones específicas según su función.

@@ -1,4 +1,7 @@
 # interview-reviewer
+
+![interview-reviewer](../docs/img/agente-interview-reviewer.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: interview reviewer; formular observaciones específicas según su función.

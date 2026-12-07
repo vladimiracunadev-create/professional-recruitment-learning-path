@@ -1,13 +1,46 @@
 {
- "b15m_dieste2008": {"cita": "Dieste, O., López, M., & Ramos, F. (2008). Updating a systematic review about selection of software requirements elicitation techniques. 11th Workshop on Requirements Engineering (WER 2008).", "url": "https://www.inf.puc-rio.br/wer/WERpapers/artigos/artigos_WER08/dieste.pdf"},
- "b15m_lucassen2016": {"cita": "Lucassen, G., Dalpiaz, F., van der Werf, J. M. E. M., & Brinkkemper, S. (2016). Improving agile requirements: The Quality User Story framework and tool. Requirements Engineering, 21(3), 383–403.", "url": "https://doi.org/10.1007/s00766-016-0250-x"},
- "b15m_gherkin": {"cita": "Cucumber. Gherkin reference. Documentación oficial en línea.", "url": "https://cucumber.io/docs/gherkin/reference/"},
- "b15m_scrum": {"cita": "Schwaber, K., & Sutherland, J. The Scrum Guide. Sitio oficial.", "url": "https://scrumguides.org/scrum-guide.html"},
- "b15m_rodden2010": {"cita": "Rodden, K., Hutchinson, H., & Fu, X. (2010). Measuring the user experience on a large scale: User-centered metrics for web applications. Proceedings of CHI 2010, 2395–2398.", "url": "https://doi.org/10.1145/1753326.1753687"},
- "b15m_kohavi": {"cita": "Kohavi, R., Longbotham, R., Sommerfield, D., & Henne, R. M. Controlled experiments on the web: Survey and practical guide. Versión de los autores; publicado en Data Mining and Knowledge Discovery.", "url": "https://exp-platform.com/Documents/GuideControlledExperiments.pdf"},
- "b15m_dow2010": {"cita": "Dow, S. P., Glassco, A., Kass, J., Schwarz, M., Schwartz, D. L., & Klemmer, S. R. (2010). Parallel prototyping leads to better design results, more divergence, and increased self-efficacy. ACM Transactions on Computer-Human Interaction, 17(4), 1–24.", "url": "https://doi.org/10.1145/1879831.1879836"},
- "b15m_li2015": {"cita": "Li, P. L., Ko, A. J., & Zhu, J. (2015). What makes a great software engineer? IEEE/ACM 37th International Conference on Software Engineering (ICSE), 700–710.", "url": "https://doi.org/10.1109/ICSE.2015.335"},
- "b15m_eby2008": {"cita": "Eby, L. T., Allen, T. D., Evans, S. C., Ng, T., & DuBois, D. L. (2008). Does mentoring matter? A multidisciplinary meta-analysis comparing mentored and non-mentored individuals. Journal of Vocational Behavior, 72(2), 254–267.", "url": "https://doi.org/10.1016/j.jvb.2007.04.005"},
- "b15m_google_review": {"cita": "Google. How to write code review comments. Engineering Practices Documentation.", "url": "https://google.github.io/eng-practices/review/reviewer/comments.html"},
- "b15m_dropbox": {"cita": "Dropbox. Engineering Career Framework. Sitio oficial del marco.", "url": "https://dropbox.github.io/dbx-career-framework/"}
+ "b15m_dieste2008": {
+  "cita": "Dieste, O., López, M., & Ramos, F. (2008). Updating a systematic review about selection of software requirements elicitation techniques. 11th Workshop on Requirements Engineering (WER 2008).",
+  "url": "https://www.inf.puc-rio.br/wer/WERpapers/artigos/artigos_WER08/dieste.pdf"
+ },
+ "b15m_lucassen2016": {
+  "cita": "Lucassen, G., Dalpiaz, F., van der Werf, J. M. E. M., & Brinkkemper, S. (2016). Improving agile requirements: The Quality User Story framework and tool. Requirements Engineering, 21(3), 383–403.",
+  "url": "https://doi.org/10.1007/s00766-016-0250-x"
+ },
+ "b15m_gherkin": {
+  "cita": "Cucumber. Gherkin reference. Documentación oficial. Consultado el 04-12-2026.",
+  "url": "https://cucumber.io/docs/gherkin/reference/"
+ },
+ "b15m_scrum": {
+  "cita": "Schwaber, K., & Sutherland, J. The Scrum Guide. Sitio oficial.",
+  "url": "https://scrumguides.org/scrum-guide.html"
+ },
+ "b15m_rodden2010": {
+  "cita": "Rodden, K., Hutchinson, H., & Fu, X. (2010). Measuring the user experience on a large scale: User-centered metrics for web applications. Proceedings of CHI 2010, 2395–2398.",
+  "url": "https://doi.org/10.1145/1753326.1753687"
+ },
+ "b15m_kohavi": {
+  "cita": "Kohavi, R., Longbotham, R., Sommerfield, D., & Henne, R. M. Controlled experiments on the web: Survey and practical guide. Versión de los autores; publicado en Data Mining and Knowledge Discovery.",
+  "url": "https://exp-platform.com/Documents/GuideControlledExperiments.pdf"
+ },
+ "b15m_dow2010": {
+  "cita": "Dow, S. P., Glassco, A., Kass, J., Schwarz, M., Schwartz, D. L., & Klemmer, S. R. (2010). Parallel prototyping leads to better design results, more divergence, and increased self-efficacy. ACM Transactions on Computer-Human Interaction, 17(4), 1–24.",
+  "url": "https://doi.org/10.1145/1879831.1879836"
+ },
+ "b15m_li2015": {
+  "cita": "Li, P. L., Ko, A. J., & Zhu, J. (2015). What makes a great software engineer? IEEE/ACM 37th International Conference on Software Engineering (ICSE), 700–710.",
+  "url": "https://doi.org/10.1109/ICSE.2015.335"
+ },
+ "b15m_eby2008": {
+  "cita": "Eby, L. T., Allen, T. D., Evans, S. C., Ng, T., & DuBois, D. L. (2008). Does mentoring matter? A multidisciplinary meta-analysis comparing mentored and non-mentored individuals. Journal of Vocational Behavior, 72(2), 254–267.",
+  "url": "https://doi.org/10.1016/j.jvb.2007.04.005"
+ },
+ "b15m_google_review": {
+  "cita": "Google. How to write code review comments. Engineering Practices Documentation.",
+  "url": "https://google.github.io/eng-practices/review/reviewer/comments.html"
+ },
+ "b15m_dropbox": {
+  "cita": "Dropbox. Engineering Career Framework. Sitio oficial del marco.",
+  "url": "https://dropbox.github.io/dbx-career-framework/"
+ }
 }

@@ -172,8 +172,8 @@ El ciclo que se presenta es un mapa para preguntar, no una descripción de todos
 - Campion, M. A., et al. (2011). Doing competencies well: Best practices in competency modeling. Personnel Psychology, 64, 225–262. <https://doi.org/10.1111/j.1744-6570.2010.01207.x>
 - Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F. (2022). Revisiting meta-analytic estimates of validity in personnel selection. Journal of Applied Psychology, 107(11), 2040–2068. <https://doi.org/10.1037/apl0000994>
 - Campion, M. A., Palmer, D. K., & Campion, J. E. (1997). A review of structure in the selection interview. Personnel Psychology, 50, 655–702. <https://doi.org/10.1111/j.1744-6570.1997.tb00709.x>
-- Kuncel, N. R., et al. (2013). Mechanical versus clinical data combination in selection and admissions decisions. Journal of Applied Psychology, 98, 1060–1072. <https://doi.org/10.1037/a0034156>
-- Hausknecht, J. P., Day, D. V., & Thomas, S. C. (2004). Applicant reactions to selection procedures. Personnel Psychology, 57, 639–683. <https://doi.org/10.1111/j.1744-6570.2004.00003.x>
+- Kuncel, N. R., Klieger, D. M., Connelly, B. S., & Ones, D. S. (2013). Mechanical versus clinical data combination in selection and admissions decisions: A meta-analysis. Journal of Applied Psychology, 98(6), 1060–1072. <https://doi.org/10.1037/a0034156>
+- Hausknecht, J. P., Day, D. V., & Thomas, S. C. (2004). Applicant reactions to selection procedures: An updated model and meta-analysis. Personnel Psychology, 57(3), 639–683. <https://doi.org/10.1111/j.1744-6570.2004.00003.x>
 - Uniform Guidelines on Employee Selection Procedures, 29 CFR Part 1607 (EE. UU.). <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1607>
 - Chile. Código del Trabajo, art. 2 (no discriminación en el empleo; se cita por los límites a preguntas y criterios de selección). BCN LeyChile; versión del artículo del 15-01-2024, leído mediante resumen de herramienta el 07-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=207436>
 - Chile. Ley 19.628, protección de la vida privada. BCN LeyChile. <https://www.bcn.cl/leychile/navegar?idLey=19628>

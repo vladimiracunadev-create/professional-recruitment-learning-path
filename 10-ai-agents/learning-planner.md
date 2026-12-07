@@ -1,4 +1,7 @@
 # learning-planner
+
+![learning-planner](../docs/img/agente-learning-planner.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: learning planner; formular observaciones específicas según su función.

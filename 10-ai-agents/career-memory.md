@@ -1,4 +1,7 @@
 # career-memory
+
+![career-memory](../docs/img/agente-career-memory.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: career memory; formular observaciones específicas según su función.

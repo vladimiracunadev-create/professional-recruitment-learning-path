@@ -1,4 +1,7 @@
 # technical-interviewer
+
+![technical-interviewer](../docs/img/agente-technical-interviewer.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: technical interviewer; formular observaciones específicas según su función.

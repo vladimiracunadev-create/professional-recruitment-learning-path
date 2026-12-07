@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Convivencia en el proyecto</title>
+<desc>Se espera: trato respetuoso, criticar ideas, no personas, cuidar la privacidad; No se admite: acoso, discriminación, publicar datos ajenos; Ante una falta: reporte en privado, editar u ocultar, bloquear</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="242" fill="#f8fafc"/>
+<text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Convivencia en el proyecto</text>
+<rect x="20" y="55" width="273" height="172" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="157" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">Se espera</text>
+<text x="157" y="127" font-size="14" text-anchor="middle" fill="#0f172a">trato respetuoso</text>
+<text x="157" y="171" font-size="14" text-anchor="middle" fill="#0f172a">criticar ideas, no personas</text>
+<text x="157" y="215" font-size="14" text-anchor="middle" fill="#0f172a">cuidar la privacidad</text>
+<rect x="313" y="55" width="273" height="172" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="450" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">No se admite</text>
+<text x="450" y="127" font-size="14" text-anchor="middle" fill="#0f172a">acoso</text>
+<text x="450" y="171" font-size="14" text-anchor="middle" fill="#0f172a">discriminación</text>
+<text x="450" y="215" font-size="14" text-anchor="middle" fill="#0f172a">publicar datos ajenos</text>
+<rect x="607" y="55" width="273" height="172" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="743" y="85" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="700">Ante una falta</text>
+<text x="743" y="127" font-size="14" text-anchor="middle" fill="#0f172a">reporte en privado</text>
+<text x="743" y="171" font-size="14" text-anchor="middle" fill="#0f172a">editar u ocultar</text>
+<text x="743" y="215" font-size="14" text-anchor="middle" fill="#0f172a">bloquear</text>
+</svg>

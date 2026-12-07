@@ -127,7 +127,7 @@ Haz C01 y C02 antes que nada. Si ya dominas la liquidación, resuelve el ejercic
 
 No indica cuánto pedir en un cargo real ni representa niveles de mercado. El cálculo del líquido es una estimación para una persona dependiente en situación general, con tabla de diciembre de 2026, UF ilustrativa y comisión ficticia. No cubre empleo público, negociación colectiva, regímenes especiales, inversiones, IVA ni sociedades. Varios artículos legales se leyeron mediante resúmenes de herramienta y la publicación de la sala cuna universal no pudo verificarse. Los estudios de negociación son en buena parte experimentales y no predicen tu caso; fórmulas, matrices y rúbricas son recomendaciones del curso sin validación.
 
-<!-- fuentes: b24a_dt_remuneraciones, b24a_sii_iusc, b24a_ine_esi2025, b24n_ct_leychile, b18c_galinsky2001, b24a_pinkley1994, b24b_codtrab_dt, b20a_curhan2006, b24m_sii_boleta -->
+<!-- fuentes: b24a_dt_remuneraciones, b24a_sii_iusc, b24a_ine_esi2025, b01m_ct_art3, b18c_galinsky2001, b24a_pinkley1994, b24b_codtrab_dt, b20a_curhan2006, b21n_sii_ret -->
 
 <!-- guía: fin -->
 
@@ -157,12 +157,12 @@ No indica cuánto pedir en un cargo real ni representa niveles de mercado. El c�
 - Dirección del Trabajo (Chile). Las remuneraciones. Consultado el 04-12-2026. <https://www.dt.gob.cl/portal/1626/w3-article-99279.html>
 - Servicio de Impuestos Internos (Chile). Impuesto Único de Segunda Categoría 2026, tabla mensual. Consultado el 04-12-2026. <https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2026.htm>
 - Instituto Nacional de Estadísticas (Chile). Encuesta Suplementaria de Ingresos 2025, comunicado del 14-07-2026. Consultado el 04-12-2026. <https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/14/la-mitad-de-las-personas-ocupadas-en-chile-percibieron-ingresos-menores-o-iguales-a-$680.000-en-2025>
-- Chile. DFL 1 de 2002, Código del Trabajo, arts. 22, 27, 38, 38 bis, 39, 42, 44, 45, 54 bis, 55, 62 bis, 64, 154, 195, 197 bis, 203 y 206. LeyChile (BCN), XML con fecha de versión 23-07-2026; leído mediante resumen de herramienta el 07-12-2026. <https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436>
+- Chile. Código del Trabajo, arts. 183-A y siguientes, en particular 183-F a 183-AC (servicios transitorios). Texto de LeyChile, BCN, consultado el 04-12-2026. <https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436>
 - Galinsky, A. D., & Mussweiler, T. (2001). First offers as anchors: The role of perspective-taking and negotiator focus. Journal of Personality and Social Psychology, 81(4), 657–669. <https://doi.org/10.1037/0022-3514.81.4.657>
 - Pinkley, R. L., Neale, M. A., & Bennett, R. J. (1994). The impact of alternatives to settlement in dyadic negotiation. Organizational Behavior and Human Decision Processes, 57(1), 97–116. <https://doi.org/10.1006/obhd.1994.1006>
 - Dirección del Trabajo (Chile). Código del Trabajo, edición actualizada al 1 de diciembre de 2026, arts. 5, 9, 9 bis, 10, 11, 12, 41, 54 y 54 bis. Consultado el 04-12-2026. <https://www.dt.gob.cl/legislacion/1624/articles-95516_recurso_1.pdf>
 - Curhan, J. R., Elfenbein, H. A., Xu, H. (2006). What do people value when they negotiate? Mapping the domain of subjective value in negotiation. Journal of Personality and Social Psychology, 91(3), 493-512. <https://doi.org/10.1037/0022-3514.91.3.493>
-- Servicio de Impuestos Internos (Chile). Boletas de honorarios: tasas de retención 2025–2028. Consultado el 07-12-2026. <https://www.sii.cl/destacados/boletas_honorarios/>
+- Servicio de Impuestos Internos (Chile). Boletas de honorarios: retención de 15,25 % en 2026 y calendario de aumento. Consultado el 04-12-2026. <https://www.sii.cl/destacados/boletas_honorarios/>
 
 Cada clase tiene además su propia sección de fuentes.
 

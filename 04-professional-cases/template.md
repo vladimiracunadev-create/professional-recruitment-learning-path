@@ -1,4 +1,7 @@
 # Caso CXXX
+
+![Partes de una ficha de caso](../docs/img/plantilla-caso.svg)
+
 - Tipo: laboral / personal / prueba técnica / simulación
 - Fecha y contexto:
 - Competencias:

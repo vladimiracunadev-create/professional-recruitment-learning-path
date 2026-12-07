@@ -90,7 +90,7 @@ Elige un negocio ficticio pequeño y acompáñalo desde C01 hasta C07: así la c
 
 Las referencias legales son chilenas, para un contrato común del sector privado, y se basan en una selección de artículos; no cubren empleo público, trabajo de casa particular y otros regímenes, negociación colectiva ni tributación. No es asesoría legal, laboral ni contable: una desvinculación o un caso con fuero requieren orientación profesional. Presupuestos de horas, tablas, guiones y reglas son propuestas del curso. La investigación citada viene sobre todo de otros contextos y en parte se leyó solo en resumen.
 
-<!-- fuentes: sackett2022, campion1997, b31n_ct, b31n_sp_cot, b31n_burks2015, bauer2007, b31m_hom2017, b31m_allen2010, b31m_lind2000 -->
+<!-- fuentes: sackett2022, campion1997, b31n_ct, b24a_sp_cotizacion, b29n_burks2015, bauer2007, b31m_hom2017, b31m_allen2010, b31m_lind2000 -->
 
 <!-- guía: fin -->
 
@@ -111,9 +111,9 @@ Las referencias legales son chilenas, para un contrato común del sector privado
 - Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F. (2022). Revisiting meta-analytic estimates of validity in personnel selection. Journal of Applied Psychology, 107(11), 2040–2068. <https://doi.org/10.1037/apl0000994>
 - Campion, M. A., Palmer, D. K., & Campion, J. E. (1997). A review of structure in the selection interview. Personnel Psychology, 50, 655–702. <https://doi.org/10.1111/j.1744-6570.1997.tb00709.x>
 - Dirección del Trabajo (Chile). Código del Trabajo, edición actualizada al 1 de diciembre de 2026: arts. 2, 7, 8, 9, 10, 22, 47, 50, 67, 73, 147, 154 bis, 159 a 163, 168, 174, 177, 194, 201, 203 y 505 bis. Consultado el 07-12-2026. <https://www.dt.gob.cl/legislacion/1624/articles-95516_recurso_1.pdf>
-- Superintendencia de Pensiones (Chile). Cotización previsional obligatoria: cotización del empleador (Ley 21.735) y Seguro de Invalidez y Sobrevivencia (leído mediante resumen de herramienta). Consultado el 07-12-2026. <https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9908.html>
-- Burks, S. V., Cowgill, B., Hoffman, M., & Housman, M. (2015). The value of hiring through employee referrals. The Quarterly Journal of Economics, 130(2), 805–839 (leído el resumen en el repositorio de la Universidad de Minnesota). <https://experts.umn.edu/en/publications/the-value-of-hiring-through-employee-referrals/>
-- Bauer, T. N., et al. (2007). Newcomer adjustment during organizational socialization. Journal of Applied Psychology, 92, 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
+- Superintendencia de Pensiones (Chile). Cotización previsional obligatoria. Consultado el 04-12-2026. <https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9908.html>
+- Burks, S. V., Cowgill, B., Hoffman, M., & Housman, M. (2015). The value of hiring through employee referrals. The Quarterly Journal of Economics, 130(2), 805–839. <https://doi.org/10.1093/qje/qjv010>
+- Bauer, T. N., Bodner, T., Erdogan, B., Truxillo, D. M., & Tucker, J. S. (2007). Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods. Journal of Applied Psychology, 92(3), 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
 - Hom, P. W., Lee, T. W., Shaw, J. D., & Hausknecht, J. P. (2017). One hundred years of employee turnover theory and research. Journal of Applied Psychology, 102(3), 530–545. <https://doi.org/10.1037/apl0000103>
 - Allen, D. G., Bryant, P. C., & Vardaman, J. M. (2010). Retaining talent: Replacing misconceptions with evidence-based strategies. Academy of Management Perspectives, 24(2), 48–64. <https://doi.org/10.5465/amp.24.2.48>
 - Lind, E. A., Greenberg, J., Scott, K. S., & Welchans, T. D. (2000). The winding road from employee to complainant: Situational and psychological determinants of wrongful-termination claims. Administrative Science Quarterly, 45(3), 557–590. <https://doi.org/10.2307/2667109>

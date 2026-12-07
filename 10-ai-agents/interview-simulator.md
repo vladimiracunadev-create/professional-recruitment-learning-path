@@ -1,4 +1,7 @@
 # interview-simulator
+
+![interview-simulator](../docs/img/agente-interview-simulator.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: interview simulator; formular observaciones específicas según su función.

@@ -69,7 +69,7 @@ Las cuatro clases son bastante independientes: puedes empezar por la que se pare
 
 El bloque no agota la inclusión: no trata en particular migración, género, responsabilidades de cuidado ni antecedentes, y las situaciones elegidas no representan a todos los grupos. No se leyeron el texto del Diario Oficial de las Leyes 21.015 y 21.690 ni el reglamento completo de la cuota; el sector público apenas se resume. Las Leyes 21.120 y 19.253 se consultaron en versiones antiguas, sin verificar su texto vigente, y el Convenio 169 de la OIT no pudo revisarse. El reglamento de trabajo adolescente se leyó en su texto original. La evidencia citada es parcial, mayormente extranjera y leída en resumen.
 
-<!-- fuentes: b23n_ct, b23n_dt693, b23n_senadis, b23n_dt_ofertas, b23n_lippens2023, b23n_ley21120, b23n_ley19253, b23n_ds1_2021 -->
+<!-- fuentes: b23n_ct, b23n_dt693, b18n_senadis21690, b19a_dt_ofertas, b23n_lippens2023, b23n_ley21120, b23n_ley19253, b23n_ds1_2021 -->
 
 <!-- guía: fin -->
 
@@ -87,7 +87,7 @@ El bloque no agota la inclusión: no trata en particular migración, género, re
 - Dirección del Trabajo (Chile). Código del Trabajo, edición actualizada al 1 de diciembre de 2026, arts. 2, 8, 13 a 18 quinquies, 154 ter, 157 bis a 157 sexies y 211-J. Consultado el 04-12-2026. <https://www.dt.gob.cl/legislacion/1624/articles-95516_recurso_1.pdf>
 - Dirección del Trabajo (Chile). Dictamen que fija el sentido y alcance de la Ley 21.690 sobre inclusión laboral (identificado en el Código del Trabajo de la DT como N° 693/26, de 23-10-2024). Consultado el 04-12-2026. <https://dt.gob.cl/legislacion/1624/articles-126809_recurso_pdf.pdf>
 - Servicio Nacional de la Discapacidad (Chile). Presentación sobre la Ley 21.690, nueva ley de inclusión laboral, publicada en el sitio del Servicio Civil (2026). Consultada el 04-12-2026. <https://www.serviciocivil.cl/wp-content/uploads/2026/01/PPT-Senadis-NUEVA-LEY-INCLUSION-LABORAL.pdf>
-- Dirección del Trabajo (Chile). Consulta sobre cuándo una oferta de trabajo es discriminatoria. Consultada el 04-12-2026. <https://dt.gob.cl/portal/1628/w3-article-95023.html>
+- Dirección del Trabajo (Chile). Consulta sobre condiciones discriminatorias en ofertas de trabajo; última modificación 14-06-2024 (consultado el 04-12-2026). <https://dt.gob.cl/portal/1628/w3-article-95023.html>
 - Lippens, L., Vermeiren, S., & Baert, S. (2023). The state of hiring discrimination: A meta-analysis of (almost) all recent correspondence experiments. European Economic Review, 151, 104315. <https://doi.org/10.1016/j.euroecorev.2022.104315>
 - Chile. Ley 21.120, reconoce y da protección al derecho a la identidad de género, arts. 1 a 5, 8 y 25. Reproducción del texto de LeyChile (versión del 27-12-2019) publicada por SERVIU Valparaíso; consultada el 04-12-2026. <https://serviuvalparaiso.minvu.gob.cl/wp-content/uploads/2020/02/LEY-21120_10-DIC-2018.pdf>
 - Chile. Ley 19.253, sobre protección, fomento y desarrollo de los indígenas, arts. 1, 2, 3, 7 y 8. Texto de LeyChile (versión del 25-03-2014) publicado por la Subsecretaría de Previsión Social; consultado el 04-12-2026. <https://www.previsionsocial.gob.cl/sps/download/fep/10fep/10_fep_normativa/ley-n19.253-de-1993-ultima-version-2014-del-ministerio-de-planificacion-y-cooperacion.pdf>

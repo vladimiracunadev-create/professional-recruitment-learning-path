@@ -1,4 +1,7 @@
 # star-coach
+
+![star-coach](../docs/img/agente-star-coach.svg)
+
 Instrucción de rol para usar en el asistente que elijas.
 Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: star coach; formular observaciones específicas según su función.
