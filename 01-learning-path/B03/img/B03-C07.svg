@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Cómo se construye una rúbrica</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Cómo se construye una rúbrica</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Delimitar</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Elegir criterios observables</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">ligados a una tarea</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Anclar</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Describir conductas para cada</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">punto de la escala</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Probar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Puntuar por separado respuestas</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">inventadas</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Revisar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Corregir anclas ambiguas y</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">versionar los cambios</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" role="img" font-family="system-ui,Segoe UI,Arial,sans-serif">
+<title>Rúbrica en uso para un cobro duplicado ficticio: descriptores, evidencia registrada y puntaje</title>
+<desc>Rúbrica ficticia de cobro duplicado en uso: tres criterios con descriptores 1, 3 y 5, la frase de la respuesta que sostiene cada punto, el desacuerdo del piloto y el total ponderado.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="465" fill="#fff"/>
+<text x="450" y="32" font-size="19" font-weight="700" fill="#1f2328" text-anchor="middle">Una rúbrica en uso (caso ficticio de cobro duplicado)</text>
+<rect x="30" y="52" width="840" height="52" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="45" y="74" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Respuesta registrada (ficticia):</text>
+<text x="45" y="95" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">«Reviso el sistema, veo los dos cargos, le digo que se devolverá en unos días y anoto el caso».</text>
+<text x="40" y="130" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Criterio</text>
+<text x="190" y="130" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">1</text>
+<text x="350" y="130" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">3</text>
+<text x="510" y="130" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">5</text>
+<text x="680" y="130" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Evidencia anotada y punto</text>
+<text x="40" y="180" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Verificación</text>
+<rect x="180" y="142" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="255" y="169" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Promete devolver</text>
+<text x="255" y="186" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">sin consultar</text>
+<rect x="340" y="142" width="150" height="62" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="415" y="169" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Consulta si hay</text>
+<text x="415" y="186" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">dos movimientos</text>
+<rect x="500" y="142" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="575" y="169" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Además distingue</text>
+<text x="575" y="186" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">cobro de retención</text>
+<rect x="680" y="142" width="190" height="62" rx="8" fill="#e6f4ea" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="775" y="169" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">«veo los dos cargos»</text>
+<text x="775" y="186" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">→ 3 (peso 0,5; mínimo 3)</text>
+<text x="40" y="256" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Comunicación</text>
+<rect x="180" y="218" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="255" y="245" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">No dice qué</text>
+<text x="255" y="262" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">pasará</text>
+<rect x="340" y="218" width="150" height="62" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="415" y="254" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Dice qué se hará</text>
+<rect x="500" y="218" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="575" y="245" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Qué, quién y cuándo</text>
+<text x="575" y="262" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">vuelve a informar</text>
+<rect x="680" y="218" width="190" height="62" rx="8" fill="#e6f4ea" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="775" y="245" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">«se devolverá en unos días»</text>
+<text x="775" y="262" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">→ 3 (peso 0,3)</text>
+<text x="40" y="332" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Registro</text>
+<rect x="180" y="294" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="255" y="321" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">No deja</text>
+<text x="255" y="338" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">constancia</text>
+<rect x="340" y="294" width="150" height="62" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="415" y="330" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Anota el reclamo</text>
+<rect x="500" y="294" width="150" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="575" y="321" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">Anota evidencia</text>
+<text x="575" y="338" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">y estado</text>
+<rect x="680" y="294" width="190" height="62" rx="8" fill="#e6f4ea" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="775" y="321" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">«anoto el caso»</text>
+<text x="775" y="338" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="400">→ 3 (peso 0,2)</text>
+<rect x="30" y="380" width="410" height="64" rx="8" fill="#fff4d6" stroke="#9a6700" stroke-width="1.5"/>
+<text x="45" y="405" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Piloto: en Registro, un evaluador puso 5 y otra 3.</text>
+<text x="45" y="427" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Regla añadida: para 5, nombrar evidencia y estado.</text>
+<rect x="460" y="380" width="410" height="64" rx="8" fill="#e8f1fb" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="475" y="405" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Total: 3×0,5 + 3×0,3 + 3×0,2 = 3,0</text>
+<text x="475" y="427" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400">Descriptor marcado en azul; cumple el mínimo.</text>
+</svg>

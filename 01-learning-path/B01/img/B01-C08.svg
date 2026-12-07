@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Presente, prueba y puente</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Presente, prueba y puente</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Presente</text><text x="114.5" y="215.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué hago hoy, en una frase</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Prueba</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Un logro verificable y</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">pertinente</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Puente</text><text x="548.5" y="215.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Por qué este cargo</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pregunta</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué necesito saber del</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">puesto</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 385" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Guion de entrevista inicial de veinte minutos en franjas y temas que se dejan para después</title><desc>Apertura, cargo, verificación, preguntas y cierre ocupan veinte minutos; negociación, demostración técnica, referencias y formato remoto quedan para otras etapas.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="385" fill="#ffffff"/><text x="450" y="34" font-size="19" font-weight="700" fill="#1f2328" text-anchor="middle">Veinte minutos: qué entra y qué no</text>
+<rect x="40" y="62" width="82" height="120" rx="4" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="81.0" y="86" font-size="12" fill="#0b5cad" text-anchor="middle" font-weight="700">Apertura</text>
+<text x="81.0" y="114" font-size="12" fill="#1f2328" text-anchor="middle">quién soy</text>
+<text x="81.0" y="131" font-size="12" fill="#1f2328" text-anchor="middle">¿buen</text>
+<text x="81.0" y="148" font-size="12" fill="#1f2328" text-anchor="middle">momento?</text>
+<rect x="122" y="62" width="164" height="120" rx="4" fill="#f0eafb" stroke="#6e40c9" stroke-width="1.5" />
+<text x="204.0" y="86" font-size="13" fill="#6e40c9" text-anchor="middle" font-weight="700">El cargo</text>
+<text x="204.0" y="114" font-size="12" fill="#1f2328" text-anchor="middle">tareas, modalidad,</text>
+<text x="204.0" y="131" font-size="12" fill="#1f2328" text-anchor="middle">horario y rango</text>
+<text x="204.0" y="148" font-size="12" fill="#1f2328" text-anchor="middle">previsto</text>
+<rect x="286" y="62" width="287" height="120" rx="4" fill="#e6f4ee" stroke="#1a7f5a" stroke-width="1.5" />
+<text x="429.5" y="86" font-size="13" fill="#1a7f5a" text-anchor="middle" font-weight="700">Verificación</text>
+<text x="429.5" y="114" font-size="12" fill="#1f2328" text-anchor="middle">las mismas preguntas sobre</text>
+<text x="429.5" y="131" font-size="12" fill="#1f2328" text-anchor="middle">excluyentes, disponibilidad,</text>
+<text x="429.5" y="148" font-size="12" fill="#1f2328" text-anchor="middle">motivación y expectativa</text>
+<rect x="573" y="62" width="164" height="120" rx="4" fill="#fdf0e1" stroke="#9a4d00" stroke-width="1.5" />
+<text x="655.0" y="86" font-size="13" fill="#9a4d00" text-anchor="middle" font-weight="700">Sus preguntas</text>
+<text x="655.0" y="114" font-size="12" fill="#1f2328" text-anchor="middle">dudas para</text>
+<text x="655.0" y="131" font-size="12" fill="#1f2328" text-anchor="middle">decidir si</text>
+<text x="655.0" y="148" font-size="12" fill="#1f2328" text-anchor="middle">sigue</text>
+<rect x="737" y="62" width="123" height="120" rx="4" fill="#fbe8ef" stroke="#b4235a" stroke-width="1.5" />
+<text x="798.5" y="86" font-size="13" fill="#b4235a" text-anchor="middle" font-weight="700">Cierre</text>
+<text x="798.5" y="114" font-size="12" fill="#1f2328" text-anchor="middle">etapas y</text>
+<text x="798.5" y="131" font-size="12" fill="#1f2328" text-anchor="middle">fecha de</text>
+<text x="798.5" y="148" font-size="12" fill="#1f2328" text-anchor="middle">respuesta</text>
+<path d="M40 200H866" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M40 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="40" y="224" font-size="12" fill="#57606a" text-anchor="middle">0 min</text>
+<path d="M122 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="122" y="224" font-size="12" fill="#57606a" text-anchor="middle">2 min</text>
+<path d="M286 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="286" y="224" font-size="12" fill="#57606a" text-anchor="middle">6 min</text>
+<path d="M573 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="573" y="224" font-size="12" fill="#57606a" text-anchor="middle">13 min</text>
+<path d="M737 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="737" y="224" font-size="12" fill="#57606a" text-anchor="middle">17 min</text>
+<path d="M860 194V206" fill="none" stroke="#57606a" stroke-width="2"/>
+<text x="860" y="224" font-size="12" fill="#57606a" text-anchor="middle">20 min</text>
+<text x="450" y="262" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="700">Se deja para después (anunciar cuándo se verá)</text>
+<rect x="40" y="278" width="190" height="84" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="135" y="302" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">Negociar la renta</text>
+<text x="135" y="324" font-size="12" fill="#1f2328" text-anchor="middle">hoy solo se cruzan rangos</text>
+<text x="135" y="348" font-size="12" fill="#0b5cad" text-anchor="middle">B24-C06 · B01-C15</text>
+<rect x="252" y="278" width="190" height="84" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="347" y="302" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">Demostrar el oficio</text>
+<text x="347" y="324" font-size="12" fill="#1f2328" text-anchor="middle">caso o muestra de trabajo</text>
+<text x="347" y="348" font-size="12" fill="#0b5cad" text-anchor="middle">B01-C09</text>
+<rect x="464" y="278" width="190" height="84" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="559" y="302" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">Referencias</text>
+<text x="559" y="324" font-size="12" fill="#1f2328" text-anchor="middle">con autorización previa</text>
+<text x="559" y="348" font-size="12" fill="#0b5cad" text-anchor="middle">B20-C07</text>
+<rect x="676" y="278" width="190" height="84" rx="8" fill="#ffffff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="771" y="302" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">Formato remoto</text>
+<text x="771" y="324" font-size="12" fill="#1f2328" text-anchor="middle">diseño y video asíncrono</text>
+<text x="771" y="348" font-size="12" fill="#0b5cad" text-anchor="middle">B12-C04 y C06</text>
+</svg>

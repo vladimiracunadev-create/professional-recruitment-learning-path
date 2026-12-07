@@ -111,47 +111,8 @@ def cycle(items):
     return "".join(out), 420
 
 
-SPECS = {
- "B01-C01": ("El proceso es un embudo de decisiones", funnel, [
-    ("Postulaciones", "¿Quién se enteró y decidió postular?"), ("Preselección", "¿Cumple lo esencial?"),
-    ("Evaluaciones", "¿Qué puede demostrar?"), ("Finalistas", "¿Qué evidencia compara?"), ("Oferta", "¿Hay acuerdo en condiciones?")]),
- "B01-C03": ("Importancia y frecuencia de las tareas", matrix, [
-    ("Rara y grave", "No descartar: evaluar o entrenar con respaldo"), ("Frecuente y grave", "Núcleo del cargo: evaluar siempre"),
-    ("Rara y leve", "Se aprende en el puesto"), ("Frecuente y leve", "Verificar de forma simple")], ("Frecuencia", "Consecuencia del error")),
- "B01-C04": ("De la tarea a la evidencia", flow, [
-    ("Tarea", "Diagnosticar fallas de pago"), ("Competencia", "Resolución de problemas"),
-    ("Indicador", "Aísla la causa antes de cambiar el sistema"), ("Evidencia", "Ejercicio práctico y caso propio")]),
- "B01-C05": ("Clasificar un requisito", matrix, [
-    ("Legal", "Una norma lo exige: excluyente"), ("Funcional", "Necesario desde el día 1 y no se aprende a tiempo"),
-    ("Entrenable", "Necesario, pero se aprende en plazo razonable"), ("Deseable", "Suma; su ausencia no impide el trabajo")]),
- "B01-C06": ("El canal decide quién se entera", flow, [
-    ("Canal", "Portal, referido, comunidad o contacto"), ("Alcance", "Quién ve la vacante"),
-    ("Información", "Qué sabe antes de postular"), ("Postulación", "Quién decide avanzar"), ("Medición", "Entrevistas por hora invertida")]),
- "B01-C07": ("Preselección con regla previa", funnel, [
-    ("Todas las postulaciones", "Criterios escritos antes de leer"), ("Excluyentes", "Sí o no, con motivo registrado"),
-    ("Puntaje ponderado", "Misma pauta para todos"), ("Revisión de rechazos", "Muestra revisada por otra persona")]),
- "B01-C08": ("Presente, prueba y puente", flow, [
-    ("Presente", "Qué hago hoy, en una frase"), ("Prueba", "Un logro verificable y pertinente"),
-    ("Puente", "Por qué este cargo"), ("Pregunta", "Qué necesito saber del puesto")]),
- "B01-C09": ("Validez estimada según Sackett y colegas (2022)", bars, [
-    ("Entrevista estructurada", 0.42), ("Muestra de trabajo", 0.33), ("Capacidad cognitiva", 0.31), ("Entrevista no estructurada", 0.19)],
-    "Correlaciones metaanalíticas con desempeño; no son porcentajes de acierto."),
- "B01-C10": ("Decidir en cuatro pasos", flow, [
-    ("Puntuar", "Cada evaluador por separado"), ("Sumar", "Regla y pesos fijados antes"),
-    ("Deliberar", "Desacuerdos con evidencia"), ("Registrar", "Decisión que se puede reconstruir")]),
- "B01-C11": ("El seguimiento como ciclo de aprendizaje", cycle, [
-    ("Conversación", "Preguntar el plazo"), ("Seguimiento", "Agradecer y consultar a tiempo"),
-    ("Resultado", "Responder y pedir un dato concreto"), ("Ajuste", "Anotar y practicar")]),
- "B01-C13": ("Fiabilidad y validez", matrix, [
-    ("Fiable, no válida", "Repite el mismo resultado, pero no mide lo que se necesita"), ("Fiable y con respaldo", "Consistente y ligada al uso previsto"),
-    ("Ni fiable ni válida", "No sirve para decidir"), ("Válida sin fiabilidad", "No se sostiene: el ruido impide respaldar el uso")], ("Respaldo de validez", "Consistencia")),
- "B01-C14": ("Tres preguntas en cada etapa", flow, [
-    ("¿Mide el trabajo?", "Criterio ligado a una tarea"), ("¿A quién excluye?", "Barreras, proxies y tasas por etapa"),
-    ("¿Qué dato guarda?", "Finalidad, acceso y plazo de borrado"), ("¿Cómo se corrige?", "Ajuste, responsable y revisión")]),
- "B01-C15": ("Plan de incorporación", stairs, [
-    ("Oferta", "Revisar por escrito y negociar"), ("30 días", "Aprender y acordar expectativas"),
-    ("60 días", "Contribuir con apoyo mínimo"), ("90 días", "Responder por un resultado")]),
-}
+# B01-B03 usan SVG hechos a mano; las especificaciones restantes viven en tools/specs.
+SPECS = {}
 
 
 def render(title, shape, *args):

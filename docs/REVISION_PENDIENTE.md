@@ -106,3 +106,7 @@ Casi todo se leyó mediante una herramienta que resume o solo en el resumen del 
 | B31-C01 a B31-C04 | Los DOI nuevos no se verificaron; la tasa del SIS difiere entre fuentes (1,5 % y 1,79 %, C01); confirmar que no hay periodo de prueba general; C03 (contratos entre cónyuges o parejas) y C04 (fuero) requieren abogado. |
 | B31-C05 a B31-C07 | El método de diagnóstico y la entrevista de salida no tienen fuente que los valide; C07 requiere abogado (otros fueros, seguro de cesantía, negociación colectiva); C06 menciona obligaciones sin leer las normas; revisar solapamiento con B28-C08. |
 | B32-C08, B32-C09 | Dinámicas propuestas por el curso, sin validación empírica. |
+
+## Mejoras de la etapa 1 (B01 a B03)
+
+Diagramas propios, consignas específicas y citas acotadas. Falta confirmar en el texto literal los artículos 2, 3, 9 y 10 del Código del Trabajo (el 2 y el 3 se vieron en resumen; el 9 y el 10 no se volvieron a revisar). En B03-C09 y B03-C10 el diagrama ilustra o reúne casos ficticios, y lo declara.

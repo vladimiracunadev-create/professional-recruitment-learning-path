@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Dónde se defiende el juicio</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Dónde se defiende el juicio</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Antes</text><text x="92.8" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Criterios, anclas y</text><text x="92.8" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">práctica común de</text><text x="92.8" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">evaluación</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Observar</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Anotar conductas</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">antes de interpretar</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Puntuar</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Un criterio a la vez</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">y por separado</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Combinar</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Regla declarada y</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">razones escritas</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Auditar</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Revisar patrones por</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">evaluador y criterio</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Línea de una entrevista marcando dónde entra cada sesgo</title>
+<desc>Seis momentos en orden: antes, saludo, preguntas, puntuación, cierre del día y comité. Cada uno muestra el sesgo que suele entrar y una contramedida.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
+<rect width="900" height="490" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" text-anchor="start" fill="#1f2933" font-weight="bold">Dónde entra cada sesgo en una entrevista</text>
+<text x="24" y="54" font-size="13" text-anchor="start" fill="#52606d">Arriba, el riesgo; abajo, la contramedida que se puede verificar</text>
+<line x1="24" y1="256" x2="878" y2="256" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<rect x="24" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="92" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Anclaje:</text><text x="92" y="134" font-size="13" text-anchor="middle" fill="#1f2933">«viene muy</text><text x="92" y="156" font-size="13" text-anchor="middle" fill="#1f2933">recomendado»</text>
+<line x1="92" y1="192" x2="92" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="92" cy="256" r="8" fill="#1f2933"/>
+<text x="92" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Antes</text>
+<rect x="24" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="92" y="356" font-size="12" text-anchor="middle" fill="#1f2933">No mostrar nota</text><text x="92" y="376" font-size="12" text-anchor="middle" fill="#1f2933">ni renta previa</text>
+<line x1="92" y1="318" x2="92" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="167" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="235" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Halo y</text><text x="235" y="134" font-size="13" text-anchor="middle" fill="#1f2933">semejanza:</text><text x="235" y="156" font-size="13" text-anchor="middle" fill="#1f2933">«conectamos»</text>
+<line x1="235" y1="192" x2="235" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="235" cy="256" r="8" fill="#1f2933"/>
+<text x="235" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Saludo</text>
+<rect x="167" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="235" y="356" font-size="12" text-anchor="middle" fill="#1f2933">Pauta y criterios</text><text x="235" y="376" font-size="12" text-anchor="middle" fill="#1f2933">fijados antes</text>
+<line x1="235" y1="318" x2="235" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="310" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="378" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Confirmación:</text><text x="378" y="134" font-size="13" text-anchor="middle" fill="#1f2933">preguntar para</text><text x="378" y="156" font-size="13" text-anchor="middle" fill="#1f2933">tener razón</text>
+<line x1="378" y1="192" x2="378" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="378" cy="256" r="8" fill="#1f2933"/>
+<text x="378" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Preguntas</text>
+<rect x="310" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="378" y="356" font-size="12" text-anchor="middle" fill="#1f2933">Mismas preguntas</text><text x="378" y="376" font-size="12" text-anchor="middle" fill="#1f2933">y repreguntas</text>
+<line x1="378" y1="318" x2="378" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="453" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="521" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Severidad,</text><text x="521" y="134" font-size="13" text-anchor="middle" fill="#1f2933">lenidad,</text><text x="521" y="156" font-size="13" text-anchor="middle" fill="#1f2933">tendencia central</text>
+<line x1="521" y1="192" x2="521" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="521" cy="256" r="8" fill="#1f2933"/>
+<text x="521" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Puntuar</text>
+<rect x="453" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="521" y="356" font-size="12" text-anchor="middle" fill="#1f2933">Anclas y práctica</text><text x="521" y="376" font-size="12" text-anchor="middle" fill="#1f2933">con casos</text>
+<line x1="521" y1="318" x2="521" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="596" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="664" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Memoria y orden:</text><text x="664" y="134" font-size="13" text-anchor="middle" fill="#1f2933">se borra</text><text x="664" y="156" font-size="13" text-anchor="middle" fill="#1f2933">el medio</text>
+<line x1="664" y1="192" x2="664" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="664" cy="256" r="8" fill="#1f2933"/>
+<text x="664" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Cierre del día</text>
+<rect x="596" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="664" y="356" font-size="12" text-anchor="middle" fill="#1f2933">Anotar tras cada</text><text x="664" y="376" font-size="12" text-anchor="middle" fill="#1f2933">respuesta</text>
+<line x1="664" y1="318" x2="664" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="739" y="80" width="136" height="112" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="807" y="112" font-size="13" text-anchor="middle" fill="#1f2933">Juicio global:</text><text x="807" y="134" font-size="13" text-anchor="middle" fill="#1f2933">«en conjunto me</text><text x="807" y="156" font-size="13" text-anchor="middle" fill="#1f2933">convence más»</text>
+<line x1="807" y1="192" x2="807" y2="247" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<circle cx="807" cy="256" r="8" fill="#1f2933"/>
+<text x="807" y="286" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Comité</text>
+<rect x="739" y="320" width="136" height="84" rx="8" fill="#e6f4ea" stroke="#2f855a" stroke-width="1.5"/>
+<text x="807" y="356" font-size="12" text-anchor="middle" fill="#1f2933">Regla de</text><text x="807" y="376" font-size="12" text-anchor="middle" fill="#1f2933">combinación</text>
+<line x1="807" y1="318" x2="807" y2="296" stroke="#52606d" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="24" y="424" width="852" height="50" rx="8" fill="#f1f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<text x="40" y="454" font-size="13" text-anchor="start" fill="#1f2933">Ninguna medida deja la entrevista libre de sesgos: reduce oportunidades de error y deja registro para revisarlas.</text>
+</svg>

@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>El seguimiento como ciclo de aprendizaje</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">El seguimiento como ciclo de aprendizaje</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Conversación</text><text x="440" y="128.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Preguntar el plazo</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Seguimiento</text><text x="690" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Agradecer y consultar a tiempo</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Resultado</text><text x="440" y="368.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Responder y pedir un dato concreto</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Ajuste</text><text x="190" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Anotar y practicar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Calendario de hitos del proceso con el mensaje de cada estado</title><desc>Línea de tiempo desde la postulación al cierre con los avisos de la organización arriba y los mensajes de la persona abajo.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="420" fill="#ffffff"/><text x="450" y="34" font-size="19" font-weight="700" fill="#1f2328" text-anchor="middle">Un mensaje para cada estado del proceso</text>
+<text x="30" y="66" font-size="13" fill="#0b5cad" text-anchor="start" font-weight="700">Envía la organización</text>
+<text x="30" y="372" font-size="13" fill="#1a7f5a" text-anchor="start" font-weight="700">Envía la persona (Rocío, ficticia)</text>
+<path d="M30 214H875" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="100" cy="214" r="9" fill="#1f2328"/>
+<text x="100" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Postula</text>
+<rect x="36" y="90" width="128" height="62" rx="8" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="100" y="115" font-size="12" fill="#1f2328" text-anchor="middle">«Recibimos tu</text>
+<text x="100" y="134" font-size="12" fill="#1f2328" text-anchor="middle">postulación»</text>
+<path d="M100 152V179" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="245" cy="214" r="9" fill="#1f2328"/>
+<text x="245" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Entrevista</text>
+<rect x="181" y="90" width="128" height="62" rx="8" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="245" y="115" font-size="12" fill="#1f2328" text-anchor="middle">«Respondemos la</text>
+<text x="245" y="134" font-size="12" fill="#1f2328" text-anchor="middle">semana del 12»</text>
+<path d="M245 152V179" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="390" cy="214" r="9" fill="#1f2328"/>
+<text x="390" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Día siguiente</text>
+<rect x="326" y="262" width="128" height="62" rx="8" fill="#e6f4ee" stroke="#1a7f5a" stroke-width="1.5" />
+<text x="390" y="287" font-size="12" fill="#1f2328" text-anchor="middle">«Gracias; puedo</text>
+<text x="390" y="306" font-size="12" fill="#1f2328" text-anchor="middle">ampliar el ejemplo»</text>
+<path d="M390 262V226" fill="none" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="535" cy="214" r="9" fill="#1f2328"/>
+<text x="535" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Vence el plazo</text>
+<rect x="471" y="90" width="128" height="62" rx="8" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="535" y="115" font-size="12" fill="#1f2328" text-anchor="middle">si habrá atraso:</text>
+<text x="535" y="134" font-size="12" fill="#1f2328" text-anchor="middle">avisar antes</text>
+<path d="M535 152V179" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#a)"/>
+<rect x="471" y="262" width="128" height="62" rx="8" fill="#e6f4ee" stroke="#1a7f5a" stroke-width="1.5" />
+<text x="535" y="287" font-size="12" fill="#1f2328" text-anchor="middle">«¿Hay novedades</text>
+<text x="535" y="306" font-size="12" fill="#1f2328" text-anchor="middle">o nueva fecha?»</text>
+<path d="M535 262V226" fill="none" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="680" cy="214" r="9" fill="#1f2328"/>
+<text x="680" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Resultado</text>
+<rect x="616" y="90" width="128" height="62" rx="8" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="680" y="115" font-size="12" fill="#1f2328" text-anchor="middle">«No continuarás»</text>
+<text x="680" y="134" font-size="12" fill="#1f2328" text-anchor="middle">y un comentario</text>
+<path d="M680 152V179" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#a)"/>
+<rect x="616" y="262" width="128" height="62" rx="8" fill="#e6f4ee" stroke="#1a7f5a" stroke-width="1.5" />
+<text x="680" y="287" font-size="12" fill="#1f2328" text-anchor="middle">«Gracias por</text>
+<text x="680" y="306" font-size="12" fill="#1f2328" text-anchor="middle">avisar»</text>
+<path d="M680 262V226" fill="none" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="815" cy="214" r="9" fill="#1f2328"/>
+<text x="815" y="195" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Cierre</text>
+<rect x="751" y="90" width="128" height="62" rx="8" fill="#e7f0fb" stroke="#0b5cad" stroke-width="1.5" />
+<text x="815" y="115" font-size="12" fill="#1f2328" text-anchor="middle">datos: plazo de</text>
+<text x="815" y="134" font-size="12" fill="#1f2328" text-anchor="middle">conservación</text>
+<path d="M815 152V179" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#a)"/>
+<rect x="751" y="262" width="128" height="62" rx="8" fill="#e6f4ee" stroke="#1a7f5a" stroke-width="1.5" />
+<text x="815" y="287" font-size="12" fill="#1f2328" text-anchor="middle">bitácora y</text>
+<text x="815" y="306" font-size="12" fill="#1f2328" text-anchor="middle">próxima acción</text>
+<path d="M815 262V226" fill="none" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="405" font-size="13" fill="#57606a" text-anchor="middle">Cada estado tiene un mensaje, un responsable y una próxima fecha.</text>
+</svg>

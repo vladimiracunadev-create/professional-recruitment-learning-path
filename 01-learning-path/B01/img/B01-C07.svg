@@ -1,1 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Preselección con regla previa</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="338" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Preselección con regla previa</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Todas las postulaciones</text><text x="720" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Criterios escritos antes de leer</text><rect x="85.0" y="132" width="430.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Excluyentes</text><text x="720" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Sí o no, con motivo registrado</text><rect x="130.0" y="194" width="340.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Puntaje ponderado</text><text x="720" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Misma pauta para todos</text><rect x="175.0" y="256" width="250.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Revisión de rechazos</text><text x="720" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Muestra revisada por otra persona</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Tabla de preselección con criterios, puntajes y motivo de salida</title><desc>Tres candidaturas ficticias: A suma 17 y B 20 puntos; C sale por no demostrar el excluyente SQL.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="900" height="405" fill="#ffffff"/><text x="450" y="34" font-size="19" font-weight="700" fill="#1f2328" text-anchor="middle">Preselección legible por otra persona</text>
+<rect x="30" y="60" width="110" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="85.0" y="93.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Candidatura</text>
+<rect x="140" y="60" width="130" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="205.0" y="84.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Excluyente:</text>
+<text x="205.0" y="101.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">SQL demostrable</text>
+<rect x="270" y="60" width="100" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="320.0" y="84.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Diagnóstico</text>
+<text x="320.0" y="101.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">×3</text>
+<rect x="370" y="60" width="90" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="415.0" y="93.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">SQL ×2</text>
+<rect x="460" y="60" width="100" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="510.0" y="84.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Comunica-</text>
+<text x="510.0" y="101.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">ción ×1</text>
+<rect x="560" y="60" width="80" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="600.0" y="84.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Total</text>
+<text x="600.0" y="101.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">de 24</text>
+<rect x="640" y="60" width="230" height="56" rx="0" fill="#1f2328" stroke="#d0d7de" stroke-width="1.5" />
+<text x="755.0" y="93.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Salida y motivo</text>
+<rect x="30" y="116" width="110" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="85.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">A</text>
+<rect x="140" y="116" width="130" height="56" rx="0" fill="#e6f4ee" stroke="#d0d7de" stroke-width="1.5" />
+<text x="205.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">Cumple</text>
+<rect x="270" y="116" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="320.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">3 → 9</text>
+<rect x="370" y="116" width="90" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="415.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">2 → 4</text>
+<rect x="460" y="116" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="510.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">4 → 4</text>
+<rect x="560" y="116" width="80" height="56" rx="0" fill="#e7f0fb" stroke="#d0d7de" stroke-width="1.5" />
+<text x="600.0" y="149.0" font-size="12" fill="#1f2328" text-anchor="middle">17</text>
+<rect x="640" y="116" width="230" height="56" rx="0" fill="#e6f4ee" stroke="#d0d7de" stroke-width="1.5" />
+<text x="755.0" y="140.5" font-size="12" fill="#1f2328" text-anchor="middle">Avanza si hay cupo:</text>
+<text x="755.0" y="157.5" font-size="12" fill="#1f2328" text-anchor="middle">falta cómo verificó</text>
+<rect x="30" y="172" width="110" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="85.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">B</text>
+<rect x="140" y="172" width="130" height="56" rx="0" fill="#e6f4ee" stroke="#d0d7de" stroke-width="1.5" />
+<text x="205.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">Cumple</text>
+<rect x="270" y="172" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="320.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">4 → 12</text>
+<rect x="370" y="172" width="90" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="415.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">3 → 6</text>
+<rect x="460" y="172" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="510.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">2 → 2</text>
+<rect x="560" y="172" width="80" height="56" rx="0" fill="#e7f0fb" stroke="#d0d7de" stroke-width="1.5" />
+<text x="600.0" y="205.0" font-size="12" fill="#1f2328" text-anchor="middle">20</text>
+<rect x="640" y="172" width="230" height="56" rx="0" fill="#e6f4ee" stroke="#d0d7de" stroke-width="1.5" />
+<text x="755.0" y="196.5" font-size="12" fill="#1f2328" text-anchor="middle">Avanza primero:</text>
+<text x="755.0" y="213.5" font-size="12" fill="#1f2328" text-anchor="middle">causa y comprobación</text>
+<rect x="30" y="228" width="110" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="85.0" y="261.0" font-size="12" fill="#1f2328" text-anchor="middle">C</text>
+<rect x="140" y="228" width="130" height="56" rx="0" fill="#fbe8ef" stroke="#d0d7de" stroke-width="1.5" />
+<text x="205.0" y="252.5" font-size="12" fill="#1f2328" text-anchor="middle">No muestra</text>
+<text x="205.0" y="269.5" font-size="12" fill="#1f2328" text-anchor="middle">evidencia</text>
+<rect x="270" y="228" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="320.0" y="261.0" font-size="12" fill="#1f2328" text-anchor="middle">—</text>
+<rect x="370" y="228" width="90" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="415.0" y="261.0" font-size="12" fill="#1f2328" text-anchor="middle">—</text>
+<rect x="460" y="228" width="100" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="510.0" y="261.0" font-size="12" fill="#1f2328" text-anchor="middle">—</text>
+<rect x="560" y="228" width="80" height="56" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
+<text x="600.0" y="261.0" font-size="12" fill="#1f2328" text-anchor="middle">—</text>
+<rect x="640" y="228" width="230" height="56" rx="0" fill="#fbe8ef" stroke="#d0d7de" stroke-width="1.5" />
+<text x="755.0" y="252.5" font-size="12" fill="#1f2328" text-anchor="middle">Sale en el excluyente:</text>
+<text x="755.0" y="269.5" font-size="12" fill="#1f2328" text-anchor="middle">sin evidencia de SQL</text>
+<path d="M205 330V290" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="205" y="350" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">1. primero el corte</text>
+<path d="M450 330V290" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="350" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">2. después puntos, solo a quien pasó</text>
+<path d="M755 330V290" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="755" y="350" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700">3. motivo escrito siempre</text>
+<text x="450" y="388" font-size="12" fill="#57606a" text-anchor="middle">Datos ficticios. La pauta y los pesos se fijan antes de abrir la primera postulación.</text>
+</svg>

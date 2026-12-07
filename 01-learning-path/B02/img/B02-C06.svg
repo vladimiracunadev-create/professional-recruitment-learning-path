@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Del dato de clima a la mejora</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Del dato de clima a la mejora</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Preguntar</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Definir qué clima se mide y para</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">qué decisión</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Leer</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Mirar nivel, dispersión, respuesta</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">y grupos</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Actuar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Intervenir sobre demandas,</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">recursos y reglas</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Verificar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Informar y volver a medir con el</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">mismo criterio</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Lectura de una encuesta por equipo con tasa de respuesta</title>
+<desc>Dos paneles con tasa de respuesta, distribución de respuestas y promedio. Norte responde 92 por ciento y se concentra en 3; Sur responde 60 por ciento y se divide entre 1 y 5.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="24" y="32" font-size="19" text-anchor="start" fill="#1f2933" font-weight="bold">Leer una encuesta por equipo</text>
+<text x="24" y="54" font-size="13" text-anchor="start" fill="#52606d">Datos ficticios. «En mi equipo puedo avisar un error sin temor» (1 = muy en desacuerdo, 5 = muy de acuerdo)</text>
+<rect x="24" y="72" width="414" height="386" rx="8" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="40" y="98" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Equipo Norte</text>
+<text x="40" y="124" font-size="13" text-anchor="start" fill="#1f2933">Tasa de respuesta: 12 de 13 = 92 %</text>
+<rect x="40" y="134" width="380" height="16" rx="4" fill="#f1f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<rect x="40" y="134" width="351" height="16" rx="4" fill="#e3effa" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="40" y="172" font-size="12" text-anchor="start" fill="#52606d">Sin respuesta: 1 persona</text>
+<text x="79" y="352" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">0</text>
+<text x="79" y="380" font-size="13" text-anchor="middle" fill="#1f2933">1</text>
+<rect x="131" y="342" width="48" height="18" rx="3" fill="#e3effa" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="155" y="334" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">1</text>
+<text x="155" y="380" font-size="13" text-anchor="middle" fill="#1f2933">2</text>
+<rect x="207" y="198" width="48" height="162" rx="3" fill="#e3effa" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="231" y="190" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">9</text>
+<text x="231" y="380" font-size="13" text-anchor="middle" fill="#1f2933">3</text>
+<rect x="283" y="324" width="48" height="36" rx="3" fill="#e3effa" stroke="#2b6cb0" stroke-width="1.5"/>
+<text x="307" y="316" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<text x="307" y="380" font-size="13" text-anchor="middle" fill="#1f2933">4</text>
+<text x="383" y="352" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">0</text>
+<text x="383" y="380" font-size="13" text-anchor="middle" fill="#1f2933">5</text>
+<line x1="40" y1="360" x2="422" y2="360" stroke="#52606d" stroke-width="1.8"/>
+<text x="40" y="412" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Promedio: 3,08</text>
+<text x="40" y="438" font-size="13" text-anchor="start" fill="#1f2933">Favorable (4-5): 17 % · Desfavorable (1-2): 8 %</text>
+<rect x="462" y="72" width="414" height="386" rx="8" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="478" y="98" font-size="15" text-anchor="start" fill="#1f2933" font-weight="bold">Equipo Sur</text>
+<text x="478" y="124" font-size="13" text-anchor="start" fill="#1f2933">Tasa de respuesta: 12 de 20 = 60 %</text>
+<rect x="478" y="134" width="380" height="16" rx="4" fill="#f1f4f6" stroke="#7b8794" stroke-width="1.5"/>
+<rect x="478" y="134" width="228" height="16" rx="4" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<text x="478" y="172" font-size="12" text-anchor="start" fill="#52606d">Sin respuesta: 8 personas</text>
+<rect x="493" y="270" width="48" height="90" rx="3" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<text x="517" y="262" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">5</text>
+<text x="517" y="380" font-size="13" text-anchor="middle" fill="#1f2933">1</text>
+<rect x="569" y="342" width="48" height="18" rx="3" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<text x="593" y="334" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">1</text>
+<text x="593" y="380" font-size="13" text-anchor="middle" fill="#1f2933">2</text>
+<text x="669" y="352" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">0</text>
+<text x="669" y="380" font-size="13" text-anchor="middle" fill="#1f2933">3</text>
+<rect x="721" y="342" width="48" height="18" rx="3" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<text x="745" y="334" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">1</text>
+<text x="745" y="380" font-size="13" text-anchor="middle" fill="#1f2933">4</text>
+<rect x="797" y="270" width="48" height="90" rx="3" fill="#fdf3dc" stroke="#b7791f" stroke-width="1.5"/>
+<text x="821" y="262" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">5</text>
+<text x="821" y="380" font-size="13" text-anchor="middle" fill="#1f2933">5</text>
+<line x1="478" y1="360" x2="860" y2="360" stroke="#52606d" stroke-width="1.8"/>
+<text x="478" y="412" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold">Promedio: 3,00</text>
+<text x="478" y="438" font-size="13" text-anchor="start" fill="#1f2933">Favorable (4-5): 50 % · Desfavorable (1-2): 50 %</text>
+<rect x="24" y="472" width="852" height="52" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+<text x="40" y="494" font-size="13" text-anchor="start" fill="#1f2933">Promedios casi iguales, situaciones distintas: Norte se concentra al centro; Sur está dividido y le faltan 8 voces.</text>
+<text x="40" y="514" font-size="13" text-anchor="start" fill="#1f2933">Es una pregunta para investigar, no un diagnóstico.</text>
+</svg>
