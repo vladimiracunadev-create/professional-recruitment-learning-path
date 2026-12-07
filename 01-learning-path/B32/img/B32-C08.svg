@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Rotación de observadores y participantes: dos rondas de discusión con asignación cruzada, bandeja individual y defensa</title>
+<rect width="900" height="460" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="225" y="30" text-anchor="middle" font-size="16" font-weight="bold">Discusión 1</text>
+<text x="675" y="30" text-anchor="middle" font-size="16" font-weight="bold">Discusión 2</text>
+<line x1="450" y1="20" x2="450" y2="270" stroke="#cbd5e1"/>
+<g stroke="#15803d" fill="#f0fdf4"><circle cx="85" cy="85" r="28"/><circle cx="225" cy="85" r="28"/><circle cx="365" cy="85" r="28"/><circle cx="535" cy="85" r="28"/><circle cx="675" cy="85" r="28"/><circle cx="815" cy="85" r="28"/></g>
+<g stroke="#1d4ed8" fill="#eff6ff"><circle cx="85" cy="225" r="28"/><circle cx="225" cy="225" r="28"/><circle cx="365" cy="225" r="28"/><circle cx="535" cy="225" r="28"/><circle cx="675" cy="225" r="28"/><circle cx="815" cy="225" r="28"/></g>
+<g text-anchor="middle" font-size="14" font-weight="bold"><text x="85" y="90">P4</text><text x="225" y="90">P5</text><text x="365" y="90">P6</text><text x="85" y="230">P1</text><text x="225" y="230">P2</text><text x="365" y="230">P3</text><text x="535" y="90">P1</text><text x="675" y="90">P2</text><text x="815" y="90">P3</text><text x="535" y="230">P5</text><text x="675" y="230">P6</text><text x="815" y="230">P4</text></g>
+<g stroke="#334155" fill="none" marker-end="url(#a)"><path d="M85 113V196"/><path d="M225 113V196"/><path d="M365 113V196"/><path d="M535 113V196"/><path d="M675 113V196"/><path d="M815 113V196"/></g>
+<g font-size="12"><text x="95" y="160">observa</text><text x="545" y="160">observa</text></g>
+<g text-anchor="middle" font-size="13"><text x="225" y="272">abajo: discuten P1, P2 y P3</text><text x="675" y="272">abajo: discuten P4, P5 y P6</text></g>
+<g stroke="#b45309" fill="#fffbeb"><rect x="60" y="320" width="230" height="75" rx="8"/><rect x="335" y="320" width="230" height="75" rx="8"/><rect x="610" y="320" width="230" height="75" rx="8"/></g>
+<g stroke="#334155" fill="none" marker-end="url(#a)"><path d="M290 357H334"/><path d="M565 357H609"/></g>
+<g text-anchor="middle" font-size="13"><text x="175" y="350" font-weight="bold">Bandeja individual</text><text x="175" y="374">todos, 30 minutos</text><text x="450" y="350" font-weight="bold">Defensa cruzada</text><text x="450" y="374">con un dato nuevo</text><text x="725" y="350" font-weight="bold">Revisión común</text><text x="725" y="374">una conducta por rol</text></g>
+<text x="450" y="435" text-anchor="middle" font-size="13">Nadie se observa a sí mismo ni observa a quien lo observó</text>
+</svg>

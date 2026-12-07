@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" font-family="Segoe UI, Arial, sans-serif">
+<title>Aviso ficticio de asistente de administración anotado bloque por bloque</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker></defs>
+<rect width="900" height="590" fill="#fff"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#0f172a">Aviso (ficticio)</text>
+<text x="560" y="30" font-size="15" font-weight="bold" fill="#0f172a">Qué decide quien lee</text>
+<g fill="#f8fafc" stroke="#64748b"><rect x="30" y="45" width="440" height="76" rx="6"/><rect x="30" y="133" width="440" height="76" rx="6"/><rect x="30" y="221" width="440" height="76" rx="6"/><rect x="30" y="309" width="440" height="76" rx="6"/><rect x="30" y="397" width="440" height="76" rx="6"/><rect x="30" y="485" width="440" height="76" rx="6"/></g>
+<g fill="#fffbeb" stroke="#b45309"><rect x="560" y="54" width="310" height="58" rx="6"/><rect x="560" y="142" width="310" height="58" rx="6"/><rect x="560" y="230" width="310" height="58" rx="6"/><rect x="560" y="318" width="310" height="58" rx="6"/><rect x="560" y="406" width="310" height="58" rx="6"/><rect x="560" y="494" width="310" height="58" rx="6"/></g>
+<g font-size="13" fill="#0f172a">
+<text x="46" y="71" font-weight="bold" font-size="15">Asistente de administración</text><text x="46" y="92">Zona centro · presencial, un día remoto</text><text x="46" y="110">Título con el nombre que la gente busca</text>
+<text x="46" y="158" font-weight="bold">Condiciones</text><text x="46" y="178">Rango bruto aprobado · jornada completa</text><text x="46" y="196">Plazo fijo de tres meses</text>
+<text x="46" y="246" font-weight="bold">Harás</text><text x="46" y="266">Agenda de dos jefaturas · compras menores</text><text x="46" y="284">Carpeta mensual · teléfono general</text>
+<text x="46" y="334" font-weight="bold">Necesitas / suma / se enseña</text><text x="46" y="354">Planilla y redacción; haber llevado un registro</text><text x="46" y="372">Sin edad, sexo, foto ni vehículo propio</text>
+<text x="46" y="422" font-weight="bold">Conviene saber</text><text x="46" y="442">A fin de mes se concentran los pedidos</text><text x="46" y="460">El teléfono interrumpe seguido</text>
+<text x="46" y="510" font-weight="bold">Proceso, datos y ajustes</text><text x="46" y="530">Tres etapas con duración y fecha de respuesta</text><text x="46" y="548">Canal para pedir ajustes o borrar datos</text>
+<text x="576" y="79">¿Qué es y dónde?</text><text x="576" y="99">Si no se entiende, no sigue leyendo</text>
+<text x="576" y="167">¿Me conviene?</text><text x="576" y="187">Evita avanzar con condiciones imposibles</text>
+<text x="576" y="255">¿Qué haría cada día?</text><text x="576" y="275">Verbo, objeto y contexto</text>
+<text x="576" y="343">¿Puedo hacerlo?</text><text x="576" y="363">Cada requisito apunta a una tarea</text>
+<text x="576" y="431">¿Cómo es de verdad?</text><text x="576" y="451">Permite retirarse o llegar preparado</text>
+<text x="576" y="519">¿Qué pasa si postulo?</text><text x="576" y="539">Cuánto cuesta en tiempo y datos</text>
+</g>
+<g stroke="#b45309" stroke-width="1.6" marker-end="url(#a)"><path d="M470 83H558"/><path d="M470 171H558"/><path d="M470 259H558"/><path d="M470 347H558"/><path d="M470 435H558"/><path d="M470 523H558"/></g>
+</svg>

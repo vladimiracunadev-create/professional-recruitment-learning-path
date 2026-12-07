@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2933">
+<title>Sensibilidad del orden de mérito de cuatro candidaturas ficticias al peso de la competencia C1</title>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">¿Quién va primero según el peso de C1? (datos ficticios)</text>
+<line x1="90" x2="780" y1="390" y2="390" stroke="#d9dde3"/><text x="80" y="394" text-anchor="end">2.8</text>
+<line x1="90" x2="780" y1="330" y2="330" stroke="#d9dde3"/><text x="80" y="334" text-anchor="end">3.0</text>
+<line x1="90" x2="780" y1="270" y2="270" stroke="#d9dde3"/><text x="80" y="274" text-anchor="end">3.2</text>
+<line x1="90" x2="780" y1="210" y2="210" stroke="#d9dde3"/><text x="80" y="214" text-anchor="end">3.4</text>
+<line x1="90" x2="780" y1="150" y2="150" stroke="#d9dde3"/><text x="80" y="154" text-anchor="end">3.6</text>
+<line x1="90" x2="780" y1="90" y2="90" stroke="#d9dde3"/><text x="80" y="94" text-anchor="end">3.8</text>
+<text x="90" y="462" text-anchor="middle">0 %</text>
+<text x="205" y="462" text-anchor="middle">10 %</text>
+<text x="320" y="462" text-anchor="middle">20 %</text>
+<text x="435" y="462" text-anchor="middle">30 %</text>
+<text x="550" y="462" text-anchor="middle">40 %</text>
+<text x="665" y="462" text-anchor="middle">50 %</text>
+<text x="780" y="462" text-anchor="middle">60 %</text>
+<line x1="234" x2="234" y1="60" y2="440" stroke="#6b7280" stroke-dasharray="5 5"/><text x="234" y="52" text-anchor="middle">cruce 13 %</text>
+<line x1="621" x2="621" y1="60" y2="440" stroke="#6b7280" stroke-dasharray="5 5"/><text x="621" y="52" text-anchor="middle">cruce 46 %</text>
+<line x1="435" x2="435" y1="75" y2="440" stroke="#1f2933" stroke-width="2"/><text x="435" y="70" text-anchor="middle" font-weight="bold">pactado 30 %</text>
+<line x1="90" y1="394.3" x2="780" y2="175.7" stroke="#b03a3a" stroke-width="3"/>
+<text x="790" y="180" fill="#b03a3a" font-weight="bold">P1</text>
+<line x1="90" y1="222.9" x2="780" y2="287.1" stroke="#a66a00" stroke-width="3"/>
+<text x="790" y="291" fill="#a66a00" font-weight="bold">P2</text>
+<line x1="90" y1="137.1" x2="780" y2="252.9" stroke="#2f6690" stroke-width="3"/>
+<text x="790" y="257" fill="#2f6690" font-weight="bold">P3</text>
+<line x1="90" y1="94.3" x2="780" y2="415.7" stroke="#2e7d4f" stroke-width="3"/>
+<text x="790" y="420" fill="#2e7d4f" font-weight="bold">P4</text>
+<text x="435" y="486" text-anchor="middle">Peso de C1 (el resto se reparte en proporción 30 : 25 : 15)</text>
+<text x="450" y="514" text-anchor="middle">Encabeza P4 a la izquierda del primer cruce, P3 entre ambos y P1 a la derecha del segundo.</text></svg>

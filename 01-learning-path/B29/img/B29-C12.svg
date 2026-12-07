@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2933">
+<title>Reunión de integración de un comité: secuencia de pasos y orden de intervención con la jefatura al final</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+<rect width="900" height="580" fill="#ffffff"/>
+<text x="270" y="28" text-anchor="middle" font-size="17" font-weight="bold">Antes y durante la reunión</text>
+<text x="720" y="28" text-anchor="middle" font-size="17" font-weight="bold">Quién habla, en orden</text>
+<g fill="#e8f1fb" stroke="#2f6690">
+<rect x="40" y="50" width="460" height="52" rx="8"/><rect x="40" y="126" width="460" height="52" rx="8"/>
+</g>
+<g fill="#dcefe0" stroke="#2e7d4f">
+<rect x="40" y="202" width="460" height="52" rx="8"/><rect x="40" y="278" width="460" height="52" rx="8"/><rect x="40" y="354" width="460" height="52" rx="8"/><rect x="40" y="430" width="460" height="52" rx="8"/><rect x="40" y="506" width="460" height="52" rx="8"/>
+</g>
+
+<text x="270" y="81" text-anchor="middle">1. Declarar vínculos; decide alguien distinto de quien declara</text>
+<text x="270" y="157" text-anchor="middle">2. Cada persona cierra puntajes y notas por separado</text>
+<text x="270" y="233" text-anchor="middle">3. Revelar a la vez y preparar la tabla de diferencias</text>
+<text x="270" y="309" text-anchor="middle">4. Ronda de datos únicos: «solo yo observé que…»</text>
+<text x="270" y="385" text-anchor="middle">5. Tratar diferencias según su causa; conservar originales</text>
+<text x="270" y="461" text-anchor="middle">6. Aplicar la regla escrita antes: mínimos, total, desempate</text>
+<text x="270" y="537" text-anchor="middle">7. Registrar excepciones y disidencias; firma quien responde</text>
+
+<g stroke="#374151" stroke-width="2" marker-end="url(#a)">
+<line x1="270" y1="102" x2="270" y2="124"/><line x1="270" y1="178" x2="270" y2="200"/><line x1="270" y1="254" x2="270" y2="276"/><line x1="270" y1="330" x2="270" y2="352"/><line x1="270" y1="406" x2="270" y2="428"/><line x1="270" y1="482" x2="270" y2="504"/>
+</g>
+<line x1="500" y1="304" x2="586" y2="304" stroke="#374151" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<g fill="#fdf0d5" stroke="#a66a00">
+<rect x="590" y="60" width="260" height="64" rx="8"/><rect x="590" y="160" width="260" height="64" rx="8"/><rect x="590" y="272" width="260" height="64" rx="8"/><rect x="590" y="372" width="260" height="64" rx="8"/>
+</g>
+
+<text x="720" y="87" font-weight="bold" text-anchor="middle">Facilitación</text><text x="720" y="108" text-anchor="middle">regla y criterios, sin preferencia</text>
+<text x="720" y="187" font-weight="bold" text-anchor="middle">Menor jerarquía o antigüedad</text><text x="720" y="208" text-anchor="middle">evidencia observada</text>
+<text x="720" y="299" font-weight="bold" text-anchor="middle">Resto del comité</text><text x="720" y="320" text-anchor="middle">evidencia que falta</text>
+<text x="720" y="399" font-weight="bold" text-anchor="middle">Jefatura, al final</text><text x="720" y="420" text-anchor="middle">como un evaluador más</text>
+
+<g stroke="#374151" stroke-width="2" marker-end="url(#a)">
+<line x1="720" y1="124" x2="720" y2="158"/><line x1="720" y1="224" x2="720" y2="270"/><line x1="720" y1="336" x2="720" y2="370"/>
+</g>
+<text x="720" y="470" text-anchor="middle" font-size="12">Quien refirió una candidatura</text>
+<text x="720" y="488" text-anchor="middle" font-size="12">no puntúa ni integra</text>
+</svg>

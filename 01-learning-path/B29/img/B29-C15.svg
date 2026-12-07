@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2933">
+<title>Fuentes de evidencia de validez disponibles según el número de casos propios</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Qué puede sostener la afirmación según los casos disponibles</text>
+<line x1="250" y1="66" x2="866" y2="66" stroke="#374151" stroke-width="2" marker-end="url(#m)"/>
+<text x="350" y="56" text-anchor="middle">Pocos (unidades)</text>
+<text x="560" y="56" text-anchor="middle">Decenas</text>
+<text x="770" y="56" text-anchor="middle">Cerca de cien o más</text>
+
+<text x="236" y="106" text-anchor="end" font-weight="bold">Análisis y contenido</text>
+<text x="236" y="166" text-anchor="end" font-weight="bold">Comprobaciones de uso</text>
+<text x="236" y="226" text-anchor="end" font-weight="bold">Investigación acumulada</text>
+<text x="236" y="286" text-anchor="end" font-weight="bold">Transporte o componentes</text>
+<text x="236" y="346" text-anchor="end" font-weight="bold">Seguimiento</text>
+<text x="236" y="406" text-anchor="end" font-weight="bold">Estudio local de criterio</text>
+
+<g stroke="#2e7d4f" fill="#dcefe0">
+<rect x="250" y="82" width="610" height="40" rx="6"/>
+<rect x="250" y="142" width="610" height="40" rx="6"/>
+<rect x="250" y="202" width="610" height="40" rx="6"/>
+</g>
+<rect x="250" y="262" width="610" height="40" rx="6" fill="#fdf0d5" stroke="#a66a00" stroke-dasharray="7 4"/>
+<rect x="250" y="322" width="610" height="40" rx="6" fill="#e8f1fb" stroke="#2f6690"/>
+<rect x="250" y="382" width="190" height="40" rx="6" fill="#fbe0e0" stroke="#b03a3a"/>
+<rect x="450" y="382" width="210" height="40" rx="6" fill="#fdf0d5" stroke="#a66a00"/>
+<rect x="670" y="382" width="190" height="40" rx="6" fill="#dcefe0" stroke="#2e7d4f"/>
+
+<text x="555" y="107" text-anchor="middle">Tareas, juicio de expertos, pilotaje: no depende del número de contratados</text>
+<text x="555" y="167" text-anchor="middle">Acuerdo, protocolo, errores de filtro: hablan del funcionamiento, no predicen</text>
+<text x="555" y="227" text-anchor="middle">Metaanálisis: exige argumentar que nuestro formato y puesto se parecen</text>
+<text x="555" y="287" text-anchor="middle">Solo si existe un estudio sólido sobre un puesto o componente comparable</text>
+<text x="555" y="347" text-anchor="middle">Recoger datos comparables desde hoy, sin concluir antes de tiempo</text>
+<text x="345" y="407" text-anchor="middle">No concluye</text>
+<text x="555" y="407" text-anchor="middle">Intervalos muy anchos</text>
+<text x="765" y="407" text-anchor="middle">Puede informar</text>
+
+<text x="450" y="456" text-anchor="middle">Referencia del cálculo de la clase: unas 85 personas para detectar r = 0,30 (potencia 80 %, supuestos ideales).</text>
+<text x="450" y="482" text-anchor="middle">Los tramos son orientativos; un criterio mal medido o un rango recortado exigen más casos.</text>
+</svg>

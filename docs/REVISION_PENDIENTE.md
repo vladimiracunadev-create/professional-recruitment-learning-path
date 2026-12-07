@@ -94,3 +94,15 @@ Casi todo se leyó mediante una herramienta que resume o solo en el resumen del 
 | B26-C14 | **Revisar antes de usar:** no se pudo leer el Decreto 174 de 2026 sobre revalidación de títulos. |
 | B26-C16, B26-C17 | Decreto 64 en copia antigua; no se leyeron el DL 409, el DL 3.500 ni la Ley 21.735. |
 
+
+## Clases nuevas de B28 a B32 (las normas requieren revisión de abogado)
+
+| Clases | Qué falta confirmar |
+|---|---|
+| B28-C01 a B28-C04 | Normas leídas en resumen; confirmar la redacción del art. 32 y si un perfil de red profesional es fuente accesible al público (Ley 19.628). Los protocolos son propuestas del curso. |
+| B28-C05 a B28-C08 | Convenio 181 leído en copia en inglés, sin verificar ratificación por Chile; art. 183-Ñ y normas ISO sin revisar; el trato de registros sin autorización requiere abogado; estudios leídos solo en resumen. |
+| B29-C03, C04, C08, C09, C12, C15 | Normas de Estados Unidos leídas en resumen; no se revisaron normas chilenas sobre abstención de comisiones (C12) ni sobre cortes y desempates en concursos (C08). |
+| B30-C11 a B30-C14 | Preprints y art. 26 del Reglamento europeo de IA leídos en resumen; confirmar la atribución sobre abuso de la automatización (Parasuraman y Riley, C14); sin normas chilenas sobre identidad o biometría; Local Law 144 sin leer. |
+| B31-C01 a B31-C04 | Los DOI nuevos no se verificaron; la tasa del SIS difiere entre fuentes (1,5 % y 1,79 %, C01); confirmar que no hay periodo de prueba general; C03 (contratos entre cónyuges o parejas) y C04 (fuero) requieren abogado. |
+| B31-C05 a B31-C07 | El método de diagnóstico y la entrevista de salida no tienen fuente que los valide; C07 requiere abogado (otros fueros, seguro de cesantía, negociación colectiva); C06 menciona obligaciones sin leer las normas; revisar solapamiento con B28-C08. |
+| B32-C08, B32-C09 | Dinámicas propuestas por el curso, sin validación empírica. |

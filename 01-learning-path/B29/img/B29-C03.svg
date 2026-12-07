@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2933">
+<title>Matriz de confusión de un filtro ficticio, completada con muestras revisadas de aprobados y rechazados</title>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">Filtro ficticio: 1.200 postulaciones</text>
+<text x="420" y="66" text-anchor="middle" font-weight="bold">Cumple el requisito</text>
+<text x="640" y="66" text-anchor="middle" font-weight="bold">No lo cumple</text>
+<rect x="30" y="80" width="260" height="130" rx="6" fill="#e8f1fb" stroke="#2f6690"/>
+<text x="160" y="115" text-anchor="middle" font-weight="bold">Pasa: 720</text>
+<text x="160" y="145" text-anchor="middle">Muestra revisada: 60</text>
+<text x="160" y="170" text-anchor="middle">9 no cumplían (15 %)</text>
+<rect x="310" y="80" width="220" height="130" fill="#dcefe0" stroke="#2e7d4f"/>
+<text x="420" y="125" text-anchor="middle">Verdadero positivo</text>
+<text x="420" y="165" text-anchor="middle" font-size="26" font-weight="bold">612</text>
+<rect x="530" y="80" width="220" height="130" fill="#fdf0d5" stroke="#a66a00"/>
+<text x="640" y="125" text-anchor="middle">Falso positivo</text>
+<text x="640" y="165" text-anchor="middle" font-size="26" font-weight="bold">108</text>
+<text x="820" y="140" text-anchor="middle" font-size="12">Se suele</text>
+<text x="820" y="158" text-anchor="middle" font-size="12">descubrir luego</text>
+<rect x="30" y="220" width="260" height="130" rx="6" fill="#e8f1fb" stroke="#2f6690"/>
+<text x="160" y="255" text-anchor="middle" font-weight="bold">Rechazado: 480</text>
+<text x="160" y="285" text-anchor="middle">Muestra revisada: 80</text>
+<text x="160" y="310" text-anchor="middle">6 sí cumplían (7,5 %)</text>
+<rect x="310" y="220" width="220" height="130" fill="#fbe0e0" stroke="#b03a3a" stroke-width="3"/>
+<text x="420" y="260" text-anchor="middle">Falso negativo</text>
+<text x="420" y="298" text-anchor="middle" font-size="26" font-weight="bold">36</text>
+<text x="420" y="328" text-anchor="middle" font-size="12">entre 17 y 74 (intervalo)</text>
+<rect x="530" y="220" width="220" height="130" fill="#dcefe0" stroke="#2e7d4f"/>
+<text x="640" y="265" text-anchor="middle">Verdadero negativo</text>
+<text x="640" y="305" text-anchor="middle" font-size="26" font-weight="bold">444</text>
+<text x="820" y="280" text-anchor="middle" font-size="12">Invisible si no</text>
+<text x="820" y="298" text-anchor="middle" font-size="12">se muestrea</text>
+<rect x="30" y="390" width="400" height="100" rx="6" fill="#f4f5f7" stroke="#6b7280"/>
+<text x="230" y="418" text-anchor="middle" font-weight="bold">Sin revisar rechazos</text>
+<text x="230" y="446" text-anchor="middle">Se supone 0 falsos negativos</text>
+<text x="230" y="470" text-anchor="middle">Sensibilidad aparente: 100 %</text>
+<rect x="470" y="390" width="400" height="100" rx="6" fill="#f4f5f7" stroke="#6b7280"/>
+<text x="670" y="418" text-anchor="middle" font-weight="bold">Con ambas muestras</text>
+<text x="670" y="446" text-anchor="middle">Sensibilidad: 612 / 648 = 94,4 %</text>
+<text x="670" y="470" text-anchor="middle">Especificidad: 444 / 552 = 80,4 %</text>
+</svg>

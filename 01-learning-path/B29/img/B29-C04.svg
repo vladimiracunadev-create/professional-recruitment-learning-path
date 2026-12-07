@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2933">
+<title>Métodos de selección dispersos por validez estimada (Sackett y colegas, 2023) y costo ficticio por candidatura</title>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Validez estimada y costo: cada método es un rango, no un punto</text>
+<line x1="90" x2="860" y1="432" y2="432" stroke="#d9dde3"/><text x="82" y="436" text-anchor="end">0.0</text>
+<line x1="90" x2="860" y1="358" y2="358" stroke="#d9dde3"/><text x="82" y="362" text-anchor="end">0.1</text>
+<line x1="90" x2="860" y1="282" y2="282" stroke="#d9dde3"/><text x="82" y="286" text-anchor="end">0.2</text>
+<line x1="90" x2="860" y1="208" y2="208" stroke="#d9dde3"/><text x="82" y="212" text-anchor="end">0.3</text>
+<line x1="90" x2="860" y1="132" y2="132" stroke="#d9dde3"/><text x="82" y="136" text-anchor="end">0.4</text>
+<line x1="90" x2="860" y1="57" y2="57" stroke="#d9dde3"/><text x="82" y="61" text-anchor="end">0.5</text>
+<line x1="90" x2="860" y1="478" y2="478" stroke="#1f2933"/>
+<text x="110" y="498" text-anchor="middle">0 h</text>
+<text x="280" y="498" text-anchor="middle">0,5 h</text>
+<text x="450" y="498" text-anchor="middle">1 h</text>
+<text x="620" y="498" text-anchor="middle">1,5 h</text>
+<text x="790" y="498" text-anchor="middle">2 h</text>
+<text x="475" y="520" text-anchor="middle">Horas de aplicación y puntuación por candidatura (ficticias)</text>
+<text transform="translate(30 270) rotate(-90)" text-anchor="middle">Validez operativa estimada</text>
+<line x1="144" x2="144" y1="132" y2="260" stroke="#2f6690" stroke-width="3"/>
+<line x1="137" x2="151" y1="260" y2="260" stroke="#2f6690" stroke-width="3"/>
+<circle cx="144" cy="132" r="7" fill="#2f6690"/>
+<text x="156" y="136">Conocimiento del trabajo 0.40</text>
+<line x1="365" x2="365" y1="185" y2="275" stroke="#2e7d4f" stroke-width="3"/>
+<line x1="358" x2="372" y1="275" y2="275" stroke="#2e7d4f" stroke-width="3"/>
+<circle cx="365" cy="185" r="7" fill="#2e7d4f"/>
+<text x="377" y="189">Muestra de trabajo 0.33</text>
+<line x1="212" x2="212" y1="200" y2="335" stroke="#7a4fa0" stroke-width="3"/>
+<line x1="205" x2="219" y1="335" y2="335" stroke="#7a4fa0" stroke-width="3"/>
+<circle cx="212" cy="200" r="7" fill="#7a4fa0"/>
+<text x="224" y="198">Capacidad</text><text x="224" y="215">cognitiva 0.31</text>
+<line x1="790" x2="790" y1="215" y2="305" stroke="#a66a00" stroke-width="3"/>
+<line x1="783" x2="797" y1="305" y2="305" stroke="#a66a00" stroke-width="3"/>
+<circle cx="790" cy="215" r="7" fill="#a66a00"/>
+<text x="778" y="219" text-anchor="end">Centro de evaluación 0.29</text>
+<line x1="450" x2="450" y1="290" y2="440" stroke="#b03a3a" stroke-width="3"/>
+<line x1="443" x2="457" y1="440" y2="440" stroke="#b03a3a" stroke-width="3"/>
+<circle cx="450" cy="290" r="7" fill="#b03a3a"/>
+<text x="438" y="294" text-anchor="end">Entrevista no estructurada 0.19</text>
+<line x1="620" x2="620" y1="118" y2="298" stroke="#1f7a8c" stroke-width="3"/>
+<line x1="613" x2="627" y1="298" y2="298" stroke="#1f7a8c" stroke-width="3"/>
+<circle cx="620" cy="118" r="7" fill="#1f7a8c"/>
+<text x="632" y="122">Entrevista estructurada 0.42</text>
+<text x="450" y="546" text-anchor="middle" font-size="12">Punto: media. Barra: hasta el límite inferior de credibilidad 80 %. El eje horizontal es un supuesto ilustrativo.</text></svg>

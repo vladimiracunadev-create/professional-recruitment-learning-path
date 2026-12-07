@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Matriz de cuatro criterios con la evidencia de la selección y de tres tramos de trabajo, y la fecha de decisión antes del vencimiento</title>
+<rect width="900" height="450" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Evidencia acumulada contra los criterios del proceso (ficticio)</text>
+<g font-size="12" font-weight="700" fill="#57606a" text-anchor="middle">
+<text x="105" y="74">Criterio</text><text x="245" y="74">Selección</text><text x="370" y="74">Semanas 1–3</text><text x="495" y="74">Semanas 4–6</text><text x="620" y="74">Semanas 7–9</text><text x="800" y="74">Lectura</text>
+</g>
+<g fill="#f6f8fa" stroke="#d0d7de">
+<rect x="30" y="86" width="150" height="50"/><rect x="30" y="140" width="150" height="50"/><rect x="30" y="194" width="150" height="50"/><rect x="30" y="248" width="150" height="50"/>
+</g>
+<g fill="#ddf4ff" stroke="#d0d7de">
+<rect x="185" y="86" width="120" height="50"/><rect x="185" y="140" width="120" height="50"/><rect x="185" y="194" width="120" height="50"/><rect x="185" y="248" width="120" height="50"/>
+</g>
+<g fill="#fff" stroke="#d0d7de">
+<rect x="310" y="86" width="120" height="50"/><rect x="435" y="86" width="120" height="50"/><rect x="560" y="86" width="120" height="50"/>
+<rect x="310" y="140" width="120" height="50"/><rect x="435" y="140" width="120" height="50"/><rect x="560" y="140" width="120" height="50"/>
+<rect x="435" y="194" width="120" height="50"/><rect x="560" y="194" width="120" height="50"/>
+<rect x="435" y="248" width="120" height="50"/><rect x="560" y="248" width="120" height="50"/>
+</g>
+<g fill="#fff" stroke="#8c959f" stroke-dasharray="4 3">
+<rect x="310" y="194" width="120" height="50"/><rect x="310" y="248" width="120" height="50"/>
+</g>
+<g fill="#dafbe1" stroke="#1a7f5a">
+<rect x="735" y="86" width="135" height="50"/><rect x="735" y="140" width="135" height="50"/><rect x="735" y="248" width="135" height="50"/>
+</g>
+<rect x="735" y="194" width="135" height="50" fill="#fff8c5" stroke="#9a6700"/>
+<g font-size="12" fill="#1f2328" text-anchor="middle">
+<text x="105" y="116">C1 Exactitud *</text><text x="105" y="170">C2 Atención *</text><text x="105" y="224">C3 Problemas</text><text x="105" y="278">C4 Priorización</text>
+<text x="245" y="116">4</text><text x="245" y="170">2,5</text><text x="245" y="224">3</text><text x="245" y="278">3</text>
+<text x="370" y="116">7,5 % error</text><text x="495" y="116">3,1 % error</text><text x="620" y="116">1,1 % error</text>
+<text x="370" y="170">3 rehechas</text><text x="495" y="170">1 rehecha</text><text x="620" y="170">0 rehechas</text>
+<text x="370" y="224">sin casos</text><text x="495" y="224">1 bien</text><text x="620" y="224">1 bien, 1 tarde</text>
+<text x="370" y="278">no observado</text><text x="495" y="278">avisa a veces</text><text x="620" y="278">avisa a diario</text>
+<text x="802" y="116">Logrado</text><text x="802" y="170">Logrado</text><text x="802" y="224">En camino</text><text x="802" y="278">Logrado</text>
+</g>
+<line x1="708" y1="62" x2="708" y2="320" stroke="#cf222e" stroke-width="3"/>
+<text x="708" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#cf222e">Decidir el 15/6 (vence el 30/6)</text>
+<rect x="30" y="360" width="840" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<g font-size="12" fill="#1f2328">
+<text x="46" y="386">* Criterio esencial. Borde punteado: sin información, que no equivale a mal desempeño.</text>
+<text x="46" y="412">Condición registrada: en las semanas 1 a 3 se entregaron 3 de las 6 horas de enseñanza prometidas.</text>
+</g>
+</svg>

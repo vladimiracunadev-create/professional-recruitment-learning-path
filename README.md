@@ -11,7 +11,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
 [![Malla](https://img.shields.io/badge/malla-391%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Desarrolladas](https://img.shields.io/badge/desarrolladas-364-2e8b57?style=for-the-badge)](STATUS.md)
+[![Desarrolladas](https://img.shields.io/badge/desarrolladas-391-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **En construcción.** 364 de 391 clases desarrolladas (1.520.088 palabras); 27 de 32 bloques completos. Las demás tienen tema y objetivo, sin desarrollo todavía.
+> **Completo.** 391 clases desarrolladas, 1.632.821 palabras. Falta la [revisión experta](docs/REVISION_PENDIENTE.md).
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -159,16 +159,16 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B28](01-learning-path/B28/README.md) | Atracción y gestión del reclutamiento | 0 de 8 | decidir qué seleccionar y por qué antes de diseñar |
-| [B29](01-learning-path/B29/README.md) | Diseño de selección | 10 de 16 | diseñar un proceso consistente, equitativo y auditable |
-| [B30](01-learning-path/B30/README.md) | IA y selección | 10 de 14 | usar IA con verificación, privacidad y control humano |
-| [B31](01-learning-path/B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | 0 de 7 | conducir el proceso y responder por él |
+| [B28](01-learning-path/B28/README.md) | Atracción y gestión del reclutamiento | 8 de 8 | decidir qué seleccionar y por qué antes de diseñar |
+| [B29](01-learning-path/B29/README.md) | Diseño de selección | 16 de 16 | diseñar un proceso consistente, equitativo y auditable |
+| [B30](01-learning-path/B30/README.md) | IA y selección | 14 de 14 | usar IA con verificación, privacidad y control humano |
+| [B31](01-learning-path/B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | 7 de 7 | conducir el proceso y responder por él |
 
 ### Etapa 8 · Integrar y mejorar
 
 | Bloque | Tema | Desarrolladas | Foco |
 |---:|---|---:|---|
-| [B32](01-learning-path/B32/README.md) | Simulación y mejora | 11 de 13 | guiones de práctica, rúbricas y plan de mejora |
+| [B32](01-learning-path/B32/README.md) | Simulación y mejora | 13 de 13 | guiones de práctica, rúbricas y plan de mejora |
 
 ➡️ [Abrir el índice plano con las 391 clases](CURRICULUM.md).
 
@@ -324,7 +324,7 @@ La CI comprueba estructura, **no exactitud**.
 | Superficie | Evidencia verificable |
 |---|---|
 | arquitectura | 8 etapas, 32 bloques y 391 identificadores únicos |
-| clases | 364 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
+| clases | 391 de 391 desarrolladas; detalle en [CURRICULUM.md](CURRICULUM.md) |
 | diagramas | un SVG por clase desarrollada |
 | fuentes | [registro](SOURCES.md) y sección por clase |
 | navegación | índice global, índices de bloque y enlaces anterior / siguiente |
@@ -364,7 +364,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 391 clases en 32 bloques (364 ya desarrolladas);
+- 📚 un currículo **secuencial** de 391 clases en 32 bloques (391 ya desarrolladas);
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Arial, Helvetica, sans-serif">
+  <title>Rutas de movimiento interno hacia un puesto, el punto donde entra el favoritismo en cada una y el control que lo reduce</title>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37474f"/></marker></defs>
+  <text x="105" y="30" font-size="14" font-weight="bold" text-anchor="middle" fill="#263238">Ruta</text>
+  <text x="357" y="30" font-size="14" font-weight="bold" text-anchor="middle" fill="#b71c1c">Por dónde entra la preferencia</text>
+  <text x="608" y="30" font-size="14" font-weight="bold" text-anchor="middle" fill="#1b5e20">Control</text>
+  <g fill="#e3f2fd" stroke="#1565c0">
+    <rect x="20" y="48" width="170" height="68" rx="8"/><rect x="20" y="140" width="170" height="68" rx="8"/><rect x="20" y="232" width="170" height="68" rx="8"/><rect x="20" y="324" width="170" height="68" rx="8"/><rect x="20" y="416" width="170" height="68" rx="8"/>
+  </g>
+  <g fill="#ffebee" stroke="#c62828">
+    <rect x="235" y="48" width="245" height="68" rx="8"/><rect x="235" y="140" width="245" height="68" rx="8"/><rect x="235" y="232" width="245" height="68" rx="8"/><rect x="235" y="324" width="245" height="68" rx="8"/><rect x="235" y="416" width="245" height="68" rx="8"/>
+  </g>
+  <g fill="#e8f5e9" stroke="#2e7d32">
+    <rect x="505" y="48" width="205" height="68" rx="8"/><rect x="505" y="140" width="205" height="68" rx="8"/><rect x="505" y="232" width="205" height="68" rx="8"/><rect x="505" y="324" width="205" height="68" rx="8"/><rect x="505" y="416" width="205" height="68" rx="8"/>
+  </g>
+  <rect x="775" y="48" width="105" height="436" rx="10" fill="#fff8e1" stroke="#ef6c00" stroke-width="2"/>
+  <g font-size="13" text-anchor="middle" fill="#212121">
+    <text x="105" y="79" font-weight="bold">Convocatoria</text><text x="105" y="97" font-weight="bold">abierta</text>
+    <text x="105" y="171" font-weight="bold">Asignación</text><text x="105" y="189" font-weight="bold">directa</text>
+    <text x="105" y="263" font-weight="bold">Encargo</text><text x="105" y="281" font-weight="bold">temporal</text>
+    <text x="105" y="355" font-weight="bold">Traslado</text><text x="105" y="373" font-weight="bold">lateral</text>
+    <text x="105" y="447" font-weight="bold">Plan de</text><text x="105" y="465" font-weight="bold">sucesión</text>
+    <text x="357" y="79">Perfil escrito a la medida</text><text x="357" y="97">o plazo que casi nadie alcanza</text>
+    <text x="357" y="171">La jefatura elige a quien</text><text x="357" y="189">conoce, sin comparar</text>
+    <text x="357" y="263">El reemplazo se da a dedo</text><text x="357" y="281">y luego se exige experiencia</text>
+    <text x="357" y="355">Se frena a unos y se</text><text x="357" y="373">facilita la salida a otros</text>
+    <text x="357" y="447">El nombre en la lista</text><text x="357" y="465">se vuelve nombramiento</text>
+    <text x="608" y="79">Pauta fechada antes</text><text x="608" y="97">de recibir postulaciones</text>
+    <text x="608" y="171">Razón registrada y</text><text x="608" y="189">revisada por otra persona</text>
+    <text x="608" y="263">Regla visible para ofrecer</text><text x="608" y="281">reemplazos y fecha de fin</text>
+    <text x="608" y="355">Plazo de entrega igual</text><text x="608" y="373">y reposición acordada</text>
+    <text x="608" y="447">Brechas con fecha y nueva</text><text x="608" y="465">comparación al vacar</text>
+    <text x="827" y="245" font-weight="bold">Puesto</text><text x="827" y="263" font-weight="bold">cubierto</text>
+    <text x="827" y="291" font-size="12">con razón</text><text x="827" y="307" font-size="12">revisable</text>
+  </g>
+  <g stroke="#37474f" stroke-width="1.6" marker-end="url(#a)">
+    <path d="M190 82H234"/><path d="M480 82H504"/><path d="M710 82H774"/>
+    <path d="M190 174H234"/><path d="M480 174H504"/><path d="M710 174H774"/>
+    <path d="M190 266H234"/><path d="M480 266H504"/><path d="M710 266H774"/>
+    <path d="M190 358H234"/><path d="M480 358H504"/><path d="M710 358H774"/>
+    <path d="M190 450H234"/><path d="M480 450H504"/><path d="M710 450H774"/>
+  </g>
+  <text x="450" y="508" font-size="12" text-anchor="middle" fill="#455a64">En todas las rutas: quién pudo saber del puesto y contra qué se comparó a quien llegó.</text>
+</svg>

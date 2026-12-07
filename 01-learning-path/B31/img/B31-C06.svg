@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Tabla de permanencia por cohorte (datos ficticios): las casillas de cohortes que aún no cumplen el plazo quedan sin informar</title>
+<rect width="900" height="450" fill="#ffffff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">Permanencia por cohorte (datos ficticios)</text>
+<g font-size="14" font-weight="bold" text-anchor="middle"><text x="140" y="72">Cohorte de ingreso</text><text x="350" y="72">Ingresos</text><text x="480" y="72">A 3 meses</text><text x="630" y="72">A 6 meses</text><text x="780" y="72">A 12 meses</text></g>
+<g stroke="#334155" fill="#dbeafe"><rect x="410" y="88" width="140" height="48"/><rect x="560" y="88" width="140" height="48"/><rect x="710" y="88" width="140" height="48"/><rect x="410" y="144" width="140" height="48"/><rect x="560" y="144" width="140" height="48"/><rect x="410" y="200" width="140" height="48"/></g>
+<g stroke="#94a3b8" fill="#f1f5f9" stroke-dasharray="6 4"><rect x="710" y="144" width="140" height="48"/><rect x="560" y="200" width="140" height="48"/><rect x="710" y="200" width="140" height="48"/></g>
+<g font-size="14" text-anchor="middle"><text x="140" y="117">Semestre 1</text><text x="140" y="173">Semestre 2</text><text x="140" y="229">Semestre 3</text><text x="350" y="117">4</text><text x="350" y="173">3</text><text x="350" y="229">5</text>
+<text x="480" y="117">4 de 4</text><text x="630" y="117">3 de 4</text><text x="780" y="117">2 de 4</text><text x="480" y="173">2 de 3</text><text x="630" y="173">2 de 3</text><text x="780" y="173">aún no</text><text x="480" y="229">4 de 5</text><text x="630" y="229">aún no</text><text x="780" y="229">aún no</text></g>
+<text x="450" y="280" text-anchor="middle" font-size="13">Casilla punteada: la cohorte no ha podido cumplir ese plazo. No es cero.</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<g stroke="#15803d" fill="#f0fdf4"><rect x="40" y="320" width="230" height="70" rx="8"/><rect x="335" y="320" width="230" height="70" rx="8"/><rect x="630" y="320" width="230" height="70" rx="8"/></g>
+<g stroke="#334155" fill="none" marker-end="url(#a)"><path d="M270 355H334"/><path d="M565 355H629"/></g>
+<g font-size="13" text-anchor="middle"><text x="155" y="350" font-weight="bold">Escuchar</text><text x="155" y="372">salidas y permanencias</text><text x="450" y="350" font-weight="bold">Formular hipótesis</text><text x="450" y="372">y contrastarla con hechos</text><text x="745" y="350" font-weight="bold">Cambiar el diseño</text><text x="745" y="372">aviso, cargo o ingreso</text></g>
+<text x="450" y="425" text-anchor="middle" font-size="13">El efecto se observa en la cohorte siguiente, cuando madura</text>
+</svg>

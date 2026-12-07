@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Secuencia de comunicación de una desvinculación, con los apoyos que acompañan cada momento</title>
+<rect width="900" height="470" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="450" y="30" text-anchor="middle" font-size="17" font-weight="bold">Secuencia de comunicación</text>
+<g stroke="#1d4ed8" fill="#eff6ff"><rect x="20" y="60" width="150" height="100" rx="8"/><rect x="198" y="60" width="150" height="100" rx="8"/><rect x="376" y="60" width="150" height="100" rx="8"/><rect x="554" y="60" width="150" height="100" rx="8"/><rect x="732" y="60" width="150" height="100" rx="8"/></g>
+<g stroke="#334155" fill="none" marker-end="url(#a)"><path d="M170 110H197"/><path d="M348 110H375"/><path d="M526 110H553"/><path d="M704 110H731"/></g>
+<g text-anchor="middle" font-size="14" font-weight="bold"><text x="95" y="90">1. Verificar</text><text x="273" y="90">2. Comunicar</text><text x="451" y="90">3. Informar</text><text x="629" y="90">4. Último día</text><text x="807" y="90">5. Finiquito</text></g>
+<g text-anchor="middle" font-size="12"><text x="95" y="118">causal, fueros,</text><text x="95" y="136">cotizaciones</text><text x="273" y="118">persona afectada,</text><text x="273" y="136">decisión y carta</text><text x="451" y="118">al equipo, sin</text><text x="451" y="136">datos personales</text><text x="629" y="118">traspaso y cierre</text><text x="629" y="136">de accesos</text><text x="807" y="118">10 días hábiles</text><text x="807" y="136">desde separación</text></g>
+<text x="20" y="215" font-size="15" font-weight="bold">Apoyos en cada momento</text>
+<g stroke="#334155" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"><path d="M95 238V162"/><path d="M273 238V162"/><path d="M451 238V162"/><path d="M629 238V162"/><path d="M807 238V162"/></g>
+<g stroke="#15803d" fill="#f0fdf4"><rect x="20" y="240" width="150" height="110" rx="8"/><rect x="198" y="240" width="150" height="110" rx="8"/><rect x="376" y="240" width="150" height="110" rx="8"/><rect x="554" y="240" width="150" height="110" rx="8"/><rect x="732" y="240" width="150" height="110" rx="8"/></g>
+<g text-anchor="middle" font-size="12"><text x="95" y="285">asesoría antes</text><text x="95" y="305">de actuar</text><text x="273" y="275">pausa, tiempo</text><text x="273" y="295">para leer y</text><text x="273" y="315">segunda reunión</text><text x="451" y="285">reparto claro</text><text x="451" y="305">de la carga</text><text x="629" y="275">carta de funciones,</text><text x="629" y="295">referencia y</text><text x="629" y="315">contacto</text><text x="807" y="285">revisión y</text><text x="807" y="305">reserva posible</text></g>
+<rect x="20" y="385" width="862" height="55" rx="8" fill="#fffbeb" stroke="#b45309"/>
+<text x="451" y="408" text-anchor="middle" font-size="13">Con causal del art. 161: aviso con 30 días de anticipación o pago sustitutivo (art. 162).</text>
+<text x="451" y="428" text-anchor="middle" font-size="13">Reclamo judicial: 60 días hábiles desde la separación (art. 168). Verificar el texto vigente.</text>
+</svg>

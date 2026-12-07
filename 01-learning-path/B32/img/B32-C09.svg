@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Arial, sans-serif" fill="#0f172a">
+<title>Circuito de cuatro estaciones de bajo riesgo, cada una con su lista de control y punto crítico</title>
+<rect width="900" height="520" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<g stroke="#1d4ed8" fill="#eff6ff"><rect x="40" y="30" width="300" height="140" rx="10"/><rect x="560" y="30" width="300" height="140" rx="10"/><rect x="560" y="300" width="300" height="140" rx="10"/><rect x="40" y="300" width="300" height="140" rx="10"/></g>
+<g font-size="15" font-weight="bold" text-anchor="middle"><text x="190" y="58">1. Mostrador (6 min)</text><text x="710" y="58">2. Preparación (6 min)</text><text x="710" y="328">3. Explicación (6 min)</text><text x="190" y="328">4. Relevo (6 min)</text></g>
+<g font-size="13"><text x="60" y="88">☐ escucha y pregunta qué faltó</text><text x="60" y="110">☐ dice qué puede y qué consulta</text><text x="60" y="132">☐ acuerda paso y plazo</text><text x="60" y="156" font-weight="bold">Crítico: no promete de más</text>
+<text x="580" y="88">☐ lee las órdenes antes</text><text x="580" y="110">☐ cuenta cada línea</text><text x="580" y="132">☐ repone la mesa</text><text x="580" y="156" font-weight="bold">Crítico: verifica y avisa faltante</text>
+<text x="580" y="358">☐ pregunta qué sabe</text><text x="580" y="380">☐ un paso a la vez</text><text x="580" y="402">☐ pide que lo explique</text><text x="580" y="426" font-weight="bold">Crítico: el aprendiz lo hace</text>
+<text x="60" y="358">☐ pendientes con hora</text><text x="60" y="380">☐ separa dato y supuesto</text><text x="60" y="402">☐ pide repetir lo clave</text><text x="60" y="426" font-weight="bold">Crítico: menciona lo abierto</text></g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M340 100H558"/><path d="M710 170V298"/><path d="M560 370H342"/><path d="M190 300V172"/></g>
+<rect x="320" y="190" width="260" height="90" rx="10" fill="#fffbeb" stroke="#b45309"/>
+<g text-anchor="middle" font-size="13"><text x="450" y="216" font-weight="bold">Seguridad de la sesión</text><text x="450" y="240">sin carga, corte, calor ni energía</text><text x="450" y="262">cualquiera puede decir "alto"</text></g>
+<text x="450" y="490" text-anchor="middle" font-size="13">Entre estaciones: 2 minutos para anotar y reponer. Al final: una conducta por persona</text>
+</svg>

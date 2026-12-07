@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Arial, Helvetica, sans-serif">
+  <title>Cinco indicadores de reclutamiento con lo que va arriba, el denominador y la trampa de cada uno</title>
+  <rect width="900" height="560" fill="#ffffff"/>
+  <g font-size="14" font-weight="bold" text-anchor="middle" fill="#263238">
+    <text x="90" y="30">Indicador</text><text x="360" y="30">Arriba / abajo</text><text x="715" y="30">Trampa en el denominador</text>
+  </g>
+  <g fill="#e3f2fd" stroke="#1565c0">
+    <rect x="20" y="46" width="140" height="82" rx="8"/><rect x="20" y="146" width="140" height="82" rx="8"/><rect x="20" y="246" width="140" height="82" rx="8"/><rect x="20" y="346" width="140" height="82" rx="8"/><rect x="20" y="446" width="140" height="82" rx="8"/>
+  </g>
+  <g fill="#f5f5f5" stroke="#546e7a">
+    <rect x="180" y="46" width="360" height="82" rx="8"/><rect x="180" y="146" width="360" height="82" rx="8"/><rect x="180" y="246" width="360" height="82" rx="8"/><rect x="180" y="346" width="360" height="82" rx="8"/><rect x="180" y="446" width="360" height="82" rx="8"/>
+  </g>
+  <g fill="#ffebee" stroke="#c62828">
+    <rect x="550" y="46" width="330" height="82" rx="8"/><rect x="550" y="146" width="330" height="82" rx="8"/><rect x="550" y="246" width="330" height="82" rx="8"/><rect x="550" y="346" width="330" height="82" rx="8"/><rect x="550" y="446" width="330" height="82" rx="8"/>
+  </g>
+  <g stroke="#546e7a" stroke-width="1.5">
+    <path d="M200 87H520"/><path d="M200 187H520"/><path d="M200 287H520"/><path d="M200 387H520"/><path d="M200 487H520"/>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#212121">
+    <text x="90" y="92" font-weight="bold">Plazo</text>
+    <text x="90" y="192" font-weight="bold">Costo</text>
+    <text x="90" y="292" font-weight="bold">Fuente</text>
+    <text x="90" y="392" font-weight="bold">Aceptación</text>
+    <text x="90" y="484" font-weight="bold">Calidad de</text><text x="90" y="502" font-weight="bold">contratación</text>
+    <text x="360" y="74">Días entre aprobación y aceptación</text><text x="360" y="110">Búsquedas cerradas (mediana) + abiertas aparte</text>
+    <text x="360" y="174">Pagos externos + horas internas</text><text x="360" y="210">Ingresos del periodo</text>
+    <text x="360" y="274">Candidaturas que cumplen lo indispensable</text><text x="360" y="310">Todas las candidaturas de esa fuente</text>
+    <text x="360" y="374">Ofertas aceptadas</text><text x="360" y="410">Aceptadas + rechazadas (pendientes aparte)</text>
+    <text x="360" y="474">Resultado contra hitos fijados antes</text><text x="360" y="510">Ingresos con la ventana cumplida y evaluados</text>
+    <text x="715" y="82">Las abiertas desaparecen y el</text><text x="715" y="100">puesto más difícil no cuenta</text>
+    <text x="715" y="182">Se omiten búsquedas fallidas</text><text x="715" y="200">y el tiempo de las jefaturas</text>
+    <text x="715" y="282">Pocos casos, puestos distintos</text><text x="715" y="300">o doble atribución</text>
+    <text x="715" y="382">Los rechazos ocurren antes de</text><text x="715" y="400">ofertar y no se registran</text>
+    <text x="715" y="482">Solo se evalúa a quienes siguen;</text><text x="715" y="500">a quienes se descartó no se ve</text>
+  </g>
+</svg>

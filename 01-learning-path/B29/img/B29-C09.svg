@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1f2933">
+<title>Recorrido de una solicitud de ajuste con información mínima: cada rol recibe solo lo que necesita</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker></defs>
+<rect width="900" height="540" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold">Cada flecha lleva menos que la anterior</text>
+<rect x="30" y="60" width="230" height="150" rx="8" fill="#e8f1fb" stroke="#2f6690"/>
+<text x="145" y="86" text-anchor="middle" font-weight="bold">Persona que postula</text>
+<text x="145" y="114" text-anchor="middle">1. Etapa</text>
+<text x="145" y="136" text-anchor="middle">2. Parte del formato que impide</text>
+<text x="145" y="158" text-anchor="middle">3. Apoyo que ayudaría</text>
+<text x="145" y="180" text-anchor="middle">4. Cómo responderle</text>
+<line x1="260" y1="135" x2="346" y2="135" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+<rect x="350" y="75" width="220" height="120" rx="8" fill="#dcefe0" stroke="#2e7d4f"/>
+<text x="460" y="102" text-anchor="middle" font-weight="bold">Coordinación de ajustes</text>
+<text x="460" y="130" text-anchor="middle">Barrera y apoyo</text>
+<text x="460" y="152" text-anchor="middle">Decide, responde, prueba</text>
+<text x="460" y="174" text-anchor="middle">Respaldo solo si hace falta</text>
+<rect x="640" y="75" width="230" height="120" rx="8" fill="#f4f5f7" stroke="#6b7280" stroke-dasharray="6 4"/>
+<text x="755" y="102" text-anchor="middle" font-weight="bold">No se pide</text>
+<text x="755" y="130" text-anchor="middle">Diagnóstico ni historia clínica</text>
+<text x="755" y="152" text-anchor="middle">Tratamiento</text>
+<text x="755" y="174" text-anchor="middle">Necesidades futuras del puesto</text>
+<line x1="400" y1="195" x2="190" y2="286" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+<line x1="460" y1="195" x2="460" y2="286" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+<line x1="520" y1="195" x2="730" y2="286" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+<rect x="60" y="290" width="240" height="90" rx="8" fill="#fdf0d5" stroke="#a66a00"/>
+<text x="180" y="318" text-anchor="middle" font-weight="bold">Quien aplica la etapa</text>
+<text x="180" y="344" text-anchor="middle">Sala, material, tiempo, apoyo</text>
+<text x="180" y="364" text-anchor="middle">Sin motivo</text>
+<rect x="340" y="290" width="240" height="90" rx="8" fill="#fdf0d5" stroke="#a66a00"/>
+<text x="460" y="318" text-anchor="middle" font-weight="bold">Quien puntúa</text>
+<text x="460" y="344" text-anchor="middle">Qué no penalizar</text>
+<text x="460" y="364" text-anchor="middle">y qué ancla usar</text>
+<rect x="620" y="290" width="240" height="90" rx="8" fill="#fbe0e0" stroke="#b03a3a"/>
+<text x="740" y="318" text-anchor="middle" font-weight="bold">Quien decide contratar</text>
+<text x="740" y="344" text-anchor="middle">Nada sobre la solicitud</text>
+<text x="740" y="364" text-anchor="middle">Solo resultados por criterio</text>
+<line x1="460" y1="380" x2="460" y2="426" stroke="#374151" stroke-width="2" marker-end="url(#f)"/>
+<rect x="200" y="430" width="520" height="86" rx="8" fill="#e8f1fb" stroke="#2f6690"/>
+<text x="460" y="458" text-anchor="middle" font-weight="bold">Registro separado del expediente de evaluación</text>
+<text x="460" y="482" text-anchor="middle">Código propio, acceso por rol, fecha de borrado</text>
+<text x="460" y="502" text-anchor="middle">Lo que se repite pasa a ser opción general del diseño</text>
+</svg>

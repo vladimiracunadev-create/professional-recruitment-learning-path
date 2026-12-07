@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Semana de selección con un presupuesto de 14 horas repartidas por día</title>
+<rect width="900" height="470" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">Una semana, 14 horas</text>
+<text x="450" y="54" text-anchor="middle" font-size="12" fill="#57606a">La altura de cada bloque es proporcional a las horas (28 px = 1 hora)</text>
+<line x1="40" y1="330" x2="860" y2="330" stroke="#57606a" stroke-width="1.5"/>
+<g font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">
+<text x="120" y="352">Lunes</text><text x="285" y="352">Martes</text><text x="450" y="352">Miércoles</text><text x="615" y="352">Jueves</text><text x="780" y="352">Viernes</text>
+</g>
+<rect x="50" y="274" width="140" height="56" fill="#ddf4ff" stroke="#1f6feb"/>
+<rect x="50" y="232" width="140" height="42" fill="#b6e3ff" stroke="#1f6feb"/>
+<rect x="50" y="197" width="140" height="35" fill="#80ccff" stroke="#1f6feb"/>
+<rect x="215" y="304" width="140" height="26" fill="#fff" stroke="#8c959f" stroke-dasharray="4 3"/>
+<rect x="380" y="260" width="140" height="70" fill="#fbefff" stroke="#6e40c9"/>
+<rect x="545" y="295" width="140" height="35" fill="#dafbe1" stroke="#1a7f5a"/>
+<rect x="710" y="246" width="140" height="84" fill="#fff8c5" stroke="#9a6700"/>
+<rect x="710" y="218" width="140" height="28" fill="#ffefc6" stroke="#9a6700"/>
+<rect x="710" y="176" width="140" height="42" fill="#fae17d" stroke="#9a6700"/>
+<g font-size="12" fill="#1f2328" text-anchor="middle">
+<text x="120" y="306">Criterios 2,0</text>
+<text x="120" y="257">Aviso 1,5</text>
+<text x="120" y="219">Prueba y pauta 1,25</text>
+<text x="285" y="321">Aviso abierto 0</text>
+<text x="450" y="299">Filtro 2,5</text>
+<text x="615" y="317">Puntuar 1,25</text>
+<text x="780" y="292">Entrevistas 3,0</text>
+<text x="780" y="236">Referencias 1,0</text>
+<text x="780" y="201">Decidir y avisar 1,5</text>
+</g>
+<g font-size="12" font-weight="700" fill="#57606a" text-anchor="middle">
+<text x="120" y="374">4,75 h</text><text x="285" y="374">0 h</text><text x="450" y="374">2,5 h</text><text x="615" y="374">1,25 h</text><text x="780" y="374">5,5 h</text>
+</g>
+<rect x="40" y="396" width="820" height="58" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="450" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Personas por etapa: 30 postulan → 5 hacen la prueba → 3 conversan → 1 recibe propuesta</text>
+<text x="450" y="442" text-anchor="middle" font-size="12" fill="#1f2328">El calendario puede alargarse; la pauta y la regla de decisión no se recortan.</text>
+</svg>

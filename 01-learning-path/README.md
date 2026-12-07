@@ -63,13 +63,13 @@
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B28](B28/README.md) | Atracción y gestión del reclutamiento | 🚧 itinerario |
-| [B29](B29/README.md) | Diseño de selección | 🟡 parcial |
-| [B30](B30/README.md) | IA y selección | 🟡 parcial |
-| [B31](B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | 🚧 itinerario |
+| [B28](B28/README.md) | Atracción y gestión del reclutamiento | ✅ desarrollado |
+| [B29](B29/README.md) | Diseño de selección | ✅ desarrollado |
+| [B30](B30/README.md) | IA y selección | ✅ desarrollado |
+| [B31](B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | ✅ desarrollado |
 
 ## Etapa 8 · Integrar y mejorar
 
 | Bloque | Tema | Estado |
 |---|---|---|
-| [B32](B32/README.md) | Simulación y mejora | 🟡 parcial |
+| [B32](B32/README.md) | Simulación y mejora | ✅ desarrollado |
