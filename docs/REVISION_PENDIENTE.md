@@ -118,3 +118,7 @@ Diagramas propios, 16 ampliaciones, consignas y citas. Las ampliaciones son reco
 ## Mejoras de la etapa 3 (B08 a B12)
 
 Diagramas propios, 25 ampliaciones y consignas. Las ampliaciones son recomendaciones del curso, sin fuente nueva; las normas no se volvieron a verificar en su texto oficial. Pendiente de una pasada de coherencia: algunos «Requisitos» no coinciden con las dependencias de la malla (por ejemplo B11-C04, B12-C04 y B12-C06) y varios títulos difieren de la malla en B08, B09 y B12.
+
+## Mejoras de la etapa 4 (B13 a B17)
+
+Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliaciones van como propuestas del curso; las novedades sobre SQLite en B15-C02 se comprobaron ejecutando código o se escribieron sin releer la documentación; diferencias en diferencias y regresión a la media (B15-C03) no tienen fuente. B13-C19 cita artículos del Código del Trabajo sin relectura del texto oficial.

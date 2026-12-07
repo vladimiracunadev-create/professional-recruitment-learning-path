@@ -1,1 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Diseño de un assessment center</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Diseño de un assessment center</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Trabajo</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Tareas y dimensiones</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">justificadas</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Ejercicios</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Simulaciones con</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">varias oportunidades</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Observación</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Varios evaluadores</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">registran conductas</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Integración</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Regla acordada para</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">combinar evidencia</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Devolución</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Informe acotado,</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">plazo y resguardo</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Matriz de ejercicios por dimensiones con las notas de dos observadores</title>
+<desc>Tres dimensiones cruzadas con bandeja, juego de roles y presentación de caso para una candidatura ficticia. Priorización 4 y 4 en bandeja, 3 y 3 en caso; corrección 4 y 2 solo en juego de roles; comunicación observada en los tres. Totales por dimensión 3,5; 3 acordado y 3,83.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">Cada celda es una oportunidad de observar, con dos registros independientes</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Candidatura A, datos ficticios</text>
+<rect x="30" y="76" width="200" height="42" rx="6" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="130.0" y="102" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Dimensión (peso)</text>
+<rect x="234" y="76" width="160" height="42" rx="6" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="314.0" y="102" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Bandeja</text>
+<rect x="398" y="76" width="160" height="42" rx="6" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="478.0" y="102" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Juego de roles</text>
+<rect x="562" y="76" width="160" height="42" rx="6" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="642.0" y="102" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Caso</text>
+<rect x="726" y="76" width="144" height="42" rx="6" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="798.0" y="102" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Por dimensión</text>
+<rect x="30" y="126" width="200" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="44" y="160" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Priorización</text>
+<text x="44" y="182" font-size="12" fill="#57606a" text-anchor="start">40 %</text>
+<rect x="234" y="126" width="160" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="248" y="136" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="155" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="278" y="182" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">4</text>
+<rect x="320" y="136" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="350" y="155" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="350" y="182" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">4</text>
+<rect x="398" y="126" width="160" height="76" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="478" y="170" font-size="12" fill="#57606a" text-anchor="middle">no se observa</text>
+<rect x="562" y="126" width="160" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="576" y="136" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="606" y="155" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="606" y="182" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">3</text>
+<rect x="648" y="136" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="678" y="155" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="678" y="182" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">3</text>
+<rect x="726" y="126" width="144" height="76" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="798" y="170" font-size="22" fill="#1a7f5a" text-anchor="middle" font-weight="700">3,5</text>
+<rect x="30" y="210" width="200" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="44" y="244" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Corrección</text>
+<text x="44" y="266" font-size="12" fill="#57606a" text-anchor="start">35 % · mínimo 3</text>
+<rect x="234" y="210" width="160" height="76" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="314" y="254" font-size="12" fill="#57606a" text-anchor="middle">no se observa</text>
+<rect x="398" y="210" width="160" height="76" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<rect x="412" y="220" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="442" y="239" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="442" y="266" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">4</text>
+<rect x="484" y="220" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="514" y="239" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="514" y="266" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">2</text>
+<rect x="562" y="210" width="160" height="76" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="642" y="254" font-size="12" fill="#57606a" text-anchor="middle">no se observa</text>
+<rect x="726" y="210" width="144" height="76" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="798" y="254" font-size="22" fill="#1a7f5a" text-anchor="middle" font-weight="700">3</text>
+<text x="798" y="274" font-size="12" fill="#1a7f5a" text-anchor="middle">acordado</text>
+<rect x="30" y="294" width="200" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="44" y="328" font-size="15" fill="#1f2328" text-anchor="start" font-weight="700">Comunicación</text>
+<text x="44" y="350" font-size="12" fill="#57606a" text-anchor="start">25 %</text>
+<rect x="234" y="294" width="160" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="248" y="304" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="323" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="278" y="350" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">4</text>
+<rect x="320" y="304" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="350" y="323" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="350" y="350" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">4</text>
+<rect x="398" y="294" width="160" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="412" y="304" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="442" y="323" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="442" y="350" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">3</text>
+<rect x="484" y="304" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="514" y="323" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="514" y="350" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">3</text>
+<rect x="562" y="294" width="160" height="76" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="576" y="304" width="60" height="56" rx="6" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="606" y="323" font-size="12" fill="#1f6feb" text-anchor="middle">Obs. 1</text>
+<text x="606" y="350" font-size="20" fill="#1f6feb" text-anchor="middle" font-weight="700">5</text>
+<rect x="648" y="304" width="60" height="56" rx="6" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="678" y="323" font-size="12" fill="#6e40c9" text-anchor="middle">Obs. 2</text>
+<text x="678" y="350" font-size="20" fill="#6e40c9" text-anchor="middle" font-weight="700">4</text>
+<rect x="726" y="294" width="144" height="76" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="798" y="338" font-size="22" fill="#1a7f5a" text-anchor="middle" font-weight="700">3,83</text>
+<rect x="30" y="392" width="410" height="92" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<text x="46" y="416" font-size="13" fill="#1f2328" text-anchor="start">Corrección: una sola oportunidad y 4 frente a 2.</text>
+<text x="46" y="435" font-size="13" fill="#1f2328" text-anchor="start">No se promedia a ciegas: se vuelve a los registros</text>
+<text x="46" y="454" font-size="13" fill="#1f2328" text-anchor="start">y a la definición; faltó acordar seguimiento.</text>
+<text x="46" y="473" font-size="13" fill="#1f2328" text-anchor="start">El informe declara que se observó una vez.</text>
+<rect x="460" y="392" width="410" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="476" y="416" font-size="13" fill="#1f2328" text-anchor="start">Total ponderado con la regla fijada antes:</text>
+<text x="476" y="437" font-size="13" fill="#1f2328" text-anchor="start">3,5 × 0,40 + 3 × 0,35 + 3,83 × 0,25 ≈ 3,41</text>
+<text x="476" y="458" font-size="13" fill="#1f2328" text-anchor="start">Cumple el mínimo justo en el límite.</text>
+</svg>

@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Puente hacia una decisión</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Puente hacia una decisión</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Audiencia</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Quién escucha y qué sabe</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">ya</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decisión</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué debe elegir y para</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">cuándo</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Consecuencia</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Impacto con unidades e</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">incertidumbre</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pedido</text><text x="765.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Opciones, recomendación y</text><text x="765.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">verificación</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 365" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Tabla de opciones técnicas con costo, riesgo y decisor</title>
+<desc>Tres opciones para un lanzamiento: completo, sin pago en línea (recomendada) o pospuesto, cada una con su costo, riesgo y quién decide.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4235a"/></marker><marker id="v" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f5a"/></marker><marker id="n" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b35900"/></marker><marker id="m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6e40c9"/></marker></defs>
+<rect width="900" height="365" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="17" fill="#1f2328" font-weight="700">Del compromiso técnico a la decisión (caso ficticio: lanzar reservas)</text>
+<rect x="20" y="52" width="210" height="34" rx="0" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="125.0" y="74" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Opción técnica</text>
+<rect x="230" y="52" width="220" height="34" rx="0" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="340.0" y="74" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Costo</text>
+<rect x="450" y="52" width="250" height="34" rx="0" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="575.0" y="74" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Riesgo</text>
+<rect x="700" y="52" width="180" height="34" rx="0" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="790.0" y="74" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Quién decide</text>
+<rect x="20" y="86" width="210" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="125.0" y="114" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Lanzar completo</text>
+<text x="125.0" y="134" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">el viernes</text>
+<rect x="230" y="86" width="220" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="340.0" y="114" text-anchor="middle" font-size="13" fill="#1f2328">Sin retraso;</text>
+<text x="340.0" y="134" text-anchor="middle" font-size="13" fill="#1f2328">conciliar pagos a mano</text>
+<rect x="450" y="86" width="250" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="575.0" y="114" text-anchor="middle" font-size="13" fill="#1f2328">Cobros a medias que hoy</text>
+<text x="575.0" y="134" text-anchor="middle" font-size="13" fill="#1f2328">no sabemos identificar</text>
+<rect x="700" y="86" width="180" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="790.0" y="114" text-anchor="middle" font-size="13" fill="#1f2328">Gerencia, con</text>
+<text x="790.0" y="134" text-anchor="middle" font-size="13" fill="#1f2328">el riesgo escrito</text>
+<rect x="20" y="152" width="210" height="66" rx="0" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="125.0" y="180" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Lanzar sin pago en línea</text>
+<text x="125.0" y="200" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">(recomendada)</text>
+<rect x="230" y="152" width="220" height="66" rx="0" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="340.0" y="180" text-anchor="middle" font-size="13" fill="#1f2328">Una semana cobrando</text>
+<text x="340.0" y="200" text-anchor="middle" font-size="13" fill="#1f2328">en el local</text>
+<rect x="450" y="152" width="250" height="66" rx="0" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="575.0" y="180" text-anchor="middle" font-size="13" fill="#1f2328">Atención más lenta;</text>
+<text x="575.0" y="200" text-anchor="middle" font-size="13" fill="#1f2328">algunas reservas sin pagar</text>
+<rect x="700" y="152" width="180" height="66" rx="0" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="790.0" y="180" text-anchor="middle" font-size="13" fill="#1f2328">Gerencia y jefatura</text>
+<text x="790.0" y="200" text-anchor="middle" font-size="13" fill="#1f2328">de atención</text>
+<rect x="20" y="218" width="210" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="125.0" y="246" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Posponer todo</text>
+<text x="125.0" y="266" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">una semana</text>
+<rect x="230" y="218" width="220" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="340.0" y="246" text-anchor="middle" font-size="13" fill="#1f2328">Una semana sin reservas</text>
+<text x="340.0" y="266" text-anchor="middle" font-size="13" fill="#1f2328">en línea</text>
+<rect x="450" y="218" width="250" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="575.0" y="246" text-anchor="middle" font-size="13" fill="#1f2328">Incumplir lo anunciado</text>
+<text x="575.0" y="266" text-anchor="middle" font-size="13" fill="#1f2328">a clientes</text>
+<rect x="700" y="218" width="180" height="66" rx="0" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="790.0" y="256" text-anchor="middle" font-size="13" fill="#1f2328">Gerencia</text>
+<rect x="20" y="300" width="860" height="52" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="450" y="322" text-anchor="middle" font-size="13" fill="#1f2328">Quien implementa informa costo y riesgo y recomienda; no decide por el negocio.</text>
+<text x="450" y="342" text-anchor="middle" font-size="13" fill="#1f2328">Se pide elección antes del jueves a las 12:00 y se deja constancia.</text>
+</svg>

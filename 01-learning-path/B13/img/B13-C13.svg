@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Construcción de una escala BARS</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="372" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Construcción de una escala BARS</text><rect x="24.0" y="222" width="160.0" height="130" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="104.0" y="252.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Incidentes</text><text x="104.0" y="301.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Conductas reales del</text><text x="104.0" y="318.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">trabajo, sin nombres</text><rect x="192.0" y="184" width="160.0" height="168" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="272.0" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Dimensiones</text><text x="272.0" y="263.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Agrupar y definir</text><text x="272.0" y="280.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">cada una</text><rect x="360.0" y="146" width="160.0" height="206" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="176.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Retraducción</text><text x="440.0" y="225.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Otro grupo reasigna</text><text x="440.0" y="242.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">cada incidente</text><rect x="528.0" y="108" width="160.0" height="244" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="608.0" y="138.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Escalamiento</text><text x="608.0" y="187.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Ubicar niveles y</text><text x="608.0" y="204.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">medir acuerdo</text><rect x="696.0" y="70" width="160.0" height="282" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="776.0" y="100.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Prueba</text><text x="776.0" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Entrenar, usar,</text><text x="776.0" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">revisar y corregir</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Retraducción de incidentes de traspaso de casos hasta quedar como anclas</title>
+<desc>Cinco incidentes ficticios pasan por la asignación de cinco jueces y por la valoración de eficacia. I1 queda como ancla alta e I2 como baja; I3 vuelve por definición incompleta, I5 por dispersión y reescritura, I6 pertenece a otra dimensión. El nivel intermedio requiere nuevos incidentes.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="640" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">De muchos incidentes sobreviven pocas anclas</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Datos ficticios</text>
+<text x="30" y="84" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Incidente aportado</text>
+<text x="325" y="84" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Retraducción (5 jueces)</text>
+<text x="525" y="84" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Eficacia: mediana, rango</text>
+<text x="725" y="84" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Destino</text>
+<rect x="30" y="96" width="260" height="56" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="42" y="119" font-size="14" fill="#1a7f5a" text-anchor="start" font-weight="700">I1</text>
+<text x="42" y="140" font-size="13" fill="#1f2328" text-anchor="start">anota qué se probó y prometió</text>
+<line x1="291" y1="124" x2="321" y2="124" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="323" y="96" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="345" cy="118" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="367" cy="118" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="389" cy="118" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="411" cy="118" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="433" cy="118" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="409" y="143" font-size="12" fill="#1f2328" text-anchor="middle">5 de 5 a "traspasar"</text>
+<line x1="496" y1="124" x2="521" y2="124" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="523" y="96" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="609" y="129" font-size="13" fill="#1f2328" text-anchor="middle">mediana 5 · rango 1</text>
+<line x1="696" y1="124" x2="721" y2="124" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="723" y="96" width="147" height="56" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="796" y="129" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Ancla de nivel 5</text>
+<rect x="30" y="168" width="260" height="56" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="42" y="191" font-size="14" fill="#1a7f5a" text-anchor="start" font-weight="700">I2</text>
+<text x="42" y="212" font-size="13" fill="#1f2328" text-anchor="start">transfiere sin explicar</text>
+<line x1="291" y1="196" x2="321" y2="196" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="323" y="168" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="345" cy="190" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="367" cy="190" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="389" cy="190" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="411" cy="190" r="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="433" cy="190" r="8" fill="#fff" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="409" y="215" font-size="12" fill="#1f2328" text-anchor="middle">4 de 5 a "traspasar"</text>
+<line x1="496" y1="196" x2="521" y2="196" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="523" y="168" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="609" y="201" font-size="13" fill="#1f2328" text-anchor="middle">mediana 1 · rango 1</text>
+<line x1="696" y1="196" x2="721" y2="196" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="723" y="168" width="147" height="56" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="796" y="201" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">Ancla de nivel 1</text>
+<rect x="30" y="240" width="260" height="56" rx="8" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<text x="42" y="263" font-size="14" fill="#b35900" text-anchor="start" font-weight="700">I5</text>
+<text x="42" y="284" font-size="13" fill="#1f2328" text-anchor="start">solo escribe "ver historial"</text>
+<line x1="291" y1="268" x2="321" y2="268" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="323" y="240" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="345" cy="262" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="367" cy="262" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="389" cy="262" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="411" cy="262" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="433" cy="262" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<text x="409" y="287" font-size="12" fill="#1f2328" text-anchor="middle">5 de 5 a "traspasar"</text>
+<line x1="496" y1="268" x2="521" y2="268" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="523" y="240" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="609" y="273" font-size="13" fill="#1f2328" text-anchor="middle">mediana 2 · rango 3</text>
+<line x1="696" y1="268" x2="721" y2="268" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="723" y="240" width="147" height="56" rx="8" fill="#fff3e3" stroke="#b35900" stroke-width="1.5"/>
+<text x="796" y="264" font-size="12" fill="#1f2328" text-anchor="middle">Reescribir con</text>
+<text x="796" y="282" font-size="12" fill="#1f2328" text-anchor="middle">contexto y revalorar</text>
+<rect x="30" y="312" width="260" height="56" rx="8" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<text x="42" y="335" font-size="14" fill="#b35900" text-anchor="start" font-weight="700">I3</text>
+<text x="42" y="356" font-size="13" fill="#1f2328" text-anchor="start">avisa quién llamará y cuándo</text>
+<line x1="291" y1="340" x2="321" y2="340" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="323" y="312" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="345" cy="334" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="367" cy="334" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="389" cy="334" r="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="411" cy="334" r="8" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="433" cy="334" r="8" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<text x="409" y="359" font-size="12" fill="#1f2328" text-anchor="middle">3 de 5 a "traspasar"</text>
+<line x1="496" y1="340" x2="521" y2="340" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="523" y="312" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="609" y="345" font-size="13" fill="#1f2328" text-anchor="middle">aún no se valora</text>
+<line x1="696" y1="340" x2="721" y2="340" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="723" y="312" width="147" height="56" rx="8" fill="#fff3e3" stroke="#b35900" stroke-width="1.5"/>
+<text x="796" y="336" font-size="12" fill="#1f2328" text-anchor="middle">Corregir definición</text>
+<text x="796" y="354" font-size="12" fill="#1f2328" text-anchor="middle">y repetir la ronda</text>
+<rect x="30" y="384" width="260" height="56" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="42" y="407" font-size="14" fill="#57606a" text-anchor="start" font-weight="700">I6</text>
+<text x="42" y="428" font-size="13" fill="#1f2328" text-anchor="start">arregla la impresora</text>
+<line x1="291" y1="412" x2="321" y2="412" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="323" y="384" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="345" cy="406" r="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="367" cy="406" r="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="389" cy="406" r="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="411" cy="406" r="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="433" cy="406" r="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="409" y="431" font-size="12" fill="#1f2328" text-anchor="middle">0 de 5 a "traspasar"</text>
+<line x1="496" y1="412" x2="521" y2="412" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="523" y="384" width="172" height="56" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="609" y="417" font-size="13" fill="#1f2328" text-anchor="middle">no pasa</text>
+<line x1="696" y1="412" x2="721" y2="412" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="723" y="384" width="147" height="56" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="796" y="408" font-size="12" fill="#1f2328" text-anchor="middle">Es de otra</text>
+<text x="796" y="426" font-size="12" fill="#1f2328" text-anchor="middle">dimensión: resolver</text>
+<text x="30" y="478" font-size="14" fill="#1f2328" text-anchor="start" font-weight="700">Escala resultante (todavía incompleta)</text>
+<rect x="30" y="490" width="840" height="36" rx="6" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="52" y="513" font-size="15" fill="#1a7f5a" text-anchor="start" font-weight="700">5</text>
+<text x="90" y="513" font-size="13" fill="#1f2328" text-anchor="start">Deja escrito qué se probó, qué falló y qué se prometió</text>
+<rect x="30" y="534" width="840" height="36" rx="6" fill="#fff" stroke="#b4235a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="52" y="557" font-size="15" fill="#b4235a" text-anchor="start" font-weight="700">3</text>
+<text x="90" y="557" font-size="13" fill="#1f2328" text-anchor="start">Vacío: se piden incidentes nuevos, no se inventa una frase tibia</text>
+<rect x="30" y="578" width="840" height="36" rx="6" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="52" y="601" font-size="15" fill="#1a7f5a" text-anchor="start" font-weight="700">1</text>
+<text x="90" y="601" font-size="13" fill="#1f2328" text-anchor="start">Transfiere sin explicar el motivo</text>
+<text x="30" y="628" font-size="12" fill="#57606a" text-anchor="start">Regla fijada antes de mirar: se retiene con al menos 4 de 5 asignaciones coincidentes.</text>
+</svg>

@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Escalera de datos</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="372" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Escalera de datos</text><rect x="24.0" y="222" width="160.0" height="130" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="104.0" y="252.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Consultar</text><text x="104.0" y="293.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Filtrar, unir y</text><text x="104.0" y="310.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">agrupar sin perder</text><text x="104.0" y="326.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">filas</text><rect x="192.0" y="184" width="160.0" height="168" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="272.0" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Modelar</text><text x="272.0" y="263.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Claves, restricciones</text><text x="272.0" y="280.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">y normalización</text><rect x="360.0" y="146" width="160.0" height="206" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="176.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Rendimiento</text><text x="440.0" y="225.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Plan de consulta,</text><text x="440.0" y="242.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">índices y su costo</text><rect x="528.0" y="108" width="160.0" height="244" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="608.0" y="138.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Concurrencia</text><text x="608.0" y="187.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Transacciones,</text><text x="608.0" y="204.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">aislamiento y fallas</text><rect x="696.0" y="70" width="160.0" height="282" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="776.0" y="100.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decidir</text><text x="776.0" y="141.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Elegir almacenamiento</text><text x="776.0" y="158.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">y justificar</text><text x="776.0" y="174.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">concesiones</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Esquema entidad-relación y transacción atómica</title>
+<desc>A la izquierda, cliente se relaciona uno a muchos con pedido y con contacto, y aparte está la tabla cuenta. A la derecha, un traspaso abona, falla al cargar y se revierte entero, dejando los saldos iniciales.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4235a"/></marker><marker id="v" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f5a"/></marker><marker id="n" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b35900"/></marker><marker id="m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6e40c9"/></marker></defs>
+<rect width="900" height="410" fill="#fff"/>
+<text x="225" y="30" text-anchor="middle" font-size="17" fill="#1f2328" font-weight="700">Esquema: cada hecho una vez</text>
+<text x="670" y="30" text-anchor="middle" font-size="17" fill="#1f2328" font-weight="700">Transacción: todo o nada</text>
+<rect x="20" y="60" width="180" height="105" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="20" y="60" width="180" height="30" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="110.0" y="81" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">cliente</text>
+<text x="32" y="110" text-anchor="start" font-size="13" fill="#1f2328">id  (PK)</text>
+<text x="32" y="131" text-anchor="start" font-size="13" fill="#1f2328">nombre  NOT NULL</text>
+<text x="32" y="152" text-anchor="start" font-size="13" fill="#1f2328">ciudad  NOT NULL</text>
+<rect x="260" y="60" width="190" height="126" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="260" y="60" width="190" height="30" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="355.0" y="81" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">pedido</text>
+<text x="272" y="110" text-anchor="start" font-size="13" fill="#1f2328">id  (PK)</text>
+<text x="272" y="131" text-anchor="start" font-size="13" fill="#1f2328">cliente_id  (FK)</text>
+<text x="272" y="152" text-anchor="start" font-size="13" fill="#1f2328">estado  CHECK</text>
+<text x="272" y="173" text-anchor="start" font-size="13" fill="#1f2328">monto  CHECK &gt;= 0</text>
+<rect x="20" y="230" width="180" height="84" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="1.5"/>
+<rect x="20" y="230" width="180" height="30" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="110.0" y="251" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">contacto</text>
+<text x="32" y="280" text-anchor="start" font-size="13" fill="#1f2328">id  (PK)</text>
+<text x="32" y="301" text-anchor="start" font-size="13" fill="#1f2328">cliente_id  (FK)</text>
+<path d="M200 110H260" stroke="#57606a" stroke-width="2"/>
+<text x="210" y="102" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">1</text>
+<text x="249" y="102" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">N</text>
+<path d="M110 165V230" stroke="#57606a" stroke-width="2"/>
+<text x="122" y="182" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">1</text>
+<text x="122" y="224" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">N</text>
+<rect x="260" y="230" width="190" height="84" rx="8" fill="#fff" stroke="#6e40c9" stroke-width="1.5"/>
+<rect x="260" y="230" width="190" height="30" rx="8" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="355.0" y="251" text-anchor="middle" font-size="14" fill="#1f2328" font-weight="700">cuenta</text>
+<text x="272" y="280" text-anchor="start" font-size="13" fill="#1f2328">id  (PK)</text>
+<text x="272" y="301" text-anchor="start" font-size="13" fill="#1f2328">saldo  CHECK &gt;= 0</text>
+<text x="225" y="350" text-anchor="middle" font-size="13" fill="#b4235a">Unir pedido y contacto a la vez multiplica filas</text>
+<path d="M475 20V400" stroke="#d0d7de"/>
+<rect x="500" y="52" width="380" height="38" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="690" y="76" text-anchor="middle" font-size="13" fill="#1f2328">Inicio: cuenta 1 = 40, cuenta 2 = 60</text>
+<path d="M690 90V112" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="500" y="112" width="380" height="38" rx="8" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="690" y="136" text-anchor="middle" font-size="13" fill="#1f2328">BEGIN: traspasar 60 de la 1 a la 2</text>
+<path d="M690 150V172" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="500" y="172" width="380" height="38" rx="8" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="690" y="196" text-anchor="middle" font-size="13" fill="#1f2328">UPDATE cuenta 2: saldo 120 (sin confirmar)</text>
+<path d="M690 210V232" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="500" y="232" width="380" height="38" rx="8" fill="#fdeef3" stroke="#b4235a" stroke-width="1.5"/>
+<text x="690" y="256" text-anchor="middle" font-size="13" fill="#1f2328">UPDATE cuenta 1: saldo -20, el CHECK falla</text>
+<path d="M690 270V292" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="500" y="292" width="380" height="38" rx="8" fill="#fdf3e7" stroke="#b35900" stroke-width="1.5"/>
+<text x="690" y="316" text-anchor="middle" font-size="13" fill="#1f2328">ROLLBACK: el abono también se deshace</text>
+<path d="M690 330V352" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<rect x="500" y="352" width="380" height="38" rx="8" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="690" y="376" text-anchor="middle" font-size="13" fill="#1f2328">Final: cuenta 1 = 40, cuenta 2 = 60</text>
+</svg>

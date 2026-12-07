@@ -8,5 +8,5 @@ Generado por `tools/build.py`. No editar a mano.
 | Clases en la malla | 391 |
 | Clases desarrolladas | 391 |
 | Clases pendientes | 0 |
-| Palabras en clases desarrolladas | 1661064 |
-| Fuentes registradas | 1102 |
+| Palabras en clases desarrolladas | 1669114 |
+| Fuentes registradas | 1104 |

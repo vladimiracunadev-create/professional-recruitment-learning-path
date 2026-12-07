@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Responder sobre IA</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Responder sobre IA</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Problema</text><text x="92.8" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué decisión mejora</text><text x="92.8" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">y si hace falta un</text><text x="92.8" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">modelo</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Datos</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Origen, etiquetas,</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">permisos y fugas</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Línea base</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo simple que el</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">modelo debe superar</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evaluación</text><text x="613.5999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Errores por tipo,</text><text x="613.5999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">grupo y costo</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Operación</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Vigilancia, respaldo</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">y control humano</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ciclo de evaluación con conjunto de prueba y análisis de errores</title>
+<desc>Los casos de desarrollo se ejecutan, comparan y clasifican por tipo de error; tras un cambio se repite todo. La versión candidata se mide en un conjunto reservado y las fallas de operación vuelven a los casos.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4235a"/></marker><marker id="v" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f5a"/></marker><marker id="n" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b35900"/></marker><marker id="m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6e40c9"/></marker></defs>
+<rect width="900" height="405" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" fill="#1f2328" font-weight="700">Evaluar, clasificar errores y volver a ejecutar</text>
+<rect x="40" y="60" width="230" height="70" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="155.0" y="83" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Casos de desarrollo</text>
+<text x="155.0" y="103" text-anchor="middle" font-size="12" fill="#1f2328">con respuesta y fuente;</text>
+<text x="155.0" y="120" text-anchor="middle" font-size="12" fill="#1f2328">incluye preguntas sin respuesta</text>
+<rect x="335" y="60" width="230" height="70" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="450.0" y="83" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Ejecutar el sistema</text>
+<text x="450.0" y="103" text-anchor="middle" font-size="12" fill="#1f2328">misma versión de modelo,</text>
+<text x="450.0" y="120" text-anchor="middle" font-size="12" fill="#1f2328">instrucciones y documentos</text>
+<rect x="630" y="60" width="230" height="70" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="745.0" y="83" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Comparar</text>
+<text x="745.0" y="103" text-anchor="middle" font-size="12" fill="#1f2328">automático y revisión</text>
+<text x="745.0" y="120" text-anchor="middle" font-size="12" fill="#1f2328">humana con rúbrica</text>
+<rect x="630" y="210" width="230" height="70" rx="8" fill="#fdeef3" stroke="#b4235a" stroke-width="1.5"/>
+<text x="745.0" y="233" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Clasificar errores</text>
+<text x="745.0" y="253" text-anchor="middle" font-size="12" fill="#1f2328">fuente equivocada;</text>
+<text x="745.0" y="270" text-anchor="middle" font-size="12" fill="#1f2328">debió abstenerse</text>
+<rect x="335" y="210" width="230" height="70" rx="8" fill="#fdf3e7" stroke="#b35900" stroke-width="1.5"/>
+<text x="450.0" y="233" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Cambiar una cosa</text>
+<text x="450.0" y="253" text-anchor="middle" font-size="12" fill="#1f2328">recuperación, instrucción</text>
+<text x="450.0" y="270" text-anchor="middle" font-size="12" fill="#1f2328">o regla de abstención</text>
+<path d="M270 95H335" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<path d="M565 95H630" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<path d="M745 130V210" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<path d="M630 245H565" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<path d="M450 210V130" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<text x="460" y="175" text-anchor="start" font-size="12" fill="#1f2328">repetir todo el conjunto</text>
+<rect x="40" y="320" width="360" height="70" rx="8" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="220.0" y="343" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Conjunto de prueba reservado</text>
+<text x="220.0" y="363" text-anchor="middle" font-size="12" fill="#1f2328">no se usa para decidir cambios;</text>
+<text x="220.0" y="380" text-anchor="middle" font-size="12" fill="#1f2328">estima el desempeño antes de publicar</text>
+<rect x="500" y="320" width="360" height="70" rx="8" fill="#ecf8f3" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="680.0" y="343" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Operación vigilada</text>
+<text x="680.0" y="363" text-anchor="middle" font-size="12" fill="#1f2328">fallas nuevas pasan a los casos</text>
+<text x="680.0" y="380" text-anchor="middle" font-size="12" fill="#1f2328">de desarrollo, con autorización</text>
+<path d="M335 245H220V320" fill="none" stroke="#6e40c9" stroke-width="2" marker-end="url(#m)"/>
+<text x="228" y="285" text-anchor="start" font-size="12" fill="#1f2328">versión candidata</text>
+<path d="M400 355H500" fill="none" stroke="#1a7f5a" stroke-width="2" marker-end="url(#v)"/>
+<text x="450" y="345" text-anchor="middle" font-size="12" fill="#1f2328">si pasa</text>
+<path d="M860 355H885V45H155V60" fill="none" stroke="#57606a" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#g)"/>
+</svg>

@@ -1,1 +1,0 @@
-{"titulo": "Del problema al diseño", "forma": "flow", "items": [["Salida", "Qué decisión tomará quien lee el resultado"], ["Datos y reglas", "Entradas, definiciones y casos límite"], ["Piezas", "Funciones con una responsabilidad cada una"], ["Rebanada", "Recorrido completo mínimo antes de ampliar"], ["Justificar", "Alternativas descartadas y cuándo cambiarían"]]}

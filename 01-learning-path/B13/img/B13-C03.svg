@@ -1,1 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 345" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>De dónde viene la inconsistencia</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="345" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">De dónde viene la inconsistencia</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Momento</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">La misma persona en dos ocasiones: estabilidad</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Preguntas</text><text x="650" y="137.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Partes de un mismo instrumento: consistencia</text><text x="650" y="154.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">interna</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Evaluador</text><text x="250" y="267.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Dos juicios independientes sobre la misma</text><text x="250" y="284.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">respuesta</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Versión</text><text x="650" y="267.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Formas distintas que deberían ser</text><text x="650" y="284.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">intercambiables</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Bandas de error de dos puntajes ficticios frente a un corte de 70</title>
+<desc>Con error estándar de medida 4, los puntajes 69 y 71 tienen bandas aproximadas del 95 por ciento de 61 a 77 y de 63 a 79, que cruzan el corte 70 y se superponen casi por completo.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">69 y 71 a cada lado del corte no son dos resultados seguros</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Datos ficticios: desviación 10, fiabilidad 0,84</text>
+<rect x="430" y="88" width="208" height="250" rx="0" fill="#fff3e3" stroke="none" stroke-width="0"/>
+<text x="534" y="84" font-size="12" fill="#b35900" text-anchor="middle">zona de revisión (ejemplo: corte ± 1 EEM)</text>
+<line x1="534" y1="92" x2="534" y2="338" stroke="#b4235a" stroke-width="2.5"/>
+<text x="30" y="160" font-size="15" fill="#1f6feb" text-anchor="start" font-weight="700">Persona 1: 69</text>
+<line x1="304.1599999999999" y1="155" x2="711.8400000000001" y2="155" stroke="#1f6feb" stroke-width="3"/>
+<line x1="304.1599999999999" y1="141" x2="304.1599999999999" y2="169" stroke="#1f6feb" stroke-width="3"/>
+<line x1="711.8400000000001" y1="141" x2="711.8400000000001" y2="169" stroke="#1f6feb" stroke-width="3"/>
+<rect x="404" y="146" width="208" height="18" rx="4" fill="#1f6feb" stroke="#1f6feb" stroke-width="1.5"/>
+<circle cx="508" cy="155" r="7" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="304.1599999999999" y="189" font-size="12" fill="#1f6feb" text-anchor="middle">61</text>
+<text x="711.8400000000001" y="189" font-size="12" fill="#1f6feb" text-anchor="middle">77</text>
+<text x="526" y="137" font-size="12" fill="#1f6feb" text-anchor="end">± 1 EEM: 65 a 73</text>
+<text x="30" y="270" font-size="15" fill="#1a7f5a" text-anchor="start" font-weight="700">Persona 2: 71</text>
+<line x1="356.1599999999999" y1="265" x2="763.8400000000001" y2="265" stroke="#1a7f5a" stroke-width="3"/>
+<line x1="356.1599999999999" y1="251" x2="356.1599999999999" y2="279" stroke="#1a7f5a" stroke-width="3"/>
+<line x1="763.8400000000001" y1="251" x2="763.8400000000001" y2="279" stroke="#1a7f5a" stroke-width="3"/>
+<rect x="456" y="256" width="208" height="18" rx="4" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="560" cy="265" r="7" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="356.1599999999999" y="299" font-size="12" fill="#1a7f5a" text-anchor="middle">63</text>
+<text x="763.8400000000001" y="299" font-size="12" fill="#1a7f5a" text-anchor="middle">79</text>
+<text x="526" y="247" font-size="12" fill="#1a7f5a" text-anchor="end">± 1 EEM: 67 a 75</text>
+<line x1="170" y1="338" x2="846" y2="338" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="170" y1="338" x2="170" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="170" y="360" font-size="12" fill="#1f2328" text-anchor="middle">56</text>
+<line x1="222" y1="338" x2="222" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="222" y="360" font-size="12" fill="#1f2328" text-anchor="middle">58</text>
+<line x1="274" y1="338" x2="274" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="274" y="360" font-size="12" fill="#1f2328" text-anchor="middle">60</text>
+<line x1="326" y1="338" x2="326" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="326" y="360" font-size="12" fill="#1f2328" text-anchor="middle">62</text>
+<line x1="378" y1="338" x2="378" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="378" y="360" font-size="12" fill="#1f2328" text-anchor="middle">64</text>
+<line x1="430" y1="338" x2="430" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="430" y="360" font-size="12" fill="#1f2328" text-anchor="middle">66</text>
+<line x1="482" y1="338" x2="482" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="482" y="360" font-size="12" fill="#1f2328" text-anchor="middle">68</text>
+<line x1="534" y1="338" x2="534" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="534" y="360" font-size="12" fill="#b4235a" text-anchor="middle" font-weight="700">70</text>
+<line x1="586" y1="338" x2="586" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="586" y="360" font-size="12" fill="#1f2328" text-anchor="middle">72</text>
+<line x1="638" y1="338" x2="638" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="638" y="360" font-size="12" fill="#1f2328" text-anchor="middle">74</text>
+<line x1="690" y1="338" x2="690" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="690" y="360" font-size="12" fill="#1f2328" text-anchor="middle">76</text>
+<line x1="742" y1="338" x2="742" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="742" y="360" font-size="12" fill="#1f2328" text-anchor="middle">78</text>
+<line x1="794" y1="338" x2="794" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="794" y="360" font-size="12" fill="#1f2328" text-anchor="middle">80</text>
+<line x1="846" y1="338" x2="846" y2="344" stroke="#1f2328" stroke-width="1.5"/>
+<text x="846" y="360" font-size="12" fill="#1f2328" text-anchor="middle">82</text>
+<text x="534" y="378" font-size="13" fill="#b4235a" text-anchor="middle" font-weight="700">corte</text>
+<rect x="30" y="396" width="410" height="60" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="46" y="420" font-size="13" fill="#1f2328" text-anchor="start">Barra gruesa: ± 1 EEM (EEM = 4).</text>
+<text x="46" y="438" font-size="13" fill="#1f2328" text-anchor="start">Línea con topes: ± 1,96 EEM (aprox. 95 %).</text>
+<rect x="460" y="396" width="410" height="60" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<text x="476" y="420" font-size="13" fill="#1f2328" text-anchor="start">Diferencia de 2 puntos; para distinguirlas con</text>
+<text x="476" y="438" font-size="13" fill="#1f2328" text-anchor="start">esa banda se necesitarían cerca de 11.</text>
+</svg>

@@ -1,1 +1,0 @@
-{"titulo": "Niveles de prueba", "forma": "stairs", "items": [["Ejemplo", "El caso del enunciado da el resultado pedido"], ["Bordes", "Vacíos, límites y repetidos tienen respuesta"], ["Errores", "La entrada inválida falla con un mensaje claro"], ["Propiedades", "Reglas que se cumplen para muchas entradas"]]}

@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Responder diseño</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Responder diseño</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Contexto</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Quién usa el sistema y qué</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">problema resuelve</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Atributos</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Cualidades prioritarias con un</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">escenario medible</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Opciones</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Al menos dos estructuras y lo que</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">cuesta cada una</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Revisión</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Qué señal obligaría a cambiar la</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">decisión</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 415" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Dos arquitecturas y el atributo que sacrifica cada una</title>
+<desc>La opción A guarda pedido y tarea en una base y calcula después; sacrifica escalado independiente. La opción B separa un servicio de rutas con cola; sacrifica simplicidad de operación.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6feb"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4235a"/></marker><marker id="v" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f5a"/></marker><marker id="n" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b35900"/></marker><marker id="m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6e40c9"/></marker></defs>
+<rect width="900" height="415" fill="#fff"/>
+<text x="225" y="30" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">A. Una aplicación y tarea pendiente</text>
+<text x="675" y="30" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">B. Servicio de rutas separado</text>
+<path d="M450 20V400" stroke="#d0d7de"/>
+<rect x="125" y="55" width="200" height="52" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="225.0" y="77" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Ingreso de pedidos</text>
+<text x="225.0" y="96" text-anchor="middle" font-size="12" fill="#1f2328">misma aplicación</text>
+<rect x="105" y="165" width="240" height="52" rx="8" fill="#f3effc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="225.0" y="187" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Una base de datos</text>
+<text x="225.0" y="206" text-anchor="middle" font-size="12" fill="#1f2328">pedido + tarea, juntos</text>
+<rect x="125" y="275" width="200" height="52" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="225.0" y="297" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Proceso de rutas</text>
+<text x="225.0" y="316" text-anchor="middle" font-size="12" fill="#1f2328">mismo código, después</text>
+<path d="M225 107V165" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<text x="235" y="140" text-anchor="start" font-size="12" fill="#1f2328">guarda en una transacción</text>
+<path d="M225 275V217" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<text x="235" y="250" text-anchor="start" font-size="12" fill="#1f2328">lee pendientes</text>
+<rect x="560" y="55" width="230" height="52" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="675.0" y="77" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Servicio de pedidos</text>
+<text x="675.0" y="96" text-anchor="middle" font-size="12" fill="#1f2328">despliegue propio</text>
+<rect x="560" y="165" width="230" height="52" rx="8" fill="#fdf3e7" stroke="#b35900" stroke-width="1.5"/>
+<text x="675.0" y="187" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Cola de mensajes</text>
+<text x="675.0" y="206" text-anchor="middle" font-size="12" fill="#1f2328">puede entregar dos veces</text>
+<rect x="560" y="275" width="230" height="52" rx="8" fill="#eef5ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="675.0" y="297" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Servicio de rutas</text>
+<text x="675.0" y="316" text-anchor="middle" font-size="12" fill="#1f2328">despliegue y escala propios</text>
+<path d="M675 107V165" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<text x="685" y="140" text-anchor="start" font-size="12" fill="#1f2328">publica</text>
+<path d="M675 217V275" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#g)"/>
+<text x="685" y="250" text-anchor="start" font-size="12" fill="#1f2328">consume</text>
+<rect x="20" y="350" width="410" height="52" rx="8" fill="#fdeef3" stroke="#b4235a" stroke-width="1.5"/>
+<text x="225" y="372" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Sacrifica: escalar las rutas aparte</text>
+<text x="225" y="391" text-anchor="middle" font-size="13" fill="#1f2328">y tener la ruta al instante</text>
+<rect x="470" y="350" width="410" height="52" rx="8" fill="#fdeef3" stroke="#b4235a" stroke-width="1.5"/>
+<text x="675" y="372" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">Sacrifica: operación simple</text>
+<text x="675" y="391" text-anchor="middle" font-size="13" fill="#1f2328">(fallas parciales y dos despliegues)</text>
+</svg>

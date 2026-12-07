@@ -1,1 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 365" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Preguntas antes de evaluar</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="365" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Preguntas antes de evaluar</text><rect x="60" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="250" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#6e40c9">Finalidad</text><text x="250" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Para qué cargo y decisión se evalúa</text><rect x="460" y="70" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="650" y="102.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1f6feb">Pertinencia</text><text x="650" y="146.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Solo lo que el trabajo justifica</text><rect x="60" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="250" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#1a7f5a">Información</text><text x="250" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué se hará, quién verá y por cuánto</text><rect x="460" y="200" width="380" height="112" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="650" y="232.0" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#b35900">Apoyos</text><text x="650" y="276.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Ajustes, canal de consulta y devolución</text><text x="450" y="342.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Uso del dato →</text><g transform="rotate(-90 30 190)"><text x="30" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#57606a">Persona evaluada →</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ciclo de vida de un informe psicolaboral y lo que se puede pedir en cada tramo</title>
+<desc>Cinco tramos: antes de evaluar, recogida, informe, acceso y uso, conservación y cierre. En cada uno se indica qué puede preguntar o pedir la persona y una referencia, separando norma chilena de práctica propuesta.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">El informe tiene principio y fin; en cada tramo hay algo que pedir</text>
+<rect x="30" y="80" width="152" height="46" rx="8" fill="#6e40c9" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="106" y="109" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Antes</text>
+<line x1="183" y1="103" x2="201" y2="103" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<line x1="106" y1="126" x2="106" y2="148" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="30" y="150" width="152" height="172" rx="8" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="106" y="178" font-size="13" fill="#1f2328" text-anchor="middle">Finalidad, duración</text>
+<text x="106" y="199" font-size="13" fill="#1f2328" text-anchor="middle">y destinatarios.</text>
+<text x="106" y="220" font-size="13" fill="#1f2328" text-anchor="middle">Pedir ajuste y</text>
+<text x="106" y="241" font-size="13" fill="#1f2328" text-anchor="middle">autorizar por</text>
+<text x="106" y="262" font-size="13" fill="#1f2328" text-anchor="middle">escrito.</text>
+<rect x="30" y="332" width="152" height="58" rx="6" fill="#fff" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="106" y="356" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">L. 19.628 art. 4</text>
+<text x="106" y="376" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">L. 20.422 art. 24</text>
+<rect x="202" y="80" width="152" height="46" rx="8" fill="#1f6feb" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="109" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Recogida</text>
+<line x1="355" y1="103" x2="373" y2="103" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<line x1="278" y1="126" x2="278" y2="148" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="202" y="150" width="152" height="172" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="178" font-size="13" fill="#1f2328" text-anchor="middle">Solo datos</text>
+<text x="278" y="199" font-size="13" fill="#1f2328" text-anchor="middle">pertinentes.</text>
+<text x="278" y="220" font-size="13" fill="#1f2328" text-anchor="middle">No condicionar a</text>
+<text x="278" y="241" font-size="13" fill="#1f2328" text-anchor="middle">deudas (con</text>
+<text x="278" y="262" font-size="13" fill="#1f2328" text-anchor="middle">excepciones),</text>
+<text x="278" y="283" font-size="13" fill="#1f2328" text-anchor="middle">cáncer o embarazo.</text>
+<rect x="202" y="332" width="152" height="58" rx="6" fill="#fff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="366" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">CT arts. 2 y 194</text>
+<rect x="374" y="80" width="152" height="46" rx="8" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="450" y="109" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Informe</text>
+<line x1="527" y1="103" x2="545" y2="103" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<line x1="450" y1="126" x2="450" y2="148" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="374" y="150" width="152" height="172" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="450" y="178" font-size="13" fill="#1f2328" text-anchor="middle">Conductas ligadas</text>
+<text x="450" y="199" font-size="13" fill="#1f2328" text-anchor="middle">al cargo, límites</text>
+<text x="450" y="220" font-size="13" fill="#1f2328" text-anchor="middle">y sin diagnósticos.</text>
+<text x="450" y="241" font-size="13" fill="#1f2328" text-anchor="middle">Pedir devolución</text>
+<text x="450" y="262" font-size="13" fill="#1f2328" text-anchor="middle">(sin claves).</text>
+<rect x="374" y="332" width="152" height="58" rx="6" fill="#fff" stroke="#1a7f5a" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="450" y="366" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">práctica propuesta</text>
+<rect x="546" y="80" width="152" height="46" rx="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<text x="622" y="109" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Acceso y uso</text>
+<line x1="699" y1="103" x2="717" y2="103" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<line x1="622" y1="126" x2="622" y2="148" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="546" y="150" width="152" height="172" rx="8" fill="#fff3e3" stroke="#b35900" stroke-width="1.5"/>
+<text x="622" y="178" font-size="13" fill="#1f2328" text-anchor="middle">Preguntar qué datos</text>
+<text x="622" y="199" font-size="13" fill="#1f2328" text-anchor="middle">hay, de dónde y a</text>
+<text x="622" y="220" font-size="13" fill="#1f2328" text-anchor="middle">quién llegan.</text>
+<text x="622" y="241" font-size="13" fill="#1f2328" text-anchor="middle">Pedir corregir.</text>
+<text x="622" y="262" font-size="13" fill="#1f2328" text-anchor="middle">Uso solo para el</text>
+<text x="622" y="283" font-size="13" fill="#1f2328" text-anchor="middle">fin declarado.</text>
+<rect x="546" y="332" width="152" height="58" rx="6" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<text x="622" y="356" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">L. 19.628</text>
+<text x="622" y="376" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">arts. 9 y 12</text>
+<rect x="718" y="80" width="152" height="46" rx="8" fill="#b4235a" stroke="#b4235a" stroke-width="1.5"/>
+<text x="794" y="109" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Cierre</text>
+<line x1="794" y1="126" x2="794" y2="148" stroke="#57606a" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="718" y="150" width="152" height="172" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<text x="794" y="178" font-size="13" fill="#1f2328" text-anchor="middle">Plazo definido.</text>
+<text x="794" y="199" font-size="13" fill="#1f2328" text-anchor="middle">Pedir eliminación</text>
+<text x="794" y="220" font-size="13" fill="#1f2328" text-anchor="middle">o bloqueo en los</text>
+<text x="794" y="241" font-size="13" fill="#1f2328" text-anchor="middle">casos que fija</text>
+<text x="794" y="262" font-size="13" fill="#1f2328" text-anchor="middle">la ley.</text>
+<text x="794" y="283" font-size="13" fill="#1f2328" text-anchor="middle">Reutilizar exige</text>
+<text x="794" y="304" font-size="13" fill="#1f2328" text-anchor="middle">revisar de nuevo.</text>
+<rect x="718" y="332" width="152" height="58" rx="6" fill="#fff" stroke="#b4235a" stroke-width="1.5"/>
+<text x="794" y="366" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="700">L. 19.628 art. 12</text>
+<rect x="30" y="412" width="840" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="450" y="438" font-size="13" fill="#1f2328" text-anchor="middle">No existe en esta clase un derecho general a recibir el informe completo: los derechos tienen condiciones</text>
+<text x="450" y="459" font-size="13" fill="#1f2328" text-anchor="middle">y excepciones. Pide por escrito y solicita el motivo si te lo niegan.</text>
+<rect x="30" y="486" width="840" height="56" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="450" y="509" font-size="13" fill="#1f2328" text-anchor="middle">Ley 21.719: diferida al 15-10-2027 por la Ley 21.855; sus reglas aún no rigen.</text>
+<text x="450" y="529" font-size="13" fill="#1f2328" text-anchor="middle">CT: Código del Trabajo. Resumen educativo, consulta del 04-12-2026.</text>
+</svg>

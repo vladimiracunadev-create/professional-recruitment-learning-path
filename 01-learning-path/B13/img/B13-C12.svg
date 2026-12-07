@@ -1,1 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Construir un juicio situacional</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Construir un juicio situacional</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Incidentes</text><text x="92.8" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Situaciones reales</text><text x="92.8" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">del trabajo, sin</text><text x="92.8" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">datos de personas</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Opciones</text><text x="266.4" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Respuestas</text><text x="266.4" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">plausibles de</text><text x="266.4" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">distinta efectividad</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Clave</text><text x="440.0" y="190.8" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Juicio experto</text><text x="440.0" y="207.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">independiente y</text><text x="440.0" y="223.3" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">desacuerdos</text><text x="440.0" y="239.6" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">revisados</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pilotaje</text><text x="613.5999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Comprensión, tiempo,</text><text x="613.5999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">accesibilidad y</text><text x="613.5999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">consistencia</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Seguimiento</text><text x="787.1999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Comparar con</text><text x="787.1999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">desempeño y renovar</text><text x="787.1999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">situaciones</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ítem de juicio situacional ficticio con opciones ordenadas por la valoración de seis expertos</title>
+<desc>Escenario de una reserva de sala ausente del registro. Las opciones se ordenan por media experta: A 4,67; C 3,00 con valoraciones divididas; B 2,67; D 1,17. La opción C tiene desviación 1,90 y obliga a reescribir el escenario.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">La clave es un acuerdo que hay que comprobar, opción por opción</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Escenario, expertos y datos ficticios</text>
+<rect x="30" y="74" width="840" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="46" y="99" font-size="13" fill="#1f2328" text-anchor="start">Escenario: una reserva de sala no aparece, la actividad empieza en 15 minutos, hay una sala libre</text>
+<text x="46" y="120" font-size="13" fill="#1f2328" text-anchor="start">y solo la coordinación puede autorizar; suele responder en pocos minutos.</text>
+<text x="30" y="164" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Opción (ordenada por media)</text>
+<text x="430" y="164" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">Valoración de E1 a E6, de 1 a 5</text>
+<text x="770" y="164" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">media · desv.</text>
+<rect x="30" y="178" width="840" height="56" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="46" y="211" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">A. Pedir comprobante, consultar y avisar</text>
+<line x1="450" y1="216" x2="730" y2="216" stroke="#1a7f5a" stroke-width="1.5"/>
+<circle cx="716.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<circle cx="725.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<circle cx="655.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<circle cx="734.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<circle cx="664.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<circle cx="743.5" cy="216" r="4" fill="#1a7f5a" stroke="none" stroke-width="1.5"/>
+<text x="450" y="200" font-size="12" fill="#57606a" text-anchor="middle">1</text>
+<text x="520" y="200" font-size="12" fill="#57606a" text-anchor="middle">2</text>
+<text x="590" y="200" font-size="12" fill="#57606a" text-anchor="middle">3</text>
+<text x="660" y="200" font-size="12" fill="#57606a" text-anchor="middle">4</text>
+<text x="730" y="200" font-size="12" fill="#57606a" text-anchor="middle">5</text>
+<text x="770" y="211" font-size="13" fill="#1a7f5a" text-anchor="start" font-weight="700">4,67 · 0,52</text>
+<rect x="30" y="244" width="840" height="56" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<text x="46" y="277" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">C. Entregar la sala y regularizar después</text>
+<line x1="450" y1="282" x2="730" y2="282" stroke="#b4235a" stroke-width="1.5"/>
+<circle cx="445.5" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<circle cx="725.5" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<circle cx="520.0" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<circle cx="734.5" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<circle cx="454.5" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<circle cx="660.0" cy="282" r="4" fill="#b4235a" stroke="none" stroke-width="1.5"/>
+<text x="450" y="266" font-size="12" fill="#57606a" text-anchor="middle">1</text>
+<text x="520" y="266" font-size="12" fill="#57606a" text-anchor="middle">2</text>
+<text x="590" y="266" font-size="12" fill="#57606a" text-anchor="middle">3</text>
+<text x="660" y="266" font-size="12" fill="#57606a" text-anchor="middle">4</text>
+<text x="730" y="266" font-size="12" fill="#57606a" text-anchor="middle">5</text>
+<text x="770" y="277" font-size="13" fill="#b4235a" text-anchor="start" font-weight="700">3,00 · 1,90</text>
+<rect x="30" y="310" width="840" height="56" rx="8" fill="#fff3e3" stroke="#b35900" stroke-width="1.5"/>
+<text x="46" y="343" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">B. Pedir reclamo por formulario</text>
+<line x1="450" y1="348" x2="730" y2="348" stroke="#b35900" stroke-width="1.5"/>
+<circle cx="576.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<circle cx="515.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<circle cx="585.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<circle cx="594.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<circle cx="524.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<circle cx="603.5" cy="348" r="4" fill="#b35900" stroke="none" stroke-width="1.5"/>
+<text x="450" y="332" font-size="12" fill="#57606a" text-anchor="middle">1</text>
+<text x="520" y="332" font-size="12" fill="#57606a" text-anchor="middle">2</text>
+<text x="590" y="332" font-size="12" fill="#57606a" text-anchor="middle">3</text>
+<text x="660" y="332" font-size="12" fill="#57606a" text-anchor="middle">4</text>
+<text x="730" y="332" font-size="12" fill="#57606a" text-anchor="middle">5</text>
+<text x="770" y="343" font-size="13" fill="#b35900" text-anchor="start" font-weight="700">2,67 · 0,52</text>
+<rect x="30" y="376" width="840" height="56" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="46" y="409" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">D. Decir que no hay nada que hacer</text>
+<line x1="450" y1="414" x2="730" y2="414" stroke="#57606a" stroke-width="1.5"/>
+<circle cx="432.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<circle cx="441.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<circle cx="520.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<circle cx="450.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<circle cx="459.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<circle cx="468.0" cy="414" r="4" fill="#57606a" stroke="none" stroke-width="1.5"/>
+<text x="450" y="398" font-size="12" fill="#57606a" text-anchor="middle">1</text>
+<text x="520" y="398" font-size="12" fill="#57606a" text-anchor="middle">2</text>
+<text x="590" y="398" font-size="12" fill="#57606a" text-anchor="middle">3</text>
+<text x="660" y="398" font-size="12" fill="#57606a" text-anchor="middle">4</text>
+<text x="730" y="398" font-size="12" fill="#57606a" text-anchor="middle">5</text>
+<text x="770" y="409" font-size="13" fill="#57606a" text-anchor="start" font-weight="700">1,17 · 0,41</text>
+<rect x="30" y="452" width="840" height="52" rx="8" fill="#fff" stroke="#b4235a" stroke-width="1.5"/>
+<text x="450" y="474" font-size="13" fill="#1f2328" text-anchor="middle">La media de C parece "intermedia", pero nadie puso 3: hay dos lecturas opuestas del escenario.</text>
+<text x="450" y="493" font-size="13" fill="#1f2328" text-anchor="middle">Se aclara que la autorización debe existir antes y se vuelve a valorar todo el escenario.</text>
+</svg>

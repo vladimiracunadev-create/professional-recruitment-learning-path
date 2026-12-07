@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>De pregunta a uso</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">De pregunta a uso</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Decisión</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué se hará según lo</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">que se observe</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Demandas</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Tareas del puesto</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">exigibles al ingreso</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evidencia</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Fuente más cercana a</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">la conducta</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Regla</text><text x="613.5999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Cómo pesa y se</text><text x="613.5999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">combina, definido</text><text x="613.5999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">antes</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Uso y revisión</text><text x="787.1999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Quién ve el</text><text x="787.1999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">resultado y cuándo</text><text x="787.1999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">se revisa</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>De la pregunta de decisión a la conclusión: coordinación de despachos</title>
+<desc>Cadena de cinco pasos para un cargo ficticio: pregunta de decisión, demanda del puesto, evidencia, instrumento y conclusión acotada. Bajo la cadena, una vuelta indica que si ningún resultado cambia la acción no se evalúa.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">La finalidad se recorre de izquierda a derecha</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Ejemplo ficticio</text>
+<rect x="30" y="80" width="152" height="150" rx="8" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="106" y="106" font-size="15" fill="#6e40c9" text-anchor="middle" font-weight="700">1. Pregunta</text>
+<text x="106" y="140" font-size="13" fill="#1f2328" text-anchor="middle">¿Puede reordenar</text>
+<text x="106" y="161" font-size="13" fill="#1f2328" text-anchor="middle">despachos cuando</text>
+<text x="106" y="182" font-size="13" fill="#1f2328" text-anchor="middle">cambian las</text>
+<text x="106" y="203" font-size="13" fill="#1f2328" text-anchor="middle">prioridades?</text>
+<line x1="183" y1="155" x2="201" y2="155" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="202" y="80" width="152" height="150" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="278" y="106" font-size="15" fill="#1f6feb" text-anchor="middle" font-weight="700">2. Demanda</text>
+<text x="278" y="140" font-size="13" fill="#1f2328" text-anchor="middle">Reordena rutas y</text>
+<text x="278" y="161" font-size="13" fill="#1f2328" text-anchor="middle">avisa el retraso a</text>
+<text x="278" y="182" font-size="13" fill="#1f2328" text-anchor="middle">quien espera el</text>
+<text x="278" y="203" font-size="13" fill="#1f2328" text-anchor="middle">pedido</text>
+<line x1="355" y1="155" x2="373" y2="155" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="374" y="80" width="152" height="150" rx="8" fill="#e8f6ef" stroke="#1a7f5a" stroke-width="1.5"/>
+<text x="450" y="106" font-size="15" fill="#1a7f5a" text-anchor="middle" font-weight="700">3. Evidencia</text>
+<text x="450" y="140" font-size="13" fill="#1f2328" text-anchor="middle">Qué ordena primero,</text>
+<text x="450" y="161" font-size="13" fill="#1f2328" text-anchor="middle">qué razón da y qué</text>
+<text x="450" y="182" font-size="13" fill="#1f2328" text-anchor="middle">avisa, en una</text>
+<text x="450" y="203" font-size="13" fill="#1f2328" text-anchor="middle">situación igual</text>
+<line x1="527" y1="155" x2="545" y2="155" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="546" y="80" width="152" height="150" rx="8" fill="#fff3e3" stroke="#b35900" stroke-width="1.5"/>
+<text x="622" y="106" font-size="15" fill="#b35900" text-anchor="middle" font-weight="700">4. Instrumento</text>
+<text x="622" y="140" font-size="13" fill="#1f2328" text-anchor="middle">Ejercicio breve de</text>
+<text x="622" y="161" font-size="13" fill="#1f2328" text-anchor="middle">reordenamiento con</text>
+<text x="622" y="182" font-size="13" fill="#1f2328" text-anchor="middle">datos inventados</text>
+<text x="622" y="203" font-size="13" fill="#1f2328" text-anchor="middle">y pauta escrita</text>
+<line x1="699" y1="155" x2="717" y2="155" stroke="#57606a" stroke-width="2" marker-end="url(#f)"/>
+<rect x="718" y="80" width="152" height="150" rx="8" fill="#fdecf2" stroke="#b4235a" stroke-width="1.5"/>
+<text x="794" y="106" font-size="15" fill="#b4235a" text-anchor="middle" font-weight="700">5. Conclusión</text>
+<text x="794" y="140" font-size="13" fill="#1f2328" text-anchor="middle">"En este ejercicio</text>
+<text x="794" y="161" font-size="13" fill="#1f2328" text-anchor="middle">ordenó por plazo y</text>
+<text x="794" y="182" font-size="13" fill="#1f2328" text-anchor="middle">no avisó un</text>
+<text x="794" y="203" font-size="13" fill="#1f2328" text-anchor="middle">retraso"</text>
+<rect x="30" y="270" width="840" height="66" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="450" y="296" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="700">Antes de aplicar: "Si observamos A, haremos X; si observamos B, haremos Y"</text>
+<text x="450" y="320" font-size="13" fill="#57606a" text-anchor="middle">Si cualquier resultado lleva a la misma acción, el instrumento sobra.</text>
+<rect x="30" y="360" width="410" height="86" rx="8" fill="#fff" stroke="#b4235a" stroke-width="1.5"/>
+<text x="46" y="385" font-size="14" fill="#b4235a" text-anchor="start" font-weight="700">La conclusión no dice</text>
+<text x="46" y="409" font-size="13" fill="#1f2328" text-anchor="start">"No sirve para coordinar" ni cómo es la persona.</text>
+<text x="46" y="427" font-size="13" fill="#1f2328" text-anchor="start">La decisión la toma quien tiene esa responsabilidad.</text>
+<rect x="460" y="360" width="410" height="86" rx="8" fill="#fff" stroke="#b35900" stroke-width="1.5"/>
+<text x="476" y="385" font-size="14" fill="#b35900" text-anchor="start" font-weight="700">Orden que se invierte con frecuencia</text>
+<text x="476" y="409" font-size="13" fill="#1f2328" text-anchor="start">"Tenemos licencias de un cuestionario": se parte en 4</text>
+<text x="476" y="427" font-size="13" fill="#1f2328" text-anchor="start">y la pregunta 1 se inventa después.</text>
+</svg>
