@@ -1,1 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Anonimizar un relato</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Anonimizar un relato</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Inventariar</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Marcar identificadores directos e</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">indirectos</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Transformar</text><text x="690" y="248.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Quitar, generalizar o reemplazar</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Atacar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Intentar reidentificar como un</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">tercero</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Decidir</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Publicar, restringir o no</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">compartir</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 516" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Documento ficticio antes y después de anonimizar, con riesgo residual</title>
+<desc>A la izquierda el relato original con fragmentos marcados como eliminados o generalizados; a la derecha la versión transformada; debajo, el riesgo que permanece y la decisión.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><pattern id="h" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="8" stroke="#c4cbd3" stroke-width="3"/></pattern></defs>
+<rect width="900" height="516" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Antes, después y lo que queda expuesto</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Texto ficticio del ejemplo trabajado</text>
+<rect x="20" y="70" width="410" height="300" rx="8" fill="#fff" stroke="#b42318" stroke-width="2"/>
+<text x="225" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#b42318">Antes</text>
+<rect x="34" y="113" width="382" height="24" rx="3" fill="#fff4ce" stroke="#fff4ce" stroke-width="0"/>
+<text x="44" y="130" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">En marzo,</text>
+<rect x="34" y="142" width="382" height="24" rx="3" fill="#fff4ce" stroke="#fff4ce" stroke-width="0"/>
+<text x="44" y="159" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">en la clínica veterinaria del barrio alto,</text>
+<rect x="34" y="171" width="382" height="24" rx="3" fill="#ffebe9" stroke="#ffebe9" stroke-width="0"/>
+<text x="44" y="188" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">la doctora Ibarra,</text>
+<rect x="34" y="200" width="382" height="24" rx="3" fill="#ffebe9" stroke="#ffebe9" stroke-width="0"/>
+<text x="44" y="217" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">la única cirujana,</text>
+<rect x="34" y="229" width="382" height="24" rx="3" fill="#fff4ce" stroke="#fff4ce" stroke-width="0"/>
+<text x="44" y="246" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">no avisó una reprogramación</text>
+<rect x="34" y="258" width="382" height="24" rx="3" fill="#ffebe9" stroke="#ffebe9" stroke-width="0"/>
+<text x="44" y="275" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">al volver de licencia por depresión.</text>
+<rect x="34" y="287" width="382" height="24" rx="3" fill="#ffebe9" stroke="#ffebe9" stroke-width="0"/>
+<text x="44" y="304" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">El dueño del gato Pelusa reclamó en redes.</text>
+<rect x="34" y="316" width="382" height="24" rx="3" fill="#fff4ce" stroke="#fff4ce" stroke-width="0"/>
+<text x="44" y="333" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Armé una lista y no volvió a pasar.</text>
+<rect x="470" y="70" width="410" height="300" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="675" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1a7f5a">Después</text>
+<text x="490" y="130" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Experiencia propia con rubro</text>
+<text x="490" y="159" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">y fechas generalizados.</text>
+<text x="490" y="188" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">En un centro con horas agendadas,</text>
+<text x="490" y="217" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">una reprogramación no se avisó</text>
+<text x="490" y="246" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">y hubo un reclamo.</text>
+<text x="490" y="275" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Propuse una lista de confirmación</text>
+<text x="490" y="304" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">y la usé en mi turno.</text>
+<text x="490" y="333" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">No tengo una medición amplia.</text>
+<path d="M432 220H468" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="384" width="22" height="16" rx="3" fill="#ffebe9" stroke="#b42318" stroke-width="1"/>
+<text x="50" y="397" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">eliminado</text>
+<rect x="140" y="384" width="22" height="16" rx="3" fill="#fff4ce" stroke="#b35900" stroke-width="1"/>
+<text x="170" y="397" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">generalizado o reescrito</text>
+<rect x="20" y="416" width="860" height="82" rx="8" fill="#fff" stroke="#b35900" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="450" y="442" text-anchor="middle" font-size="15" font-weight="700" fill="#b35900">Riesgo residual</text>
+<text x="450" y="465" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Quien trabajó allí puede recordar el episodio, y el currículum propio dice dónde fue.</text>
+<text x="450" y="486" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Decisión: usar en entrevista; para publicar, rehacer como caso ficticio de otro rubro.</text>
+</svg>

@@ -1,1 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>ATS</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">ATS</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Recibir</text><text x="440" y="120.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Formulario y archivo entran al</text><text x="440" y="135.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">registro</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Interpretar</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">El texto se convierte en campos, a</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">veces mal</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Filtrar y buscar</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Reglas y búsquedas que definen</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">personas</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Revisar</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Auditar descartes y corregir</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">reglas</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Recorrido de un archivo por extracción, búsqueda y revisión humana</title>
+<desc>Un currículum ficticio pasa por envío, extracción de texto, preguntas y búsqueda, y revisión humana. Bajo cada tramo se indica qué puede fallar; la revisión puede corregir reglas.</desc>
+<defs><marker id="m57606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="m0b5cad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b5cad"/></marker><marker id="m1a7f37" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="mb42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker><marker id="m8a5a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a5a00"/></marker><marker id="m6639a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6639a6"/></marker></defs>
+<rect width="900" height="560" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">El recorrido de un archivo y dónde puede perderse (caso ficticio)</text>
+<rect x="30" y="60" width="180" height="140" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="120" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">1 · Envío</text>
+<text x="120" y="114" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">cv_pau.pdf</text>
+<text x="120" y="134" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">dos columnas;</text>
+<text x="120" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">teléfono en el</text>
+<text x="120" y="174" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">encabezado</text>
+<rect x="250" y="60" width="180" height="140" rx="8" fill="#fff4d6" stroke="#8a5a00" stroke-width="1.5"/>
+<text x="340" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">2 · Extracción</text>
+<text x="340" y="114" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Texto resultante:</text>
+<text x="340" y="134" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">columnas mezcladas</text>
+<text x="340" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y sin teléfono</text>
+<rect x="470" y="60" width="180" height="140" rx="8" fill="#fdecea" stroke="#b42318" stroke-width="1.5"/>
+<text x="560" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">3 · Reglas y búsqueda</text>
+<text x="560" y="114" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">«¿Dos años de</text>
+<text x="560" y="134" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">experiencia?»: No</text>
+<text x="560" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Consulta por</text>
+<text x="560" y="174" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">«licencia»</text>
+<rect x="690" y="60" width="180" height="140" rx="8" fill="#e8f5ec" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="780" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">4 · Revisión humana</text>
+<text x="780" y="114" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">Lee excluidos al azar,</text>
+<text x="780" y="134" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">compara con la tarea</text>
+<text x="780" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y puede revertir</text>
+<path d="M210 130 L250 130" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#m57606a)"/>
+<path d="M430 130 L470 130" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#m57606a)"/>
+<path d="M650 130 L690 130" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#m57606a)"/>
+<path d="M120 200 L120 232" fill="none" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#m57606a)"/>
+<rect x="30" y="232" width="180" height="84" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="42" y="254" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">Qué puede fallar</text>
+<text x="42" y="276" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">plazo vencido o</text>
+<text x="42" y="294" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">portal caído</text>
+<rect x="30" y="328" width="180" height="82" rx="8" fill="#eaf3fd" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="42" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#0b5cad">Quien postula:</text>
+<text x="42" y="372" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">guarda comprobante</text>
+<path d="M340 200 L340 232" fill="none" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#m57606a)"/>
+<rect x="250" y="232" width="180" height="84" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="262" y="254" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">Qué puede fallar</text>
+<text x="262" y="276" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">texto en imagen,</text>
+<text x="262" y="294" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">fechas mal asignadas</text>
+<rect x="250" y="328" width="180" height="82" rx="8" fill="#eaf3fd" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="262" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#0b5cad">Quien postula:</text>
+<text x="262" y="372" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">pega en texto plano</text>
+<path d="M560 200 L560 232" fill="none" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#m57606a)"/>
+<rect x="470" y="232" width="180" height="84" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="482" y="254" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">Qué puede fallar</text>
+<text x="482" y="276" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">pregunta ambigua,</text>
+<text x="482" y="294" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">sinónimo no previsto</text>
+<rect x="470" y="328" width="180" height="82" rx="8" fill="#eaf3fd" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="482" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#0b5cad">Organización:</text>
+<text x="482" y="372" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">prueba con perfiles</text>
+<text x="482" y="390" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">ficticios</text>
+<path d="M780 200 L780 232" fill="none" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#m57606a)"/>
+<rect x="690" y="232" width="180" height="84" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="702" y="254" text-anchor="start" font-size="12" font-weight="700" fill="#1f2328">Qué puede fallar</text>
+<text x="702" y="276" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">nadie la hace o no</text>
+<text x="702" y="294" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">llega a mirar todo</text>
+<rect x="690" y="328" width="180" height="82" rx="8" fill="#eaf3fd" stroke="#0b5cad" stroke-width="1.5"/>
+<text x="702" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#0b5cad">Organización:</text>
+<text x="702" y="372" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">fija muestra y</text>
+<text x="702" y="390" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">responsable</text>
+<path d="M870 130 L882 130 L882 440 L560 440 L560 416" fill="none" stroke="#1a7f37" stroke-width="2" marker-end="url(#m1a7f37)"/>
+<text x="720" y="460" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1a7f37">la revisión corrige reglas y reabre casos</text>
+<rect x="30" y="480" width="840" height="62" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="46" y="506" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Fuera del archivo</text>
+<text x="46" y="528" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">El orden en que alguien deja de mirar o una vacante que se cierra no se arreglan cambiando el currículum.</text>
+</svg>

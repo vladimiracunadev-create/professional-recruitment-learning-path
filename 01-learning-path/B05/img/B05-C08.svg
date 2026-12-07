@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>De la afirmación al respaldo</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="372" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">De la afirmación al respaldo</text><rect x="24.0" y="222" width="160.0" height="130" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="104.0" y="252.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Afirmación</text><text x="104.0" y="301.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Lo que se sostiene,</text><text x="104.0" y="318.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">con alcance preciso</text><rect x="192.0" y="184" width="160.0" height="168" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="272.0" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Documento</text><text x="272.0" y="263.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Rastro pertinente que</text><text x="272.0" y="280.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">se puede mostrar</text><rect x="360.0" y="146" width="160.0" height="206" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="176.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Procedencia</text><text x="440.0" y="225.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Quién lo emitió,</text><text x="440.0" y="242.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">cuándo y para qué</text><rect x="528.0" y="108" width="160.0" height="244" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="608.0" y="138.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Contraste</text><text x="608.0" y="179.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Confirmación</text><text x="608.0" y="196.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">proporcional por otra</text><text x="608.0" y="212.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">vía</text><rect x="696.0" y="70" width="160.0" height="282" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="776.0" y="100.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Conclusión</text><text x="776.0" y="149.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">Qué prueba y qué deja</text><text x="776.0" y="166.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#fff">sin probar</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Árbol de afirmación, documento y quién puede verificarlo</title>
+<desc>Cuatro ramas desde un currículum ficticio: cargo, reducción de pérdidas, certificado y grúa; cada una con su documento y quién puede verificar, y un documento que no debe usarse.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><pattern id="h" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="8" stroke="#c4cbd3" stroke-width="3"/></pattern></defs>
+<rect width="900" height="532" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Árbol de respaldo y verificación</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Currículum ficticio de Dani: afirmación, documento y quién puede verificar</text>
+<rect x="20" y="250" width="130" height="60" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="85" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Currículum</text>
+<text x="85" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">de Dani</text>
+<text x="280" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Afirmación</text>
+<text x="520" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Documento</text>
+<text x="765" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Quién puede verificar</text>
+<path d="M150 280H175V137H198" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="102" width="160" height="70" rx="8" fill="#fff" stroke="#b35900" stroke-width="2"/>
+<text x="280.0" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">"Encargado</text>
+<text x="280.0" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">de bodega"</text>
+<rect x="410" y="102" width="220" height="70" rx="8" fill="#fff" stroke="#b35900" stroke-width="2"/>
+<text x="520.0" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Certificado laboral:</text>
+<text x="520.0" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">dice "ayudante"</text>
+<rect x="670" y="102" width="200" height="70" rx="8" fill="#fff" stroke="#b35900" stroke-width="2"/>
+<text x="770.0" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Ex empleador,</text>
+<text x="770.0" y="154" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">con autorización</text>
+<path d="M360 137H408" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 137H668" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150 280H175V235H198" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="200" width="160" height="70" rx="8" fill="#fff" stroke="#b42318" stroke-width="2"/>
+<text x="280.0" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">"Pérdidas</text>
+<text x="280.0" y="252" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">a la mitad"</text>
+<rect x="410" y="200" width="220" height="70" rx="8" fill="#fff" stroke="#b42318" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="520.0" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Foto de planilla ajena:</text>
+<text x="520.0" y="252" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">no usar</text>
+<rect x="670" y="200" width="200" height="70" rx="8" fill="#fff" stroke="#b42318" stroke-width="2"/>
+<text x="770.0" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Nadie por esta vía;</text>
+<text x="770.0" y="252" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">preguntar el método</text>
+<path d="M360 235H408" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 235H668" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150 280H175V333H198" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="298" width="160" height="70" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="280.0" y="329" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">"Certificado</text>
+<text x="280.0" y="350" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">en inventarios"</text>
+<rect x="410" y="298" width="220" height="70" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="520.0" y="329" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Constancia de</text>
+<text x="520.0" y="350" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">asistencia</text>
+<rect x="670" y="298" width="200" height="70" rx="8" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<text x="770.0" y="329" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Entidad que</text>
+<text x="770.0" y="350" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">dictó el curso</text>
+<path d="M360 333H408" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 333H668" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150 280H175V431H198" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="396" width="160" height="70" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="280.0" y="427" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">"Operador</text>
+<text x="280.0" y="448" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">de grúa"</text>
+<rect x="410" y="396" width="220" height="70" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="520.0" y="427" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Licencia: categoría</text>
+<text x="520.0" y="448" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">y vigencia</text>
+<rect x="670" y="396" width="200" height="70" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="770.0" y="427" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Emisor o registro</text>
+<text x="770.0" y="448" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">que corresponda</text>
+<path d="M360 431H408" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M630 431H668" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="514" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Verificar un documento no verifica lo que el documento no dice.</text>
+</svg>

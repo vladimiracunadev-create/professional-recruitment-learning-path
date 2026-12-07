@@ -110,3 +110,7 @@ Casi todo se leyó mediante una herramienta que resume o solo en el resumen del 
 ## Mejoras de la etapa 1 (B01 a B03)
 
 Diagramas propios, consignas específicas y citas acotadas. Falta confirmar en el texto literal los artículos 2, 3, 9 y 10 del Código del Trabajo (el 2 y el 3 se vieron en resumen; el 9 y el 10 no se volvieron a revisar). En B03-C09 y B03-C10 el diagrama ilustra o reúne casos ficticios, y lo declara.
+
+## Mejoras de la etapa 2 (B04 a B07)
+
+Diagramas propios, 16 ampliaciones, consignas y citas. Las ampliaciones son recomendaciones del curso, sin fuente nueva. No se volvieron a verificar las normas en su texto oficial. Los diagramas de B05-C01 y B06-C11 completan sus ejemplos con datos ficticios o criterio propio. Quedan títulos distintos entre la malla y la clase en B04-C07, B04-C08, B05-C10 y B06-C07.

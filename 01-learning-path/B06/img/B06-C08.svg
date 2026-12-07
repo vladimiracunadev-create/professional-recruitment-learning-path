@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>El puente de la carta</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">El puente de la carta</text><rect x="20.0" y="90" width="189.0" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="114.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Necesidad</text><text x="114.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Qué pide el cargo y qué es</text><text x="114.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">indispensable</text><line x1="212.0" y1="127" x2="232.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="237.0" y="90" width="189.0" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="331.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Evidencia</text><text x="331.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Un hecho propio que</text><text x="331.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">responde a ello</text><line x1="429.0" y1="127" x2="449.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="454.0" y="90" width="189.0" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="548.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Aporte y límite</text><text x="548.5" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Cómo ayudarías y qué falta</text><text x="548.5" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">aprender</text><line x1="646.0" y1="127" x2="666.0" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="671.0" y="90" width="189.0" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="765.5" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Siguiente paso</text><text x="765.5" y="215.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Un cierre breve y concreto</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Carta de presentación anotada en problema, evidencia, límite y petición</title>
+<desc>La carta ficticia de Ari con cuatro marcas laterales que señalan dónde nombra el problema del cargo, aporta evidencia, declara su límite y pide un paso.</desc>
+<defs><marker id="m57606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="m0b5cad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b5cad"/></marker><marker id="m1a7f37" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="mb42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker><marker id="m8a5a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a5a00"/></marker><marker id="m6639a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6639a6"/></marker></defs>
+<rect width="900" height="590" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2328">La carta de Ari, anotada (ficticia)</text>
+<rect x="30" y="54" width="560" height="516" rx="4" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="50" y="84" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">Estimado equipo de Huellas:</text>
+<rect x="44" y="100" width="532" height="72" rx="6" fill="#eaf3fd" stroke="#0b5cad" stroke-width="1"/>
+<text x="56" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Postulo a la coordinación de atención. Su aviso destaca</text>
+<text x="56" y="142" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">gestionar la agenda y atender reclamos; en un centro</text>
+<text x="56" y="162" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">deportivo hice ambas tareas.</text>
+<rect x="640" y="100" width="230" height="72" rx="8" fill="#fff" stroke="#0b5cad" stroke-width="2"/>
+<text x="652" y="121" text-anchor="start" font-size="14" font-weight="700" fill="#0b5cad">Problema</text>
+<text x="652" y="140" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Nombra dos tareas del aviso,</text>
+<text x="652" y="156" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">no un elogio a la clínica.</text>
+<path d="M640 130 L578 130" fill="none" stroke="#0b5cad" stroke-width="2" marker-end="url(#m0b5cad)"/>
+<rect x="44" y="182" width="532" height="132" rx="6" fill="#e8f5ec" stroke="#1a7f37" stroke-width="1"/>
+<text x="56" y="204" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Cuando se superponían reservas, avisaba primero a quienes</text>
+<text x="56" y="224" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">tenían hora ese día y registraba cada cambio para el turno</text>
+<text x="56" y="244" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">siguiente. En los reclamos, confirmaba el caso con mis</text>
+<text x="56" y="264" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">palabras antes de explicar la regla y derivaba a la</text>
+<text x="56" y="284" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">jefatura lo que no podía resolver.</text>
+<text x="56" y="304" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">También acompañé, de manera informal, a dos personas nuevas.</text>
+<rect x="640" y="182" width="230" height="132" rx="8" fill="#fff" stroke="#1a7f37" stroke-width="2"/>
+<text x="652" y="203" text-anchor="start" font-size="14" font-weight="700" fill="#1a7f37">Evidencia</text>
+<text x="652" y="226" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Episodios con acción propia</text>
+<text x="652" y="245" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">que puede ampliar en la</text>
+<text x="652" y="264" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">entrevista.</text>
+<path d="M640 212 L578 212" fill="none" stroke="#1a7f37" stroke-width="2" marker-end="url(#m1a7f37)"/>
+<rect x="44" y="324" width="532" height="72" rx="6" fill="#fff4d6" stroke="#8a5a00" stroke-width="1"/>
+<text x="56" y="346" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">El ámbito veterinario es nuevo para mí; usé un sistema de</text>
+<text x="56" y="366" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">agenda distinto y necesitaría aprender el suyo y sus</text>
+<text x="56" y="386" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">protocolos de urgencia.</text>
+<rect x="640" y="324" width="230" height="72" rx="8" fill="#fff" stroke="#8a5a00" stroke-width="2"/>
+<text x="652" y="345" text-anchor="start" font-size="14" font-weight="700" fill="#8a5a00">Límite</text>
+<text x="652" y="364" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Dice lo que falta sin</text>
+<text x="652" y="380" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">disculparse.</text>
+<path d="M640 354 L578 354" fill="none" stroke="#8a5a00" stroke-width="2" marker-end="url(#m8a5a00)"/>
+<rect x="44" y="406" width="532" height="52" rx="6" fill="#f2ecfb" stroke="#6639a6" stroke-width="1"/>
+<text x="56" y="428" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Me gustaría conversar sobre cómo organizan hoy la agenda.</text>
+<text x="56" y="448" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Gracias por su tiempo.</text>
+<rect x="640" y="406" width="230" height="66" rx="8" fill="#fff" stroke="#6639a6" stroke-width="2"/>
+<text x="652" y="427" text-anchor="start" font-size="14" font-weight="700" fill="#6639a6">Petición</text>
+<text x="652" y="446" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">Un paso concreto y fácil</text>
+<text x="652" y="462" text-anchor="start" font-size="12.5" font-weight="400" fill="#1f2328">de responder.</text>
+<path d="M640 436 L578 436" fill="none" stroke="#6639a6" stroke-width="2" marker-end="url(#m6639a6)"/>
+<text x="50" y="496" text-anchor="start" font-size="14" font-weight="400" fill="#1f2328">Ari Ficticia</text>
+</svg>

@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Mapa de coordinación</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="420" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Mapa de coordinación</text><line x1="520" y1="120" x2="600" y2="182" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="600" y1="282" x2="522" y2="345" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="358" y1="345" x2="280" y2="282" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><line x1="280" y1="182" x2="358" y2="120" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="320" y="70" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#6e40c9" stroke-width="2"/><text x="440" y="94.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#6e40c9">Dependencia</text><text x="440" y="128.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Quién necesita qué de quién</text><rect x="570" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/><text x="690" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1f6feb">Acuerdo</text><text x="690" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Responsable, entrega, fecha y</text><text x="690" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">canal</text><rect x="320" y="310" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#1a7f5a" stroke-width="2"/><text x="440" y="334.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#1a7f5a">Seguimiento</text><text x="440" y="360.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Señales de avance y avisos</text><text x="440" y="375.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">tempranos</text><rect x="70" y="190" width="240" height="86" rx="10" fill="#f6f8fa" stroke="#b35900" stroke-width="2"/><text x="190" y="214.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#b35900">Ajuste</text><text x="190" y="240.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">Qué se replanifica y a quién se</text><text x="190" y="255.6" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="400" fill="#1f2328">informa</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Red de dependencias con el nodo propio resaltado</title>
+<desc>Noa, en el centro y resaltada, recibe lista, encargo y sala, y entrega la lista a la relatora, el número de colaciones a servicios y hora y lugar a los asistentes.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><pattern id="h" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="8" stroke="#c4cbd3" stroke-width="3"/></pattern></defs>
+<rect width="900" height="560" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Quién necesita qué de quién</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Jornada ficticia de capacitación · las flechas van de quien entrega a quien recibe</text>
+<rect x="40" y="80" width="220" height="60" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="150.0" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Jefaturas de área</text>
+<text x="150.0" y="126" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">4 áreas</text>
+<rect x="340" y="80" width="220" height="60" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="450.0" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Jefatura de personas</text>
+<text x="450.0" y="126" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">fecha y presupuesto</text>
+<rect x="640" y="80" width="220" height="60" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="750.0" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Persona relatora</text>
+<text x="750.0" y="126" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">contenidos</text>
+<rect x="40" y="450" width="220" height="60" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="150.0" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Servicios</text>
+<text x="150.0" y="496" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">sala y colaciones</text>
+<rect x="640" y="450" width="220" height="60" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="750.0" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Asistentes</text>
+<text x="750.0" y="496" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">46 inscritos</text>
+<rect x="340" y="270" width="220" height="76" rx="8" fill="#fff4ce" stroke="#b35900" stroke-width="4"/>
+<text x="450" y="302" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Noa (nodo propio)</text>
+<text x="450" y="325" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2328">asistente administrativa</text>
+<path d="M150 140L356 268" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="156" y="178" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="240" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">lista de asistentes</text>
+<text x="240" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">15 días antes</text>
+<path d="M450 140V268" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="366" y="178" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="450" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">encargo y decisiones</text>
+<text x="450" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">sobre lo pendiente</text>
+<path d="M544 270L750 142" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="576" y="178" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="660" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">lista y nivel</text>
+<text x="660" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">10 días antes</text>
+<path d="M80 450V308H338" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="121" y="290" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="205" y="306" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">sala confirmada</text>
+<text x="205" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">15 días antes</text>
+<path d="M370 346V480H262" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="286" y="392" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="370" y="408" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">número de colaciones</text>
+<text x="370" y="425" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">5 días antes</text>
+<path d="M544 346L740 448" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="556" y="378" width="168" height="40" rx="6" fill="#fff" stroke="#d0d7de" stroke-width="1"/>
+<text x="640" y="394" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">hora y lugar</text>
+<text x="640" y="411" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2328">7 días antes</text>
+<text x="450" y="540" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Sin autoridad sobre las jefaturas: Noa pide, sigue y escala; no fija el plazo extra.</text>
+</svg>

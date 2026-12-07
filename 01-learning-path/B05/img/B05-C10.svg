@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Armar un portafolio</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="338" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Armar un portafolio</text><rect x="40.0" y="70" width="520.0" height="52" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="300" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Inventario</text><text x="720" y="96.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Todo lo que podrías mostrar</text><rect x="85.0" y="132" width="430.0" height="52" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="300" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Permitido</text><text x="720" y="158.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo que es tuyo o está autorizado</text><rect x="130.0" y="194" width="340.0" height="52" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="300" y="220.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Pertinente</text><text x="720" y="211.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Lo que responde a las tareas del</text><text x="720" y="228.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">cargo</text><rect x="175.0" y="256" width="250.0" height="52" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="300" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Selección</text><text x="720" y="282.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Pocas piezas explicadas y revisables</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 528" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Índice de portafolio donde cada pieza apunta a una competencia</title>
+<desc>Tres piezas rotuladas apuntan a coordinar turnos, resolver reclamos y capacitar; coordinar equipos de forma estable queda sin pieza y el material con datos de terceros queda fuera.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><pattern id="h" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="8" stroke="#c4cbd3" stroke-width="3"/></pattern></defs>
+<rect width="900" height="528" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Un índice que apunta a competencias</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Portafolio ficticio de Noor para coordinación de atención</text>
+<text x="235" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Índice: pieza y rótulo</text>
+<text x="710" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Competencia del cargo</text>
+<rect x="30" y="104" width="410" height="68" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="60" cy="138" r="15" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="60" y="143" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="90" y="133" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">Dos ausencias el mismo día</text>
+<text x="90" y="155" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">Recreación · nombres y cifras inventados</text>
+<rect x="30" y="204" width="410" height="68" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="60" cy="238" r="15" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="60" y="243" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="90" y="233" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">Respuesta a un reclamo</text>
+<text x="90" y="255" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">Recreación · sin correos originales</text>
+<rect x="30" y="304" width="410" height="68" rx="8" fill="#f6f8fa" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="60" cy="338" r="15" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/>
+<text x="60" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="90" y="333" text-anchor="start" font-size="14" font-weight="700" fill="#1f2328">Inducción de tres días</text>
+<text x="90" y="355" text-anchor="start" font-size="12" font-weight="400" fill="#57606a">Práctica · pieza nueva</text>
+<rect x="560" y="104" width="300" height="68" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="710" y="133" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Coordinar turnos</text>
+<text x="710" y="155" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">un episodio, no gestión estable</text>
+<rect x="560" y="204" width="300" height="68" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="710" y="233" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Resolver reclamos</text>
+<text x="710" y="255" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">claridad y criterio por escrito</text>
+<rect x="560" y="304" width="300" height="68" rx="8" fill="#fff" stroke="#1a7f5a" stroke-width="2"/>
+<text x="710" y="333" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Capacitar a personas nuevas</text>
+<text x="710" y="355" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">diseño del plan, no su efecto</text>
+<rect x="560" y="404" width="300" height="68" rx="8" fill="#fff" stroke="#b42318" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="710" y="433" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">Coordinar equipos de forma estable</text>
+<text x="710" y="455" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">sin pieza: se declara</text>
+<path d="M440 138H558" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M440 238H558" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<path d="M440 338H558" fill="none" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="404" width="410" height="68" rx="8" fill="#fff" stroke="#57606a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="235" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">Fuera del índice: planilla real y correos</text>
+<text x="235" y="455" text-anchor="middle" font-size="12" font-weight="400" fill="#57606a">contienen datos de otras personas</text>
+<text x="450" y="508" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Cada flecha dice sobre qué informa la pieza; no certifica la competencia.</text>
+</svg>

@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" role="img" font-family="system-ui,Segoe UI,sans-serif"><title>Capturar un incidente</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs><rect width="880" height="300" rx="14" fill="#fff" stroke="#d0d7de"/><text x="440.0" y="34.0" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="700" fill="#1f2328">Capturar un incidente</text><rect x="20.0" y="90" width="145.6" height="74" rx="10" fill="#6e40c9" stroke="#6e40c9" stroke-width="2"/><text x="92.8" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Anotar</text><text x="92.8" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Recuerdo libre,</text><text x="92.8" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">pronto y sin editar</text><line x1="168.6" y1="127" x2="188.6" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="193.6" y="90" width="145.6" height="74" rx="10" fill="#1f6feb" stroke="#1f6feb" stroke-width="2"/><text x="266.4" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Precisar</text><text x="266.4" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Contexto, acciones,</text><text x="266.4" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">orden y consecuencia</text><line x1="342.2" y1="127" x2="362.2" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="367.2" y="90" width="145.6" height="74" rx="10" fill="#1a7f5a" stroke="#1a7f5a" stroke-width="2"/><text x="440.0" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Separar</text><text x="440.0" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Hecho, inferencia,</text><text x="440.0" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">relato ajeno y duda</text><line x1="515.8" y1="127" x2="535.8" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="540.8" y="90" width="145.6" height="74" rx="10" fill="#b35900" stroke="#b35900" stroke-width="2"/><text x="613.5999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Respaldar</text><text x="613.5999999999999" y="198.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Señalar qué</text><text x="613.5999999999999" y="215.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">evidencia existe y</text><text x="613.5999999999999" y="231.4" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">puedes usar</text><line x1="689.4" y1="127" x2="709.4" y2="127" stroke="#57606a" stroke-width="2.5" marker-end="url(#a)"/><rect x="714.4" y="90" width="145.6" height="74" rx="10" fill="#b4235a" stroke="#b4235a" stroke-width="2"/><text x="787.1999999999999" y="127.0" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="#fff">Indexar</text><text x="787.1999999999999" y="206.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">Código, etiquetas y</text><text x="787.1999999999999" y="223.2" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="400" fill="#1f2328">fecha de revisión</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 564" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Ficha ampliada de un incidente con marcas de tipo y respaldo</title>
+<desc>Siete afirmaciones del caso ficticio C001, cada una marcada como hecho, inferencia, relato ajeno o duda y con un nivel de respaldo de R0 a R2; incluye pendientes y etiquetas.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><pattern id="h" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="8" stroke="#c4cbd3" stroke-width="3"/></pattern></defs>
+<rect width="900" height="564" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2328">Una ficha, una marca por afirmación</text>
+<text x="450" y="54" text-anchor="middle" font-size="13" font-weight="400" fill="#57606a">Ejemplo ficticio: C001, diferencia de inventario (versión 2)</text>
+<rect x="30" y="70" width="840" height="404" rx="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="46" y="94" text-anchor="start" font-size="13" font-weight="700" fill="#57606a">Campo</text>
+<text x="190" y="94" text-anchor="start" font-size="13" font-weight="700" fill="#57606a">Afirmación</text>
+<text x="640" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Tipo</text>
+<text x="765" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#57606a">Respaldo</text>
+<path d="M30 106H870" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="46" y="134" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Contexto</text>
+<text x="190" y="134" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Cierre de mes, sistema recién cambiado</text>
+<circle cx="640" cy="128" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">H</text>
+<rect x="735" y="115" width="60" height="26" rx="8" fill="#57606a" stroke="#57606a" stroke-width="1.5"/>
+<text x="765" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R0</text>
+<path d="M30 150H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="178" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Situación</text>
+<text x="190" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">El sistema mostraba más cajas que el estante</text>
+<circle cx="640" cy="172" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">H</text>
+<rect x="735" y="159" width="60" height="26" rx="8" fill="#1f6feb" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="765" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R2</text>
+<path d="M30 194H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="222" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Acción</text>
+<text x="190" y="222" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Conté dos veces y revisé las guías en papel</text>
+<circle cx="640" cy="216" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="221" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">H</text>
+<rect x="735" y="203" width="60" height="26" rx="8" fill="#57606a" stroke="#57606a" stroke-width="1.5"/>
+<text x="765" y="221" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R0</text>
+<path d="M30 238H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="266" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Aviso</text>
+<text x="190" y="266" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Avisé a la encargada antes de la salida</text>
+<circle cx="640" cy="260" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">H</text>
+<rect x="735" y="247" width="60" height="26" rx="8" fill="#b35900" stroke="#b35900" stroke-width="1.5"/>
+<text x="765" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R1</text>
+<path d="M30 282H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="310" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Resultado</text>
+<text x="190" y="310" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Había una devolución sin ingresar</text>
+<circle cx="640" cy="304" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">A</text>
+<rect x="735" y="291" width="60" height="26" rx="8" fill="#1f6feb" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="765" y="309" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R2</text>
+<path d="M30 326H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="354" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Explicación</text>
+<text x="190" y="354" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">La devolución explicaba toda la diferencia</text>
+<circle cx="640" cy="348" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="353" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">I</text>
+<rect x="735" y="335" width="60" height="26" rx="8" fill="#57606a" stroke="#57606a" stroke-width="1.5"/>
+<text x="765" y="353" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R0</text>
+<path d="M30 370H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="398" text-anchor="start" font-size="13" font-weight="700" fill="#1f2328">Final</text>
+<text x="190" y="398" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">El pedido se completó después</text>
+<circle cx="640" cy="392" r="14" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="640" y="397" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">D</text>
+<rect x="735" y="379" width="60" height="26" rx="8" fill="#57606a" stroke="#57606a" stroke-width="1.5"/>
+<text x="765" y="397" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R0</text>
+<path d="M30 414H870" fill="none" stroke="#d0d7de" stroke-width="1"/>
+<text x="46" y="438" text-anchor="start" font-size="13" font-weight="700" fill="#b42318">Pendientes: hora del aviso y estado final del pedido.</text>
+<text x="46" y="462" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Etiquetas: registrar · plazo corto, información incompleta · desenlace desconocido</text>
+<text x="30" y="500" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Tipo: H hecho · I inferencia · A relato ajeno · D duda</text>
+<text x="30" y="522" text-anchor="start" font-size="13" font-weight="400" fill="#1f2328">Respaldo: R3 propio y mostrable · R2 existe, sin copia · R1 persona que confirma · R0 solo relato</text>
+<text x="30" y="546" text-anchor="start" font-size="13" font-weight="400" fill="#57606a">Ninguna frase de este caso llega a R3: se cuenta igual, sin prometer documentos.</text>
+</svg>
