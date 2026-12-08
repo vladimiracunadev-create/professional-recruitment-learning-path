@@ -67,7 +67,7 @@ table{border-collapse:collapse;width:100%;font-size:11pt;margin:8px 0} th,td{bor
 th{background:#ede9fe} tr,img,blockquote,pre{break-inside:avoid} img{width:100%;margin:4px 0}
 blockquote{border-left:5px solid #7c3aed;margin:8px 0;padding:2px 14px;background:#f5f3ff}
 pre{background:#f4f4f5;padding:8px;white-space:pre-wrap;font-size:9.5pt;line-height:1.35} code{font-family:Consolas,monospace}
-a{color:#4c1d95;text-decoration:none} section{margin-top:22px} section:first-of-type{margin-top:0}
+a{color:#4c1d95;text-decoration:none;overflow-wrap:anywhere} section{margin-top:22px} section:first-of-type{margin-top:0}
 .indice{font-size:12pt;border:2px solid #c4b5fd;border-radius:6px;padding:4px 16px;margin-bottom:18px}
 """
 
@@ -106,10 +106,9 @@ def export(name, base=BASE):
         for target, files, index in jobs:
             html_file = work / f"{target}.html"
             html = page("Preparación de la entrevista" if index else target, files, index)
-            if target.startswith("entrega-"):  # hoja para repartir: más compacta
-                html += ("<style>body{font-size:11pt;line-height:1.35}table{font-size:10pt}h1{font-size:17pt}"
-                         "h2{font-size:12.5pt;margin:10px 0 5px}img{width:78%;display:block;margin:2px auto}"
-                         "p{margin:4px 0}</style>")
+            if target.startswith("entrega-"):  # hoja para repartir
+                html += ("<style>body{font-size:12pt}table{font-size:10.5pt}h1{font-size:18pt}"
+                         "img{width:100%;display:block;margin:4px auto}</style>")
             html_file.write_text(html, encoding="utf-8")
             pdf = out / f"{target}.pdf"
             subprocess.run([build_pdf.browser(), "--headless", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
