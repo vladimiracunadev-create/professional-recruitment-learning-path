@@ -105,7 +105,12 @@ def export(name, base=BASE):
         jobs += [(p.stem, [p], False) for p in sorted(source.glob("entrega-*.md"))]
         for target, files, index in jobs:
             html_file = work / f"{target}.html"
-            html_file.write_text(page("Preparación de la entrevista" if index else target, files, index), encoding="utf-8")
+            html = page("Preparación de la entrevista" if index else target, files, index)
+            if target.startswith("entrega-"):  # hoja para repartir: más compacta
+                html += ("<style>body{font-size:11pt;line-height:1.35}table{font-size:10pt}h1{font-size:17pt}"
+                         "h2{font-size:12.5pt;margin:10px 0 5px}img{width:78%;display:block;margin:2px auto}"
+                         "p{margin:4px 0}</style>")
+            html_file.write_text(html, encoding="utf-8")
             pdf = out / f"{target}.pdf"
             subprocess.run([build_pdf.browser(), "--headless", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
                             "--no-pdf-header-footer", f"--print-to-pdf={pdf}", html_file.as_uri()],
