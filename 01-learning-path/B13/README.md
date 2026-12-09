@@ -169,6 +169,10 @@ El bloque no habilita para aplicar, puntuar ni interpretar instrumentos psicoló
 
 <!-- fuentes: standards2014, itc_test_use, siop_principles2018, messick1995, cronbach1951, sackett2022, acguidelines2015, roch2012, ley20422, ley21719, hausknecht2007, b20b_smither2005 -->
 
+## Para profundizar en la medición
+
+Este bloque enseña a leer y a exigir evidencia, no a construir instrumentos. La matemática y la ciencia de la medición (modelos de puntaje, fiabilidad, validez, escalas y cálculo de puntuaciones) se continúan en el programa complementario [psychometrics-and-assessment-program](https://github.com/vladimiracunadev-create/psychometrics-and-assessment-program).
+
 <!-- guía: fin -->
 
 ## Índice de clases
