@@ -173,5 +173,35 @@
   "termino": "Recepción conforme",
   "definicion": "Constatación de que lo contratado se recibió según lo pactado.",
   "clase": "B18-C16"
+ },
+ {
+  "termino": "Servicio Civil",
+  "definicion": "Dirección chilena que participa en la gestión de personas del Estado y en la selección de altos directivos públicos.",
+  "clase": "B18-C01"
+ },
+ {
+  "termino": "Entrevista por competencias",
+  "definicion": "Entrevista que reúne evidencia de competencias definidas con preguntas y escala asociadas.",
+  "clase": "B18-C07"
+ },
+ {
+  "termino": "Evaluación curricular",
+  "definicion": "Etapa que asigna puntaje a estudios, formación y experiencia según la pauta de la convocatoria.",
+  "clase": "B18-C05"
+ },
+ {
+  "termino": "Comisión de selección",
+  "definicion": "Grupo que evalúa y propone postulantes en un concurso según las reglas fijadas.",
+  "clase": "B18-C08"
+ },
+ {
+  "termino": "Ajuste al perfil",
+  "definicion": "Juicio sobre cuánto coincide la evidencia reunida con lo que el cargo pide; debe apoyarse en una pauta.",
+  "clase": "B18-C07"
+ },
+ {
+  "termino": "Concurso público",
+  "definicion": "Procedimiento reglado de selección para cargos del Estado, con bases y etapas.",
+  "clase": "B18-C01"
  }
 ]

@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **413 clases · 1.808.223 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
+> **413 clases · 1.808.352 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -293,7 +293,7 @@ El detalle de cada ruta (para quién es, error a evitar, tres fases con sus clas
 | 📚 clases | 413 | [índice completo](CURRICULUM.md) |
 | 🗂️ guías de bloque con mapa | 32 | [malla](01-learning-path/README.md) |
 | 🧭 rutas por situación y rol | 29 | [rutas](docs/RUTAS.md) |
-| 📖 términos de glosario | 684 | [glosario](docs/GLOSARIO.md) |
+| 📖 términos de glosario | 793 | [glosario](docs/GLOSARIO.md) |
 | 📕 archivos PDF | 33 | [docs/pdf](docs/pdf/) |
 | 🧪 preguntas de práctica | 160 | [banco](05-question-bank/README.md) y [simulador](09-interview-simulator/README.md) |
 | 🌐 portal web | 1 | [abrir](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) |

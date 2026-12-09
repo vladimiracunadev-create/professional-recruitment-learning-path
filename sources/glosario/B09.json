@@ -98,5 +98,10 @@
   "termino": "Hipótesis rotulada",
   "definicion": "Explicación de lo que se haría, dicha expresamente como suposición y no como experiencia.",
   "clase": "B09-C12"
+ },
+ {
+  "termino": "STARR",
+  "definicion": "Situación, tarea, acción, resultado y reflexión; variante de STAR sin una definición normativa única.",
+  "clase": "B09-C02"
  }
 ]

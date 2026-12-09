@@ -20,7 +20,7 @@
   "clase": "B08-C02"
  },
  {
-  "termino": "Condición de salida",
+  "termino": "Condición de salida de un tema",
   "definicion": "Señal acordada de que un tema ya reunió evidencia suficiente y se puede pasar al siguiente.",
   "clase": "B08-C02"
  },
@@ -105,18 +105,33 @@
   "clase": "B08-C11"
  },
  {
-   "termino": "Entrevista de caso",
-   "definicion": "Entrevista en que se resuelve en diálogo un problema con datos, desde aclararlo hasta recomendar y revisar.",
-   "clase": "B08-C10"
+  "termino": "Entrevista de caso",
+  "definicion": "Entrevista en que se resuelve en diálogo un problema con datos, desde aclararlo hasta recomendar y revisar.",
+  "clase": "B08-C10"
  },
  {
-   "termino": "Ayuda graduada",
-   "definicion": "Pista prevista en niveles, que se entrega con la misma regla a todas las personas y queda registrada.",
-   "clase": "B08-C10"
+  "termino": "Ayuda graduada",
+  "definicion": "Pista prevista en niveles, que se entrega con la misma regla a todas las personas y queda registrada.",
+  "clase": "B08-C10"
  },
  {
-   "termino": "Dato bajo pedido",
-   "definicion": "Información de un caso que se entrega solo cuando quien lo resuelve la solicita.",
-   "clase": "B08-C10"
+  "termino": "Dato bajo pedido",
+  "definicion": "Información de un caso que se entrega solo cuando quien lo resuelve la solicita.",
+  "clase": "B08-C10"
+ },
+ {
+  "termino": "Entrevista estructurada",
+  "definicion": "Entrevista con preguntas, orden y criterios de puntuación definidos antes y aplicados por igual.",
+  "clase": "B08-C01"
+ },
+ {
+  "termino": "Entrevista conductual",
+  "definicion": "Entrevista que pide episodios pasados para observar cómo actuó la persona.",
+  "clase": "B08-C04"
+ },
+ {
+  "termino": "Entrevista situacional",
+  "definicion": "Entrevista que plantea escenarios hipotéticos del puesto y pide explicar qué se haría.",
+  "clase": "B08-C05"
  }
 ]

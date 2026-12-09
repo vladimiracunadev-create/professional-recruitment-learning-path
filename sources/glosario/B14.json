@@ -1,27 +1,147 @@
 [
-{"termino":"Matriz de exigencias","definicion":"Tabla que pone una exigencia del enunciado por fila para clasificarla, detectar dudas y comprobar antes de entregar que cada una tiene respuesta.","clase":"B14-C01"},
-{"termino":"Condición de uso","definicion":"Regla del encargo sobre ayudas permitidas, autoría, confidencialidad y datos.","clase":"B14-C01"},
-{"termino":"Presupuesto de tiempo","definicion":"Reparto decidido de las horas disponibles antes de gastarlas, con tiempo asignado a verificar, redactar y reservar.","clase":"B14-C02"},
-{"termino":"Alcance mínimo","definicion":"Lo menor que, estando terminado, responde al objetivo; no es un borrador incompleto.","clase":"B14-C02"},
-{"termino":"Recuperación","definicion":"Traer una respuesta desde la memoria sin mirar el material; es distinto de reconocer algo al releerlo.","clase":"B14-C03"},
-{"termino":"Valor esperado de responder","definicion":"Promedio de puntos que daría contestar si la situación se repitiera muchas veces, según la probabilidad de acierto y el descuento por error.","clase":"B14-C03"},
-{"termino":"Supuesto","definicion":"Algo que se toma como cierto sin haberlo comprobado.","clase":"B14-C04"},
-{"termino":"Sensibilidad","definicion":"Cuánto cambia el resultado al cambiar un supuesto.","clase":"B14-C04"},
-{"termino":"Rebanada completa","definicion":"Camino mínimo que va de la entrada a la salida y funciona antes de ampliarse.","clase":"B14-C05"},
-{"termino":"Sobrediseño","definicion":"Estructura creada para necesidades que nadie planteó.","clase":"B14-C05"},
-{"termino":"Oráculo de prueba","definicion":"Aquello que permite decidir si un resultado es correcto, independiente del código que se prueba.","clase":"B14-C06"},
-{"termino":"Cobertura de código","definicion":"Parte del código que se ejecutó durante las pruebas; no equivale al comportamiento comprobado.","clase":"B14-C06"},
-{"termino":"Perfilado de datos","definicion":"Descripción del contenido de un archivo (filas, vacíos, formatos, repetidos) antes de transformarlo.","clase":"B14-C07"},
-{"termino":"Registro de decisiones","definicion":"Anotación de qué se eligió, entre qué opciones y por qué.","clase":"B14-C08"},
-{"termino":"Archivo de bloqueo","definicion":"Registro de las versiones exactas de las dependencias resueltas.","clase":"B14-C09"},
-{"termino":"Muestra de trabajo","definicion":"Ejercicio parecido a una tarea del cargo, con un producto observable.","clase":"B14-C10"},
-{"termino":"Atribución","definicion":"Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes.","clase":"B14-C10"},
-{"termino":"Punto de detención","definicion":"Momento de una tarea práctica en que no se avanza sin haber comprobado algo.","clase":"B14-C11"},
-{"termino":"Defensa oral","definicion":"Diálogo posterior a una entrega en que se examinan decisiones, alternativas y límites.","clase":"B14-C12"},
-{"termino":"Transferencia","definicion":"Uso de lo aprendido en una tarea distinta de aquella en que se practicó.","clase":"B14-C15"},
-{"termino": "Encargo asíncrono", "definicion": "Tarea de evaluación que se resuelve fuera de la vista de quien evalúa y se entrega dentro de un plazo.", "clase": "B14-C13"},
-{"termino": "Declaración de alcance", "definicion": "Texto breve que dice qué se hará, qué no y bajo qué supuestos.", "clase": "B14-C13"},
-{"termino": "Paquete de entrega", "definicion": "Conjunto de archivos, instrucciones y notas que otra persona necesita para abrir y comprobar un trabajo.", "clase": "B14-C13"},
-{"termino": "Herramienta autorizada", "definicion": "Ayuda que la consigna o quien evalúa permiten de forma expresa en una prueba.", "clase": "B14-C14"},
-{"termino": "Declaración de uso de herramientas", "definicion": "Relato breve de qué ayuda se usó, para qué, cómo se comprobó y qué se decidió por cuenta propia.", "clase": "B14-C14"}
+ {
+  "termino": "Matriz de exigencias",
+  "definicion": "Tabla que pone una exigencia del enunciado por fila para clasificarla, detectar dudas y comprobar antes de entregar que cada una tiene respuesta.",
+  "clase": "B14-C01"
+ },
+ {
+  "termino": "Condición de uso",
+  "definicion": "Regla del encargo sobre ayudas permitidas, autoría, confidencialidad y datos.",
+  "clase": "B14-C01"
+ },
+ {
+  "termino": "Presupuesto de tiempo",
+  "definicion": "Reparto decidido de las horas disponibles antes de gastarlas, con tiempo asignado a verificar, redactar y reservar.",
+  "clase": "B14-C02"
+ },
+ {
+  "termino": "Alcance mínimo",
+  "definicion": "Lo menor que, estando terminado, responde al objetivo; no es un borrador incompleto.",
+  "clase": "B14-C02"
+ },
+ {
+  "termino": "Recuperación",
+  "definicion": "Traer una respuesta desde la memoria sin mirar el material; es distinto de reconocer algo al releerlo.",
+  "clase": "B14-C03"
+ },
+ {
+  "termino": "Valor esperado de responder",
+  "definicion": "Promedio de puntos que daría contestar si la situación se repitiera muchas veces, según la probabilidad de acierto y el descuento por error.",
+  "clase": "B14-C03"
+ },
+ {
+  "termino": "Supuesto",
+  "definicion": "Algo que se toma como cierto sin haberlo comprobado.",
+  "clase": "B14-C04"
+ },
+ {
+  "termino": "Sensibilidad",
+  "definicion": "Cuánto cambia el resultado al cambiar un supuesto.",
+  "clase": "B14-C04"
+ },
+ {
+  "termino": "Rebanada completa",
+  "definicion": "Camino mínimo que va de la entrada a la salida y funciona antes de ampliarse.",
+  "clase": "B14-C05"
+ },
+ {
+  "termino": "Sobrediseño",
+  "definicion": "Estructura creada para necesidades que nadie planteó.",
+  "clase": "B14-C05"
+ },
+ {
+  "termino": "Oráculo de prueba",
+  "definicion": "Aquello que permite decidir si un resultado es correcto, independiente del código que se prueba.",
+  "clase": "B14-C06"
+ },
+ {
+  "termino": "Cobertura de código",
+  "definicion": "Parte del código que se ejecutó durante las pruebas; no equivale al comportamiento comprobado.",
+  "clase": "B14-C06"
+ },
+ {
+  "termino": "Perfilado de datos",
+  "definicion": "Descripción del contenido de un archivo (filas, vacíos, formatos, repetidos) antes de transformarlo.",
+  "clase": "B14-C07"
+ },
+ {
+  "termino": "Registro de decisión",
+  "definicion": "Anotación de qué se eligió, entre qué opciones y por qué.",
+  "clase": "B14-C08"
+ },
+ {
+  "termino": "Archivo de bloqueo",
+  "definicion": "Registro de las versiones exactas de las dependencias resueltas.",
+  "clase": "B14-C09"
+ },
+ {
+  "termino": "Muestra de trabajo (work sample)",
+  "definicion": "Ejercicio parecido a una tarea del cargo, con un producto observable.",
+  "clase": "B14-C10"
+ },
+ {
+  "termino": "Atribución",
+  "definicion": "Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes.",
+  "clase": "B14-C10"
+ },
+ {
+  "termino": "Punto de detención",
+  "definicion": "Momento de una tarea práctica en que no se avanza sin haber comprobado algo.",
+  "clase": "B14-C11"
+ },
+ {
+  "termino": "Defensa oral",
+  "definicion": "Diálogo posterior a una entrega en que se examinan decisiones, alternativas y límites.",
+  "clase": "B14-C12"
+ },
+ {
+  "termino": "Transferencia",
+  "definicion": "Uso de lo aprendido en una tarea distinta de aquella en que se practicó.",
+  "clase": "B14-C15"
+ },
+ {
+  "termino": "Encargo asíncrono",
+  "definicion": "Tarea de evaluación que se resuelve fuera de la vista de quien evalúa y se entrega dentro de un plazo.",
+  "clase": "B14-C13"
+ },
+ {
+  "termino": "Declaración de alcance",
+  "definicion": "Texto breve que dice qué se hará, qué no y bajo qué supuestos.",
+  "clase": "B14-C13"
+ },
+ {
+  "termino": "Paquete de entrega",
+  "definicion": "Conjunto de archivos, instrucciones y notas que otra persona necesita para abrir y comprobar un trabajo.",
+  "clase": "B14-C13"
+ },
+ {
+  "termino": "Herramienta autorizada",
+  "definicion": "Ayuda que la consigna o quien evalúa permiten de forma expresa en una prueba.",
+  "clase": "B14-C14"
+ },
+ {
+  "termino": "Declaración de uso de herramientas",
+  "definicion": "Relato breve de qué ayuda se usó, para qué, cómo se comprobó y qué se decidió por cuenta propia.",
+  "clase": "B14-C14"
+ },
+ {
+  "termino": "Prueba de conocimientos",
+  "definicion": "Prueba que verifica qué sabe una persona sobre una materia, con o sin material.",
+  "clase": "B14-C03"
+ },
+ {
+  "termino": "Prueba para resolver en casa (take-home)",
+  "definicion": "Encargo que se resuelve sin supervisión en un plazo y luego se entrega y se defiende.",
+  "clase": "B14-C13"
+ },
+ {
+  "termino": "Prueba cronometrada",
+  "definicion": "Prueba con un límite de tiempo que condiciona cuánto se alcanza a hacer y revisar.",
+  "clase": "B14-C13"
+ },
+ {
+  "termino": "Prueba técnica",
+  "definicion": "Evaluación en que se resuelve una tarea propia del oficio con condiciones y criterios definidos.",
+  "clase": "B14-C01"
+ }
 ]

@@ -80,7 +80,7 @@
   "clase": "B15-C13"
  },
  {
-  "termino": "Línea base",
+  "termino": "Línea base de un modelo",
   "definicion": "Solución simple contra la que se compara un modelo para saber si aporta.",
   "clase": "B15-C13"
  },
@@ -162,6 +162,36 @@
  {
   "termino": "Decisión fechada",
   "definicion": "Registro de qué se eligió, cuándo, quién decidió y con qué información disponible.",
+  "clase": "B15-C21"
+ },
+ {
+  "termino": "Entrevista técnica",
+  "definicion": "Entrevista que explora conocimientos y razonamiento propios de una especialidad.",
+  "clase": "B15-C01"
+ },
+ {
+  "termino": "Programación en vivo (live coding)",
+  "definicion": "Resolver un problema de código mientras otra persona observa y pregunta.",
+  "clase": "B15-C19"
+ },
+ {
+  "termino": "Diseño de arquitectura",
+  "definicion": "Definir componentes, relaciones y compromisos de una solución según sus requisitos.",
+  "clase": "B15-C08"
+ },
+ {
+  "termino": "SQL",
+  "definicion": "Lenguaje para consultar y modificar bases de datos relacionales.",
+  "clase": "B15-C02"
+ },
+ {
+  "termino": "Ciberseguridad",
+  "definicion": "Protección de sistemas y datos frente a accesos, alteraciones o interrupciones no autorizadas.",
+  "clase": "B15-C10"
+ },
+ {
+  "termino": "Gestión de proyectos",
+  "definicion": "Planificar y seguir alcance, plazo, riesgos y comunicación de un trabajo con inicio y término.",
   "clase": "B15-C21"
  }
 ]

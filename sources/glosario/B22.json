@@ -103,5 +103,10 @@
     "termino": "Dilema",
     "definicion": "Choque entre razones de peso en el que no hay salida sin costo.",
     "clase": "B22-C14"
+  },
+  {
+    "termino": "Protección de datos personales",
+    "definicion": "Reglas sobre qué datos de una persona pueden tratarse, para qué y con qué derechos.",
+    "clase": "B22-C02"
   }
 ]

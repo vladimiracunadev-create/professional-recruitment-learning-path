@@ -133,5 +133,180 @@
     "termino": "Familiarización",
     "definicion": "Conocer formato, instrucciones y herramienta de una evaluación sin acceder a su contenido protegido.",
     "clase": "B13-C23"
+  },
+  {
+    "termino": "SIOP",
+    "definicion": "Sociedad de psicología industrial y organizacional de Estados Unidos; publica principios para validar procedimientos de selección.",
+    "clase": "B13-C01"
+  },
+  {
+    "termino": "International Test Commission (ITC)",
+    "definicion": "Asociación internacional que publica directrices sobre uso, adaptación y aplicación de pruebas.",
+    "clase": "B13-C01"
+  },
+  {
+    "termino": "Razonamiento lógico",
+    "definicion": "Obtener conclusiones que se siguen de reglas o premisas dadas.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Razonamiento verbal",
+    "definicion": "Comprender textos y juzgar qué se puede concluir de ellos.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Razonamiento numérico",
+    "definicion": "Interpretar cifras, tablas y proporciones para responder una pregunta.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Razonamiento abstracto",
+    "definicion": "Descubrir reglas en figuras o series sin contenido conocido.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Razonamiento espacial",
+    "definicion": "Imaginar giros, posiciones y relaciones entre formas.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Concentración",
+    "definicion": "Mantener la atención en una tarea durante el tiempo necesario, a pesar de distracciones.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Juicio situacional (SJT)",
+    "definicion": "Prueba que presenta situaciones de trabajo y pide elegir, ordenar o valorar respuestas posibles.",
+    "clase": "B13-C12"
+  },
+  {
+    "termino": "Valores laborales",
+    "definicion": "Lo que una persona prioriza en el trabajo; sirve para conversar condiciones, no para demostrar desempeño.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Prueba de integridad",
+    "definicion": "Cuestionario que busca estimar riesgo de conductas contraproducentes; sus resultados no prueban honestidad ni su ausencia.",
+    "clase": "B13-C09"
+  },
+  {
+    "termino": "Técnica proyectiva",
+    "definicion": "Tarea de estímulo ambiguo cuya respuesta se interpreta; su apoyo para seleccionar es escaso o discutido.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Prueba de potencia",
+    "definicion": "Prueba con tiempo amplio en la que importa hasta qué dificultad se llega.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Evaluación gamificada",
+    "definicion": "Evaluación con mecánicas de juego; requiere evidencia propia de qué mide.",
+    "clase": "B13-C18"
+  },
+  {
+    "termino": "Bandeja (in-basket o in-tray)",
+    "definicion": "Ejercicio en que se priorizan y responden mensajes y documentos simulados con tiempo limitado.",
+    "clase": "B13-C16"
+  },
+  {
+    "termino": "Juego de roles (role-play)",
+    "definicion": "Simulación de una interacción de trabajo en que otra persona representa un papel.",
+    "clase": "B13-C17"
+  },
+  {
+    "termino": "Dinámica grupal",
+    "definicion": "Ejercicio en que varias personas resuelven una tarea mientras se observan conductas definidas.",
+    "clase": "B13-C15"
+  },
+  {
+    "termino": "BARS (escala con anclas conductuales)",
+    "definicion": "Escala cuyos puntos se describen con ejemplos de conducta.",
+    "clase": "B13-C13"
+  },
+  {
+    "termino": "Big Five (cinco grandes)",
+    "definicion": "Modelo que describe la personalidad en cinco dimensiones amplias; es un modelo, no una prueba única.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "IPIP",
+    "definicion": "Banco de ítems de personalidad de dominio público usado para construir cuestionarios.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "16PF",
+    "definicion": "Cuestionario comercial de dieciséis factores de personalidad.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "DISC",
+    "definicion": "Familia de cuestionarios de estilos de conducta; el nombre no garantiza que sirva para seleccionar.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "MBTI",
+    "definicion": "Indicador de preferencias que clasifica en tipos; su fundación no lo ofrece para decidir contrataciones.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Raven (matrices progresivas)",
+    "definicion": "Prueba comercial de razonamiento abstracto basada en completar matrices.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Wonderlic",
+    "definicion": "Prueba comercial breve de capacidad cognitiva, según su editor.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "CCAT",
+    "definicion": "Prueba comercial de aptitud cognitiva de ritmo rápido, según su editor.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "SHL Verify",
+    "definicion": "Familia comercial de pruebas de razonamiento en línea, según su editor.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "d2-R",
+    "definicion": "Prueba de atención y concentración que pide marcar signos según una regla, contra el tiempo.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Stroop",
+    "definicion": "Tarea que pide inhibir una respuesta automática, como nombrar el color de una palabra que dice otro.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "RIASEC",
+    "definicion": "Modelo de seis tipos de intereses vocacionales: realista, investigador, artístico, social, emprendedor y convencional.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Rorschach",
+    "definicion": "Técnica proyectiva de láminas con manchas; su uso para seleccionar es muy discutido.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Zulliger",
+    "definicion": "Técnica proyectiva breve de manchas derivada de la tradición de Rorschach.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Wartegg",
+    "definicion": "Técnica proyectiva de completar dibujos a partir de trazos iniciales.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Lüscher",
+    "definicion": "Técnica basada en preferencias de colores, sin apoyo suficiente para decidir contrataciones.",
+    "clase": "B13-C08"
+  },
+  {
+    "termino": "Fiabilidad",
+    "definicion": "Consistencia de un puntaje: cuánto cambiaría por azar al repetir la medición en condiciones comparables.",
+    "clase": "B13-C03"
   }
 ]

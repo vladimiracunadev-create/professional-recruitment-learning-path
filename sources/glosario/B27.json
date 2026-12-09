@@ -15,12 +15,12 @@
     "clase": "B27-C02"
   },
   {
-    "termino": "Punto de control",
+    "termino": "Punto de control de una delegación",
     "definicion": "Momento pactado para mirar el avance, distinto de la vigilancia continua.",
     "clase": "B27-C02"
   },
   {
-    "termino": "Capacidad",
+    "termino": "Capacidad (horas del equipo)",
     "definicion": "Horas efectivamente disponibles para trabajo planificable, no las de la jornada.",
     "clase": "B27-C03"
   },
@@ -30,7 +30,7 @@
     "clase": "B27-C03"
   },
   {
-    "termino": "Interés",
+    "termino": "Interés (en una negociación)",
     "definicion": "Razón o necesidad que hay detrás de lo que una parte pide.",
     "clase": "B27-C04"
   },
@@ -100,7 +100,7 @@
     "clase": "B27-C11"
   },
   {
-    "termino": "Contribución",
+    "termino": "Contribución a un error",
     "definicion": "Parte de las causas que pasa por una conducta propia; no equivale a culpa total.",
     "clase": "B27-C11"
   }

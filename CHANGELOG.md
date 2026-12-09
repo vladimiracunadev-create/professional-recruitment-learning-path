@@ -12,6 +12,7 @@
 | Evaluaciones técnicas | [pruebas en casa](01-learning-path/B14/B14-C13.md), [con y sin IA](01-learning-path/B14/B14-C14.md), [código en vivo](01-learning-path/B15/B15-C19.md), [revisión de código](01-learning-path/B15/B15-C20.md), [gestión de proyectos](01-learning-path/B15/B15-C21.md), planilla y automatización, y casos de [10 a 60](01-learning-path/B17/B17-C13.md) y de [90 a 240 minutos](01-learning-path/B17/B17-C14.md) |
 | Chile | certificación ChileValora, requisito, mérito y competencia, y habilidades declaradas frente a demostradas |
 | Rutas | cuatro recorridos según la prueba que toca |
+| Glosario | 793 términos: el vocabulario de habilidades, pruebas, instrumentos y organismos, con los homónimos separados |
 
 Las clases de cierre cambiaron de número: B08-C10 pasó a B08-C11, B13-C19 a B13-C24, B14-C13 a B14-C15 y B17-C13 a B17-C15.
 

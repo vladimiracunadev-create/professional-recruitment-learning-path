@@ -113,5 +113,15 @@
     "termino": "Inyección de instrucciones",
     "definicion": "Contenido que altera la conducta de un modelo que lo lee.",
     "clase": "B30-C14"
+  },
+  {
+    "termino": "Entrevista asistida por IA",
+    "definicion": "Entrevista en que una herramienta graba, resume, sugiere preguntas o puntajes, o ayuda a quien responde.",
+    "clase": "B30-C11"
+  },
+  {
+    "termino": "Inteligencia artificial",
+    "definicion": "Sistemas que producen predicciones, contenidos, recomendaciones o decisiones a partir de datos.",
+    "clase": "B30-C01"
   }
 ]

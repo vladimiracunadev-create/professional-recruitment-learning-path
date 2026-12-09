@@ -1,5 +1,10 @@
 [
  {
+  "termino": "Capacidad",
+  "definicion": "Poder hacer algo en unas condiciones dadas, incluidos los recursos y límites disponibles.",
+  "clase": "B03-C01"
+ },
+ {
   "termino": "Competencia",
   "definicion": "En este curso, capacidad de actuar de forma efectiva en ciertas situaciones de trabajo, reconocible en conductas.",
   "clase": "B03-C01"
@@ -10,7 +15,7 @@
   "clase": "B03-C02"
  },
  {
-  "termino": "Muestra de trabajo",
+  "termino": "Muestra de trabajo (work sample)",
   "definicion": "Tarea parecida a la real, hecha en condiciones definidas e iguales.",
   "clase": "B03-C02"
  },
@@ -50,7 +55,7 @@
   "clase": "B03-C07"
  },
  {
-  "termino": "Diccionario de competencias",
+  "termino": "Diccionario de competencias (competency dictionary)",
   "definicion": "Catálogo de competencias con nombre y significado acordado, del que se eligen pocas para cada cargo.",
   "clase": "B03-C08"
  },
@@ -145,12 +150,12 @@
   "clase": "B03-C14"
  },
  {
-  "termino": "Taxonomía de habilidades",
+  "termino": "Taxonomía de habilidades (skill taxonomy)",
   "definicion": "Clasificación ordenada o relacional de habilidades; no equivale a un perfil de cargo.",
   "clase": "B03-C14"
  },
  {
-  "termino": "Marco de competencias",
+  "termino": "Marco de competencias (competency framework)",
   "definicion": "Diccionario de competencias más niveles, reglas de uso y propósito.",
   "clase": "B03-C14"
  },
@@ -160,7 +165,7 @@
   "clase": "B03-C14"
  },
  {
-  "termino": "Matriz de habilidades",
+  "termino": "Matriz de habilidades (skill matrix)",
   "definicion": "Tabla de personas por habilidades, con nivel y respaldo, para ver cobertura y brechas.",
   "clase": "B03-C15"
  },
@@ -180,7 +185,7 @@
   "clase": "B03-C15"
  },
  {
-  "termino": "Perfil en T",
+  "termino": "Perfil en T (T-shaped)",
   "definicion": "Metáfora de una persona con profundidad en un área y amplitud para colaborar con otras; no es un diagnóstico.",
   "clase": "B03-C15"
  },
@@ -188,5 +193,220 @@
   "termino": "Contratación basada en habilidades",
   "definicion": "Selección que evalúa directamente las habilidades pertinentes en vez de usar título o años como filtro por defecto.",
   "clase": "B03-C16"
+ },
+ {
+  "termino": "Actitud",
+  "definicion": "Disposición a valorar algo y a actuar de cierto modo; en selección solo se observa mediante conductas.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Experiencia",
+  "definicion": "Lo vivido y practicado en un contexto; informa poco si no se dice qué se hizo, con qué frecuencia y con qué apoyo.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia básica",
+  "definicion": "Piso que muchas tareas dan por supuesto, como leer una etiqueta o calcular un vuelto.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia transversal",
+  "definicion": "Competencia útil en muchos cargos; que sea común no garantiza que se transfiera sola.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia específica",
+  "definicion": "Competencia propia de un puesto u ocupación determinada.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia digital",
+  "definicion": "Uso de tecnologías para resolver tareas concretas, no «computación» en general.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Power skills",
+  "definicion": "Nombre propuesto para reemplazar «soft skills»; cambia el prestigio de la etiqueta, no la vuelve más observable.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Durable skills",
+  "definicion": "Etiqueta para capacidades que se suponen vigentes más tiempo que una herramienta concreta.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Future skills",
+  "definicion": "Habilidades que un informe o proveedor anticipa como necesarias; es un pronóstico, no un requisito demostrado del cargo.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Metahabilidades (meta-skills)",
+  "definicion": "Habilidades de orden superior que ayudan a aprender y adaptarse; Skills Development Scotland las agrupa en un modelo propio.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Life skills (habilidades para la vida)",
+  "definicion": "Capacidades para manejar demandas cotidianas, como decidir, resolver problemas o comunicarse.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Human skills",
+  "definicion": "Etiqueta para lo que se supone propio de las personas frente a las máquinas, como juicio o empatía.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidades cognitivas (cognitive skills)",
+  "definicion": "Las que intervienen al comprender, razonar, recordar y resolver problemas.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidades sociales (social skills)",
+  "definicion": "Coordinar, persuadir, escuchar y comprender a otras personas.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidades transferibles (transferable skills)",
+  "definicion": "Las que pueden usarse en otro contexto; la transferencia hay que demostrarla, no suponerla.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidades híbridas (hybrid skills)",
+  "definicion": "Combinación de capacidades de campos distintos que un rol exige juntas, como análisis de datos y trato con clientes.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Funciones ejecutivas (executive skills)",
+  "definicion": "Procesos con que se planifica, se mantiene información en mente, se inhiben respuestas y se cambia de enfoque; como etiqueta laboral se usa de forma más laxa.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "AI skills",
+  "definicion": "Habilidades relacionadas con la inteligencia artificial, desde construir modelos hasta usar un asistente y revisar sus resultados.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Green skills (habilidades verdes)",
+  "definicion": "Conocimientos y habilidades para actuar de forma sostenible; ESCO las etiqueta dentro de su clasificación.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad interpersonal",
+  "definicion": "La que se ejerce en la relación con otras personas, como escuchar o negociar.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad intrapersonal",
+  "definicion": "La que opera sobre la propia conducta, como planificar el día o regular una reacción.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad emocional",
+  "definicion": "Reconocer y manejar emociones propias y ajenas en una situación de trabajo.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad adaptativa",
+  "definicion": "Ajustar la forma de actuar cuando cambian las condiciones de la tarea.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad creativa",
+  "definicion": "Generar alternativas nuevas y útiles para un problema concreto.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad metacognitiva",
+  "definicion": "Observar y corregir el propio modo de pensar y aprender: saber qué dato falta y verificarlo.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Skill gap (brecha de habilidades)",
+  "definicion": "Diferencia entre las habilidades que el trabajo pide y las disponibles; describe una necesidad, no un defecto de una persona.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Mapa de habilidades (skills mapping)",
+  "definicion": "Vista de qué habilidades existen, dónde están y cómo se relacionan con el trabajo.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Multi-skilling",
+  "definicion": "Dotar de varias habilidades operativas a un grupo para ganar flexibilidad, con acuerdo sobre la carga.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Perfil Pi (Pi-shaped)",
+  "definicion": "Metáfora de dos especialidades profundas sobre una base amplia; no es un diagnóstico.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Perfil M (M-shaped)",
+  "definicion": "Metáfora de varias especialidades profundas unidas por una base amplia; no es un diagnóstico.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Perfil I (I-shaped)",
+  "definicion": "Metáfora de una especialidad profunda con poca amplitud; describe una trayectoria, no un tipo de persona.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Skills-first",
+  "definicion": "Enfoque que pone las habilidades demostrables en el centro de las decisiones de empleo y formación, sin eliminar todo requisito formal.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "Skills-based hiring",
+  "definicion": "Selección que evalúa directamente las habilidades pertinentes en vez de filtrar por título o años por defecto.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "Competency-based hiring",
+  "definicion": "Selección organizada alrededor de competencias definidas, con indicadores y escalas.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "Skills-based organization",
+  "definicion": "Modo de organizar trabajo, movilidad y decisiones en torno a habilidades más que a puestos fijos.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "KSA",
+  "definicion": "Conocimientos, habilidades y capacidades (knowledge, skills, abilities) que un trabajo requiere.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "O*NET",
+  "definicion": "Base de información ocupacional de Estados Unidos que describe tareas, conocimientos y habilidades por ocupación.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "ESCO",
+  "definicion": "Clasificación europea de ocupaciones, habilidades y competencias.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "OPM",
+  "definicion": "Oficina de gestión de personal del gobierno federal de Estados Unidos; publica manuales de análisis de puesto y selección.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "OCDE",
+  "definicion": "Organización para la Cooperación y el Desarrollo Económicos; publica estudios comparados sobre empleo y habilidades.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "OIT",
+  "definicion": "Organización Internacional del Trabajo, agencia de las Naciones Unidas para el mundo laboral.",
+  "clase": "B03-C16"
+ },
+ {
+  "termino": "Conducta observable",
+  "definicion": "Acción que otra persona puede ver u oír y registrar, distinta de la impresión que dejó.",
+  "clase": "B03-C05"
+ },
+ {
+  "termino": "Skills inventory (inventario de habilidades)",
+  "definicion": "Registro de lo que cada persona de un equipo sabe hacer, con evidencia y fecha.",
+  "clase": "B03-C15"
  }
 ]

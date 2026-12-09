@@ -55,7 +55,7 @@
     "clase": "B05-C06"
   },
   {
-    "termino": "Indicador",
+    "termino": "Indicador de resultado",
     "definicion": "Medida definida, con numerador, denominador, período y fuente, de algo que importa.",
     "clase": "B05-C07"
   },
@@ -114,19 +114,34 @@
     "definicion": "Huellas ordenadas que cubren petición, acuerdo, ejecución, entrega y cierre de un encargo.",
     "clase": "B05-C12"
   },
- {
-   "termino": "Punto de decisión",
-   "definicion": "Momento de un episodio en que había más de un camino posible y se eligió uno.",
-   "clase": "B05-C13"
- },
- {
-   "termino": "Traducción a competencia",
-   "definicion": "Inferencia argumentada desde una acción concreta hasta una conducta y una competencia, sin cambiar los hechos.",
-   "clase": "B05-C13"
- },
- {
-   "termino": "Conocimiento tácito",
-   "definicion": "Lo que una persona aplica en su trabajo sin tenerlo formulado.",
-   "clase": "B05-C13"
- }
+  {
+    "termino": "Punto de decisión",
+    "definicion": "Momento de un episodio en que había más de un camino posible y se eligió uno.",
+    "clase": "B05-C13"
+  },
+  {
+    "termino": "Traducción a competencia",
+    "definicion": "Inferencia argumentada desde una acción concreta hasta una conducta y una competencia, sin cambiar los hechos.",
+    "clase": "B05-C13"
+  },
+  {
+    "termino": "Conocimiento tácito",
+    "definicion": "Lo que una persona aplica en su trabajo sin tenerlo formulado.",
+    "clase": "B05-C13"
+  },
+  {
+    "termino": "ChileValora",
+    "definicion": "Servicio público chileno que gestiona la certificación de competencias laborales según perfiles ocupacionales.",
+    "clase": "B05-C11"
+  },
+  {
+    "termino": "SENCE",
+    "definicion": "Servicio Nacional de Capacitación y Empleo de Chile.",
+    "clase": "B05-C11"
+  },
+  {
+    "termino": "Certificación de competencias",
+    "definicion": "Reconocimiento formal de que una persona demostró las competencias de un perfil.",
+    "clase": "B05-C11"
+  }
 ]
