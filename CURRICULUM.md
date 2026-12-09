@@ -1,6 +1,6 @@
 # Currículo completo
 
-395 clases en orden de estudio.
+413 clases en orden de estudio.
 
 ![El programa en 8 etapas](docs/img/programa.svg)
 
@@ -52,6 +52,10 @@
 - [B03-C10 · Brechas](01-learning-path/B03/B03-C10.md)
 - [B03-C11 · Potencial y capacidad de aprender](01-learning-path/B03/B03-C11.md)
 - [B03-C12 · Mapa del cargo](01-learning-path/B03/B03-C12.md)
+- [B03-C13 · El vocabulario actual de las habilidades: hard, soft, durable y otras etiquetas](01-learning-path/B03/B03-C13.md)
+- [B03-C14 · Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO](01-learning-path/B03/B03-C14.md)
+- [B03-C15 · Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo](01-learning-path/B03/B03-C15.md)
+- [B03-C16 · Contratación basada en habilidades: qué cambia y qué no](01-learning-path/B03/B03-C16.md)
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 
@@ -82,6 +86,7 @@
 - [B05-C10 · Portafolio de evidencia profesional](01-learning-path/B05/B05-C10.md)
 - [B05-C11 · Certificaciones, licencias y habilitaciones](01-learning-path/B05/B05-C11.md)
 - [B05-C12 · Experiencia informal o de plataforma como evidencia](01-learning-path/B05/B05-C12.md)
+- [B05-C13 · Saber resolverlo y no saber contarlo: reconstruir tu contribución](01-learning-path/B05/B05-C13.md)
 
 ### B06 — CV y marca profesional
 
@@ -127,7 +132,8 @@
 - [B08-C07 · Entrevista presencial y visita al lugar de trabajo](01-learning-path/B08/B08-C07.md)
 - [B08-C08 · Escucha activa](01-learning-path/B08/B08-C08.md)
 - [B08-C09 · Repreguntas: cómo formularlas](01-learning-path/B08/B08-C09.md)
-- [B08-C10 · Cierre](01-learning-path/B08/B08-C10.md)
+- [B08-C10 · Entrevista de caso](01-learning-path/B08/B08-C10.md)
+- [B08-C11 · Cierre](01-learning-path/B08/B08-C11.md)
 
 ### B09 — Métodos de respuesta
 
@@ -217,7 +223,12 @@
 - [B13-C16 · Ejercicio de bandeja y análisis escrito](01-learning-path/B13/B13-C16.md)
 - [B13-C17 · Juegos de roles de atención, venta y clase demostrativa](01-learning-path/B13/B13-C17.md)
 - [B13-C18 · Evaluaciones gamificadas y con IA](01-learning-path/B13/B13-C18.md)
-- [B13-C19 · Derechos y límites](01-learning-path/B13/B13-C19.md)
+- [B13-C19 · Fichas de personalidad y estilos: Big Five, IPIP, 16PF, DISC y MBTI](01-learning-path/B13/B13-C19.md)
+- [B13-C20 · Fichas de razonamiento y atención: Raven, Wonderlic, CCAT, SHL, d2 y Stroop](01-learning-path/B13/B13-C20.md)
+- [B13-C21 · Intereses, valores, motivación e inteligencia emocional](01-learning-path/B13/B13-C21.md)
+- [B13-C22 · Development center y evaluación multifuente: BOS y 360 grados](01-learning-path/B13/B13-C22.md)
+- [B13-C23 · Preparación honesta por familia de pruebas](01-learning-path/B13/B13-C23.md)
+- [B13-C24 · Derechos y límites](01-learning-path/B13/B13-C24.md)
 
 ### B14 — Evaluaciones técnicas
 
@@ -233,7 +244,9 @@
 - [B14-C10 · Muestras de trabajo administrativas y comerciales](01-learning-path/B14/B14-C10.md)
 - [B14-C11 · Prueba práctica presencial de oficio](01-learning-path/B14/B14-C11.md)
 - [B14-C12 · Defensa oral](01-learning-path/B14/B14-C12.md)
-- [B14-C13 · Mejora](01-learning-path/B14/B14-C13.md)
+- [B14-C13 · Pruebas para resolver en casa](01-learning-path/B14/B14-C13.md)
+- [B14-C14 · Con y sin asistencia de IA: herramientas autorizadas en una prueba](01-learning-path/B14/B14-C14.md)
+- [B14-C15 · Mejora](01-learning-path/B14/B14-C15.md)
 
 ### B15 — Entrevistas TI
 
@@ -255,6 +268,9 @@
 - [B15-C16 · Comunicación con negocio](01-learning-path/B15/B15-C16.md)
 - [B15-C17 · Liderazgo técnico y entrevista senior](01-learning-path/B15/B15-C17.md)
 - [B15-C18 · Gobernanza de datos y reportería en la entrevista](01-learning-path/B15/B15-C18.md)
+- [B15-C19 · Programación en vivo](01-learning-path/B15/B15-C19.md)
+- [B15-C20 · Revisión de código y defensa de decisiones técnicas](01-learning-path/B15/B15-C20.md)
+- [B15-C21 · Gestión de proyectos en la entrevista técnica](01-learning-path/B15/B15-C21.md)
 
 ### B16 — Evaluaciones por familia ocupacional
 
@@ -281,7 +297,9 @@
 - [B17-C10 · Implementación](01-learning-path/B17/B17-C10.md)
 - [B17-C11 · Validación](01-learning-path/B17/B17-C11.md)
 - [B17-C12 · Urgencias y seguridad de las personas](01-learning-path/B17/B17-C12.md)
-- [B17-C13 · Lecciones](01-learning-path/B17/B17-C13.md)
+- [B17-C13 · Banco de casos cronometrados de 10 a 60 minutos](01-learning-path/B17/B17-C13.md)
+- [B17-C14 · Casos largos de 90, 120 y 240 minutos](01-learning-path/B17/B17-C14.md)
+- [B17-C15 · Lecciones](01-learning-path/B17/B17-C15.md)
 
 ## Etapa 5 · Contextos y derechos
 

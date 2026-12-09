@@ -37,6 +37,10 @@ B03-C09,Competencias,Evidencias de competencias
 B03-C10,Competencias,Brechas
 B03-C11,Competencias,Potencial y capacidad de aprender
 B03-C12,Competencias,Mapa del cargo
+B03-C13,Competencias,"El vocabulario actual de las habilidades: hard, soft, durable y otras etiquetas"
+B03-C14,Competencias,"Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO"
+B03-C15,Competencias,"Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo"
+B03-C16,Competencias,Contratación basada en habilidades: qué cambia y qué no
 B04-C01,Autoconocimiento,Historia profesional
 B04-C02,Autoconocimiento,Inventario de habilidades
 B04-C03,Autoconocimiento,Valores
@@ -59,6 +63,7 @@ B05-C09,Experiencias profesionales y evidencia,Anonimización
 B05-C10,Experiencias profesionales y evidencia,Portafolio de evidencia profesional
 B05-C11,Experiencias profesionales y evidencia,"Certificaciones, licencias y habilitaciones"
 B05-C12,Experiencias profesionales y evidencia,Experiencia informal o de plataforma como evidencia
+B05-C13,Experiencias profesionales y evidencia,Saber resolverlo y no saber contarlo: reconstruir tu contribución
 B06-C01,CV y marca profesional,CV por cargo
 B06-C02,CV y marca profesional,Logros en el CV
 B06-C03,CV y marca profesional,"CV breve para oficios, turnos y poca experiencia formal"
@@ -93,7 +98,8 @@ B08-C06,Formatos de entrevista,Entrevista de panel
 B08-C07,Formatos de entrevista,Entrevista presencial y visita al lugar de trabajo
 B08-C08,Formatos de entrevista,Escucha activa
 B08-C09,Formatos de entrevista,Repreguntas: cómo formularlas
-B08-C10,Formatos de entrevista,Cierre
+B08-C10,Formatos de entrevista,Entrevista de caso
+B08-C11,Formatos de entrevista,Cierre
 B09-C01,Métodos de respuesta,STAR
 B09-C02,Métodos de respuesta,STAR-L
 B09-C03,Métodos de respuesta,CAR
@@ -166,7 +172,12 @@ B13-C15,Evaluaciones psicolaborales,"Entrevista y dinámica grupal, desde ambas 
 B13-C16,Evaluaciones psicolaborales,Ejercicio de bandeja y análisis escrito
 B13-C17,Evaluaciones psicolaborales,"Juegos de roles de atención, venta y clase demostrativa"
 B13-C18,Evaluaciones psicolaborales,Evaluaciones gamificadas y con IA
-B13-C19,Evaluaciones psicolaborales,Derechos y límites
+B13-C19,Evaluaciones psicolaborales,"Fichas de personalidad y estilos: Big Five, IPIP, 16PF, DISC y MBTI"
+B13-C20,Evaluaciones psicolaborales,"Fichas de razonamiento y atención: Raven, Wonderlic, CCAT, SHL, d2 y Stroop"
+B13-C21,Evaluaciones psicolaborales,"Intereses, valores, motivación e inteligencia emocional"
+B13-C22,Evaluaciones psicolaborales,Development center y evaluación multifuente: BOS y 360 grados
+B13-C23,Evaluaciones psicolaborales,Preparación honesta por familia de pruebas
+B13-C24,Evaluaciones psicolaborales,Derechos y límites
 B14-C01,Evaluaciones técnicas,Lectura del enunciado
 B14-C02,Evaluaciones técnicas,Gestión del tiempo
 B14-C03,Evaluaciones técnicas,Pruebas de conocimiento sin material
@@ -179,7 +190,9 @@ B14-C09,Evaluaciones técnicas,Reproducibilidad
 B14-C10,Evaluaciones técnicas,Muestras de trabajo administrativas y comerciales
 B14-C11,Evaluaciones técnicas,Prueba práctica presencial de oficio
 B14-C12,Evaluaciones técnicas,Defensa oral
-B14-C13,Evaluaciones técnicas,Mejora
+B14-C13,Evaluaciones técnicas,Pruebas para resolver en casa
+B14-C14,Evaluaciones técnicas,Con y sin asistencia de IA: herramientas autorizadas en una prueba
+B14-C15,Evaluaciones técnicas,Mejora
 B15-C01,Entrevistas TI,Programación
 B15-C02,Entrevistas TI,Bases de datos
 B15-C03,Entrevistas TI,Datos
@@ -198,6 +211,9 @@ B15-C15,Entrevistas TI,Producto y experiencia de usuario
 B15-C16,Entrevistas TI,Comunicación con negocio
 B15-C17,Entrevistas TI,Liderazgo técnico y entrevista senior
 B15-C18,Entrevistas TI,Gobernanza de datos y reportería en la entrevista
+B15-C19,Entrevistas TI,Programación en vivo
+B15-C20,Entrevistas TI,Revisión de código y defensa de decisiones técnicas
+B15-C21,Entrevistas TI,Gestión de proyectos en la entrevista técnica
 B16-C01,Evaluaciones por familia ocupacional,Salud y cuidado
 B16-C02,Evaluaciones por familia ocupacional,Educación y trabajo con niñas y niños
 B16-C03,Evaluaciones por familia ocupacional,Comercio y centros de contacto
@@ -218,7 +234,9 @@ B17-C09,Casos prácticos,Decisión en un caso
 B17-C10,Casos prácticos,Implementación
 B17-C11,Casos prácticos,Validación
 B17-C12,Casos prácticos,Urgencias y seguridad de las personas
-B17-C13,Casos prácticos,Lecciones
+B17-C13,Casos prácticos,Banco de casos cronometrados de 10 a 60 minutos
+B17-C14,Casos prácticos,"Casos largos de 90, 120 y 240 minutos"
+B17-C15,Casos prácticos,Lecciones
 B18-C01,Empleo público en Chile: el concurso,Institucionalidad
 B18-C02,Empleo público en Chile: el concurso,Empleos Públicos (portal)
 B18-C03,Empleo público en Chile: el concurso,Bases concursales

@@ -1,6 +1,6 @@
 # B08 — Formatos de entrevista
 
-**Etapa 3 · Responder y comunicar** · 10 clases, de lo básico a lo avanzado.
+**Etapa 3 · Responder y comunicar** · 11 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -10,7 +10,7 @@ Dos personas pueden decir "tuve una entrevista" y haber vivido cosas que casi no
 
 Sirve a quien selecciona, porque obliga a decidir de antemano qué se fija, qué se adapta y quién puntúa. Sirve a quien postula, porque permite reconocer el formato que tiene delante y responder a lo que de verdad le piden, sin leer la sobriedad como rechazo ni la calidez como aprobación.
 
-El recorrido tiene cuatro capas. Primero, cuánta estructura tiene la entrevista, de la guía completa a la charla libre. Segundo, qué tipo de pregunta se hace: sobre algo que ocurrió o sobre algo que podría ocurrir. Tercero, el escenario: varias personas al mismo tiempo, o una visita a las instalaciones. Cuarto, las destrezas que operan dentro de cualquier formato: escuchar, repreguntar y cerrar.
+El recorrido tiene cuatro capas. Primero, cuánta estructura tiene la entrevista, de la guía completa a la charla libre. Segundo, qué tipo de pregunta se hace: sobre algo que ocurrió, sobre algo que podría ocurrir o sobre un caso que se resuelve en voz alta. Tercero, el escenario: varias personas al mismo tiempo, o una visita a las instalaciones. Cuarto, las destrezas que operan dentro de cualquier formato: escuchar, repreguntar y cerrar.
 
 Al terminar dejarás de preguntar si una entrevista "estuvo buena" y empezarás a preguntar qué evidencia produjo, si todas las personas tuvieron la misma oportunidad de entregarla y qué quedó sin saber.
 
@@ -18,7 +18,7 @@ El [bloque B07](../B07/README.md) cerró la etapa anterior con la estrategia de 
 
 ## Mapa del bloque
 
-![Mapa en cuatro capas. Capa 1, grado de estructura, como una escala de más a menos: C01 estructurada, C02 semiestructurada y C03 no estructurada. Capa 2, tipo de pregunta: C04 conductual, sobre lo que se hizo, y C05 situacional, sobre lo que se haría. Capa 3, escenario: C06 panel y C07 visita presencial. Capa 4, dentro de cualquier conversación, en secuencia: C08 escuchar, C09 repreguntar y C10 cerrar.](img/mapa.svg)
+![Mapa en cuatro capas. Capa 1, grado de estructura, como una escala de más a menos: C01 estructurada, C02 semiestructurada y C03 no estructurada. Capa 2, tipo de pregunta: C04 conductual, sobre lo que se hizo, C05 situacional, sobre lo que se haría, y C10 de caso, que se resuelve en voz alta. Capa 3, escenario: C06 panel y C07 visita presencial. Capa 4, dentro de cualquier conversación, en secuencia: C08 escuchar, C09 repreguntar y C11 cerrar.](img/mapa.svg)
 
 **Cómo leer la figura.** Las tres primeras franjas son elecciones independientes que se combinan: una entrevista puede ser estructurada, con preguntas conductuales y ante un panel. La franja inferior no se elige: escuchar, repreguntar y cerrar ocurren en todas, y las flechas marcan su orden natural.
 
@@ -29,6 +29,7 @@ El [bloque B07](../B07/README.md) cerró la etapa anterior con la estrategia de 
 - Reconocer una conversación sin estructura aunque tenga otro nombre y proponer cambios pequeños y verificables.
 - Redactar preguntas conductuales y situacionales a partir de incidentes del trabajo, y puntuarlas con anclas.
 - Organizar un panel con roles, puntuación independiente y deliberación basada en evidencia.
+- Resolver y conducir una entrevista de caso con ayudas registradas y una rúbrica por competencia.
 - Planificar una visita presencial con accesibilidad, seguridad y observaciones separadas de las inferencias.
 - Parafrasear, repreguntar sin dar pistas y cerrar con próximos pasos que tengan responsable y fecha.
 - Como postulante, preparar episodios honestos, razonar un dilema en voz alta y preguntar sobre el proceso.
@@ -55,9 +56,9 @@ De la guía completa a la conversación libre, pasando por el punto intermedio d
 
 *Pregunta de control:* si dos personas distintas condujeran tu entrevista, ¿qué parte saldría igual y cuál dependería de cada una?
 
-### Tramo 2 · Qué se pregunta (C04 y C05)
+### Tramo 2 · Qué se pregunta (C04, C05 y C10)
 
-Pasado concreto frente a escenario hipotético.
+Pasado concreto frente a escenario hipotético y, como extensión, un caso con datos que se trabaja en diálogo. El caso (C10) se estudia después de las repreguntas (C09), porque las necesita.
 
 *Pregunta de control:* ante una respuesta, ¿puedes decir si estás oyendo un episodio, un hábito declarado, una opinión o una intención?
 
@@ -67,7 +68,7 @@ El formato cambia cuando hay varias personas evaluando o cuando la candidatura e
 
 *Pregunta de control:* ¿qué se decidió por escrito antes de que la primera persona llegara?
 
-### Tramo 4 · Lo que pasa dentro de la conversación (C08 a C10)
+### Tramo 4 · Lo que pasa dentro de la conversación (C08, C09 y C11)
 
 Comprender, completar y terminar bien.
 
@@ -109,17 +110,21 @@ Si quien entrevista ya está pensando en la siguiente pregunta, la evidencia se 
 
 ### [B08-C09 · Repreguntas: cómo formularlas](B08-C09.md)
 
-"Resolvimos el problema." ¿Quién, con qué información, y cómo se supo? La repregunta completa ese hueco, y la clase propone nombrarlo antes de preguntar: contexto, rol propio, acción, criterio o resultado. La secuencia va de abierta a precisa y termina verificando. Verás sondas que inducen ("¿y avisaste al cliente, verdad?"), preguntas dobles o invasivas, y cómo reescribirlas; también por qué introducir un criterio nuevo no es repreguntar. Una regla de sondeo común evita ayudar más a unas personas que a otras. Si postulas, puedes decir "no lo recuerdo" o "no puedo entregar ese detalle" y ofrecer lo que sí sirve.
+"Resolvimos el problema." ¿Quién, con qué información, y cómo se supo? La repregunta completa ese hueco, y la clase propone nombrarlo antes de preguntar: contexto, rol propio, acción, criterio o resultado. La secuencia va de abierta a precisa y termina verificando. Verás sondas que inducen ("¿y avisaste al cliente, verdad?"), preguntas dobles o invasivas, y cómo reescribirlas; también por qué introducir un criterio nuevo no es repreguntar. Una regla de sondeo común evita ayudar más a unas personas que a otras. Incluye qué hacer ante una pregunta repetida o reformulada y cómo bajar de los hechos a las razones y las alternativas. Si postulas, puedes decir "no lo recuerdo" o "no puedo entregar ese detalle" y ofrecer lo que sí sirve.
 
-### [B08-C10 · Cierre](B08-C10.md)
+### [B08-C10 · Entrevista de caso](B08-C10.md)
+
+Un problema con datos, resuelto en voz alta, observa algo que una pregunta breve no alcanza: cómo se acota, se divide, se calcula, se recomienda y se corrige ante un dato nuevo. La clase vale para la consultoría y para selección en general, con preguntas principales, profundizaciones, ayudas graduadas que quedan registradas y una rúbrica por competencia. Trae dos casos originales y ficticios resueltos, de 15 minutos (la fila de un casino) y de 30 (una lavandería que vende más y gana menos), con sus cálculos comprobados. Advierte que premia la familiaridad con el formato y que la evidencia sobre muestras de trabajo no es una cifra de validez para los casos. Las páginas de BCG y Bain describen solo sus propios procesos.
+
+### [B08-C11 · Cierre](B08-C11.md)
 
 Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que hemos visto" y el "cualquier cosa te avisamos". El cierre se planifica dentro del guion: última comprobación, preguntas de quien postula, descripción del trabajo con lo favorable y lo difícil, y cuatro datos sobre lo que viene (qué paso sigue, quién escribe y por dónde, cuándo y qué ocurre si cambia). Después, quien entrevistó registra y puntúa de inmediato. El agradecimiento, el rechazo y la retroalimentación posteriores ya se tratan en [B01-C11](../B01/B01-C11.md). Redactas tu guion de cierre y, como postulante, preguntas que de verdad te ayuden a decidir.
 
 ## Cómo estudiarlo
 
-- Empieza por C01 aunque solo vayas a postular: criterios, anclas y sondeos se usan en las nueve clases restantes. Si ya dominas B01-C09 y B01-C10, ve directo a la guía completa y la calibración.
-- Con una entrevista cercana, lee primero su formato (C02, C04, C05 o C06) y luego C08, C09 y C10.
-- Usa un mismo cargo ficticio en todo el bloque. Así el entregable integrador sale solo: guía con criterios y anclas, ramas de sondeo, versión conductual y situacional de un criterio, plan de panel o visita y guion de cierre.
+- Empieza por C01 aunque solo vayas a postular: criterios, anclas y sondeos se usan en las diez clases restantes. Si ya dominas B01-C09 y B01-C10, ve directo a la guía completa y la calibración.
+- Con una entrevista cercana, lee primero su formato (C02, C04, C05 o C06) y luego C08, C09 y C11. Si habrá un caso, suma C10 después de C05 y C09.
+- Usa un mismo cargo ficticio en todo el bloque. Así el entregable integrador sale solo: guía con criterios y anclas, ramas de sondeo, versión conductual y situacional de un criterio, un caso breve cuando el cargo lo justifique, plan de panel o visita y guion de cierre.
 - Practica en parejas los ejercicios de escucha y repregunta; leerlos no basta. No grabes sin consentimiento.
 
 ## Límites
@@ -129,7 +134,7 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 - Varias herramientas (clasificación de vacíos, plano de seis puntos, fichas y tiempos) son propuestas del curso que no están validadas por los estudios citados.
 - Los concursos públicos y sectores regulados tienen reglas propias, y nada aquí es asesoría legal: confirma las normas en su texto oficial vigente.
 
-<!-- fuentes: campion1997, huffcutt1994, huffcutt2013, levashina2013, dana2013, taylorsmall2002, huffcutt2004, latham1980, sackett2022, weger2014 -->
+<!-- fuentes: campion1997, huffcutt1994, huffcutt2013, levashina2013, dana2013, taylorsmall2002, huffcutt2004, latham1980, sackett2022, weger2014, b05e_bcg_case, b05e_bain_case -->
 
 <!-- guía: fin -->
 
@@ -146,7 +151,8 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 | [B08-C07](B08-C07.md) | Entrevista presencial y visita al lugar de trabajo |
 | [B08-C08](B08-C08.md) | Escucha activa |
 | [B08-C09](B08-C09.md) | Repreguntas: cómo formularlas |
-| [B08-C10](B08-C10.md) | Cierre |
+| [B08-C10](B08-C10.md) | Entrevista de caso |
+| [B08-C11](B08-C11.md) | Cierre |
 
 ## Fuentes del bloque
 
@@ -160,6 +166,8 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 - Latham, G. P., Saari, L. M., Pursell, E. D., & Campion, M. A. (1980). The situational interview. Journal of Applied Psychology, 65(4), 422–427. <https://doi.org/10.1037/0021-9010.65.4.422>
 - Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F. (2022). Revisiting meta-analytic estimates of validity in personnel selection. Journal of Applied Psychology, 107(11), 2040–2068. <https://doi.org/10.1037/apl0000994>
 - Weger, H., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. International Journal of Listening, 28(1), 13–31. <https://doi.org/10.1080/10904018.2013.813234>
+- Boston Consulting Group. Case interview preparation (página oficial de carreras). Consultada el 09-12-2026. <https://careers.bcg.com/global/en/case-interview-preparation>
+- Bain & Company. Interviewing (página oficial de carreras). Consultada el 09-12-2026. <https://www.bain.com/careers/hiring-process/interviewing/>
 
 Cada clase tiene además su propia sección de fuentes.
 

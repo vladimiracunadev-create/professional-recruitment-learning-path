@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" font-family="system-ui,Segoe UI,sans-serif">
+<title>Plano de velocidad y potencia con la habilidad que exige cada familia de pruebas</title>
+<desc>Raven en la zona de regla difícil con tiempo; SHL Verify en el centro; CCAT y Wonderlic con regla variada y reloj estrecho; d2-R y Stroop con regla simple y presión de velocidad. Ubicación orientativa.</desc>
+<rect width="900" height="570" fill="#ffffff"/>
+<text x="30" y="34" font-size="19" fill="#1f2328" text-anchor="start" font-weight="700">Dónde aprieta cada prueba: el reloj y la regla</text>
+<text x="30" y="56" font-size="13" fill="#57606a" text-anchor="start">Ubicación aproximada y orientativa; depende de la versión que te apliquen.</text>
+<rect x="90" y="76" width="780" height="420" rx="4" fill="#fbfcfd" stroke="#d0d7de" stroke-width="1.5"/>
+<path d="M480 76V496M90 286H870" stroke="#afb8c1" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+<text x="104" y="98" font-size="12" fill="#57606a" text-anchor="start">Regla nueva, con tiempo: potencia</text>
+<text x="856" y="98" font-size="12" fill="#57606a" text-anchor="end">Regla nueva y reloj: mixtas</text>
+<text x="104" y="484" font-size="12" fill="#57606a" text-anchor="start">Regla simple, sin apuro</text>
+<text x="856" y="484" font-size="12" fill="#57606a" text-anchor="end">Regla simple y reloj: velocidad</text>
+<text x="90" y="522" font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">Hay tiempo para pensar</text>
+<text x="870" y="522" font-size="13" fill="#1f2328" text-anchor="end" font-weight="700">Casi nadie termina</text>
+<path d="M280 518H700" stroke="#57606a" stroke-width="2" fill="none"/><path d="M700 512L712 518L700 524z" fill="#57606a"/>
+<path d="M60 460V130" stroke="#57606a" stroke-width="2" fill="none"/><path d="M54 130L60 118L66 130z" fill="#57606a"/>
+<text x="40" y="290" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="700" transform="rotate(-90 40 290)">Regla más difícil de descubrir</text>
+<rect x="130" y="128" width="230" height="72" rx="8" fill="#f2edfc" stroke="#6e40c9" stroke-width="1.5"/>
+<text x="142" y="151" font-size="15" fill="#6e40c9" text-anchor="start" font-weight="700">Raven's 2</text>
+<text x="142" y="171" font-size="12" fill="#1f2328" text-anchor="start">Abstracto: completar matrices</text>
+<text x="142" y="189" font-size="12" fill="#57606a" text-anchor="start">Editor: sin tiempo indicado</text>
+<rect x="330" y="212" width="250" height="72" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text x="342" y="235" font-size="15" fill="#57606a" text-anchor="start" font-weight="700">SHL Verify</text>
+<text x="342" y="255" font-size="12" fill="#1f2328" text-anchor="start">Numérico, inductivo, deductivo</text>
+<text x="342" y="273" font-size="12" fill="#57606a" text-anchor="start">Duración según versión</text>
+<rect x="600" y="116" width="250" height="72" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="612" y="139" font-size="15" fill="#1f6feb" text-anchor="start" font-weight="700">CCAT</text>
+<text x="612" y="159" font-size="12" fill="#1f2328" text-anchor="start">Verbal, lógico, espacial</text>
+<text x="612" y="177" font-size="12" fill="#57606a" text-anchor="start">50 preguntas en 15 minutos</text>
+<rect x="600" y="204" width="250" height="72" rx="8" fill="#eaf2ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="612" y="227" font-size="15" fill="#1f6feb" text-anchor="start" font-weight="700">Wonderlic (cognitiva)</text>
+<text x="612" y="247" font-size="12" fill="#1f2328" text-anchor="start">Mixto, dificultad creciente</text>
+<text x="612" y="265" font-size="12" fill="#57606a" text-anchor="start">50 preguntas en 12 minutos</text>
+<rect x="600" y="308" width="250" height="72" rx="8" fill="#e8f5ec" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="612" y="331" font-size="15" fill="#1a7f37" text-anchor="start" font-weight="700">d2-R</text>
+<text x="612" y="351" font-size="12" fill="#1f2328" text-anchor="start">Atención: tachar según regla</text>
+<text x="612" y="369" font-size="12" fill="#57606a" text-anchor="start">Unos 10 minutos</text>
+<rect x="556" y="392" width="250" height="72" rx="8" fill="#fff4e5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="568" y="415" font-size="15" fill="#9a6700" text-anchor="start" font-weight="700">Stroop</text>
+<text x="568" y="435" font-size="12" fill="#1f2328" text-anchor="start">Inhibir una respuesta automática</text>
+<text x="568" y="453" font-size="12" fill="#57606a" text-anchor="start">Unos 5 minutos; uso clínico</text>
+<text x="450" y="552" font-size="13" fill="#57606a" text-anchor="middle">Saber dónde cae ayuda a repartir el tiempo; no dice cuánto vale el resultado.</text>
+</svg>

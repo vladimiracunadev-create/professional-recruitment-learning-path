@@ -1,6 +1,6 @@
 # Malla curricular
 
-32 bloques · 395 clases ordenadas en 8 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
+32 bloques · 413 clases ordenadas en 8 etapas. El número del bloque es su identificador; la etapa indica el orden recomendado.
 
 ![El programa en 8 etapas](../docs/img/programa.svg)
 
@@ -10,14 +10,14 @@
 |---|---|---:|
 | [B01](B01/README.md) | Fundamentos del proceso de selección | 15 |
 | [B02](B02/README.md) | Psicología laboral | 11 |
-| [B03](B03/README.md) | Competencias | 12 |
+| [B03](B03/README.md) | Competencias | 16 |
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 
 | Bloque | Tema | Clases |
 |---|---|---:|
 | [B04](B04/README.md) | Autoconocimiento | 10 |
-| [B05](B05/README.md) | Experiencias profesionales y evidencia | 12 |
+| [B05](B05/README.md) | Experiencias profesionales y evidencia | 13 |
 | [B06](B06/README.md) | CV y marca profesional | 11 |
 | [B07](B07/README.md) | Estrategia de búsqueda de empleo | 14 |
 
@@ -25,7 +25,7 @@
 
 | Bloque | Tema | Clases |
 |---|---|---:|
-| [B08](B08/README.md) | Formatos de entrevista | 10 |
+| [B08](B08/README.md) | Formatos de entrevista | 11 |
 | [B09](B09/README.md) | Métodos de respuesta | 12 |
 | [B10](B10/README.md) | Comunicación | 14 |
 | [B11](B11/README.md) | Habilidades sociales y autorregulación | 14 |
@@ -35,11 +35,11 @@
 
 | Bloque | Tema | Clases |
 |---|---|---:|
-| [B13](B13/README.md) | Evaluaciones psicolaborales | 19 |
-| [B14](B14/README.md) | Evaluaciones técnicas | 13 |
-| [B15](B15/README.md) | Entrevistas TI | 18 |
+| [B13](B13/README.md) | Evaluaciones psicolaborales | 24 |
+| [B14](B14/README.md) | Evaluaciones técnicas | 15 |
+| [B15](B15/README.md) | Entrevistas TI | 21 |
 | [B16](B16/README.md) | Evaluaciones por familia ocupacional | 8 |
-| [B17](B17/README.md) | Casos prácticos | 13 |
+| [B17](B17/README.md) | Casos prácticos | 15 |
 
 ## Etapa 5 · Contextos y derechos
 

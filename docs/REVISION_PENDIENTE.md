@@ -134,7 +134,7 @@ Diagramas propios, 25 ampliaciones y consignas. Las ampliaciones son recomendaci
 
 ## Notas de la etapa 4 (B13 a B17)
 
-Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliaciones van como propuestas del curso; las novedades sobre SQLite en B15-C02 se comprobaron ejecutando código o se escribieron sin releer la documentación; diferencias en diferencias y regresión a la media (B15-C03) no tienen fuente. B13-C19 cita artículos del Código del Trabajo sin relectura del texto oficial.
+Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliaciones van como propuestas del curso; las novedades sobre SQLite en B15-C02 se comprobaron ejecutando código o se escribieron sin releer la documentación; diferencias en diferencias y regresión a la media (B15-C03) no tienen fuente. B13-C24 cita artículos del Código del Trabajo sin relectura del texto oficial.
 
 ## Notas de la etapa 5 (B18, B20 y B22; requieren revisión de abogado)
 
@@ -159,3 +159,23 @@ Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliac
 ## Notas de la etapa 7 y 8 (B29, B30 y B32)
 
 Diagramas propios y 10 ampliaciones. Las normas no se volvieron a leer. B30-C04 suma una prepublicación leída solo en resumen; B30-C09 atribuye el diseño inverso a Wiggins y McTighe sin fuente registrada; el cálculo de intervalos de B29-C11 y C13 es aproximado y las reglas de cuánto medir son recomendación del curso.
+
+## Notas · habilidades y evaluaciones (versión 0.5)
+
+Redactadas y contrastadas por asistentes de IA el 09-12-2026, sin revisión experta.
+
+| Clases | Punto no confirmado |
+|---|---|
+| B01-C04, B01-C14 | La tabla de competencias implícitas es heurística del curso. |
+| B03-C01, C06 | Gallardo-Gallardo y colegas leído en resumen; SFIA es un marco del sector digital y solo se leyó su página de atributos. |
+| B03-C13 a C16 | Varias obras se atribuyen desde registro o resumen; el manual de ChileValora usado es de 2020 sin vigencia confirmada; no se leyó el informe de la OCDE; upskilling, reskilling y términos afines son definiciones del curso. |
+| B04-C02 | La clasificación declarada, respaldada y demostrada es propuesta pedagógica sin validación. |
+| B05-C11 | No se abrió el texto vigente de la Ley 20.267 en BCN ni se descartó una guía de certificación posterior a 2024. |
+| B05-C13, B08-C10, B08-C09, B09-C02 | Procedimientos, rúbricas y casos propuestos por el curso; sin evidencia propia de validez de la entrevista de caso; las siglas no tienen definición normativa. |
+| B13-C08, C13 | Pocos estudios sobre las técnicas proyectivas y las escalas BOS, leídos en resumen. |
+| B13-C19 a C23 | Formatos y propósitos según las páginas de cada editor, sin revisar manuales ni baremos chilenos; no se abrió la página de DiSC sobre preselección; conviene revisar periódicamente. Ejercicios sin baremo ni validez. |
+| B14-C10, C13, C14 | Fórmulas de planilla sin probar en Excel; estrategias y cortes sin validación; sin evidencia específica sobre IA en pruebas chilenas; la parte de propiedad intelectual no es asesoría legal. |
+| B15-C19 a C21 | Repartos de minutos, rúbricas y severidades son propuestas sin validar. |
+| B17-C13, C14 | Casos y tiempos sin probar con personas; salud, sector público e inocuidad alimentaria requieren revisión experta. |
+| B18-C05, C07 | Empleos Públicos rechazó la consulta; la tabla de etapas y la comparación público-privado son síntesis del curso. |
+| B30-C11 | No se revisó la normativa sobre grabación o consentimiento en entrevistas asistidas. |

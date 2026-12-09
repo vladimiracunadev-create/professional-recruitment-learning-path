@@ -1,22 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" font-family="system-ui,Segoe UI,sans-serif" role="img">
 <title>Entregas del programa</title>
-<desc>0.1 Estructura y simulador → 0.2 Estándar, portal y CI → 0.3 Guías, glosario y PDF → 0.4 395 clases y dosier</desc>
+<desc>0.1 Estructura y simulador → 0.2 Estándar, portal y CI → 0.3 Guías, glosario y PDF → 0.4 395 clases y dosier → 0.5 413 clases sobre habilidades y pruebas</desc>
 <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
 <rect width="900" height="175" fill="#f8fafc"/>
 <text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="700">Entregas del programa</text>
-<rect x="20" y="60" width="214" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
-<text x="127" y="100" font-size="14" text-anchor="middle" fill="#0f172a">0.1</text>
-<text x="127" y="120" font-size="14" text-anchor="middle" fill="#0f172a">Estructura y simulador</text>
-<path d="M235 105h8" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
-<rect x="246" y="60" width="214" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-<text x="353" y="100" font-size="14" text-anchor="middle" fill="#0f172a">0.2</text>
-<text x="353" y="120" font-size="14" text-anchor="middle" fill="#0f172a">Estándar, portal y CI</text>
-<path d="M461 105h8" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
-<rect x="472" y="60" width="214" height="90" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
-<text x="579" y="100" font-size="14" text-anchor="middle" fill="#0f172a">0.3</text>
-<text x="579" y="120" font-size="14" text-anchor="middle" fill="#0f172a">Guías, glosario y PDF</text>
-<path d="M687 105h8" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
-<rect x="698" y="60" width="214" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-<text x="805" y="100" font-size="14" text-anchor="middle" fill="#0f172a">0.4</text>
-<text x="805" y="120" font-size="14" text-anchor="middle" fill="#0f172a">395 clases y dosier</text>
+<rect x="20" y="60" width="164" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="102" y="95" font-size="14" text-anchor="middle" fill="#0f172a">0.1</text>
+<text x="102" y="118" font-size="13" text-anchor="middle" fill="#0f172a">Estructura y</text>
+<text x="102" y="136" font-size="13" text-anchor="middle" fill="#0f172a">simulador</text>
+<path d="M185 105h7" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="194" y="60" width="164" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="276" y="95" font-size="14" text-anchor="middle" fill="#0f172a">0.2</text>
+<text x="276" y="118" font-size="13" text-anchor="middle" fill="#0f172a">Estándar,</text>
+<text x="276" y="136" font-size="13" text-anchor="middle" fill="#0f172a">portal y CI</text>
+<path d="M359 105h7" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="368" y="60" width="164" height="90" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+<text x="450" y="95" font-size="14" text-anchor="middle" fill="#0f172a">0.3</text>
+<text x="450" y="118" font-size="13" text-anchor="middle" fill="#0f172a">Guías, glosario</text>
+<text x="450" y="136" font-size="13" text-anchor="middle" fill="#0f172a">y PDF</text>
+<path d="M533 105h7" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="542" y="60" width="164" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="624" y="95" font-size="14" text-anchor="middle" fill="#0f172a">0.4</text>
+<text x="624" y="118" font-size="13" text-anchor="middle" fill="#0f172a">395 clases</text>
+<text x="624" y="136" font-size="13" text-anchor="middle" fill="#0f172a">y dosier</text>
+<path d="M707 105h7" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
+<rect x="716" y="60" width="164" height="90" rx="10" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="798" y="95" font-size="14" text-anchor="middle" fill="#0f172a">0.5</text>
+<text x="798" y="118" font-size="13" text-anchor="middle" fill="#0f172a">413 clases:</text>
+<text x="798" y="136" font-size="13" text-anchor="middle" fill="#0f172a">habilidades y pruebas</text>
 </svg>

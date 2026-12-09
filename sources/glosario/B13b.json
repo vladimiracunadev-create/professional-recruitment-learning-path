@@ -1,0 +1,57 @@
+[
+  {
+    "termino": "Banco público de ítems",
+    "definicion": "Colección de frases y escalas de dominio público para construir medidas; no es una prueba validada para un uso.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Medida ipsativa",
+    "definicion": "Puntuación que ordena preferencias dentro de la misma persona; no equivale a su posición respecto de otras.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Medida normativa",
+    "definicion": "Puntuación que ubica a una persona respecto de un grupo de referencia.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Modelo de los cinco factores",
+    "definicion": "Organización de las diferencias de personalidad en cinco dimensiones amplias; es un modelo, no un cuestionario.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Tipo de personalidad",
+    "definicion": "Categoría que agrupa a las personas en casillas, a diferencia de un puntaje en una dimensión continua.",
+    "clase": "B13-C19"
+  },
+  {
+    "termino": "Prueba adaptativa",
+    "definicion": "Prueba que elige cada pregunta según las respuestas anteriores para estimar el nivel y su precisión.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Memoria de trabajo",
+    "definicion": "Capacidad de mantener y manipular información durante un lapso breve.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Funciones ejecutivas",
+    "definicion": "Procesos como inhibir una respuesta, actualizar información y cambiar de regla.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Atención selectiva",
+    "definicion": "Responder a la información pertinente ignorando la que no lo es.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Evaluación neuropsicológica",
+    "definicion": "Estudio profesional de funciones cognitivas con fin clínico, distinto de un filtro de selección.",
+    "clase": "B13-C20"
+  },
+  {
+    "termino": "Escala de observación conductual (BOS)",
+    "definicion": "Escala en que se estima con qué frecuencia se observó cada conducta de una lista.",
+    "clase": "B13-C13"
+  }
+]

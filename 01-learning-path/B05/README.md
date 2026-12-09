@@ -1,6 +1,6 @@
 # B05 — Experiencias profesionales y evidencia
 
-**Etapa 2 · Conocerse y ordenar evidencia** · 12 clases, de lo básico a lo avanzado.
+**Etapa 2 · Conocerse y ordenar evidencia** · 13 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -12,15 +12,15 @@ Sirve a cualquier persona con algo que contar, incluida quien trabajó sin contr
 
 Al terminar habrá cambiado tu forma de afirmar cosas. En lugar de "coordiné varias áreas" podrás decir quién dependía de quién y qué parte fue tuya. En lugar de "mejoré un 40 %", qué se contó, sobre cuánto, en qué período y qué otras causas pudieron influir. Y sabrás cuándo no mostrar algo: porque expone a terceros, porque es reservado o porque no es tuyo.
 
-El bloque se apoya en [B04](../B04/README.md), donde reuniste historia, logros y errores. No se repite aquel trabajo de autoconocimiento: aquí se archiva, se contrasta y se protege. El bloque siguiente, [B06](../B06/README.md), toma ese banco y lo convierte en currículum, perfil, portafolio en línea y carta; más adelante, las técnicas de entrevista como STAR se alimentan de las mismas fichas.
+El bloque se apoya en [B04](../B04/README.md), donde reuniste historia, logros y errores. No se repite aquel trabajo de autoconocimiento: aquí se archiva, se contrasta y se protege. El bloque siguiente, [B06](../B06/README.md), toma ese banco y lo convierte en currículum, perfil, portafolio en línea y carta; más adelante, las técnicas de entrevista como STAR se alimentan de las mismas fichas. La última clase atiende un caso frecuente: saber resolver problemas y no saber explicar la propia contribución.
 
 Un cuidado desde el principio: tus casos viven en `private/casos/`, excluido del control de versiones. Los de las clases son ficticios. Y los episodios que involucren acoso, violencia, discriminación o un posible delito no se trabajan como ejercicio.
 
 ## Mapa del bloque
 
-![Diagrama en capas horizontales del bloque B05, de abajo hacia arriba. Capa 1, cimiento: C01 Línea temporal y C02 Incidentes críticos. Capa 2, lecturas de un caso: C03 Éxito, C04 Error, C05 Conflictos y C06 Coordinación. Capa 3, respaldo: C07 Resultados medibles, C08 Evidencia documental, C11 Certificaciones y C12 Experiencia informal. Capa 4, filtro: C09 Anonimización. Arriba, lo que se muestra: C10 Portafolio. Una flecha vertical indica que el material sube de capa en capa.](img/mapa.svg)
+![Diagrama en capas horizontales del bloque B05, de abajo hacia arriba. Capa 1, cimiento: C01 Línea temporal y C02 Incidentes críticos. Capa 2, lecturas de un caso: C03 Éxito, C04 Error, C05 Conflictos y C06 Coordinación. Capa 3, respaldo: C07 Resultados medibles, C08 Evidencia documental, C11 Certificaciones y C12 Experiencia informal. Capa 4, filtro: C09 Anonimización. Arriba, lo que se muestra: C10 Portafolio y C13 Contar tu contribución. Una flecha vertical indica que el material sube de capa en capa.](img/mapa.svg)
 
-**Cómo leer la figura.** Cada capa descansa sobre la de abajo. Un caso no puede leerse como éxito o conflicto si antes no está fechado y fichado; no puede mostrarse si no se sabe qué lo respalda; y nada llega al portafolio sin pasar por el filtro de anonimización, permisos y reserva. La capa de respaldo incluye C11 y C12, que por numeración vienen después de C10 pero alimentan lo mismo: pruebas.
+**Cómo leer la figura.** Cada capa descansa sobre la de abajo. Un caso no puede leerse como éxito o conflicto si antes no está fechado y fichado; no puede mostrarse si no se sabe qué lo respalda; y nada llega al portafolio sin pasar por el filtro de anonimización, permisos y reserva. La capa de respaldo incluye C11 y C12, que por numeración vienen después de C10 pero alimentan lo mismo: pruebas. C13 está arriba porque convierte ese material, y la experiencia aún sin fichar, en un relato que otra persona entiende.
 
 ## Qué sabrás hacer al terminar
 
@@ -32,6 +32,7 @@ Un cuidado desde el principio: tus casos viven en `private/casos/`, excluido del
 - Indicar qué prueba y qué no prueba un documento, una licencia, un curso o una reseña.
 - Transformar un relato para proteger a terceros y comprobar si aún permite identificarlos.
 - Publicar un portafolio breve con permisos, rótulos honestos y nivel de acceso decidido.
+- Reconstruir un problema que resolviste y contar tu aporte a quien no es del oficio, sin agregar hechos.
 
 ## Ideas que atraviesan el bloque
 
@@ -54,6 +55,8 @@ Un cuidado desde el principio: tus casos viven en `private/casos/`, excluido del
 **Tramo 3. Medir y respaldar (C07–C08, C11–C12).** *Pregunta de control: ¿puedes completar la frase "este respaldo no demuestra que…"?*
 
 **Tramo 4. Proteger y mostrar (C09–C10).** *Pregunta de control: ¿alguien que estuvo allí reconocería a las personas de tu texto?*
+
+**Tramo 5. Contar la contribución (C13).** *Pregunta de control: ¿alguien ajeno a tu oficio entiende qué decidiste tú?*
 
 ## Clase por clase
 
@@ -105,9 +108,13 @@ Licencia, certificación, diploma y carné suenan parecido y producen efectos di
 
 Un formulario pide "empresa" y "jefatura" a quien hizo fletes, arreglos o comida por encargo. La respuesta es reconstruir el encargo como cadena (petición, acuerdo, ejecución, entrega, cierre) y anotar qué rastro dejó cada paso y cuáles quedaron vacíos. Se interpretan reseñas con cautela, se cuidan los datos de clientes y se revisa cuándo la norma chilena permite pedir tus datos a una plataforma. Terminas con una ficha que otra persona puede revisar con el mismo criterio que un empleo formal. Que no exista contrato escrito no permite concluir nada sobre la relación jurídica, asunto que la clase deja expresamente fuera.
 
+### [B05-C13 · Saber resolverlo y no saber contarlo: reconstruir tu contribución](B05-C13.md)
+
+Quien domina un oficio suele responder "hice lo normal". La clase excava desde la solución hasta el problema, las señales, las opciones descartadas y las decisiones; reparte los verbos entre lo propio y lo ajeno; distingue resultados con cifra, observables o desconocidos; y recién al final infiere competencias, diciendo qué no demuestran. Marca cada frase como recuerdo, documento, deducción o vacío, para no rellenar con la costumbre. Incluye casos ficticios de principiante, intermedio, sénior, especialista, jefatura y trayectoria muy larga, además de uno trabajado paso a paso. Toma el método de decisiones críticas como inspiración, no como instrumento de selección.
+
 ## Cómo estudiarlo
 
-C01 y C02 son obligatorias y van primero. Después puedes leer las cuatro lecturas según el caso que tengas a mano, pero haz al menos un éxito y un error. Si dependes de una licencia para trabajar, adelanta C11; si tu experiencia es sobre todo informal o de plataforma, lee C12 junto con C02 y empieza a registrar desde hoy. Deja C09 antes de compartir cualquier texto, aunque sea con un amigo. Quien ya domina el cálculo de porcentajes puede ir directo en C07 a la línea base y la contribución.
+C01 y C02 son obligatorias y van primero. Después puedes leer las cuatro lecturas según el caso que tengas a mano, pero haz al menos un éxito y un error. Si dependes de una licencia para trabajar, adelanta C11; si tu experiencia es sobre todo informal o de plataforma, lee C12 junto con C02 y empieza a registrar desde hoy. Si te cuesta explicar lo que haces, lee C13 después de C02 y C07, antes de seguir con las demás. Deja C09 antes de compartir cualquier texto, aunque sea con un amigo. Quien ya domina el cálculo de porcentajes puede ir directo en C07 a la línea base y la contribución.
 
 **Entregable integrador:** un portafolio de pocas piezas para un cargo, cada una enlazada a su ficha privada, con respaldo, rótulo, permiso y prueba de reidentificación.
 
@@ -115,7 +122,7 @@ C01 y C02 son obligatorias y van primero. Después puedes leer las cuatro lectur
 
 Las fichas, escalas y filtros son propuestas del curso sin validación como instrumentos de medición, y un banco bien ordenado no vuelve verdadero un relato ni demuestra una competencia. No se enseña peritaje documental, estadística causal ni anonimización certificable. Las referencias a datos, propiedad intelectual, secreto empresarial y credenciales son generales, fechadas en diciembre de 2026, y no constituyen asesoría legal. En salud, finanzas o seguridad el registro debe ser mucho más reservado.
 
-<!-- fuentes: flanagan1954, conway2000, fischhoff1975, ross1979, jehn1995, malonecrowston1994, austinvillanova1992, sweeney2002, b05n_ley20267, pallais2014 -->
+<!-- fuentes: flanagan1954, conway2000, fischhoff1975, ross1979, jehn1995, malonecrowston1994, austinvillanova1992, sweeney2002, b05n_ley20267, pallais2014, b05e_klein1989, hinds1999 -->
 
 <!-- guía: fin -->
 
@@ -135,6 +142,7 @@ Las fichas, escalas y filtros son propuestas del curso sin validación como inst
 | [B05-C10](B05-C10.md) | Portafolio de evidencia profesional |
 | [B05-C11](B05-C11.md) | Certificaciones, licencias y habilitaciones |
 | [B05-C12](B05-C12.md) | Experiencia informal o de plataforma como evidencia |
+| [B05-C13](B05-C13.md) | Saber resolverlo y no saber contarlo: reconstruir tu contribución |
 
 ## Fuentes del bloque
 
@@ -148,6 +156,8 @@ Las fichas, escalas y filtros son propuestas del curso sin validación como inst
 - Sweeney, L. (2002). k-anonymity: A model for protecting privacy. International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems, 10(5), 557–570. <https://doi.org/10.1142/S0218488502001648>
 - Chile. Ley 20.267, Sistema Nacional de Certificación de Competencias Laborales (texto con última modificación por Ley 21.666; copia generada por BCN LeyChile el 18-02-2025 y publicada por ChileValora). Consultado el 04-12-2026. <https://chilevalora.gob.cl/wp-content/uploads/2025/02/LEY-20267_25-JUN-2008.pdf>
 - Pallais, A. (2014). Inefficient hiring in entry-level labor markets. American Economic Review, 104(11), 3565–3599. <https://doi.org/10.1257/aer.104.11.3565>
+- Klein, G. A., Calderwood, R., & MacGregor, D. (1989). Critical decision method for eliciting knowledge. IEEE Transactions on Systems, Man, and Cybernetics, 19(3), 462–472. <https://doi.org/10.1109/21.31053>
+- Hinds, P. J. (1999). The curse of expertise: The effects of expertise and debiasing methods on prediction of novice performance. Journal of Experimental Psychology: Applied, 5(2), 205–221. <https://doi.org/10.1037/1076-898X.5.2.205>
 
 Cada clase tiene además su propia sección de fuentes.
 

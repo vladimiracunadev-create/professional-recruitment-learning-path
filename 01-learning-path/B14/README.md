@@ -1,12 +1,14 @@
 # B14 — Evaluaciones técnicas
 
-**Etapa 4 · Demostrar en evaluaciones** · 13 clases, de lo básico a lo avanzado.
+**Etapa 4 · Demostrar en evaluaciones** · 15 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
 Una prueba técnica es una porción de trabajo hecha en condiciones que no elegiste: un encargo escrito con prisa, un reloj, datos con defectos y alguien que revisará sin que estés al lado. Muchas entregas no fallan por falta de conocimiento, sino porque resuelven un problema distinto del pedido, se quedan sin tiempo antes de verificar, dan por cierto algo que nadie dijo o no se pueden ejecutar en otra máquina. Este bloque ataca esos puntos uno por uno.
+
+Además de la entrega, el bloque trata las condiciones en que se rinde: los encargos para resolver en casa, las pruebas breves con reloj y las reglas sobre herramientas, incluida la asistencia de inteligencia artificial.
 
 Está pensado para quien postula y debe rendir una evaluación, sea de programación, de oficina, comercial o de oficio, y para quien selecciona y necesita diseñarla de modo que mida una conducta del cargo, y no la capacidad de adivinar intenciones o de disponer de más horas libres. Las dos miradas aparecen a lo largo de las clases porque el mismo método sirve para escribir un enunciado y para leerlo.
 
@@ -16,9 +18,9 @@ Dentro de la etapa 4, dedicada a demostrar lo que sabes, el bloque viene despué
 
 ## Mapa del bloque
 
-![Diagrama del recorrido de una evaluación técnica. Una franja superior muestra tres formatos especiales: pruebas sin material (C03), muestras de trabajo de oficina (C10) y prueba presencial de oficio (C11). En el centro, la línea de entrega va de leer el enunciado (C01) a administrar el tiempo (C02), declarar supuestos (C04) y diseñar (C05). Debajo, cuatro controles sostienen la entrega: pruebas (C06), calidad de datos (C07), documentación (C08) y reproducibilidad (C09). La salida es la defensa oral (C12) y la mejora (C13), desde la cual una flecha regresa a C01.](img/mapa.svg)
+![Diagrama del recorrido de una evaluación técnica. La franja superior muestra cinco formatos y condiciones: pruebas sin material (C03), muestras de trabajo de oficina (C10), prueba presencial de oficio (C11), encargos para casa y pruebas breves (C13) y herramientas autorizadas e inteligencia artificial (C14). En el centro, la línea de entrega va de leer el enunciado (C01) a administrar el tiempo (C02), declarar supuestos (C04) y diseñar (C05). Debajo, cuatro controles sostienen la entrega: pruebas (C06), calidad de datos (C07), documentación (C08) y reproducibilidad (C09). La salida es la defensa oral (C12) y la mejora (C15), desde la cual una flecha regresa a C01.](img/mapa.svg)
 
-**Cómo leer la figura.** La fila central es el orden en que ocurre una tarea que te llevas a casa: entender, repartir las horas, fijar lo que das por cierto y decidir qué construir. La fila de abajo reúne lo que convierte una solución en una entrega revisable. La franja superior no es un paso más: son otros formatos de evaluación, donde se aplica la misma disciplina con restricciones distintas. La flecha de regreso desde C13 indica que lo aprendido vuelve a la lectura del siguiente encargo.
+**Cómo leer la figura.** La fila central es el orden en que ocurre una tarea que te llevas a casa: entender, repartir las horas, fijar lo que das por cierto y decidir qué construir. La fila de abajo reúne lo que convierte una solución en una entrega revisable. La franja superior no es un paso más: son otros formatos de evaluación, donde se aplica la misma disciplina con restricciones distintas. La flecha de regreso desde C15 indica que lo aprendido vuelve a la lectura del siguiente encargo.
 
 ## Qué sabrás hacer al terminar
 
@@ -28,6 +30,8 @@ Dentro de la etapa 4, dedicada a demostrar lo que sabes, el bloque viene despué
 - Separar hechos, supuestos y decisiones, y mostrar cuánto cambia tu conclusión si un supuesto falla.
 - Entregar una solución con pruebas, revisión de datos, README y verificación desde una copia limpia.
 - Resolver una muestra de trabajo de oficina o una estación de oficio reconociendo qué puedes decidir tú y cuándo escalar o detenerte.
+- Acotar un encargo para casa, fijar tu tope de horas y entregar un paquete que otra persona pueda abrir y comprobar, o resolver una prueba breve sin perder lo seguro por insistir en lo difícil.
+- Averiguar qué herramientas permite una prueba, declarar la ayuda usada y demostrar qué decidiste tú.
 - Defender tus decisiones distinguiendo lo verificado, lo supuesto y lo desconocido.
 - Revisar tu entrega con una rúbrica y transformar una brecha en un ejercicio con criterio de logro.
 
@@ -57,11 +61,11 @@ Se declara lo que no está dicho y se elige la estructura más simple que cumple
 
 Comprobaciones, datos, documentos y entorno. **Pregunta de control:** ¿podría alguien que no te conoce ejecutar tu carpeta, obtener la misma cifra y saber hasta dónde confiar en ella?
 
-### Tramo 4 · Otros formatos de evaluación (C10 y C11)
+### Tramo 4 · Otros formatos y condiciones (C10, C11, C13 y C14)
 
-La bandeja, la cotización y la estación de trabajo. **Pregunta de control:** ¿sabes qué decisión excede tu atribución o tu habilitación y qué dirías exactamente en ese momento?
+La bandeja, la cotización, la planilla, la estación de trabajo, el encargo para casa y la consigna sobre herramientas. **Pregunta de control:** ¿sabes qué decisión excede tu atribución o tu habilitación y qué dirías exactamente en ese momento?
 
-### Tramo 5 · Sostener y mejorar (C12 y C13)
+### Tramo 5 · Sostener y mejorar (C12 y C15)
 
 La conversación posterior y el cierre integrador. **Pregunta de control:** ¿qué brecha observable vas a trabajar y en qué tarea distinta comprobarás que cambió?
 
@@ -105,7 +109,7 @@ Funciona en tu computador; falta saber si funciona en otro. La clase separa repe
 
 ### [B14-C10 · Muestras de trabajo administrativas y comerciales](B14-C10.md)
 
-No toda prueba técnica se programa: puede ser ordenar una bandeja, cotizar, contestar un reclamo o cruzar listados que no cuadran. Se identifica destinatario, producto, restricciones y atribución; se prioriza con razones, se verifica cada cifra por un camino distinto y se escala lo que no te toca decidir. En el caso de la cooperativa ficticia Boldo, Ximena debe cotizar sin prometer existencias que aún no han llegado ni exceder el descuento autorizado. Desde la otra silla, como quien selecciona, diseñas una pauta que dos revisores puedan aplicar de forma parecida.
+No toda prueba técnica se programa: puede ser ordenar una bandeja, cotizar, contestar un reclamo o cruzar listados que no cuadran. Se identifica destinatario, producto, restricciones y atribución; se prioriza con razones, se verifica cada cifra por un camino distinto y se escala lo que no te toca decidir. Incluye una sección práctica de Excel y automatización de tareas administrativas, con búsquedas, sumas condicionales, tablas dinámicas, Power Query y precauciones con macros. En el caso de la cooperativa ficticia Boldo, Ximena debe cotizar sin prometer existencias que aún no han llegado ni exceder el descuento autorizado. Desde la otra silla, como quien selecciona, diseñas una pauta que dos revisores puedan aplicar de forma parecida.
 
 ### [B14-C11 · Prueba práctica presencial de oficio](B14-C11.md)
 
@@ -115,7 +119,15 @@ Con herramientas que pueden dañar, importa el producto y también el camino. La
 
 Explicar una entrega no es pelear por ella. Preparas una presentación en cinco bloques y una demostración que no dependa de la suerte, y practicas respuestas que van de la conclusión a la evidencia y de ahí a su alcance. Las preguntas pueden pedir justificación, un caso límite o un cambio de requisito; cada decisión se defiende nombrando la alternativa descartada y su costo. Quien evalúa aprende a repreguntar y puntuar con criterios iguales. Entregas un guion de una página, tres decisiones argumentadas y un ensayo grabado o con acta.
 
-### [B14-C13 · Mejora](B14-C13.md)
+### [B14-C13 · Pruebas para resolver en casa](B14-C13.md)
+
+Sin nadie mirando, una prueba anunciada como de tres horas puede ocupar un fin de semana. La clase separa el encargo asíncrono de la prueba cronometrada, enseña a leer las condiciones, a declarar qué harás y qué no, a fijar un tope con cortes decididos de antemano y a empaquetar una entrega que se abra sin tu ayuda. Para las pruebas breves propone tres pasadas y un margen propio. También conecta la defensa posterior con la [propiedad de las tareas](../B22/B22-C09.md): cuándo preguntar qué se hará con tu trabajo. Rosario y Joaquín, personajes ficticios, muestran ambos formatos, y quien selecciona recibe una lista para pedir una carga proporcionada.
+
+### [B14-C14 · Con y sin asistencia de IA: herramientas autorizadas en una prueba](B14-C14.md)
+
+La misma ayuda puede estar permitida en un proceso, requerir declaración en otro y estar prohibida en un tercero. Aprendes a clasificar cada uso según la consigna, a preguntar cuando calla, a rendir sin asistencia, a conducir un asistente autorizado sin entregarle el problema ni datos confidenciales y a verificar lo que decide el resultado. La declaración de uso responde qué se usó, para qué, cómo se comprobó y qué decidiste tú. No enseña a esquivar controles. Quien selecciona encuentra cómo escribir una consigna y una pauta coherentes con lo que quiere observar. El entregable pasa de clasificar usos a diseñar la misma prueba con y sin asistencia.
+
+### [B14-C15 · Mejora](B14-C15.md)
 
 El cierre del bloque convierte una entrega, aceptada o no, en el siguiente ejercicio. Haces una retrospectiva breve, usas una rúbrica citando evidencia, lees comentarios sin tomarlos como veredicto sobre ti, eliges una brecha y compruebas la transferencia en una tarea nueva, para no confundir mejora con memoria. También se revisa la prueba como instrumento: instrucciones, carga, criterios y resultados. El ejemplo integrador de una biblioteca ficticia recorre todo el ciclo, y tu portafolio final reúne enunciado, plan, supuestos, diseño, pruebas, datos, README, copia limpia, defensa y ficha de mejora.
 
@@ -123,15 +135,16 @@ El cierre del bloque convierte una entrega, aceptada o no, en el siguiente ejerc
 
 - Sigue en orden C01, C02, C04 y C05: comparten el caso de Reparto Alerce y cada una usa lo producido antes.
 - Si ya programas con pruebas y control de entorno, lee de C06 y C09 las secciones avanzadas y la práctica, y dedica el tiempo a C04, C07 y C08, que suelen decidir si la cifra se puede creer.
-- Si tu cargo no es técnico en sentido informático, la ruta útil es C01, C02, C04, C07, C10 u C11 según el caso, C12 y C13. En C03 entra solo si te anunciaron una prueba sin material.
-- El entregable integrador es el portafolio de C13. Constrúyelo desde el principio guardando lo que produces en cada clase, siempre con datos inventados.
+- Si tu cargo no es técnico en sentido informático, la ruta útil es C01, C02, C04, C07, C10 u C11 según el caso, C13, C14, C12 y C15. En C03 entra solo si te anunciaron una prueba sin material.
+- C13 y C14 conviene leerlas antes de aceptar o rendir una prueba real: fijan las condiciones bajo las cuales aplicas todo lo demás.
+- El entregable integrador es el portafolio de C15. Constrúyelo desde el principio guardando lo que produces en cada clase, siempre con datos inventados.
 - Antes de usar cualquier ayuda en una prueba real, lee las condiciones del proceso sobre herramientas, autoría y confidencialidad.
 
 ## Límites
 
 El bloque trabaja tareas pequeñas de selección. No cubre pruebas de rendimiento, seguridad o sistemas distribuidos, contenedores, imputación estadística ni arquitectura de sistemas grandes. No sustituye la capacitación de un oficio, el procedimiento del lugar ni la asesoría en prevención de riesgos, y C11 declara qué normativa chilena no se revisó en su texto completo. Las rúbricas, esquemas de priorización y estructuras de defensa son propuestas del curso, no instrumentos validados. Las obligaciones sobre datos personales, accesibilidad o propiedad de lo entregado dependen del país y la fecha: consulta el texto oficial vigente. Nada de esto asegura el resultado de un proceso.
 
-<!-- fuentes: roth2005, standards2014, hausknecht2004, nuseibeh2000, wang1996, sandve2013, barr2015, kluger1996 -->
+<!-- fuentes: roth2005, standards2014, hausknecht2004, nuseibeh2000, wang1996, sandve2013, barr2015, kluger1996, b12n_tippins2006, b21a_nist_ai600 -->
 
 <!-- guía: fin -->
 
@@ -151,7 +164,9 @@ El bloque trabaja tareas pequeñas de selección. No cubre pruebas de rendimient
 | [B14-C10](B14-C10.md) | Muestras de trabajo administrativas y comerciales |
 | [B14-C11](B14-C11.md) | Prueba práctica presencial de oficio |
 | [B14-C12](B14-C12.md) | Defensa oral |
-| [B14-C13](B14-C13.md) | Mejora |
+| [B14-C13](B14-C13.md) | Pruebas para resolver en casa |
+| [B14-C14](B14-C14.md) | Con y sin asistencia de IA: herramientas autorizadas en una prueba |
+| [B14-C15](B14-C15.md) | Mejora |
 
 ## Fuentes del bloque
 
@@ -163,6 +178,8 @@ El bloque trabaja tareas pequeñas de selección. No cubre pruebas de rendimient
 - Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten simple rules for reproducible computational research. PLoS Computational Biology, 9(10), e1003285. <https://doi.org/10.1371/journal.pcbi.1003285>
 - Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., & Yoo, S. (2015). The oracle problem in software testing: A survey. IEEE Transactions on Software Engineering, 41(5), 507–525. <https://doi.org/10.1109/TSE.2014.2372785>
 - Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. <https://doi.org/10.1037/0033-2909.119.2.254>
+- Tippins, N. T., Beaty, J., Drasgow, F., Gibson, W. M., Pearlman, K., Segall, D. O., & Shepherd, W. (2006). Unproctored internet testing in employment settings. Personnel Psychology, 59(1), 189–225. <https://doi.org/10.1111/j.1744-6570.2006.00909.x>
+- National Institute of Standards and Technology. (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1). <https://doi.org/10.6028/NIST.AI.600-1>
 
 Cada clase tiene además su propia sección de fuentes.
 

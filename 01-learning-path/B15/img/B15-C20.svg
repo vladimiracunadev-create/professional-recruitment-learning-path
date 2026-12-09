@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Embudo de revisión de un cambio: corrección, seguridad, diseño, pruebas y estilo</title>
+<desc>Cinco niveles de mayor a menor consecuencia. Cada nivel tiene una pregunta y un ejemplo de hallazgo del cambio inventado de pedidos.</desc>
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450" y="32" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Revisar de arriba abajo: primero lo que más daño hace</text>
+<text x="240" y="66" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Qué se pregunta</text>
+<text x="710" y="66" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">En el cambio de pedidos</text>
+<path d="M30 82 H600 L568 152 H62 Z" fill="#7f1d1d"/>
+<text x="315.0" y="111" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1. Corrección</text>
+<text x="315.0" y="135" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">¿Hace lo pedido, también en el límite?</text>
+<line x1="588" y1="117" x2="610" y2="117" stroke="#7f1d1d" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="610" y="95" width="260" height="44" rx="8" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<text x="740" y="122" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">100.000 queda sin descuento</text>
+<path d="M62 162 H568 L536 232 H94 Z" fill="#b45309"/>
+<text x="315.0" y="191" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2. Seguridad</text>
+<text x="315.0" y="215" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">¿Expone o daña datos?</text>
+<line x1="556" y1="197" x2="610" y2="197" stroke="#b45309" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="610" y="175" width="260" height="44" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="740" y="202" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Se ven pedidos ajenos</text>
+<path d="M94 242 H536 L504 312 H126 Z" fill="#1d4ed8"/>
+<text x="315.0" y="271" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3. Diseño</text>
+<text x="315.0" y="295" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">¿Se podrá cambiar?</text>
+<line x1="524" y1="277" x2="610" y2="277" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="610" y="255" width="260" height="44" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="740" y="282" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Regla mezclada con la base</text>
+<path d="M126 322 H504 L472 392 H158 Z" fill="#047857"/>
+<text x="315.0" y="351" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4. Pruebas</text>
+<text x="315.0" y="375" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">¿Fallarían si se rompe?</text>
+<line x1="492" y1="357" x2="610" y2="357" stroke="#047857" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="610" y="335" width="260" height="44" rx="8" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+<text x="740" y="362" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Solo el caso fácil</text>
+<path d="M158 402 H472 L440 472 H190 Z" fill="#475569"/>
+<text x="315.0" y="431" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5. Estilo</text>
+<text x="315.0" y="455" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">¿Se lee bien?</text>
+<line x1="460" y1="437" x2="610" y2="437" stroke="#475569" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="610" y="415" width="260" height="44" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="740" y="442" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Nombres: opcional</text>
+<text x="450" y="512" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Bloquean antes de integrar los fallos con daño: resultado falso, datos expuestos o perdidos.</text>
+<text x="450" y="538" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Un detalle de estilo se marca como opcional y no desplaza a lo grave.</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 552" role="img" font-family="Arial, sans-serif">
+<title>Matriz de personas por habilidades con brechas marcadas y rutas de cierre</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
+<rect width="900" height="552" fill="#ffffff"/>
+<text x="450" y="28" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Matriz ficticia de una recepción: nivel 1 a 4, guion = sin información</text>
+<rect x="170" y="44" width="114" height="40" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="227.0" y="69" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Reagendar</text>
+<rect x="290" y="44" width="114" height="40" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="69" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Caja</text>
+<rect x="410" y="44" width="114" height="40" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="467.0" y="69" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Certificados</text>
+<rect x="530" y="44" width="114" height="40" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="69" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Trato difícil</text>
+<rect x="650" y="44" width="114" height="40" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="707.0" y="69" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Registro</text>
+<rect x="40" y="92" width="120" height="40" rx="8" fill="#f0f4f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="100.0" y="117" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Elena</text>
+<rect x="170" y="92" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="227.0" y="117" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="290" y="92" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="117" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="410" y="92" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="467.0" y="117" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="530" y="92" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="117" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<rect x="650" y="92" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="707.0" y="117" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="40" y="138" width="120" height="40" rx="8" fill="#f0f4f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="100.0" y="163" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Tomás</text>
+<rect x="170" y="138" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="227.0" y="163" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="290" y="138" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="163" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="410" y="138" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="467.0" y="163" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">—</text>
+<rect x="530" y="138" width="114" height="40" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="163" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="650" y="138" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="707.0" y="163" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="40" y="184" width="120" height="40" rx="8" fill="#f0f4f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="100.0" y="209" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Paula</text>
+<rect x="170" y="184" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="227.0" y="209" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">1</text>
+<rect x="290" y="184" width="114" height="40" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="209" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="410" y="184" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="467.0" y="209" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">—</text>
+<rect x="530" y="184" width="114" height="40" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="209" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="650" y="184" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="707.0" y="209" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="40" y="230" width="120" height="40" rx="8" fill="#f0f4f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="100.0" y="255" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Jorge</text>
+<rect x="170" y="230" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="227.0" y="255" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">1</text>
+<rect x="290" y="230" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="255" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">4</text>
+<rect x="410" y="230" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="467.0" y="255" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">—</text>
+<rect x="530" y="230" width="114" height="40" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="255" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">3</text>
+<rect x="650" y="230" width="114" height="40" rx="8" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="707.0" y="255" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">2</text>
+<rect x="40" y="282" width="120" height="44" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5"/>
+<text x="100.0" y="300" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold">Con 3 o 4</text>
+<text x="100.0" y="317" font-size="12" text-anchor="middle" fill="#1f2933">(mínimo)</text>
+<rect x="170" y="282" width="114" height="44" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.5"/>
+<text x="227.0" y="309" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">1 (de 2)</text>
+<rect x="290" y="282" width="114" height="44" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="347.0" y="309" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">3 (de 2)</text>
+<rect x="410" y="282" width="114" height="44" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.5"/>
+<text x="467.0" y="309" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">0 (de 2)</text>
+<rect x="530" y="282" width="114" height="44" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="587.0" y="309" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">2 (de 2)</text>
+<rect x="650" y="282" width="114" height="44" rx="8" fill="#fdecec" stroke="#a23b3b" stroke-width="1.5"/>
+<text x="707.0" y="309" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">2 (de 3)</text>
+<rect x="40" y="414" width="250" height="92" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.5"/>
+<text x="165.0" y="438" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Ruta: Reagendar</text>
+<text x="165.0" y="456" font-size="13" text-anchor="middle" fill="#1f2933">Cross-skilling</text>
+<text x="165.0" y="474" font-size="13" text-anchor="middle" fill="#1f2933">Elena acompaña</text>
+<text x="165.0" y="492" font-size="13" text-anchor="middle" fill="#1f2933">a Tomás</text>
+<path d="M227 326L165 412" fill="none" stroke="#a23b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="325" y="414" width="250" height="92" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.5"/>
+<text x="450.0" y="438" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Ruta: Certificados</text>
+<text x="450.0" y="456" font-size="13" text-anchor="middle" fill="#1f2933">Formar a dos</text>
+<text x="450.0" y="474" font-size="13" text-anchor="middle" fill="#1f2933">con apoyo de</text>
+<text x="450.0" y="492" font-size="13" text-anchor="middle" fill="#1f2933">otra sede</text>
+<path d="M467 326L450 412" fill="none" stroke="#a23b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="610" y="414" width="250" height="92" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.5"/>
+<text x="735.0" y="438" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Ruta: Registro</text>
+<text x="735.0" y="456" font-size="13" text-anchor="middle" fill="#1f2933">Upskilling</text>
+<text x="735.0" y="474" font-size="13" text-anchor="middle" fill="#1f2933">Práctica en el</text>
+<text x="735.0" y="492" font-size="13" text-anchor="middle" fill="#1f2933">sistema nuevo</text>
+<path d="M707 326L735 412" fill="none" stroke="#a23b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450" y="534" font-size="13" text-anchor="middle" fill="#1f2933">Cada ruta lleva responsable, plazo y comprobación; la matriz no ordena personas</text>
+</svg>

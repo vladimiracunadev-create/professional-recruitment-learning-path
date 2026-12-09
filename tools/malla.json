@@ -1,13 +1,13 @@
 {
  "version": 2,
  "resumen": {
-  "clases": 395,
+  "clases": 413,
   "bloques": 32,
   "etapas": 8,
   "actuales": 263,
   "por_accion": {
    "mantener": 180,
-   "nueva": 132,
+   "nueva": 150,
    "ampliar": 81,
    "mover": 2
   },
@@ -564,6 +564,58 @@
        "accion": "mantener",
        "diagrama": "Mapa radial del cargo ficticio con pesos",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C13",
+       "titulo": "El vocabulario actual de las habilidades: hard, soft, durable y otras etiquetas",
+       "aporte": "Traducir una etiqueta de moda a una conducta observable",
+       "depende_de": [
+        "B03-C01",
+        "B03-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "De la etiqueta a la conducta: qué nombra cada término y qué evidencia pide",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C14",
+       "titulo": "Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO",
+       "aporte": "Usar un marco ocupacional para leer un cargo y construir un diccionario",
+       "depende_de": [
+        "B03-C08",
+        "B03-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Capas desde la ocupación hasta la tarea, la competencia y su evidencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C15",
+       "titulo": "Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo",
+       "aporte": "Construir una matriz de habilidades y decidir upskilling o reskilling",
+       "depende_de": [
+        "B03-C10",
+        "B03-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de personas por habilidades con brechas marcadas y rutas de cierre",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B03-C16",
+       "titulo": "Contratación basada en habilidades: qué cambia y qué no",
+       "aporte": "Evaluar si un proceso mira habilidades demostradas o solo cambia el lenguaje",
+       "depende_de": [
+        "B03-C09",
+        "B03-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Dos embudos comparados: filtro por credencial y filtro por evidencia",
+       "fuente_pendiente": false
       }
      ]
     }
@@ -899,6 +951,19 @@
        "accion": "nueva",
        "diagrama": "Cadena de rastros de un encargo hasta una ficha",
        "fuente_pendiente": true
+      },
+      {
+       "id": "B05-C13",
+       "titulo": "Saber resolverlo y no saber contarlo: reconstruir tu contribución",
+       "aporte": "Convertir experiencia técnica en evidencia de competencias sin inventar",
+       "depende_de": [
+        "B05-C02",
+        "B05-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Reconstrucción desde el problema resuelto hasta decisiones, aporte propio y competencia",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -1406,13 +1471,26 @@
       },
       {
        "id": "B08-C10",
+       "titulo": "Entrevista de caso",
+       "aporte": "Conducir y resolver un caso en voz alta con criterios visibles",
+       "depende_de": [
+        "B08-C05",
+        "B08-C09"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de un caso: aclarar, estructurar, analizar, recomendar y revisar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C11",
        "titulo": "Cierre",
        "aporte": "Preguntas finales y próximos pasos",
        "depende_de": [
         "B08-C08"
        ],
        "origen": [
-        "B08-C10"
+        "B08-C11"
        ],
        "accion": "mantener",
        "diagrama": "Últimos diez minutos en secuencia para ambas partes",
@@ -2455,6 +2533,68 @@
       },
       {
        "id": "B13-C19",
+       "titulo": "Fichas de personalidad y estilos: Big Five, IPIP, 16PF, DISC y MBTI",
+       "aporte": "Saber qué pretende medir cada familia y qué no se puede inferir",
+       "depende_de": [
+        "B13-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Mapa de instrumentos según origen, formato de respuesta y apoyo para selección",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C20",
+       "titulo": "Fichas de razonamiento y atención: Raven, Wonderlic, CCAT, SHL, d2 y Stroop",
+       "aporte": "Reconocer formatos, ritmo e instrucciones sin acceder a pruebas protegidas",
+       "depende_de": [
+        "B13-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Plano de velocidad y potencia con la habilidad que exige cada familia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C21",
+       "titulo": "Intereses, valores, motivación e inteligencia emocional",
+       "aporte": "Separar orientación, ajuste y desempeño al leer estos resultados",
+       "depende_de": [
+        "B13-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Hexágono de intereses junto a cuatro preguntas que contestan cosas distintas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C22",
+       "titulo": "Development center y evaluación multifuente: BOS y 360 grados",
+       "aporte": "Diseñar devolución con varias fuentes sin convertirla en un veredicto",
+       "depende_de": [
+        "B13-C13",
+        "B13-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo de varias fuentes que converge en un plan de desarrollo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C23",
+       "titulo": "Preparación honesta por familia de pruebas",
+       "aporte": "Planificar la preparación según el formato sin manipular respuestas",
+       "depende_de": [
+        "B13-C20",
+        "B13-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Rutas por familia: qué se puede practicar, qué solo conocer y qué pedir",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B13-C24",
        "titulo": "Derechos y límites",
        "aporte": "Consentimiento, informes y datos del evaluado",
        "depende_de": [
@@ -2640,6 +2780,32 @@
       },
       {
        "id": "B14-C13",
+       "titulo": "Pruebas para resolver en casa",
+       "aporte": "Acotar, entregar y defender un encargo asíncrono",
+       "depende_de": [
+        "B14-C02",
+        "B14-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Línea de trabajo con presupuesto de horas, cortes y entrega verificable",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C14",
+       "titulo": "Con y sin asistencia de IA: herramientas autorizadas en una prueba",
+       "aporte": "Declarar el uso de herramientas y demostrar criterio propio",
+       "depende_de": [
+        "B14-C13",
+        "B30-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Semáforo de usos permitidos, declarados y prohibidos según la consigna",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B14-C15",
        "titulo": "Mejora",
        "aporte": "Usar la devolución para rehacer una entrega",
        "depende_de": [
@@ -2900,6 +3066,43 @@
        "accion": "nueva",
        "diagrama": "Ciclo de un dato desde la fuente al reporte, con responsable y control en cada paso",
        "fuente_pendiente": true
+      },
+      {
+       "id": "B15-C19",
+       "titulo": "Programación en vivo",
+       "aporte": "Resolver código en voz alta con pruebas y manejo de bloqueos",
+       "depende_de": [
+        "B15-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Reloj de una sesión de 45 minutos con puntos de control",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C20",
+       "titulo": "Revisión de código y defensa de decisiones técnicas",
+       "aporte": "Revisar un cambio ajeno por riesgo y explicar compromisos",
+       "depende_de": [
+        "B15-C01",
+        "B14-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Embudo de revisión: corrección, seguridad, diseño, pruebas y estilo",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C21",
+       "titulo": "Gestión de proyectos en la entrevista técnica",
+       "aporte": "Mostrar planificación, riesgos y seguimiento con un caso propio",
+       "depende_de": [
+        "B15-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Tablero de alcance, plazo, riesgo y comunicación con decisiones fechadas",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -3185,6 +3388,31 @@
       },
       {
        "id": "B17-C13",
+       "titulo": "Banco de casos cronometrados de 10 a 60 minutos",
+       "aporte": "Ajustar la profundidad de la respuesta al tiempo disponible",
+       "depende_de": [
+        "B17-C09",
+        "B14-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escalera de casos de 10, 15, 30, 45 y 60 minutos con lo que se espera en cada uno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C14",
+       "titulo": "Casos largos de 90, 120 y 240 minutos",
+       "aporte": "Sostener un caso extenso con hitos, revisión y entrega",
+       "depende_de": [
+        "B17-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cronograma de bloques y puntos de control para tres duraciones",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B17-C15",
        "titulo": "Lecciones",
        "aporte": "Convertir el caso en aprendizaje y defenderlo ante un caso nuevo",
        "depende_de": [

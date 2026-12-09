@@ -14,6 +14,8 @@
 | **5W2H** | Qué, por qué, dónde, cuándo, quién, cómo, cuánto | [B09-C08](../01-learning-path/B09/B09-C08.md) |
 | **BEI** | Entrevista de incidentes conductuales | [B09-C09](../01-learning-path/B09/B09-C09.md) |
 | **CIT** | Técnica de incidentes críticos | [B09-C10](../01-learning-path/B09/B09-C10.md) |
+| **STARR** | STAR y reflexión | [B09-C02](../01-learning-path/B09/B09-C02.md) |
+| **Caso** | Aclarar, estructurar, analizar, recomendar y revisar | [B08-C10](../01-learning-path/B08/B08-C10.md) |
 
 ## STAR
 Situación, tarea, acción, resultado. Describe un episodio pasado, identifica tu responsabilidad y explica el resultado.

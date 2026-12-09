@@ -1,0 +1,86 @@
+{
+ "b03e_heckman2012": {
+  "cita": "Heckman, J. J., & Kautz, T. (2012). Hard evidence on soft skills. Labour Economics, 19(4), 451–464.",
+  "url": "https://doi.org/10.1016/j.labeco.2012.05.014"
+ },
+ "b03e_deming2017": {
+  "cita": "Deming, D. J. (2017). The growing importance of social skills in the labor market. The Quarterly Journal of Economics, 132(4), 1593–1640.",
+  "url": "https://doi.org/10.1093/qje/qjx022"
+ },
+ "b03e_flavell1979": {
+  "cita": "Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. American Psychologist, 34(10), 906–911.",
+  "url": "https://doi.org/10.1037/0003-066X.34.10.906"
+ },
+ "b03e_longmagerko2020": {
+  "cita": "Long, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–16.",
+  "url": "https://doi.org/10.1145/3313831.3376727"
+ },
+ "b03e_bersin2019": {
+  "cita": "Bersin, J. (2019). Let's stop talking about soft skills: They're power skills (artículo de opinión). Consultado el 09-12-2026.",
+  "url": "https://joshbersin.com/2019/10/lets-stop-talking-about-soft-skills-theyre-power-skills/"
+ },
+ "b03e_durable2021": {
+  "cita": "Lightcast (2021). New research with America Succeeds reveals the high demand for durable skills (resumen del estudio de America Succeeds). Consultado el 09-12-2026.",
+  "url": "https://lightcast.io/resources/blog/new-research-with-america-succeeds-reveals-the-high-demand-for-durable-skills"
+ },
+ "b03e_sds_metaskills": {
+  "cita": "Skills Development Scotland. Meta-skills (página para empleadores). Consultado el 09-12-2026.",
+  "url": "https://employers.skillsdevelopmentscotland.co.uk/meta-skills"
+ },
+ "b03e_esco_skill": {
+  "cita": "Comisión Europea. ESCO, Escopedia: Skill (definición según el Marco Europeo de Cualificaciones). Consultado el 09-12-2026.",
+  "url": "https://esco.ec.europa.eu/en/about-esco/escopedia/escopedia/skill"
+ },
+ "b03e_esco_reuse": {
+  "cita": "Comisión Europea. ESCO, Escopedia: Skill reusability level. Consultado el 09-12-2026.",
+  "url": "https://esco.ec.europa.eu/en/escopedia/Skill-reusability-level"
+ },
+ "b03e_esco_green": {
+  "cita": "Comisión Europea. ESCO (2022, actualizado 2025). Green skills and knowledge concepts: Labelling the ESCO classification. Technical report.",
+  "url": "https://esco.ec.europa.eu/system/files/2025-01/Green%20Skills%20and%20Knowledge%20-%20Labelling%20ESCO.pdf"
+ },
+ "b03e_onet_content": {
+  "cita": "O*NET Resource Center. The O*NET Content Model. Departamento del Trabajo de EE. UU. Consultado el 09-12-2026.",
+  "url": "https://www.onetcenter.org/content.html"
+ },
+ "b03e_opm_deoh": {
+  "cita": "U.S. Office of Personnel Management (2026, diciembre). Delegated Examining Operations Handbook. Consultado el 09-12-2026.",
+  "url": "https://www.opm.gov/policy-data-oversight/hiring-information/competitive-hiring/deo_handbook.pdf"
+ },
+ "b03e_chilevalora_manual": {
+  "cita": "ChileValora (2020). Manual de estandarización de competencias laborales. Consultado el 09-12-2026.",
+  "url": "https://chilevalora.gob.cl/wp-content/uploads/2024/12/MANUAL-CHILE-VALORA.pdf"
+ },
+ "b03e_sfia9": {
+  "cita": "SFIA Foundation. SFIA 9: levels of responsibility and generic attributes. Consultado el 09-12-2026.",
+  "url": "https://sfia-online.org/en/sfia-9/responsibilities/generic-attributes-business-skills-behaviours"
+ },
+ "b03e_hansen2001": {
+  "cita": "Hansen, M. T., & von Oetinger, B. (2001). Introducing T-shaped managers: Knowledge management's next generation. Harvard Business Review (marzo).",
+  "url": "https://hbr.org/2001/03/introducing-t-shaped-managers-knowledge-managements-next-generation"
+ },
+ "b03e_gallardo2013": {
+  "cita": "Gallardo-Gallardo, E., Dries, N., & González-Cruz, T. F. (2013). What is the meaning of 'talent' in the world of work? Human Resource Management Review, 23(4), 290–300.",
+  "url": "https://doi.org/10.1016/j.hrmr.2013.05.002"
+ },
+ "b03e_oit2026": {
+  "cita": "Iriarte Quezada, S. (2026, octubre). Breaking the youth experience trap. ILO Policy Brief. Organización Internacional del Trabajo. Consultado el 09-12-2026.",
+  "url": "https://www.ilo.org/sites/default/files/2026-10/ILO%20brief%20breaking%20youth%20experience%20trap%202026%20SIQ.pdf"
+ },
+ "b03e_ocde2025": {
+  "cita": "OCDE (2025). Empowering the Workforce in the Context of a Skills-First Approach. OECD Skills Studies (verificado su registro bibliográfico; texto completo no consultado).",
+  "url": "https://doi.org/10.1787/345b6528-en"
+ },
+ "b03e_burningglass2024": {
+  "cita": "Sigelman, M., Fuller, J., & Martin, A. (2024). Skills-based hiring: The long road from pronouncements to practice. Burning Glass Institute y Harvard Business School (leído el resumen publicado por Harvard Kennedy School). Consultado el 09-12-2026.",
+  "url": "https://pw.hks.harvard.edu/post/skills-based-hiring-the-long-road-from-pronouncements-to-practice"
+ },
+ "b03e_deloitte2022": {
+  "cita": "Jones, R., Cantrell, S., Griffiths, M., & Hiipakka, J. (2022). The skills-based organization: A new operating model for work and the workforce. Deloitte Insights. Consultado el 09-12-2026.",
+  "url": "https://www.deloitte.com/us/en/insights/topics/talent/organizational-skill-based-hiring.html"
+ },
+ "b03e_ley118188": {
+  "cita": "Estados Unidos. Chance to Compete Act of 2024, Ley pública 118-188 (23-12-2024). Consultado el 09-12-2026.",
+  "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ188/html/PLAW-118publ188.htm"
+ }
+}

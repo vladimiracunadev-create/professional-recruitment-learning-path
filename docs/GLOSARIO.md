@@ -1,6 +1,6 @@
 # Glosario de términos
 
-621 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
+684 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
 
 ![Cómo usar el glosario](img/glosario.svg)
 
@@ -86,9 +86,13 @@
 
 **Apoyo de la IA** — Uso en que la herramienta aporta insumos y una persona toma la decisión. _Ver [B30-C01](../01-learning-path/B30/B30-C01.md)._
 
+**Aptitud** — Facilidad relativamente estable para aprender o rendir en cierto tipo de tarea. _Ver [B03-C01](../01-learning-path/B03/B03-C01.md)._
+
 **Archivo de bloqueo** — Registro de las versiones exactas de las dependencias resueltas. _Ver [B14-C09](../01-learning-path/B14/B14-C09.md)._
 
 **Argumento de validez** — Cadena explícita de supuestos y evidencias que justifica un uso de un puntaje. _Ver [B02-C09](../01-learning-path/B02/B02-C09.md)._
+
+**Arnés de pruebas** — Pocas líneas que ejecutan casos contra una función y muestran cuáles fallan. _Ver [B15-C19](../01-learning-path/B15/B15-C19.md)._
 
 **Ascenso** — Derecho a acceder a un cargo vacante superior de la línea jerárquica, sujeto al escalafón. _Ver [B18-C12](../01-learning-path/B18/B18-C12.md)._
 
@@ -99,6 +103,8 @@
 **Asignación de modernización** — Asignación de la Ley 19.553, con un componente base e incrementos por desempeño, pagada en cuatro cuotas. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
 
 **Assessment center** — Método que combina varios ejercicios, varios observadores y una regla de integración. _Ver [B13-C14](../01-learning-path/B13/B13-C14.md)._
+
+**Atención selectiva** — Responder a la información pertinente ignorando la que no lo es. _Ver [B13-C20](../01-learning-path/B13/B13-C20.md)._
 
 **Atribución** — Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes. _Ver [B14-C10](../01-learning-path/B14/B14-C10.md)._
 
@@ -118,7 +124,11 @@
 
 **Autovista** — Ventana en la que te ves a ti mismo durante una videollamada. _Ver [B12-C03](../01-learning-path/B12/B12-C03.md)._
 
+**Ayuda graduada** — Pista prevista en niveles, que se entrega con la misma regla a todas las personas y queda registrada. _Ver [B08-C10](../01-learning-path/B08/B08-C10.md)._
+
 ## B
+
+**Banco público de ítems** — Colección de frases y escalas de dominio público para construir medidas; no es una prueba validada para un uso. _Ver [B13-C19](../01-learning-path/B13/B13-C19.md)._
 
 **Banda salarial** — Rango que una empresa asigna a un nivel de cargo, cuando existe. _Ver [B20-C12](../01-learning-path/B20/B20-C12.md), [B24-C07](../01-learning-path/B24/B24-C07.md)._
 
@@ -184,6 +194,8 @@
 
 **Caso análogo** — Situación real distinta que exigió una conducta parecida, presentada declarando sus diferencias. _Ver [B09-C12](../01-learning-path/B09/B09-C12.md)._
 
+**Caso cronometrado** — Situación que se resuelve con un tope fijo de minutos y un producto definido. _Ver [B17-C13](../01-learning-path/B17/B17-C13.md)._
+
 **Caso de prueba** — Entrada con un criterio conocido de aceptación para comprobar una instrucción. _Ver [B30-C02](../01-learning-path/B30/B30-C02.md)._
 
 **Catálogo de datos** — Colección ordenada de descripciones de conjuntos de datos que permite encontrarlos y usarlos. _Ver [B15-C18](../01-learning-path/B15/B15-C18.md)._
@@ -236,6 +248,12 @@
 
 **Competencia conductual** — Modo de actuar eficaz ante exigencias de coordinación, decisión o trato. _Ver [B03-C03](../01-learning-path/B03/B03-C03.md)._
 
+**Competencia directiva** — Actuación eficaz al conducir el trabajo de otras personas. _Ver [B03-C01](../01-learning-path/B03/B03-C01.md)._
+
+**Competencia funcional** — Competencia propia de una función o área de la organización. _Ver [B03-C01](../01-learning-path/B03/B03-C01.md)._
+
+**Competencia implícita** — La que el trabajo exige y ningún texto nombra. _Ver [B03-C14](../01-learning-path/B03/B03-C14.md)._
+
 **Competencia técnica** — Actuación eficaz con los saberes, procedimientos y herramientas propios de un campo. _Ver [B03-C02](../01-learning-path/B03/B03-C02.md)._
 
 **Competencia transferible** — Algo que sabes hacer y puede aplicarse en otro contexto, tras comparar las tareas. _Ver [B26-C05](../01-learning-path/B26/B26-C05.md)._
@@ -272,6 +290,10 @@
 
 **Congruencia** — Parecido entre los intereses de una persona y el entorno; no garantiza éxito. _Ver [B04-C04](../01-learning-path/B04/B04-C04.md)._
 
+**Congruencia de intereses** — Grado en que los intereses de una persona se parecen a los que caracterizan un entorno de trabajo. _Ver [B13-C21](../01-learning-path/B13/B13-C21.md)._
+
+**Conocimiento tácito** — Lo que una persona aplica en su trabajo sin tenerlo formulado. _Ver [B05-C13](../01-learning-path/B05/B05-C13.md)._
+
 **Consentimiento** — Permiso de la persona, informado sobre lo que acepta; no basta haber postulado. _Ver [B22-C06](../01-learning-path/B22/B22-C06.md)._
 
 **Consentimiento informado** — Acuerdo dado con información comprensible y posibilidad real de preguntar. _Ver [B02-C11](../01-learning-path/B02/B02-C11.md)._
@@ -295,6 +317,8 @@
 **Contraoferta de retención** — Propuesta del empleador actual para que la persona no se vaya. _Ver [B24-C12](../01-learning-path/B24/B24-C12.md)._
 
 **Contrata** — Empleo de carácter transitorio dentro de la dotación. _Ver [B18-C01](../01-learning-path/B18/B18-C01.md)._
+
+**Contratación basada en habilidades** — Selección que evalúa directamente las habilidades pertinentes en vez de usar título o años como filtro por defecto. _Ver [B03-C16](../01-learning-path/B03/B03-C16.md)._
 
 **Contrato a plazo fijo** — Contrato que termina al vencer el plazo convenido. _Ver [B21-C01](../01-learning-path/B21/B21-C01.md)._
 
@@ -346,6 +370,8 @@
 
 **Criticidad** — Gravedad de las consecuencias si una tarea se hace mal o no se hace; es distinta de su frecuencia. _Ver [B29-C01](../01-learning-path/B29/B29-C01.md)._
 
+**Cross-skilling** — Aprender tareas de un rol vecino para apoyar o cubrir. _Ver [B03-C15](../01-learning-path/B03/B03-C15.md)._
+
 **Cuello de botella** — Recurso que limita primero al conjunto del sistema. _Ver [B15-C09](../01-learning-path/B15/B15-C09.md), [B20-C10](../01-learning-path/B20/B20-C10.md)._
 
 **Cuota o reserva legal** — Porcentaje mínimo de personas computables respecto del total de trabajadores de una empresa obligada. _Ver [B23-C01](../01-learning-path/B23/B23-C01.md)._
@@ -353,6 +379,8 @@
 **Cupo financiero** — Disponibilidad para pagar el nivel alcanzado; no basta con aprobar la acreditación. _Ver [B19-C03](../01-learning-path/B19/B19-C03.md)._
 
 ## D
+
+**Dato bajo pedido** — Información de un caso que se entrega solo cuando quien lo resuelve la solicita. _Ver [B08-C10](../01-learning-path/B08/B08-C10.md)._
 
 **Dato caduco** — Dato que perdió actualidad según la definición legal, no simplemente un dato antiguo. _Ver [B28-C06](../01-learning-path/B28/B28-C06.md)._
 
@@ -370,11 +398,17 @@
 
 **Debilidad** — Conducta o capacidad que hoy limita en tareas relevantes, sin ser un defecto global de la persona. _Ver [B04-C06](../01-learning-path/B04/B04-C06.md)._
 
+**Decisión fechada** — Registro de qué se eligió, cuándo, quién decidió y con qué información disponible. _Ver [B15-C21](../01-learning-path/B15/B15-C21.md)._
+
 **Decisor** — Quien puede decir que sí y lograr que ese sí se cumpla. _Ver [B20-C08](../01-learning-path/B20/B20-C08.md)._
+
+**Declaración de alcance** — Texto breve que dice qué se hará, qué no y bajo qué supuestos. _Ver [B14-C13](../01-learning-path/B14/B14-C13.md)._
 
 **Declaración de apoyo** — Aviso breve de qué herramienta de IA ayudó y en qué. _Ver [B22-C10](../01-learning-path/B22/B22-C10.md)._
 
 **Declaración de uso** — Frase que fija qué se infiere de un puntaje, sobre quién y para qué decisión. _Ver [B13-C04](../01-learning-path/B13/B13-C04.md)._
+
+**Declaración de uso de herramientas** — Relato breve de qué ayuda se usó, para qué, cómo se comprobó y qué se decidió por cuenta propia. _Ver [B14-C14](../01-learning-path/B14/B14-C14.md)._
 
 **Dedicación** — Horas efectivas que exige un encargo, distintas de los días disponibles para entregarlo. _Ver [B20-C06](../01-learning-path/B20/B20-C06.md)._
 
@@ -416,9 +450,13 @@
 
 **Desfase de interpretación** — Intervalo entre el mensaje original y su interpretación a otra lengua. _Ver [B12-C11](../01-learning-path/B12/B12-C11.md)._
 
+**Destreza** — Habilidad en que pesa la precisión o fluidez de la ejecución, a menudo manual. _Ver [B03-C01](../01-learning-path/B03/B03-C01.md)._
+
 **Deuda condicionada** — Obligación que nace o se cobra si ocurre algo, como renunciar antes de cierta fecha. _Ver [B22-C11](../01-learning-path/B22/B22-C11.md)._
 
 **Develación** — Momento en que un niño o niña cuenta algo que puede indicar daño; no es ocasión para investigar. _Ver [B16-C02](../01-learning-path/B16/B16-C02.md)._
+
+**Development center** — Conjunto de ejercicios observados cuya finalidad es el aprendizaje de quien participa, con devolución y práctica posterior. _Ver [B13-C22](../01-learning-path/B13/B13-C22.md)._
 
 **Diagnóstico de desempeño** — Muestra de lo que una persona hace sin ayuda, usada para decidir qué practicar; no aprueba ni reprueba. _Ver [B32-C01](../01-learning-path/B32/B32-C01.md)._
 
@@ -456,6 +494,8 @@
 
 **Efecto halo** — Extensión de una impresión a otros atributos que no se han observado. _Ver [B02-C08](../01-learning-path/B02/B02-C08.md)._
 
+**Elegibilidad para certificación** — Etapa en que un centro de evaluación revisa, antes de evaluar, si la persona cumple los requisitos y ha realizado las actividades clave del perfil. _Ver [B05-C11](../01-learning-path/B05/B05-C11.md)._
+
 **Elemento discrecional** — Parte de la oferta que la empresa puede decidir otorgar o no. _Ver [B20-C11](../01-learning-path/B20/B20-C11.md)._
 
 **Elemento huérfano** — Requisito o evaluación sin conexión con una tarea o un uso. _Ver [B03-C12](../01-learning-path/B03/B03-C12.md)._
@@ -478,6 +518,8 @@
 
 **Encargo** — Unidad de trabajo con alguien que pide y algo que se entrega. _Ver [B05-C12](../01-learning-path/B05/B05-C12.md)._
 
+**Encargo asíncrono** — Tarea de evaluación que se resuelve fuera de la vista de quien evalúa y se entrega dentro de un plazo. _Ver [B14-C13](../01-learning-path/B14/B14-C13.md)._
+
 **Encasillamiento** — Ubicación del personal cuando se fija o modifica una planta. _Ver [B18-C12](../01-learning-path/B18/B18-C12.md)._
 
 **Enlace remoto** — Persona presente en la sala que atiende a quienes participan desde fuera. _Ver [B12-C13](../01-learning-path/B12/B12-C13.md)._
@@ -487,6 +529,8 @@
 **Entidad administradora** — Municipalidad o institución privada sin fines de lucro que administra la atención primaria. _Ver [B19-C02](../01-learning-path/B19/B19-C02.md)._
 
 **Entrega continua** — Mantener el software en estado desplegable, sin que cada cambio llegue necesariamente a producción. _Ver [B15-C11](../01-learning-path/B15/B15-C11.md)._
+
+**Entrevista de caso** — Entrevista en que se resuelve en diálogo un problema con datos, desde aclararlo hasta recomendar y revisar. _Ver [B08-C10](../01-learning-path/B08/B08-C10.md)._
 
 **Entrevista de panel** — Dos o más personas entrevistan a la vez a una misma candidatura. _Ver [B08-C06](../01-learning-path/B08/B08-C06.md)._
 
@@ -503,6 +547,8 @@
 **Error** — Desviación no buscada respecto de lo que se quería lograr, que podría haberse evitado. _Ver [B04-C08](../01-learning-path/B04/B04-C08.md)._
 
 **Error estándar de medida** — Dispersión típica del error aleatorio, expresada en las unidades del puntaje. _Ver [B02-C10](../01-learning-path/B02/B02-C10.md), [B29-C08](../01-learning-path/B29/B29-C08.md)._
+
+**Escala de observación conductual (BOS)** — Escala en que se estima con qué frecuencia se observó cada conducta de una lista. _Ver [B13-C13](../01-learning-path/B13/B13-C13.md)._
 
 **Escala Única de Sueldos** — Tabla de grados con sueldos base del Decreto Ley 249, aplicable a las entidades que regula. _Ver [B18-C15](../01-learning-path/B18/B18-C15.md)._
 
@@ -521,6 +567,10 @@
 **Etapa de Planta Superior** — Etapa con tres niveles a la que se ingresa por concurso como titular. _Ver [B19-C03](../01-learning-path/B19/B19-C03.md)._
 
 **Etapa eliminatoria** — Etapa que, si no se aprueba, pone fin al proceso. _Ver [B19-C07](../01-learning-path/B19/B19-C07.md)._
+
+**Evaluación multifuente (360 grados)** — Recogida de valoraciones sobre una persona desde distintas posiciones, además de la propia. _Ver [B13-C22](../01-learning-path/B13/B13-C22.md)._
+
+**Evaluación neuropsicológica** — Estudio profesional de funciones cognitivas con fin clínico, distinto de un filtro de selección. _Ver [B13-C20](../01-learning-path/B13/B13-C20.md)._
 
 **Evidencia** — Información que permite sostener o poner en duda que alguien ha ejercido una competencia. _Ver [B03-C09](../01-learning-path/B03/B03-C09.md)._
 
@@ -551,6 +601,8 @@
 **Falso positivo** — Alerta que aparece sin que haya habido conducta indebida. _Ver [B12-C14](../01-learning-path/B12/B12-C14.md)._
 
 **Falta de evidencia** — Situación en que no hay datos suficientes para juzgar; no equivale a que la capacidad no exista. _Ver [B03-C10](../01-learning-path/B03/B03-C10.md)._
+
+**Familiarización** — Conocer formato, instrucciones y herramienta de una evaluación sin acceder a su contenido protegido. _Ver [B13-C23](../01-learning-path/B13/B13-C23.md)._
 
 **Fecha de decisión forzada** — Último momento en que se puede decidir sin perder una opción. _Ver [B07-C14](../01-learning-path/B07/B07-C14.md)._
 
@@ -588,6 +640,8 @@
 
 **Fuga de información** — Acceso del modelo, al ajustarse o evaluarse, a algo que no tendrá cuando se use. _Ver [B15-C13](../01-learning-path/B15/B15-C13.md)._
 
+**Funciones ejecutivas** — Procesos como inhibir una respuesta, actualizar información y cambiar de regla. _Ver [B13-C20](../01-learning-path/B13/B13-C20.md)._
+
 ## G
 
 **Gestión de impresiones** — Conductas dirigidas a influir en cómo te perciben; no implica necesariamente mentir. _Ver [B04-C10](../01-learning-path/B04/B04-C10.md)._
@@ -606,6 +660,12 @@
 
 ## H
 
+**Habilidad declarada** — Habilidad que la persona afirma tener, sin episodio concreto ni producto que otra pueda revisar. _Ver [B04-C02](../01-learning-path/B04/B04-C02.md)._
+
+**Habilidad demostrada** — Habilidad observada en una tarea o producto revisado con criterios; vale para esas condiciones y esa fecha. _Ver [B04-C02](../01-learning-path/B04/B04-C02.md)._
+
+**Habilidad transversal** — Habilidad útil en muchas ocupaciones y sectores; no asegura que se transfiera sola. _Ver [B03-C13](../01-learning-path/B03/B03-C13.md)._
+
 **Habilitación legal** — Autorización que una norma pone como condición para realizar una actividad. _Ver [B05-C11](../01-learning-path/B05/B05-C11.md)._
 
 **Habilitación por tarea** — Autorización para hacer una tarea con cierto grado de autonomía; haberla visto no basta. _Ver [B25-C11](../01-learning-path/B25/B25-C11.md)._
@@ -613,6 +673,10 @@
 **Habilitación profesional** — Autorización legal para ejercer; no la reemplazan la experiencia ni la buena disposición. _Ver [B16-C01](../01-learning-path/B16/B16-C01.md)._
 
 **Hallazgo de auditoría** — Diferencia relevante entre el criterio establecido y lo que se encontró, respaldada con evidencia. _Ver [B29-C16](../01-learning-path/B29/B29-C16.md)._
+
+**Hard skill** — Habilidad ligada a un campo, con procedimiento y resultado comprobables. _Ver [B03-C13](../01-learning-path/B03/B03-C13.md)._
+
+**Herramienta autorizada** — Ayuda que la consigna o quien evalúa permiten de forma expresa en una prueba. _Ver [B14-C14](../01-learning-path/B14/B14-C14.md)._
 
 **Hipótesis rival** — Otra explicación que también produciría el mismo hecho observado. _Ver [B31-C05](../01-learning-path/B31/B31-C05.md)._
 
@@ -625,6 +689,8 @@
 **Hoja de cobertura** — Tabla de temas por candidatura que registra cuánta evidencia hubo y distingue lo no preguntado de lo no demostrado. _Ver [B08-C02](../01-learning-path/B08/B08-C02.md)._
 
 **Hoja de encargo** — Acuerdo escrito con un tercero sobre entregables, criterios, plazos, prohibiciones y datos. _Ver [B28-C07](../01-learning-path/B28/B28-C07.md)._
+
+**Holgura** — Cuánto puede atrasarse una tarea sin mover la fecha de término. _Ver [B15-C21](../01-learning-path/B15/B15-C21.md)._
 
 **Honorarios** — Pago por servicios prestados sin dependencia de un empleador. _Ver [B21-C01](../01-learning-path/B21/B21-C01.md)._
 
@@ -658,6 +724,8 @@
 
 **Influencia** — Lograr que otros consideren y adopten algo por razones y confianza, sin recurrir a presión ni depender de autoridad formal. _Ver [B15-C17](../01-learning-path/B15/B15-C17.md)._
 
+**Informe de brechas** — Documento que recibe quien resulta aún no competente en una certificación de competencias, con las unidades no logradas y qué falta. _Ver [B05-C11](../01-learning-path/B05/B05-C11.md)._
+
 **Informe psicolaboral** — Comunicación de resultados y de sus límites a un destinatario definido; no es la decisión. _Ver [B13-C01](../01-learning-path/B13/B13-C01.md)._
 
 **Ingreso neto estimado** — Lo recibido menos retenciones y costos atribuibles al trabajo. _Ver [B21-C03](../01-learning-path/B21/B21-C03.md)._
@@ -665,6 +733,10 @@
 **Inhabilidad** — Prohibición de ejercer ciertos cargos impuesta como pena. _Ver [B16-C02](../01-learning-path/B16/B16-C02.md), [B18-C04](../01-learning-path/B18/B18-C04.md), [B22-C07](../01-learning-path/B22/B22-C07.md), [B26-C16](../01-learning-path/B26/B26-C16.md)._
 
 **Inocuidad** — Condición de un alimento que no causa daño al consumirlo según su uso. _Ver [B16-C08](../01-learning-path/B16/B16-C08.md)._
+
+**Inteligencia emocional como habilidad** — Capacidad de resolver problemas con información emocional, medida mediante tareas puntuables. _Ver [B13-C21](../01-learning-path/B13/B13-C21.md)._
+
+**Inteligencia emocional como rasgo** — Conjunto de disposiciones y capacidades emocionales que la persona percibe en sí misma. _Ver [B13-C21](../01-learning-path/B13/B13-C21.md)._
 
 **Inteligibilidad** — Que un mensaje pueda entenderse, sin necesidad de sonar como hablante nativo. _Ver [B12-C12](../01-learning-path/B12/B12-C12.md)._
 
@@ -677,6 +749,8 @@
 **Interpretación consecutiva** — Modalidad en que se habla, se hace una pausa y luego se interpreta. _Ver [B12-C11](../01-learning-path/B12/B12-C11.md)._
 
 **Intervalo de Wilson** — Método para calcular un rango de valores compatibles con una proporción observada. _Ver [B07-C09](../01-learning-path/B07/B07-C09.md)._
+
+**Invariante** — Condición que debe seguir siendo cierta en cada vuelta o llamada de un programa. _Ver [B15-C19](../01-learning-path/B15/B15-C19.md)._
 
 **Invarianza de medición** — Grado en que una medida mantiene sus propiedades entre grupos, lo que condiciona compararlos. _Ver [B13-C10](../01-learning-path/B13/B13-C10.md)._
 
@@ -696,13 +770,15 @@
 
 **Kappa ponderada** — Coeficiente de acuerdo corregido por azar que castiga más los desacuerdos más lejanos. _Ver [B29-C11](../01-learning-path/B29/B29-C11.md)._
 
+**KSAO** — Sigla en inglés de conocimientos, habilidades, capacidades y otras características que una tarea requiere. _Ver [B03-C14](../01-learning-path/B03/B03-C14.md)._
+
 ## L
 
 **Latencia** — Retardo técnico de una llamada, que no debe confundirse con duda de la otra persona. _Ver [B10-C04](../01-learning-path/B10/B10-C04.md)._
 
 **Lazo débil** — Relación de trato poco frecuente, que no equivale a un desconocido. _Ver [B06-C06](../01-learning-path/B06/B06-C06.md)._
 
-**Lección** — Regla de acción apoyada en lo ocurrido, con las condiciones en que vale. _Ver [B17-C13](../01-learning-path/B17/B17-C13.md)._
+**Lección** — Regla de acción apoyada en lo ocurrido, con las condiciones en que vale. _Ver [B17-C15](../01-learning-path/B17/B17-C15.md)._
 
 **Lectura lateral** — Salir de una página para averiguar en otras fuentes quién está detrás y si lo que afirma se sostiene. _Ver [B30-C03](../01-learning-path/B30/B30-C03.md)._
 
@@ -724,6 +800,8 @@
 
 **Línea base (no cambiar)** — Lo que pasaría si no se hace nada nuevo; no equivale a costo cero. _Ver [B17-C05](../01-learning-path/B17/B17-C05.md)._
 
+**Línea de resumen** — Respuesta provisoria en pocas frases que se mantiene actualizada durante un caso largo. _Ver [B17-C14](../01-learning-path/B17/B17-C14.md)._
+
 **Línea de servicio** — Grupo de encargos independientes que resuelven un mismo tipo de problema. _Ver [B26-C09](../01-learning-path/B26/B26-C09.md)._
 
 **Líquido** — Lo que queda después de los descuentos. _Ver [B24-C02](../01-learning-path/B24/B24-C02.md)._
@@ -740,6 +818,8 @@
 
 **Mapa del cargo** — Vista integrada y trazable del trabajo, los requisitos y la evaluación. _Ver [B03-C12](../01-learning-path/B03/B03-C12.md)._
 
+**Marco de competencias** — Diccionario de competencias más niveles, reglas de uso y propósito. _Ver [B03-C14](../01-learning-path/B03/B03-C14.md)._
+
 **Margen de contribución** — Precio menos costo variable por unidad. _Ver [B20-C02](../01-learning-path/B20/B20-C02.md)._
 
 **Matriz de ajuste** — Cruce de cada exigencia con la evidencia propia, su estado y la siguiente acción. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
@@ -747,6 +827,8 @@
 **Matriz de competencias** — Cruce entre competencias, métodos de evaluación y reglas de uso de los puntajes. _Ver [B29-C02](../01-learning-path/B29/B29-C02.md)._
 
 **Matriz de exigencias** — Tabla que pone una exigencia del enunciado por fila para clasificarla, detectar dudas y comprobar antes de entregar que cada una tiene respuesta. _Ver [B14-C01](../01-learning-path/B14/B14-C01.md)._
+
+**Matriz de habilidades** — Tabla de personas por habilidades, con nivel y respaldo, para ver cobertura y brechas. _Ver [B03-C15](../01-learning-path/B03/B03-C15.md)._
 
 **Matriz de pertinencia** — Cruce entre las tareas de un aviso y la evidencia propia para decidir qué incluir. _Ver [B06-C01](../01-learning-path/B06/B06-C01.md)._
 
@@ -758,17 +840,27 @@
 
 **Medida de equilibrio** — Dato que vigila daños en otra parte mientras se persigue una mejora. _Ver [B17-C11](../01-learning-path/B17/B17-C11.md)._
 
+**Medida ipsativa** — Puntuación que ordena preferencias dentro de la misma persona; no equivale a su posición respecto de otras. _Ver [B13-C19](../01-learning-path/B13/B13-C19.md)._
+
+**Medida normativa** — Puntuación que ubica a una persona respecto de un grupo de referencia. _Ver [B13-C19](../01-learning-path/B13/B13-C19.md)._
+
 **Medida subsidiaria** — Contrato de servicios o donación usados, con razón fundada, en lugar de la contratación directa. _Ver [B23-C01](../01-learning-path/B23/B23-C01.md)._
 
 **Medio y método** — El medio es el canal y la herramienta de la interacción; el método, qué se pregunta y cómo se evalúa. _Ver [B12-C04](../01-learning-path/B12/B12-C04.md)._
 
+**Memoria de trabajo** — Capacidad de mantener y manipular información durante un lapso breve. _Ver [B13-C20](../01-learning-path/B13/B13-C20.md)._
+
 **Mensaje central** — Idea principal que se quiere que la otra persona recuerde de una presentación. _Ver [B04-C10](../01-learning-path/B04/B04-C10.md)._
+
+**Mérito** — En la evaluación de un concurso, valor que las bases asignan a antecedentes acreditados; en sentido amplio, principio que orienta todo el proceso de selección. _Ver [B18-C05](../01-learning-path/B18/B18-C05.md)._
 
 **Meta de conducta** — Acción que controlas, a diferencia de un resultado que depende en parte de terceros. _Ver [B26-C18](../01-learning-path/B26/B26-C18.md)._
 
 **Meta de desempeño** — Nivel que se quiere alcanzar en una tarea, distinto del resultado que depende de terceros. _Ver [B32-C12](../01-learning-path/B32/B32-C12.md)._
 
 **Meta de proceso** — Conducta repetida que depende sobre todo de quien la realiza y que acerca a un resultado. _Ver [B04-C09](../01-learning-path/B04/B04-C09.md)._
+
+**Metacognición** — Conocimiento y vigilancia que una persona ejerce sobre sus propios procesos de pensamiento. _Ver [B03-C13](../01-learning-path/B03/B03-C13.md)._
 
 **Metadatos** — Datos que un archivo guarda sobre sí mismo, fuera del contenido visible. _Ver [B06-C11](../01-learning-path/B06/B06-C11.md)._
 
@@ -778,7 +870,11 @@
 
 **Mitigación** — Acción que reduce ahora el daño de un incidente, sin ser todavía la corrección definitiva. _Ver [B15-C12](../01-learning-path/B15/B15-C12.md)._
 
+**Modelo de los cinco factores** — Organización de las diferencias de personalidad en cinco dimensiones amplias; es un modelo, no un cuestionario. _Ver [B13-C19](../01-learning-path/B13/B13-C19.md)._
+
 **Modelo de negocio** — Lógica con que se crea, entrega y retiene valor. _Ver [B20-C02](../01-learning-path/B20/B20-C02.md)._
+
+**Modelo mixto de inteligencia emocional** — Enfoque que reúne bajo un mismo nombre habilidades percibidas, disposiciones y competencias sociales, medidas habitualmente por autoinforme. _Ver [B13-C21](../01-learning-path/B13/B13-C21.md)._
 
 **Monitoreo** — Observar señales y compararlas sin preguntar, como vía para saber cómo vas. _Ver [B25-C08](../01-learning-path/B25/B25-C08.md)._
 
@@ -836,6 +932,8 @@
 
 **Palabra clave** — Término que identifica una tarea, conocimiento, herramienta, credencial o cargo. _Ver [B06-C04](../01-learning-path/B06/B06-C04.md)._
 
+**Paquete de entrega** — Conjunto de archivos, instrucciones y notas que otra persona necesita para abrir y comprobar un trabajo. _Ver [B14-C13](../01-learning-path/B14/B14-C13.md)._
+
 **PAR** — Orden de problema, acción y resultado, centrado en una brecha entre lo esperado y lo ocurrido. _Ver [B09-C04](../01-learning-path/B09/B09-C04.md)._
 
 **Paráfrasis** — Devolver con palabras propias una idea recibida para que la otra persona la confirme o la corrija. _Ver [B08-C08](../01-learning-path/B08/B08-C08.md)._
@@ -859,6 +957,8 @@
 **Percentil** — Posición relativa: proporción del grupo de referencia que queda por debajo de un puntaje. _Ver [B13-C02](../01-learning-path/B13/B13-C02.md)._
 
 **Perfil de cargo** — Criterios de selección derivados del trabajo, con la forma en que se comprobará cada uno. _Ver [B01-C04](../01-learning-path/B01/B01-C04.md)._
+
+**Perfil en T** — Metáfora de una persona con profundidad en un área y amplitud para colaborar con otras; no es un diagnóstico. _Ver [B03-C15](../01-learning-path/B03/B03-C15.md)._
 
 **Perfilado de datos** — Descripción del contenido de un archivo (filas, vacíos, formatos, repetidos) antes de transformarlo. _Ver [B14-C07](../01-learning-path/B14/B14-C07.md)._
 
@@ -968,6 +1068,8 @@
 
 **Proyecto verificable** — Pieza que permite a otra persona comprobar lo que afirmas saber hacer. _Ver [B26-C06](../01-learning-path/B26/B26-C06.md)._
 
+**Prueba adaptativa** — Prueba que elige cada pregunta según las respuestas anteriores para estimar el nivel y su precisión. _Ver [B13-C20](../01-learning-path/B13/B13-C20.md)._
+
 **Prueba de aprendizaje** — Tarea que incluye enseñanza y luego observa lo adquirido. _Ver [B03-C11](../01-learning-path/B03/B03-C11.md)._
 
 **Prueba de cambio** — Intento acotado para comprobar si un ajuste sugerido por un comentario realmente ayuda. _Ver [B10-C14](../01-learning-path/B10/B10-C14.md)._
@@ -987,6 +1089,8 @@
 **Punto de control** — Momento del recorrido de una visita donde se comprueba una condición antes de seguir. _Ver [B08-C07](../01-learning-path/B08/B08-C07.md), [B27-C02](../01-learning-path/B27/B27-C02.md)._
 
 **Punto de corte** — Puntaje bajo el cual una candidatura no avanza. _Ver [B29-C08](../01-learning-path/B29/B29-C08.md)._
+
+**Punto de decisión** — Momento de un episodio en que había más de un camino posible y se eligió uno. _Ver [B05-C13](../01-learning-path/B05/B05-C13.md)._
 
 **Punto de detención** — Momento de una tarea práctica en que no se avanza sin haber comprobado algo. _Ver [B14-C11](../01-learning-path/B14/B14-C11.md)._
 
@@ -1074,6 +1178,8 @@
 
 **Resiliencia** — Mantener o recuperar un funcionamiento adecuado frente a la adversidad; no es lo mismo que no sufrir ni que aguantar. _Ver [B11-C05](../01-learning-path/B11/B11-C05.md)._
 
+**Reskilling** — Aprender habilidades para desempeñar un rol distinto. _Ver [B03-C15](../01-learning-path/B03/B03-C15.md)._
+
 **Resolución de nombres** — Obtención de datos, como direcciones, a partir de un nombre; no demuestra que el destino se pueda alcanzar. _Ver [B15-C06](../01-learning-path/B15/B15-C06.md)._
 
 **Resolución en primer contacto** — Casos resueltos sin que la persona tenga que volver a contactar. _Ver [B16-C03](../01-learning-path/B16/B16-C03.md)._
@@ -1085,6 +1191,8 @@
 **Respuesta autónoma** — Texto que se entiende sin ver la pregunta ni la conversación anterior. _Ver [B10-C09](../01-learning-path/B10/B10-C09.md)._
 
 **Respuesta en capas** — Un mismo episodio preparado en versiones de distinta duración, donde la más larga agrega sin contradecir. _Ver [B09-C03](../01-learning-path/B09/B09-C03.md)._
+
+**Respuesta mínima** — Contestación completa y angosta: problema, decisión, razón y límite. _Ver [B17-C13](../01-learning-path/B17/B17-C13.md)._
 
 **Restricción** — Límite que no se podía cambiar, como un plazo o una norma; solo cabía rodearlo. _Ver [B09-C05](../01-learning-path/B09/B09-C05.md)._
 
@@ -1100,6 +1208,8 @@
 
 **Reversibilidad** — Posibilidad de deshacer una acción, útil para decidir cuánto verificar antes. _Ver [B07-C11](../01-learning-path/B07/B07-C11.md), [B25-C07](../01-learning-path/B25/B25-C07.md)._
 
+**Revisión de código** — Examen de un cambio propuesto para comprobar que hace lo pedido y no introduce riesgos antes de integrarlo. _Ver [B15-C20](../01-learning-path/B15/B15-C20.md)._
+
 **Riesgo** — Posibilidad de daño al exponerte a un peligro en ciertas condiciones. _Ver [B25-C03](../01-learning-path/B25/B25-C03.md)._
 
 **Riesgo residual** — Lo que queda de un riesgo después de tratarlo. _Ver [B17-C08](../01-learning-path/B17/B17-C08.md)._
@@ -1111,6 +1221,8 @@
 **Ruido** — Variación indeseada entre juicios que deberían coincidir; se distingue del sesgo, que se inclina en una dirección. _Ver [B02-C08](../01-learning-path/B02/B02-C08.md)._
 
 **Rumiación** — Volver una y otra vez sobre lo ocurrido sin extraer nada nuevo. _Ver [B11-C03](../01-learning-path/B11/B11-C03.md)._
+
+**Ruta crítica** — Cadena de dependencias que fija la duración mínima de un plan. _Ver [B15-C21](../01-learning-path/B15/B15-C21.md)._
 
 ## S
 
@@ -1126,7 +1238,7 @@
 
 **Semana corrida** — Pago de domingos y festivos calculado sobre la remuneración que se devenga por día o variable. _Ver [B24-C03](../01-learning-path/B24/B24-C03.md)._
 
-**Señal de resultado** — Gesto o frase que sugiere aprobación o rechazo sin que sea información autorizada sobre el proceso. _Ver [B08-C10](../01-learning-path/B08/B08-C10.md)._
+**Señal de resultado** — Gesto o frase que sugiere aprobación o rechazo sin que sea información autorizada sobre el proceso. _Ver [B08-C11](../01-learning-path/B08/B08-C11.md)._
 
 **Señal indirecta de edad** — Dato desde el que se infiere la edad, como un año de egreso. _Ver [B23-C02](../01-learning-path/B23/B23-C02.md)._
 
@@ -1150,6 +1262,8 @@
 
 **Seudonimizar** — Reemplazar identificadores conservando una clave que permite volver a la persona. _Ver [B22-C05](../01-learning-path/B22/B22-C05.md)._
 
+**Severidad de un comentario** — Marca que indica si una observación impide integrar el cambio, conviene resolverla o es opcional. _Ver [B15-C20](../01-learning-path/B15/B15-C20.md)._
+
 **Severidad y prioridad de un defecto** — La severidad indica cuánto daño produce; la prioridad, el orden en que se atenderá. _Ver [B15-C05](../01-learning-path/B15/B15-C05.md)._
 
 **Simulación breve** — Ensayo corto con un solo objetivo observable y vueltas repetidas. _Ver [B32-C02](../01-learning-path/B32/B32-C02.md)._
@@ -1163,6 +1277,8 @@
 **Sobrediseño** — Estructura creada para necesidades que nadie planteó. _Ver [B14-C05](../01-learning-path/B14/B14-C05.md)._
 
 **Socialización** — Proceso por el que la persona aprende su rol y las formas del grupo. _Ver [B20-C13](../01-learning-path/B20/B20-C13.md)._
+
+**Soft skill** — Habilidad de relación, autogestión o juicio descrita fuera de una técnica concreta. _Ver [B03-C13](../01-learning-path/B03/B03-C13.md)._
 
 **Solicitud de acceso a la información** — Petición formal de información a un órgano de la Administración del Estado, con plazo legal de respuesta. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
 
@@ -1192,6 +1308,8 @@
 
 **Tabla de especificaciones** — Reparto de los puntos de una prueba por contenido y tipo de tarea. _Ver [B18-C06](../01-learning-path/B18/B18-C06.md)._
 
+**Talento** — Palabra de uso amplio para una capacidad destacada o para personas; conviene precisar cuál se quiere decir. _Ver [B03-C01](../01-learning-path/B03/B03-C01.md)._
+
 **Tarea oculta** — Acción necesaria que no aparece en el nombre ni en la descripción habitual del cargo. _Ver [B03-C04](../01-learning-path/B03/B03-C04.md)._
 
 **Tarifa mínima** — Valor bajo el cual el trabajo independiente de un año no cubre lo declarado como necesario. _Ver [B24-C15](../01-learning-path/B24/B24-C15.md)._
@@ -1199,6 +1317,8 @@
 **Tasa base** — Frecuencia real de una conducta en el grupo evaluado. _Ver [B13-C09](../01-learning-path/B13/B13-C09.md)._
 
 **Tasa de abandono** — Quienes dejan el proceso en un paso divididos por quienes podían continuar en él. _Ver [B28-C04](../01-learning-path/B28/B28-C04.md)._
+
+**Taxonomía de habilidades** — Clasificación ordenada o relacional de habilidades; no equivale a un perfil de cargo. _Ver [B03-C14](../01-learning-path/B03/B03-C14.md)._
 
 **Teach-back** — Ciclo de explicar, pedir que la persona lo diga o haga a su manera, corregir y volver a comprobar. _Ver [B10-C11](../01-learning-path/B10/B10-C11.md)._
 
@@ -1213,6 +1333,8 @@
 **Tiempo conectado** — Todo el periodo entre que se accede a la aplicación y se desconecta, esperas incluidas. _Ver [B21-C03](../01-learning-path/B21/B21-C03.md)._
 
 **Tiempo efectivo** — En plataformas, el que va desde el inicio del servicio asignado hasta su conclusión. _Ver [B21-C03](../01-learning-path/B21/B21-C03.md)._
+
+**Tipo de personalidad** — Categoría que agrupa a las personas en casillas, a diferencia de un puntaje en una dimensión continua. _Ver [B13-C19](../01-learning-path/B13/B13-C19.md)._
 
 **Titular** — Primera frase que contesta o enmarca la respuesta y que informa algo aunque la conversación se corte ahí. _Ver [B10-C01](../01-learning-path/B10/B10-C01.md)._
 
@@ -1232,6 +1354,8 @@
 
 **Trabajo puente** — Ingreso temporal que sostiene una búsqueda sin implicar renuncia al oficio. _Ver [B26-C11](../01-learning-path/B26/B26-C11.md)._
 
+**Traducción a competencia** — Inferencia argumentada desde una acción concreta hasta una conducta y una competencia, sin cambiar los hechos. _Ver [B05-C13](../01-learning-path/B05/B05-C13.md)._
+
 **Traducción a negocio** — Expresar lo técnico como consecuencias relevantes para una decisión, sin eliminar los detalles incómodos. _Ver [B15-C16](../01-learning-path/B15/B15-C16.md)._
 
 **Tramo de puntaje** — Rango de antecedentes al que las bases asignan un puntaje. _Ver [B18-C05](../01-learning-path/B18/B18-C05.md)._
@@ -1240,7 +1364,7 @@
 
 **Transacción** — Grupo de operaciones que se confirma o se deshace por completo. _Ver [B15-C02](../01-learning-path/B15/B15-C02.md)._
 
-**Transferencia** — Uso de lo aprendido en una tarea distinta de aquella en que se practicó. _Ver [B14-C13](../01-learning-path/B14/B14-C13.md)._
+**Transferencia** — Uso de lo aprendido en una tarea distinta de aquella en que se practicó. _Ver [B14-C15](../01-learning-path/B14/B14-C15.md)._
 
 **Transparencia activa** — Antecedentes que un organismo debe publicar en su sitio sin que se los pidan. _Ver [B18-C14](../01-learning-path/B18/B18-C14.md)._
 
@@ -1257,6 +1381,8 @@
 ## U
 
 **Umbral de escalamiento** — Condición acordada que obliga a subir un asunto. _Ver [B27-C07](../01-learning-path/B27/B27-C07.md)._
+
+**Upskilling** — Profundizar o actualizar habilidades para el mismo campo o rol. _Ver [B03-C15](../01-learning-path/B03/B03-C15.md)._
 
 **Utilización** — Demanda de una estación dividida por su capacidad. _Ver [B20-C10](../01-learning-path/B20/B20-C10.md)._
 

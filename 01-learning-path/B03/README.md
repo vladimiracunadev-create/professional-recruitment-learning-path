@@ -1,6 +1,6 @@
 # B03 — Competencias
 
-**Etapa 1 · Comprender el sistema** · 12 clases, de lo básico a lo avanzado.
+**Etapa 1 · Comprender el sistema** · 16 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -14,13 +14,15 @@ Está dirigido a quienes redactan perfiles, entrevistan o puntúan, y también a
 
 Lo que cambia en la persona es la exigencia consigo misma. Ya no basta escribir "trabajo en equipo": hay que decir en qué situación, haciendo qué y con qué estándar. Ya no basta "tiene brechas": hay que distinguir lo que se vio que no sabe de lo que nunca se preguntó. Y "tiene potencial" obliga a responder para qué, en qué condiciones y en qué plazo.
 
+Las últimas cuatro clases miran hacia fuera: el vocabulario de moda sobre habilidades, los marcos ocupacionales, la matriz de habilidades de un equipo y la contratación basada en habilidades.
+
 Se apoya en [B01](../B01/README.md), de donde vienen el análisis de puesto y el perfil de cargo, y en [B02](../B02/README.md), que enseñó a separar conducta de inferencia y a poner a prueba una medición. Abre la etapa siguiente: [B04](../B04/README.md) y los bloques que siguen llevan estas ideas a la forma en que una persona presenta su evidencia.
 
 ## Mapa del bloque
 
-![Diagrama del bloque B03 que se abre y vuelve a cerrarse. Arriba, C01 definición de competencia, de la que salen tres ramas: C02 técnicas, C03 conductuales y C04 básicas y digitales. Las tres convergen en una columna central que baja por C05 indicadores, C06 niveles y C07 rúbricas. A un lado, C08 diccionario aporta a esa columna un vocabulario común. Debajo, C09 evidencias lleva a C10 brechas y de ahí a C11 potencial. En la base, C12 mapa del cargo recoge todas las piezas.](img/mapa.svg)
+![Diagrama del bloque B03 que se abre y vuelve a cerrarse. Arriba, C01 definición de competencia, de la que salen tres ramas: C02 técnicas, C03 conductuales y C04 básicas y digitales. Las tres convergen en una columna central que baja por C05 indicadores, C06 niveles y C07 rúbricas. A un lado, C08 diccionario aporta a esa columna un vocabulario común. Debajo, C09 evidencias lleva a C10 brechas y de ahí a C11 potencial. En la base, C12 mapa del cargo recoge todas las piezas. Debajo, una ampliación con cuatro cajas: C13 vocabulario de las habilidades, C14 marcos y taxonomías, C15 matriz y brechas del equipo y C16 contratación por habilidades.](img/mapa.svg)
 
-**Cómo leer la figura.** De arriba hacia abajo se pasa de las palabras a las decisiones. La apertura en tres ramas muestra que lo técnico, lo conductual y el piso básico se describen con la misma disciplina. La columna central convierte descripciones en algo puntuable. La fila inferior compara lo esperado con lo mostrado, y la barra de C12 indica que nada queda terminado mientras no esté conectado.
+**Cómo leer la figura.** De arriba hacia abajo se pasa de las palabras a las decisiones. La apertura en tres ramas muestra que lo técnico, lo conductual y el piso básico se describen con la misma disciplina. La columna central convierte descripciones en algo puntuable. La fila inferior compara lo esperado con lo mostrado, y la barra de C12 indica que nada queda terminado mientras no esté conectado. La franja final (C13 a C16) toma ese lenguaje y lo confronta con las etiquetas, los marcos y las prácticas que circulan hoy.
 
 ## Qué sabrás hacer al terminar
 
@@ -32,6 +34,10 @@ Se apoya en [B01](../B01/README.md), de donde vienen el análisis de puesto y el
 - Recoger evidencias, contrastar fuentes y registrar contradicciones y vacíos.
 - Formular brechas con requisito, evidencia, distancia y consecuencia, y diseñar planes de cierre o pruebas de aprendizaje.
 - Integrar todo en un mapa del cargo auditable en ambas direcciones.
+- Traducir etiquetas como soft, power, durable o AI skills a conductas observables.
+- Leer un cargo con O*NET, ESCO, ChileValora y modelos KSA/KSAO sin copiarlos.
+- Construir una matriz de habilidades de un equipo y decidir cómo cerrar brechas.
+- Auditar si un proceso evalúa habilidades o solo cambió el lenguaje.
 
 ## Ideas que atraviesan el bloque
 
@@ -72,6 +78,12 @@ Evidencias, brechas y pronósticos sobre lo que aún puede aprenderse.
 Todas las piezas se conectan y se auditan.
 
 *Pregunta de control: ¿hay algún requisito crítico que ninguna etapa observe, o alguna prueba que nadie use para decidir?*
+
+### Tramo 5. Conectar con el mundo de afuera (C13-C16)
+
+Vocabulario actual, marcos y taxonomías, habilidades de un equipo y contratación basada en habilidades.
+
+*Pregunta de control: cuando usas una etiqueta o un marco ajeno, ¿puedes decir qué conducta nombra aquí y qué decisión cambia?*
 
 ## Clase por clase
 
@@ -123,15 +135,31 @@ Diez palabras en un aviso para atender socios de una cooperativa: liderazgo, emp
 
 Cada pieza puede estar bien y el conjunto no sostenerse: un indicador sin tarea, una prueba que nadie pondera, un requisito crítico que no se observa. El mapa conecta propósito, tareas, competencias, indicadores, nivel, evidencia, rúbrica y brechas, y se audita en ambas direcciones buscando huérfanos, vacíos y redundancias. Además reparte la observación entre etapas con un presupuesto de tiempo y maneja versiones. De una lista inicial como "SQL, proactividad, tres años" se llega a una red justificada, de la que derivas un aviso, una pauta o tu plan de preparación. Es el entregable integrador del bloque.
 
+### [B03-C13 · El vocabulario actual de las habilidades: hard, soft, durable y otras etiquetas](B03-C13.md)
+
+Soft, power, durable, human, green, AI: cada etiqueta intenta decir algo y ninguna trae fronteras nítidas. La clase recorre de dónde vienen, qué eje usa cada una (con quién se ejerce, dónde se reutiliza, sobre qué se aplica) y por qué una misma palabra cae en varias. Luego enseña a traducirlas en situación, conducta y evidencia, con una ferretería inventada que pedía "mentalidad AI" y "green mindset". Entregas una tabla de diez etiquetas traducidas con lo que no se puede concluir.
+
+### [B03-C14 · Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO](B03-C14.md)
+
+¿De dónde sacar el vocabulario de un cargo sin copiar listas ajenas? Se comparan O*NET, ESCO, el estándar de ChileValora y el manual de selección federal estadounidense, y se separan taxonomía, diccionario, marco y perfil. Las capas ocupación, tarea, competencia y evidencia permiten leer avisos y bases de concurso y descubrir competencias implícitas. Una municipalidad inventada arma el perfil de su bodega. Entregas una ficha que registra qué se tomó, qué se cambió y quién lo validó.
+
+### [B03-C15 · Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo](B03-C15.md)
+
+Cuando la pregunta es de un equipo, mirar persona por persona no basta. Construyes una matriz con niveles, respaldo y vigencia, la lees en vertical para ver cobertura y dependencias de una sola persona, y eliges entre upskilling, reskilling, cross-skilling o contratar. Las formas T, Pi, M e I aparecen como metáforas, no como diagnósticos. El caso de una recepción que cambia de sistema termina con rutas, plazos y comprobaciones. Entregas la matriz y sus usos prohibidos.
+
+### [B03-C16 · Contratación basada en habilidades: qué cambia y qué no](B03-C16.md)
+
+"Contratamos por habilidades" puede ser un rediseño o un cambio de redacción. Se distinguen skills-first, skills-based hiring, competency-based hiring y organización basada en habilidades, se revisa lo que muestran los estudios disponibles y sus límites, y se examinan riesgos como pruebas costosas o sesgos con apariencia técnica. Dos embudos comparados muestran dónde decide la credencial y dónde la evidencia. Entregas una auditoría de un proceso ficticio con indicadores de seguimiento.
+
 ## Cómo estudiarlo
 
-Elige un cargo ficticio en C01 y no lo cambies: las fichas de C01 a C11 son las columnas que ensamblarás en C12. Haz C05 antes de intentar niveles o rúbricas. Para C05 y C07 necesitas a otra persona que puntúe contigo; sin eso te pierdes lo principal. Si ya escribes perfiles, empieza intentando C12 con uno tuyo y vuelve a la clase de cada columna que quede vacía. Si estás postulando, prioriza C01, C05, C07, C09 y C10, y guarda tus episodios reales fuera del repositorio.
+Elige un cargo ficticio en C01 y no lo cambies: las fichas de C01 a C11 son las columnas que ensamblarás en C12. Haz C05 antes de intentar niveles o rúbricas. Para C05 y C07 necesitas a otra persona que puntúe contigo; sin eso te pierdes lo principal. C13 puede leerse justo después de C05; C14 a C16, después de C12. Si ya escribes perfiles, empieza intentando C12 con uno tuyo y vuelve a la clase de cada columna que quede vacía. Si estás postulando, prioriza C01, C05, C07, C09 y C10, y guarda tus episodios reales fuera del repositorio.
 
 ## Límites
 
-La definición, los cinco niveles, la descomposición de competencias, las matrices, los protocolos y el formato de mapa son propuestas pedagógicas, no instrumentos validados. El diccionario del curso no es un estándar oficial. Parte de la investigación sobre rúbricas y entrenamiento de evaluadores viene de educación o de evaluación del desempeño, y marcos como O*NET describen contextos distintos del chileno. No se habilita para aplicar pruebas psicológicas ni se reemplazan certificaciones o habilitaciones exigidas en oficios regulados.
+La definición, los cinco niveles, la descomposición de competencias, las matrices, los protocolos y el formato de mapa son propuestas pedagógicas, no instrumentos validados. El diccionario del curso no es un estándar oficial. Parte de la investigación sobre rúbricas y entrenamiento de evaluadores viene de educación o de evaluación del desempeño, y marcos como O*NET o ESCO describen contextos distintos del chileno. Las etiquetas sobre habilidades cambian con rapidez, y la evidencia sobre contratación basada en habilidades proviene sobre todo de otros países. No se habilita para aplicar pruebas psicológicas ni se reemplazan certificaciones o habilitaciones exigidas en oficios regulados.
 
-<!-- fuentes: campion2011, shippmann2000, sanchez2012, flanagan1954, lievens2004, smithkendall1963, campion1997, standards2014, onet -->
+<!-- fuentes: campion2011, shippmann2000, sanchez2012, flanagan1954, lievens2004, smithkendall1963, campion1997, standards2014, onet, b03e_chilevalora_manual, b03e_esco_skill, b03e_oit2026, b03e_burningglass2024 -->
 
 <!-- guía: fin -->
 
@@ -151,6 +179,10 @@ La definición, los cinco niveles, la descomposición de competencias, las matri
 | [B03-C10](B03-C10.md) | Brechas |
 | [B03-C11](B03-C11.md) | Potencial y capacidad de aprender |
 | [B03-C12](B03-C12.md) | Mapa del cargo |
+| [B03-C13](B03-C13.md) | El vocabulario actual de las habilidades: hard, soft, durable y otras etiquetas |
+| [B03-C14](B03-C14.md) | Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO |
+| [B03-C15](B03-C15.md) | Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo |
+| [B03-C16](B03-C16.md) | Contratación basada en habilidades: qué cambia y qué no |
 
 ## Fuentes del bloque
 
@@ -163,6 +195,10 @@ La definición, los cinco niveles, la descomposición de competencias, las matri
 - Campion, M. A., Palmer, D. K., & Campion, J. E. (1997). A review of structure in the selection interview. Personnel Psychology, 50, 655–702. <https://doi.org/10.1111/j.1744-6570.1997.tb00709.x>
 - American Educational Research Association, American Psychological Association, & National Council on Measurement in Education. (2014). Standards for Educational and Psychological Testing. <https://www.testingstandards.net/>
 - O*NET OnLine. Información ocupacional del Departamento del Trabajo de EE. UU. <https://www.onetonline.org/>
+- ChileValora (2020). Manual de estandarización de competencias laborales. Consultado el 09-12-2026. <https://chilevalora.gob.cl/wp-content/uploads/2024/12/MANUAL-CHILE-VALORA.pdf>
+- Comisión Europea. ESCO, Escopedia: Skill (definición según el Marco Europeo de Cualificaciones). Consultado el 09-12-2026. <https://esco.ec.europa.eu/en/about-esco/escopedia/escopedia/skill>
+- Iriarte Quezada, S. (2026, octubre). Breaking the youth experience trap. ILO Policy Brief. Organización Internacional del Trabajo. Consultado el 09-12-2026. <https://www.ilo.org/sites/default/files/2026-10/ILO%20brief%20breaking%20youth%20experience%20trap%202026%20SIQ.pdf>
+- Sigelman, M., Fuller, J., & Martin, A. (2024). Skills-based hiring: The long road from pronouncements to practice. Burning Glass Institute y Harvard Business School (leído el resumen publicado por Harvard Kennedy School). Consultado el 09-12-2026. <https://pw.hks.harvard.edu/post/skills-based-hiring-the-long-road-from-pronouncements-to-practice>
 
 Cada clase tiene además su propia sección de fuentes.
 

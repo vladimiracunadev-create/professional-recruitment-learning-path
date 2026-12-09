@@ -128,5 +128,40 @@
   "termino": "Reexpresión",
   "definicion": "Publicación de una versión corregida de una cifra, indicando qué cambió.",
   "clase": "B15-C18"
+ },
+ {
+  "termino": "Arnés de pruebas",
+  "definicion": "Pocas líneas que ejecutan casos contra una función y muestran cuáles fallan.",
+  "clase": "B15-C19"
+ },
+ {
+  "termino": "Invariante",
+  "definicion": "Condición que debe seguir siendo cierta en cada vuelta o llamada de un programa.",
+  "clase": "B15-C19"
+ },
+ {
+  "termino": "Revisión de código",
+  "definicion": "Examen de un cambio propuesto para comprobar que hace lo pedido y no introduce riesgos antes de integrarlo.",
+  "clase": "B15-C20"
+ },
+ {
+  "termino": "Severidad de un comentario",
+  "definicion": "Marca que indica si una observación impide integrar el cambio, conviene resolverla o es opcional.",
+  "clase": "B15-C20"
+ },
+ {
+  "termino": "Ruta crítica",
+  "definicion": "Cadena de dependencias que fija la duración mínima de un plan.",
+  "clase": "B15-C21"
+ },
+ {
+  "termino": "Holgura",
+  "definicion": "Cuánto puede atrasarse una tarea sin mover la fecha de término.",
+  "clase": "B15-C21"
+ },
+ {
+  "termino": "Decisión fechada",
+  "definicion": "Registro de qué se eligió, cuándo, quién decidió y con qué información disponible.",
+  "clase": "B15-C21"
  }
 ]

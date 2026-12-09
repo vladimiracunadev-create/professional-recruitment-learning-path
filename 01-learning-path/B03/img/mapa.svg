@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 722" role="img" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 912" role="img" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">
 <title>Mapa del bloque B03: de la definición al mapa del cargo</title>
-<desc>C01 se abre en C02, C03 y C04; convergen en C05, C06 y C07 con apoyo de C08; siguen C09, C10 y C11 y todo se integra en C12.</desc>
+<desc>C01 se abre en C02, C03 y C04; convergen en C05, C06 y C07 con apoyo de C08; siguen C09, C10 y C11 y todo se integra en C12. Debajo, C13 a C16 amplían con vocabulario, marcos, matriz de habilidades y contratación basada en habilidades.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
-<rect width="900" height="722" fill="#f7f9fb"/>
+<rect width="900" height="912" fill="#f7f9fb"/>
 <rect x="330" y="24" width="240" height="62" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.6"/>
 <text x="450.0" y="50.0" text-anchor="middle" font-weight="bold">C01</text>
 <text x="450.0" y="70.0" text-anchor="middle">Qué es una competencia</text>
@@ -57,4 +57,28 @@
 <rect x="60" y="636" width="780" height="66" rx="8" fill="#ece7f8" stroke="#5b4b8a" stroke-width="1.6"/>
 <text x="450.0" y="664.0" text-anchor="middle" font-weight="bold">C12 · Mapa del cargo</text>
 <text x="450.0" y="684.0" text-anchor="middle">cada requisito conectado con una tarea, una evidencia y una decisión</text>
+<rect x="0" y="722" width="900" height="190" fill="#f7f9fb"/>
+<path d="M450 702V734" fill="none" stroke="#486581" stroke-width="1.6"/>
+<text x="450" y="756" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">Ampliación: el lenguaje y los marcos de hoy</text>
+<path d="M130 772H770" fill="none" stroke="#486581" stroke-width="1.6"/>
+<path d="M129 772V796" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="798" width="198" height="90" rx="8" fill="#e3f6f5" stroke="#334e68" stroke-width="1.5"/>
+<text x="129.0" y="829" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">C13</text>
+<text x="129.0" y="848" font-size="14" text-anchor="middle" fill="#1f2933">Vocabulario de</text>
+<text x="129.0" y="867" font-size="14" text-anchor="middle" fill="#1f2933">las habilidades</text>
+<path d="M343 772V796" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="244" y="798" width="198" height="90" rx="8" fill="#e3f6f5" stroke="#334e68" stroke-width="1.5"/>
+<text x="343.0" y="829" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">C14</text>
+<text x="343.0" y="848" font-size="14" text-anchor="middle" fill="#1f2933">Marcos y</text>
+<text x="343.0" y="867" font-size="14" text-anchor="middle" fill="#1f2933">taxonomías</text>
+<path d="M557 772V796" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="458" y="798" width="198" height="90" rx="8" fill="#e3f6f5" stroke="#334e68" stroke-width="1.5"/>
+<text x="557.0" y="829" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">C15</text>
+<text x="557.0" y="848" font-size="14" text-anchor="middle" fill="#1f2933">Matriz y brechas</text>
+<text x="557.0" y="867" font-size="14" text-anchor="middle" fill="#1f2933">del equipo</text>
+<path d="M771 772V796" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="672" y="798" width="198" height="90" rx="8" fill="#e3f6f5" stroke="#334e68" stroke-width="1.5"/>
+<text x="771.0" y="829" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">C16</text>
+<text x="771.0" y="848" font-size="14" text-anchor="middle" fill="#1f2933">Contratación por</text>
+<text x="771.0" y="867" font-size="14" text-anchor="middle" fill="#1f2933">habilidades</text>
 </svg>

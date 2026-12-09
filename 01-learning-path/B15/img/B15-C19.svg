@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Reloj de una sesión de 45 minutos con seis puntos de control</title>
+<desc>Esfera dividida en seis tramos: aclarar de 0 a 5, plan de 5 a 9, pruebas y esqueleto de 9 a 13, versión mínima de 13 a 28, bordes y mejora de 28 a 38 y cierre de 38 a 45. Cada tramo termina con una pregunta de control.</desc>
+<rect width="900" height="600" fill="#ffffff"/>
+<text x="450" y="32" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle">Sesión de 45 minutos: seis tramos y una pregunta al final de cada uno</text>
+<path d="M450.0 130.0 A170 170 0 0 1 559.3 169.8 L509.1 229.5 A92 92 0 0 0 450.0 208.0 Z" fill="#1d4ed8" stroke="#ffffff" stroke-width="4"/>
+<text x="494.8" y="181.9" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5 min</text>
+<line x1="559.3" y1="169.8" x2="568.3" y2="159.0" stroke="#0f172a" stroke-width="3"/>
+<text x="576.0" y="153.9" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<path d="M559.3 169.8 A170 170 0 0 1 611.7 247.5 L537.5 271.6 A92 92 0 0 0 509.1 229.5 Z" fill="#0e7490" stroke="#ffffff" stroke-width="4"/>
+<text x="558.6" y="231.7" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4 min</text>
+<line x1="611.7" y1="247.5" x2="625.0" y2="243.1" stroke="#0f172a" stroke-width="3"/>
+<text x="636.4" y="243.4" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">9</text>
+<path d="M611.7 247.5 A170 170 0 0 1 615.0 341.1 L539.3 322.3 A92 92 0 0 0 537.5 271.6 Z" fill="#047857" stroke="#ffffff" stroke-width="4"/>
+<text x="580.9" y="300.4" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4 min</text>
+<line x1="615.0" y1="341.1" x2="628.5" y2="344.5" stroke="#0f172a" stroke-width="3"/>
+<text x="640.2" y="351.4" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">13</text>
+<path d="M615.0 341.1 A170 170 0 0 1 331.9 422.3 L386.1 366.2 A92 92 0 0 0 539.3 322.3 Z" fill="#b45309" stroke="#ffffff" stroke-width="4"/>
+<text x="486.1" y="430.9" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">15 min</text>
+<line x1="331.9" y1="422.3" x2="322.2" y2="432.4" stroke="#0f172a" stroke-width="3"/>
+<text x="313.8" y="445.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">28</text>
+<path d="M331.9 422.3 A170 170 0 0 1 309.1 204.9 L373.7 248.6 A92 92 0 0 0 386.1 366.2 Z" fill="#a21caf" stroke="#ffffff" stroke-width="4"/>
+<text x="319.7" y="318.7" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">10 min</text>
+<line x1="309.1" y1="204.9" x2="297.5" y2="197.1" stroke="#0f172a" stroke-width="3"/>
+<text x="287.5" y="194.4" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">38</text>
+<path d="M309.1 204.9 A170 170 0 0 1 450.0 130.0 L450.0 208.0 A92 92 0 0 0 373.7 248.6 Z" fill="#475569" stroke="#ffffff" stroke-width="4"/>
+<text x="388.5" y="189.3" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">7 min</text>
+<line x1="450.0" y1="130.0" x2="450.0" y2="116.0" stroke="#0f172a" stroke-width="3"/>
+<text x="450.0" y="108.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">45</text>
+<text x="450" y="296" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">45</text>
+<text x="450" y="322" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">minutos</text>
+<text x="560" y="76" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="start">Aclarar (0–5)</text>
+<text x="560" y="97" font-size="14" font-weight="400" fill="#0f172a" text-anchor="start">¿Hay un ejemplo aceptado?</text>
+<text x="660" y="168" font-size="15" font-weight="700" fill="#0e7490" text-anchor="start">Plan (5–9)</text>
+<text x="660" y="189" font-size="14" font-weight="400" fill="#0f172a" text-anchor="start">¿Dije idea y costo?</text>
+<text x="668" y="280" font-size="15" font-weight="700" fill="#047857" text-anchor="start">Pruebas y esqueleto (9–13)</text>
+<text x="668" y="301" font-size="14" font-weight="400" fill="#0f172a" text-anchor="start">¿Hay una prueba que falla?</text>
+<text x="560" y="510" font-size="15" font-weight="700" fill="#b45309" text-anchor="start">Versión mínima (13–28)</text>
+<text x="560" y="531" font-size="14" font-weight="400" fill="#0f172a" text-anchor="start">¿Corre el caso normal?</text>
+<text x="226" y="330" font-size="15" font-weight="700" fill="#a21caf" text-anchor="end">Bordes y mejora (28–38)</text>
+<text x="226" y="351" font-size="14" font-weight="400" fill="#0f172a" text-anchor="end">¿Qué riesgo falta probar?</text>
+<text x="322" y="76" font-size="15" font-weight="700" fill="#475569" text-anchor="end">Cierre (38–45)</text>
+<text x="322" y="97" font-size="14" font-weight="400" fill="#0f172a" text-anchor="end">¿Qué quedó y qué falta?</text>
+<rect x="60" y="540" width="780" height="40" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+<text x="450" y="565" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">En cada marca decides: seguir, simplificar o pedir una pista con contexto</text>
+</svg>

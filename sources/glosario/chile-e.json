@@ -1,0 +1,27 @@
+[
+ {
+  "termino": "Elegibilidad para certificación",
+  "definicion": "Etapa en que un centro de evaluación revisa, antes de evaluar, si la persona cumple los requisitos y ha realizado las actividades clave del perfil.",
+  "clase": "B05-C11"
+ },
+ {
+  "termino": "Informe de brechas",
+  "definicion": "Documento que recibe quien resulta aún no competente en una certificación de competencias, con las unidades no logradas y qué falta.",
+  "clase": "B05-C11"
+ },
+ {
+  "termino": "Habilidad declarada",
+  "definicion": "Habilidad que la persona afirma tener, sin episodio concreto ni producto que otra pueda revisar.",
+  "clase": "B04-C02"
+ },
+ {
+  "termino": "Habilidad demostrada",
+  "definicion": "Habilidad observada en una tarea o producto revisado con criterios; vale para esas condiciones y esa fecha.",
+  "clase": "B04-C02"
+ },
+ {
+  "termino": "Mérito",
+  "definicion": "En la evaluación de un concurso, valor que las bases asignan a antecedentes acreditados; en sentido amplio, principio que orienta todo el proceso de selección.",
+  "clase": "B18-C05"
+ }
+]

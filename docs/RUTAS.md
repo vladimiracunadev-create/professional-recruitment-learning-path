@@ -1,6 +1,6 @@
 # Rutas según tu situación o tu rol
 
-25 recorridos que reutilizan las mismas clases: no son cursos separados. Elige el más cercano, haz sus tres fases en orden y vuelve a los fundamentos cuando algo no se entienda. Puedes combinar dos rutas.
+29 recorridos que reutilizan las mismas clases: no son cursos separados. Elige el más cercano, haz sus tres fases en orden y vuelve a los fundamentos cuando algo no se entienda. Puedes combinar dos rutas.
 
 ![Cómo elegir una ruta](img/rutas.svg)
 
@@ -32,7 +32,7 @@
 
 | Fase | Clases, en orden |
 |---|---|
-| 1. Modelar lo que sabes | [B03-C01 Definición de competencia](../01-learning-path/B03/B03-C01.md) · [B03-C10 Brechas](../01-learning-path/B03/B03-C10.md) · [B04-C02 Inventario de habilidades](../01-learning-path/B04/B04-C02.md) · [B04-C09 Objetivos](../01-learning-path/B04/B04-C09.md) |
+| 1. Modelar lo que sabes | [B03-C01 Definición de competencia](../01-learning-path/B03/B03-C01.md) · [B03-C10 Brechas](../01-learning-path/B03/B03-C10.md) · [B04-C02 Inventario de habilidades](../01-learning-path/B04/B04-C02.md) · [B04-C09 Objetivos](../01-learning-path/B04/B04-C09.md) · [B03-C14 Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO](../01-learning-path/B03/B03-C14.md) · [B05-C13 Saber resolverlo y no saber contarlo: reconstruir tu contribución](../01-learning-path/B05/B05-C13.md) |
 | 2. Traducirlo al nuevo mercado | [B07-C02 Mercado y demanda](../01-learning-path/B07/B07-C02.md) · [B07-C03 Propuesta de valor](../01-learning-path/B07/B07-C03.md) · [B06-C01 CV por cargo](../01-learning-path/B06/B06-C01.md) · [B26-C05 Cambio de área](../01-learning-path/B26/B26-C05.md) |
 | 3. Defenderlo | [B09-C11 Motivación, por qué esta organización, salida y futuro](../01-learning-path/B09/B09-C11.md) · [B09-C12 Cuando no tienes el ejemplo o no puedes contarlo](../01-learning-path/B09/B09-C12.md) · [B26-C04 Programas de capacitación y reconversión no tecnológica](../01-learning-path/B26/B26-C04.md) |
 
@@ -40,7 +40,7 @@
 
 **Señal de que avanzaste:** Explicas en un minuto qué ya sabes hacer para ese cargo y qué te falta.
 
-**Para profundizar, bloques completos:** [B03](../01-learning-path/B03/README.md) · [B04](../01-learning-path/B04/README.md) · [B06](../01-learning-path/B06/README.md) · [B07](../01-learning-path/B07/README.md) · [B09](../01-learning-path/B09/README.md) · [B26](../01-learning-path/B26/README.md)
+**Para profundizar, bloques completos:** [B03](../01-learning-path/B03/README.md) · [B04](../01-learning-path/B04/README.md) · [B05](../01-learning-path/B05/README.md) · [B06](../01-learning-path/B06/README.md) · [B07](../01-learning-path/B07/README.md) · [B09](../01-learning-path/B09/README.md) · [B26](../01-learning-path/B26/README.md)
 
 ### ⏸️ Regreso tras una pausa
 
@@ -104,7 +104,7 @@
 
 | Fase | Clases, en orden |
 |---|---|
-| 1. Seleccionar lo pertinente | [B26-C08 Trayectoria senior](../01-learning-path/B26/B26-C08.md) · [B05-C07 Resultados medibles](../01-learning-path/B05/B05-C07.md) · [B06-C01 CV por cargo](../01-learning-path/B06/B06-C01.md) |
+| 1. Seleccionar lo pertinente | [B26-C08 Trayectoria senior](../01-learning-path/B26/B26-C08.md) · [B05-C07 Resultados medibles](../01-learning-path/B05/B05-C07.md) · [B06-C01 CV por cargo](../01-learning-path/B06/B06-C01.md) · [B05-C13 Saber resolverlo y no saber contarlo: reconstruir tu contribución](../01-learning-path/B05/B05-C13.md) |
 | 2. Enfrentar el sesgo | [B23-C02 Edad en la selección, de jóvenes a mayores](../01-learning-path/B23/B23-C02.md) · [B22-C01 Marco antidiscriminación](../01-learning-path/B22/B22-C01.md) · [B03-C11 Potencial y capacidad de aprender](../01-learning-path/B03/B03-C11.md) |
 | 3. Decidir la etapa | [B26-C09 Trabajo independiente](../01-learning-path/B26/B26-C09.md) · [B26-C17 Trabajar cerca de la jubilación o después](../01-learning-path/B26/B26-C17.md) · [B24-C15 Fijar tarifa como independiente](../01-learning-path/B24/B24-C15.md) |
 
@@ -125,7 +125,7 @@
 | Fase | Clases, en orden |
 |---|---|
 | 1. Resolver una tarea | [B14-C01 Lectura del enunciado](../01-learning-path/B14/B14-C01.md) · [B14-C04 Supuestos](../01-learning-path/B14/B14-C04.md) · [B14-C06 Pruebas](../01-learning-path/B14/B14-C06.md) · [B14-C09 Reproducibilidad](../01-learning-path/B14/B14-C09.md) |
-| 2. Tu especialidad | [B15-C01 Programación](../01-learning-path/B15/B15-C01.md) · [B15-C02 Bases de datos](../01-learning-path/B15/B15-C02.md) · [B15-C18 Gobernanza de datos y reportería en la entrevista](../01-learning-path/B15/B15-C18.md) · [B15-C09 Diseño de sistemas](../01-learning-path/B15/B15-C09.md) · [B15-C12 Incidentes](../01-learning-path/B15/B15-C12.md) |
+| 2. Tu especialidad | [B15-C01 Programación](../01-learning-path/B15/B15-C01.md) · [B15-C02 Bases de datos](../01-learning-path/B15/B15-C02.md) · [B15-C18 Gobernanza de datos y reportería en la entrevista](../01-learning-path/B15/B15-C18.md) · [B15-C09 Diseño de sistemas](../01-learning-path/B15/B15-C09.md) · [B15-C12 Incidentes](../01-learning-path/B15/B15-C12.md) · [B15-C19 Programación en vivo](../01-learning-path/B15/B15-C19.md) · [B15-C20 Revisión de código y defensa de decisiones técnicas](../01-learning-path/B15/B15-C20.md) |
 | 3. Defender | [B10-C08 Explicación técnica](../01-learning-path/B10/B10-C08.md) · [B14-C12 Defensa oral](../01-learning-path/B14/B14-C12.md) · [B15-C16 Comunicación con negocio](../01-learning-path/B15/B15-C16.md) · [B32-C05 Simulación técnica](../01-learning-path/B32/B32-C05.md) |
 
 **Entregable:** Una tarea reproducible, con pruebas y documentación, y su defensa oral.
@@ -289,7 +289,7 @@
 | Fase | Clases, en orden |
 |---|---|
 | 1. Postular | [B26-C15 Postular con discapacidad](../01-learning-path/B26/B26-C15.md) · [B23-C01 Inclusión laboral por cuota: Ley 21.015 y reforma](../01-learning-path/B23/B23-C01.md) · [B18-C11 Preferencia y ajustes por discapacidad en concursos](../01-learning-path/B18/B18-C11.md) |
-| 2. Evaluaciones | [B12-C10 Ajustes de accesibilidad](../01-learning-path/B12/B12-C10.md) · [B12-C11 Entrevista con intérprete de señas o de lengua](../01-learning-path/B12/B12-C11.md) · [B13-C19 Derechos y límites](../01-learning-path/B13/B13-C19.md) |
+| 2. Evaluaciones | [B12-C10 Ajustes de accesibilidad](../01-learning-path/B12/B12-C10.md) · [B12-C11 Entrevista con intérprete de señas o de lengua](../01-learning-path/B12/B12-C11.md) · [B13-C24 Derechos y límites](../01-learning-path/B13/B13-C24.md) |
 | 3. Ingresar | [B25-C10 Incorporarse con ajustes: discapacidad, neurodivergencia o cuidado](../01-learning-path/B25/B25-C10.md) · [B22-C13 Canales de reclamo](../01-learning-path/B22/B22-C13.md) |
 
 **Entregable:** Una solicitud de ajuste concreta, ligada a la barrera y no al diagnóstico.
@@ -297,6 +297,80 @@
 **Señal de que avanzaste:** Sabes qué pedir, a quién y qué hacer si te lo niegan.
 
 **Para profundizar, bloques completos:** [B12](../01-learning-path/B12/README.md) · [B13](../01-learning-path/B13/README.md) · [B18](../01-learning-path/B18/README.md) · [B22](../01-learning-path/B22/README.md) · [B23](../01-learning-path/B23/README.md) · [B25](../01-learning-path/B25/README.md) · [B26](../01-learning-path/B26/README.md)
+
+## Según la prueba que te toca
+
+### 🧠 Batería psicolaboral
+
+**Para quién:** Te citaron a una evaluación psicolaboral con cuestionarios, pruebas de razonamiento y entrevista.
+
+**Error que conviene evitar:** Buscar la respuesta que supuestamente quieren oír en vez de conocer el formato y responder con honestidad.
+
+| Fase | Clases, en orden |
+|---|---|
+| 1. Entender qué se mide | [B13-C01 Finalidad de la evaluación psicolaboral](../01-learning-path/B13/B13-C01.md) · [B13-C02 Psicometría: qué hay detrás de un puntaje](../01-learning-path/B13/B13-C02.md) · [B13-C04 Validez de instrumentos](../01-learning-path/B13/B13-C04.md) |
+| 2. Conocer las familias | [B13-C05 Aptitudes: qué se mide cuando se mide razonar](../01-learning-path/B13/B13-C05.md) · [B13-C19 Fichas de personalidad y estilos: Big Five, IPIP, 16PF, DISC y MBTI](../01-learning-path/B13/B13-C19.md) · [B13-C20 Fichas de razonamiento y atención: Raven, Wonderlic, CCAT, SHL, d2 y Stroop](../01-learning-path/B13/B13-C20.md) · [B13-C21 Intereses, valores, motivación e inteligencia emocional](../01-learning-path/B13/B13-C21.md) · [B13-C07 La entrevista psicolaboral y el informe](../01-learning-path/B13/B13-C07.md) |
+| 3. Prepararte y exigir cuidado | [B13-C23 Preparación honesta por familia de pruebas](../01-learning-path/B13/B13-C23.md) · [B13-C12 SJT (juicio situacional)](../01-learning-path/B13/B13-C12.md) · [B13-C24 Derechos y límites](../01-learning-path/B13/B13-C24.md) |
+
+**Entregable:** Una hoja de preparación con formatos esperables, preguntas para quien evalúa y ajustes que necesitas.
+
+**Señal de que avanzaste:** Sabes qué puedes practicar, qué solo conviene conocer y qué derechos tienes sobre el informe.
+
+**Para profundizar, bloques completos:** [B13](../01-learning-path/B13/README.md)
+
+### ⌨️ Prueba técnica con reloj o en vivo
+
+**Para quién:** Tienes por delante programación en vivo, una prueba cronometrada o una revisión de código.
+
+**Error que conviene evitar:** Resolver en silencio y no dejar visibles supuestos, pruebas ni límites de la solución.
+
+| Fase | Clases, en orden |
+|---|---|
+| 1. Leer y planificar | [B14-C01 Lectura del enunciado](../01-learning-path/B14/B14-C01.md) · [B14-C02 Gestión del tiempo](../01-learning-path/B14/B14-C02.md) · [B14-C04 Supuestos](../01-learning-path/B14/B14-C04.md) |
+| 2. Resolver a la vista | [B15-C19 Programación en vivo](../01-learning-path/B15/B15-C19.md) · [B15-C20 Revisión de código y defensa de decisiones técnicas](../01-learning-path/B15/B15-C20.md) · [B14-C06 Pruebas](../01-learning-path/B14/B14-C06.md) |
+| 3. Defender | [B14-C12 Defensa oral](../01-learning-path/B14/B14-C12.md) · [B14-C14 Con y sin asistencia de IA: herramientas autorizadas en una prueba](../01-learning-path/B14/B14-C14.md) · [B32-C05 Simulación técnica](../01-learning-path/B32/B32-C05.md) |
+
+**Entregable:** Un ensayo de 45 minutos grabado con enunciado, supuestos, pruebas y defensa.
+
+**Señal de que avanzaste:** Puedes explicar qué dejaste fuera y por qué, dentro del tiempo.
+
+**Para profundizar, bloques completos:** [B14](../01-learning-path/B14/README.md) · [B15](../01-learning-path/B15/README.md) · [B32](../01-learning-path/B32/README.md)
+
+### 🏠 Encargo para resolver en casa y presentación
+
+**Para quién:** Te enviaron un caso o un desarrollo para entregar y después defender.
+
+**Error que conviene evitar:** Gastar muchas más horas de las razonables y entregar sin explicar decisiones ni uso de herramientas.
+
+| Fase | Clases, en orden |
+|---|---|
+| 1. Acotar el encargo | [B14-C13 Pruebas para resolver en casa](../01-learning-path/B14/B14-C13.md) · [B14-C14 Con y sin asistencia de IA: herramientas autorizadas en una prueba](../01-learning-path/B14/B14-C14.md) · [B22-C09 Propiedad de las tareas](../01-learning-path/B22/B22-C09.md) |
+| 2. Construir y documentar | [B14-C08 Documentación](../01-learning-path/B14/B14-C08.md) · [B14-C09 Reproducibilidad](../01-learning-path/B14/B14-C09.md) · [B17-C14 Casos largos de 90, 120 y 240 minutos](../01-learning-path/B17/B17-C14.md) |
+| 3. Presentar y defender | [B10-C10 Presentación oral preparada](../01-learning-path/B10/B10-C10.md) · [B14-C12 Defensa oral](../01-learning-path/B14/B14-C12.md) |
+
+**Entregable:** Un entregable con presupuesto de horas, declaración de herramientas y defensa breve.
+
+**Señal de que avanzaste:** Otra persona puede reproducir tu resultado y tú puedes justificar cada decisión.
+
+**Para profundizar, bloques completos:** [B10](../01-learning-path/B10/README.md) · [B14](../01-learning-path/B14/README.md) · [B17](../01-learning-path/B17/README.md) · [B22](../01-learning-path/B22/README.md)
+
+### 🗂️ Caso práctico o ejercicio de simulación
+
+**Para quién:** La etapa incluye un caso, un análisis escrito, una bandeja, un juego de roles o una dinámica grupal.
+
+**Error que conviene evitar:** Saltar a la solución sin aclarar el problema, las restricciones ni el criterio de decisión.
+
+| Fase | Clases, en orden |
+|---|---|
+| 1. Estructurar | [B17-C01 Definición del problema](../01-learning-path/B17/B17-C01.md) · [B17-C09 Decisión en un caso](../01-learning-path/B17/B17-C09.md) · [B08-C10 Entrevista de caso](../01-learning-path/B08/B08-C10.md) |
+| 2. Practicar con reloj | [B17-C13 Banco de casos cronometrados de 10 a 60 minutos](../01-learning-path/B17/B17-C13.md) · [B17-C14 Casos largos de 90, 120 y 240 minutos](../01-learning-path/B17/B17-C14.md) |
+| 3. Ejercicios de observación | [B13-C14 Assessment center](../01-learning-path/B13/B13-C14.md) · [B13-C16 Ejercicio de bandeja y análisis escrito](../01-learning-path/B13/B13-C16.md) · [B13-C17 Juegos de roles de atención, venta y clase demostrativa](../01-learning-path/B13/B13-C17.md) · [B13-C15 Entrevista y dinámica grupal, desde ambas sillas](../01-learning-path/B13/B13-C15.md) |
+
+**Entregable:** Tres casos resueltos en distintas duraciones y comparados contra la misma rúbrica.
+
+**Señal de que avanzaste:** Ajustas la profundidad al tiempo y dices qué revisarías con más información.
+
+**Para profundizar, bloques completos:** [B08](../01-learning-path/B08/README.md) · [B13](../01-learning-path/B13/README.md) · [B17](../01-learning-path/B17/README.md)
 
 ## Según tu momento
 
@@ -310,7 +384,7 @@
 |---|---|
 | 1. Preparar contenido | [B20-C01 Investigación de empresa](../01-learning-path/B20/B20-C01.md) · [B09-C01 STAR](../01-learning-path/B09/B09-C01.md) · [B09-C11 Motivación, por qué esta organización, salida y futuro](../01-learning-path/B09/B09-C11.md) |
 | 2. Ensayar | [B10-C07 Respuesta de 90 segundos](../01-learning-path/B10/B10-C07.md) · [B09-C12 Cuando no tienes el ejemplo o no puedes contarlo](../01-learning-path/B09/B09-C12.md) · [B32-C02 Simulación breve](../01-learning-path/B32/B32-C02.md) · [B32-C04 Simulación de repreguntas](../01-learning-path/B32/B32-C04.md) |
-| 3. Cuidar el formato | [B12-C01 Preparación técnica](../01-learning-path/B12/B12-C01.md) · [B08-C10 Cierre](../01-learning-path/B08/B08-C10.md) · [B22-C03 Preguntas improcedentes](../01-learning-path/B22/B22-C03.md) · [B06-C09 Correo de seguimiento](../01-learning-path/B06/B06-C09.md) |
+| 3. Cuidar el formato | [B12-C01 Preparación técnica](../01-learning-path/B12/B12-C01.md) · [B08-C11 Cierre](../01-learning-path/B08/B08-C11.md) · [B22-C03 Preguntas improcedentes](../01-learning-path/B22/B22-C03.md) · [B06-C09 Correo de seguimiento](../01-learning-path/B06/B06-C09.md) |
 
 **Entregable:** Tres episodios en STAR, preguntas para la organización y un ensayo grabado.
 
@@ -346,7 +420,7 @@
 
 | Fase | Clases, en orden |
 |---|---|
-| 1. Bases | [B27-C01 Liderazgo](../01-learning-path/B27/B27-C01.md) · [B27-C02 Delegación](../01-learning-path/B27/B27-C02.md) · [B27-C03 Priorización del trabajo de un equipo](../01-learning-path/B27/B27-C03.md) |
+| 1. Bases | [B27-C01 Liderazgo](../01-learning-path/B27/B27-C01.md) · [B27-C02 Delegación](../01-learning-path/B27/B27-C02.md) · [B27-C03 Priorización del trabajo de un equipo](../01-learning-path/B27/B27-C03.md) · [B03-C15 Inventario, matriz y brechas de habilidades: del perfil T al plan de desarrollo](../01-learning-path/B03/B03-C15.md) |
 | 2. Conflictos | [B27-C05 Desacuerdos](../01-learning-path/B27/B27-C05.md) · [B27-C06 Mediar un conflicto entre terceros](../01-learning-path/B27/B27-C06.md) · [B27-C08 Feedback y bajo desempeño](../01-learning-path/B27/B27-C08.md) |
 | 3. Demostrar | [B27-C10 Decisiones difíciles](../01-learning-path/B27/B27-C10.md) · [B27-C11 Responsabilidad](../01-learning-path/B27/B27-C11.md) · [B15-C17 Liderazgo técnico y entrevista senior](../01-learning-path/B15/B15-C17.md) · [B26-C12 Promoción interna](../01-learning-path/B26/B26-C12.md) |
 
@@ -354,7 +428,7 @@
 
 **Señal de que avanzaste:** Explicas un desacuerdo, un bajo desempeño y un error tuyo.
 
-**Para profundizar, bloques completos:** [B15](../01-learning-path/B15/README.md) · [B26](../01-learning-path/B26/README.md) · [B27](../01-learning-path/B27/README.md)
+**Para profundizar, bloques completos:** [B03](../01-learning-path/B03/README.md) · [B15](../01-learning-path/B15/README.md) · [B26](../01-learning-path/B26/README.md) · [B27](../01-learning-path/B27/README.md)
 
 ### 🔎 Reclutadora o reclutador
 
@@ -364,7 +438,7 @@
 
 | Fase | Clases, en orden |
 |---|---|
-| 1. Acordar | [B28-C01 Solicitud de contratación y acuerdo con la jefatura](../01-learning-path/B28/B28-C01.md) · [B01-C03 Análisis de puesto](../01-learning-path/B01/B01-C03.md) · [B01-C05 Requisitos excluyentes y deseables](../01-learning-path/B01/B01-C05.md) · [B28-C02 El aviso y la propuesta de empleo](../01-learning-path/B28/B28-C02.md) |
+| 1. Acordar | [B28-C01 Solicitud de contratación y acuerdo con la jefatura](../01-learning-path/B28/B28-C01.md) · [B01-C03 Análisis de puesto](../01-learning-path/B01/B01-C03.md) · [B01-C05 Requisitos excluyentes y deseables](../01-learning-path/B01/B01-C05.md) · [B28-C02 El aviso y la propuesta de empleo](../01-learning-path/B28/B28-C02.md) · [B03-C14 Marcos y taxonomías: O*NET, ESCO, ChileValora y modelos KSA/KSAO](../01-learning-path/B03/B03-C14.md) |
 | 2. Atraer y cuidar | [B28-C03 Búsqueda activa de candidaturas](../01-learning-path/B28/B28-C03.md) · [B28-C04 Experiencia de las candidaturas y rechazo](../01-learning-path/B28/B28-C04.md) · [B29-C03 Preselección a escala y preguntas excluyentes](../01-learning-path/B29/B29-C03.md) |
 | 3. Medir y cumplir | [B28-C08 Medir reclutamiento y calidad de contratación](../01-learning-path/B28/B28-C08.md) · [B22-C02 Datos personales](../01-learning-path/B22/B22-C02.md) · [B30-C12 Evaluar a un proveedor de herramientas de selección](../01-learning-path/B30/B30-C12.md) |
 
@@ -372,7 +446,7 @@
 
 **Señal de que avanzaste:** Cada candidatura recibe respuesta y puedes explicar tus métricas.
 
-**Para profundizar, bloques completos:** [B01](../01-learning-path/B01/README.md) · [B22](../01-learning-path/B22/README.md) · [B28](../01-learning-path/B28/README.md) · [B29](../01-learning-path/B29/README.md) · [B30](../01-learning-path/B30/README.md)
+**Para profundizar, bloques completos:** [B01](../01-learning-path/B01/README.md) · [B03](../01-learning-path/B03/README.md) · [B22](../01-learning-path/B22/README.md) · [B28](../01-learning-path/B28/README.md) · [B29](../01-learning-path/B29/README.md) · [B30](../01-learning-path/B30/README.md)
 
 ### 📐 Jefatura que entrevista y decide
 
@@ -383,14 +457,14 @@
 | Fase | Clases, en orden |
 |---|---|
 | 1. Definir | [B29-C01 Análisis de cargo para diseñar la selección](../01-learning-path/B29/B29-C01.md) · [B29-C02 Matriz de competencias](../01-learning-path/B29/B29-C02.md) · [B29-C04 Elegir y combinar métodos](../01-learning-path/B29/B29-C04.md) |
-| 2. Preguntar y puntuar | [B08-C01 Entrevista estructurada](../01-learning-path/B08/B08-C01.md) · [B29-C06 Anclajes conductuales](../01-learning-path/B29/B29-C06.md) · [B29-C10 Entrevistadores: formación y roles](../01-learning-path/B29/B29-C10.md) · [B02-C08 Sesgos de evaluación](../01-learning-path/B02/B02-C08.md) |
+| 2. Preguntar y puntuar | [B08-C01 Entrevista estructurada](../01-learning-path/B08/B08-C01.md) · [B29-C06 Anclajes conductuales](../01-learning-path/B29/B29-C06.md) · [B29-C10 Entrevistadores: formación y roles](../01-learning-path/B29/B29-C10.md) · [B02-C08 Sesgos de evaluación](../01-learning-path/B02/B02-C08.md) · [B03-C16 Contratación basada en habilidades: qué cambia y qué no](../01-learning-path/B03/B03-C16.md) |
 | 3. Decidir | [B29-C12 Decidir en comité: desacuerdo y recomendados](../01-learning-path/B29/B29-C12.md) · [B29-C14 Registro de decisiones](../01-learning-path/B29/B29-C14.md) · [B22-C03 Preguntas improcedentes](../01-learning-path/B22/B22-C03.md) |
 
 **Entregable:** Una pauta estructurada con anclajes y registro de decisión.
 
 **Señal de que avanzaste:** Dos evaluadores puntúan parecido el mismo caso.
 
-**Para profundizar, bloques completos:** [B02](../01-learning-path/B02/README.md) · [B08](../01-learning-path/B08/README.md) · [B22](../01-learning-path/B22/README.md) · [B29](../01-learning-path/B29/README.md)
+**Para profundizar, bloques completos:** [B02](../01-learning-path/B02/README.md) · [B03](../01-learning-path/B03/README.md) · [B08](../01-learning-path/B08/README.md) · [B22](../01-learning-path/B22/README.md) · [B29](../01-learning-path/B29/README.md)
 
 ### 🏪 Pyme o emprendimiento que contrata
 
@@ -419,7 +493,7 @@
 | Fase | Clases, en orden |
 |---|---|
 | 1. Medición | [B02-C09 Validez: construir y poner a prueba un argumento](../01-learning-path/B02/B02-C09.md) · [B02-C10 Fiabilidad: cuánto se mueve un puntaje](../01-learning-path/B02/B02-C10.md) · [B13-C02 Psicometría: qué hay detrás de un puntaje](../01-learning-path/B13/B13-C02.md) · [B13-C04 Validez de instrumentos](../01-learning-path/B13/B13-C04.md) |
-| 2. Métodos | [B13-C08 Técnicas proyectivas y de baja evidencia](../01-learning-path/B13/B13-C08.md) · [B13-C14 Assessment center](../01-learning-path/B13/B13-C14.md) · [B29-C08 Puntos de corte, ponderación y empates](../01-learning-path/B29/B29-C08.md) · [B29-C11 Consistencia: acuerdo entre evaluadores](../01-learning-path/B29/B29-C11.md) |
+| 2. Métodos | [B13-C08 Técnicas proyectivas y de baja evidencia](../01-learning-path/B13/B13-C08.md) · [B13-C14 Assessment center](../01-learning-path/B13/B13-C14.md) · [B29-C08 Puntos de corte, ponderación y empates](../01-learning-path/B29/B29-C08.md) · [B29-C11 Consistencia: acuerdo entre evaluadores](../01-learning-path/B29/B29-C11.md) · [B13-C22 Development center y evaluación multifuente: BOS y 360 grados](../01-learning-path/B13/B13-C22.md) |
 | 3. Equidad | [B29-C13 Equidad: el impacto adverso se trabaja en el diseño](../01-learning-path/B29/B29-C13.md) · [B29-C15 Validar con pocos casos](../01-learning-path/B29/B29-C15.md) · [B29-C16 Auditoría del proceso de selección](../01-learning-path/B29/B29-C16.md) · [B02-C11 Ética profesional: decidir cuando hay personas en juego](../01-learning-path/B02/B02-C11.md) |
 
 **Entregable:** Un argumento de validez, un análisis de impacto adverso y una auditoría.

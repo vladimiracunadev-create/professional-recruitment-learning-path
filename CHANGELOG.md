@@ -2,6 +2,19 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.5.0
+| Área | Entrega |
+|---|---|
+| Malla | 413 clases: 18 nuevas en B03, B05, B08, B13, B14, B15 y B17 |
+| Habilidades | [vocabulario actual](01-learning-path/B03/B03-C13.md), [marcos y taxonomías](01-learning-path/B03/B03-C14.md), [matriz y brechas](01-learning-path/B03/B03-C15.md), [contratación por habilidades](01-learning-path/B03/B03-C16.md) y [contar tu contribución](01-learning-path/B05/B05-C13.md) |
+| Entrevistas | [entrevista de caso](01-learning-path/B08/B08-C10.md); variantes de STAR, preguntas reformuladas, competencias implícitas y entrevista asistida por IA |
+| Evaluaciones psicolaborales | fichas de [personalidad](01-learning-path/B13/B13-C19.md) y [razonamiento](01-learning-path/B13/B13-C20.md), [intereses e inteligencia emocional](01-learning-path/B13/B13-C21.md), [evaluación multifuente](01-learning-path/B13/B13-C22.md), [preparación por familia](01-learning-path/B13/B13-C23.md), BOS y proyectivas |
+| Evaluaciones técnicas | [pruebas en casa](01-learning-path/B14/B14-C13.md), [con y sin IA](01-learning-path/B14/B14-C14.md), [código en vivo](01-learning-path/B15/B15-C19.md), [revisión de código](01-learning-path/B15/B15-C20.md), [gestión de proyectos](01-learning-path/B15/B15-C21.md), planilla y automatización, y casos de [10 a 60](01-learning-path/B17/B17-C13.md) y de [90 a 240 minutos](01-learning-path/B17/B17-C14.md) |
+| Chile | certificación ChileValora, requisito, mérito y competencia, y habilidades declaradas frente a demostradas |
+| Rutas | cuatro recorridos según la prueba que toca |
+
+Las clases de cierre cambiaron de número: B08-C10 pasó a B08-C11, B13-C19 a B13-C24, B14-C13 a B14-C15 y B17-C13 a B17-C15.
+
 ## 0.4.0
 | Área | Entrega |
 |---|---|

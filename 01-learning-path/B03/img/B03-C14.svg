@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" role="img" font-family="Arial, sans-serif">
+<title>Capas desde la ocupación hasta la tarea, la competencia y su evidencia, con el marco que ayuda en cada una</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
+<rect width="900" height="506" fill="#ffffff"/>
+<text x="330" y="28" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">De lo general a lo comprobable</text>
+<text x="760" y="28" font-size="15" text-anchor="middle" fill="#1f2933" font-weight="bold">Qué ayuda en cada capa</text>
+<rect x="40" y="48" width="580" height="76" rx="8" fill="#ece7f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="330.0" y="81" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Ocupación</text>
+<text x="330.0" y="100" font-size="14" text-anchor="middle" fill="#1f2933">Recepcionista (categoría para buscar y comparar)</text>
+<rect x="650" y="48" width="230" height="76" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="765.0" y="82" font-size="13" text-anchor="middle" fill="#1f2933">O*NET · ESCO</text>
+<text x="765.0" y="100" font-size="13" text-anchor="middle" fill="#1f2933">Perfil ocupacional ChileValora</text>
+<path d="M648 86L624 86" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="75" y="158" width="510" height="76" rx="8" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="330.0" y="191" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Tarea</text>
+<text x="330.0" y="210" font-size="14" text-anchor="middle" fill="#1f2933">Reagendar cuando falta un profesional</text>
+<rect x="650" y="158" width="230" height="76" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="765.0" y="192" font-size="13" text-anchor="middle" fill="#1f2933">Actividades clave y tareas</text>
+<text x="765.0" y="210" font-size="13" text-anchor="middle" fill="#1f2933">validadas en tu organización</text>
+<path d="M648 196L589 196" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="110" y="268" width="440" height="76" rx="8" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="330.0" y="301" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Competencia y KSAO</text>
+<text x="330.0" y="320" font-size="14" text-anchor="middle" fill="#1f2933">Reglas, registro y trato ante el cambio</text>
+<rect x="650" y="268" width="230" height="76" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="765.0" y="302" font-size="13" text-anchor="middle" fill="#1f2933">Diccionario propio, KSAO</text>
+<text x="765.0" y="320" font-size="13" text-anchor="middle" fill="#1f2933">Aviso y bases del concurso</text>
+<path d="M648 306L554 306" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<rect x="145" y="378" width="370" height="76" rx="8" fill="#fff1d6" stroke="#334e68" stroke-width="1.5"/>
+<text x="330.0" y="411" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Evidencia</text>
+<text x="330.0" y="430" font-size="14" text-anchor="middle" fill="#1f2933">Caso ficticio con rúbrica</text>
+<rect x="650" y="378" width="230" height="76" rx="8" fill="#ffffff" stroke="#334e68" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="765.0" y="412" font-size="13" text-anchor="middle" fill="#1f2933">La construyes tú</text>
+<text x="765.0" y="430" font-size="13" text-anchor="middle" fill="#1f2933">Ningún marco la entrega</text>
+<path d="M648 416L519 416" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<path d="M330 124V156" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="345" y="146" font-size="12" text-anchor="start" fill="#1f2933">se infiere y se justifica</text>
+<path d="M330 234V266" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="345" y="256" font-size="12" text-anchor="start" fill="#1f2933">se infiere y se justifica</text>
+<path d="M330 344V376" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="345" y="366" font-size="12" text-anchor="start" fill="#1f2933">se infiere y se justifica</text>
+<path d="M40 454V52" fill="none" stroke="#a23b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="330" y="486" font-size="13" text-anchor="middle" fill="#1f2933">La flecha roja es la auditoría de vuelta: cada evidencia debe llegar hasta una tarea</text>
+</svg>

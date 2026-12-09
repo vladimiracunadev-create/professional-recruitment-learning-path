@@ -17,7 +17,9 @@
 | 33 Pensamiento computacional | 34 Gestión del cambio | 35 Criterio técnico | 36 Probidad |
 | 37 Confidencialidad | 38 Orientación al servicio | 39 Compromiso organizacional | 40 Gestión de riesgos |
 
-Para modelarlas y puntuarlas con evidencia, estudia [B03 · Competencias](../01-learning-path/B03/README.md).
+Para modelarlas y puntuarlas con evidencia, estudia [B03 · Competencias](../01-learning-path/B03/README.md). Para contrastarlas con marcos ocupacionales
+(O*NET, ESCO, ChileValora), [B03-C14](../01-learning-path/B03/B03-C14.md); para leer etiquetas como *soft* o *durable skills*,
+[B03-C13](../01-learning-path/B03/B03-C13.md).
 
 ## 01. Pensamiento analítico
 Descomponer información y reconocer relaciones.

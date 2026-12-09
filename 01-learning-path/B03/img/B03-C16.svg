@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" role="img" font-family="Arial, sans-serif">
+<title>Dos embudos comparados: filtro por credencial y filtro por evidencia</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#486581"/></marker></defs>
+<rect width="900" height="490" fill="#ffffff"/>
+<text x="225" y="28" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">Filtro por credencial</text>
+<text x="675" y="28" font-size="16" text-anchor="middle" fill="#1f2933" font-weight="bold">Filtro por evidencia</text>
+<path d="M25.0 46H425.0L395.0 130H55.0Z" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="225" y="82" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Postulan 100</text>
+<text x="225" y="101" font-size="13" text-anchor="middle" fill="#1f2933">muchas trayectorias</text>
+<path d="M55.0 142H395.0L365.0 226H85.0Z" fill="#fdecec" stroke="#334e68" stroke-width="1.5"/>
+<text x="225" y="178" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Malla: título y años</text>
+<text x="225" y="197" font-size="13" text-anchor="middle" fill="#1f2933">pasan 20</text>
+<path d="M85.0 238H365.0L335.0 322H115.0Z" fill="#fff1d6" stroke="#334e68" stroke-width="1.5"/>
+<text x="225" y="274" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Entrevista libre</text>
+<text x="225" y="293" font-size="13" text-anchor="middle" fill="#1f2933">impresión</text>
+<path d="M115.0 334H335.0L305.0 418H145.0Z" fill="#f0f4f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="225" y="370" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Contratada</text>
+<text x="225" y="389" font-size="13" text-anchor="middle" fill="#1f2933">sin revisar</text>
+<path d="M475.0 46H875.0L845.0 130H505.0Z" fill="#e3f0ff" stroke="#334e68" stroke-width="1.5"/>
+<text x="675" y="82" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Postulan 100</text>
+<text x="675" y="101" font-size="13" text-anchor="middle" fill="#1f2933">muchas trayectorias</text>
+<path d="M505.0 142H845.0L815.0 226H535.0Z" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="675" y="178" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Requisitos legales</text>
+<text x="675" y="197" font-size="13" text-anchor="middle" fill="#1f2933">pasan 85</text>
+<path d="M535.0 238H815.0L785.0 322H565.0Z" fill="#e1f5e5" stroke="#334e68" stroke-width="1.5"/>
+<text x="675" y="274" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Muestra y rúbrica</text>
+<text x="675" y="293" font-size="13" text-anchor="middle" fill="#1f2933">de las tareas</text>
+<path d="M565.0 334H785.0L755.0 418H595.0Z" fill="#ece7f8" stroke="#334e68" stroke-width="1.5"/>
+<text x="675" y="370" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold">Contratada</text>
+<text x="675" y="389" font-size="13" text-anchor="middle" fill="#1f2933">con seguimiento</text>
+<path d="M786 372C880 330 888 190 849 172" fill="none" stroke="#486581" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="450" y="446" font-size="13" text-anchor="middle" fill="#1f2933">Cifras ficticias. Observar a más personas cuesta tiempo: acota la muestra y mide el abandono</text>
+<text x="450" y="470" font-size="14" text-anchor="middle" fill="#1f2933" font-weight="bold">Si la decisión no usa la evidencia pedida, solo cambió el lenguaje</text>
+</svg>

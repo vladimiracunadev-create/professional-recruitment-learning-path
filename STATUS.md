@@ -7,8 +7,8 @@ Generado por `tools/build.py`. No editar a mano.
 | Indicador | Valor |
 |---|---|
 | Bloques en la malla | 32 |
-| Clases en la malla | 395 |
-| Palabras en las clases | 1711137 |
-| Términos en el glosario | 621 |
-| Rutas por situación o rol | 25 |
-| Obras registradas como fuente | 1042 |
+| Clases en la malla | 413 |
+| Palabras en las clases | 1808145 |
+| Términos en el glosario | 684 |
+| Rutas por situación o rol | 29 |
+| Obras registradas como fuente | 1150 |

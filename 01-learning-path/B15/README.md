@@ -1,6 +1,6 @@
 # B15 — Entrevistas TI
 
-**Etapa 4 · Demostrar en evaluaciones** · 18 clases, de lo básico a lo avanzado.
+**Etapa 4 · Demostrar en evaluaciones** · 21 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -8,7 +8,7 @@
 
 En una entrevista de tecnología rara vez basta con saber hacer algo: alguien observa cómo llegas a una respuesta, qué preguntas antes, qué das por cierto y qué haces cuando no sabes. Este bloque no enseña a programar, administrar redes ni diseñar productos. Enseña a prepararte para que te pregunten por esas cosas y a responder de manera que quien escucha pueda seguir tu razonamiento y comprobarlo.
 
-Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, gobernanza de datos y reportería, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. No necesitas las dieciocho clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
+Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, gobernanza de datos y reportería, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. Incluye además la sesión de código en vivo, la revisión de un cambio ajeno y la conversación sobre proyectos. No necesitas las veintiuna clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
 
 Al terminar, deberías sustituir la reacción de recitar o saltar a una solución por un recorrido visible: acotar, declarar supuestos, comprobar, comparar opciones, nombrar lo que se sacrifica y decir qué evidencia te haría cambiar de idea. Y podrás separar con honestidad lo que has operado en un trabajo real, lo que solo practicaste y lo que desconoces. Esa distinción protege tu credibilidad cuando llegan las repreguntas.
 
@@ -16,7 +16,7 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 
 ## Mapa del bloque
 
-![Diagrama con forma de plano de metro. Una estación inicial común, C01 programación, enseña a conversar mientras se resuelve. De ella salen cuatro líneas. La línea de construcción pasa por C04 interfaces, C05 calidad, C08 arquitectura y C09 diseño de sistemas. La línea de datos pasa por C02 bases de datos, C03 datos, C18 gobernanza y reportería y C13 inteligencia artificial. La línea de operación pasa por C06 redes, C07 soporte, C10 seguridad, C11 DevOps y C12 incidentes. La línea de negocio pasa por C14 análisis funcional, C15 producto y C16 comunicación. Todas llegan a C17, liderazgo técnico.](img/mapa.svg)
+![Diagrama con forma de plano de metro. Una estación inicial común, C01 programación, enseña a conversar mientras se resuelve. De ella salen cuatro líneas. La línea de construcción pasa por C19 programación en vivo, C20 revisión de código, C04 interfaces, C05 calidad, C08 arquitectura y C09 diseño de sistemas. La línea de datos pasa por C02 bases de datos, C03 datos, C18 gobernanza y reportería y C13 inteligencia artificial. La línea de operación pasa por C06 redes, C07 soporte, C10 seguridad, C11 DevOps y C12 incidentes. La línea de negocio pasa por C14 análisis funcional, C15 producto, C16 comunicación y C21 gestión de proyectos. Todas llegan a C17, liderazgo técnico.](img/mapa.svg)
 
 **Cómo leer la figura.** C01 es la parada que conviene a todos, porque instala la forma de pensar en voz alta. Luego eliges la línea más cercana a tu cargo y, si te queda tiempo, haces transbordo: un puesto de desarrollo suele cruzarse con datos y seguridad; uno de soporte, con redes e incidentes. C17 está al final porque supone que ya tienes episodios propios que contar.
 
@@ -29,6 +29,8 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 - Hacer cuentas a mano (tráfico, almacenamiento, presupuesto de error, precisión, plazo de recuperación) mostrando unidades y supuestos.
 - Explicar quién responde por un dato, cómo se controla su calidad y cómo llega a un reporte periódico.
 - Traducir una situación técnica a la decisión que debe tomar alguien no técnico.
+- Resolver con reloj dejando una versión que corre, y revisar un cambio ajeno ordenando los hallazgos por riesgo.
+- Mostrar alcance, plazo, riesgo y avisos de un proyecto con decisiones fechadas.
 - Contar un episodio propio delimitando tu aporte, sin inflar la experiencia ni revelar información reservada.
 
 ## Ideas que atraviesan el bloque
@@ -48,6 +50,8 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 ### Tramo 1 · Conversar sobre código y datos (C01 a C03; C18 si tu cargo es de datos)
 
 **Pregunta de control:** ¿puedes explicar en voz alta cómo sabes que un resultado cuenta lo que dice contar? Para cargos de datos, [C18](B15-C18.md) añade: ¿quién responde por ese dato y qué haces cuando llega mal?
+
+Para cargos de desarrollo, [C19](B15-C19.md) y [C20](B15-C20.md) llevan lo anterior a una sesión con reloj y a un cambio escrito por otra persona.
 
 ### Tramo 2 · Lo que toca a quien usa (C04 y C05)
 
@@ -69,7 +73,7 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 
 **Pregunta de control:** ¿qué problema existe, para quién, con qué evidencia y cómo sabrás que quedó resuelto?
 
-### Tramo 7 · Explicar y liderar (C16 y C17)
+### Tramo 7 · Explicar y liderar (C16, C21 y C17)
 
 **Pregunta de control:** ¿qué decisión permite tu explicación y qué parte del episodio que cuentas fue realmente tuya?
 
@@ -147,10 +151,22 @@ Cuando sube la responsabilidad, preguntan cómo decides entre respuestas razonab
 
 "La cifra de este mes no coincide con la que se entregó" no se resuelve solo con otra consulta. La clase mira el sistema que produce un reporte una y otra vez: quién decide qué significa cada dato, qué control hay entre la fuente y la publicación, qué dice la ficha de catálogo, cómo se reconstruye una cifra antigua y cómo se corrige una ya publicada. Incluye código pequeño con pruebas que bloquea o advierte antes del cierre. El centro de talleres del ejemplo es inventado. Entregas matriz de roles, ficha, controles y una respuesta hablada ante la discrepancia.
 
+### [B15-C19 · Programación en vivo](B15-C19.md)
+
+C01 enseña a conversar mientras resuelves; esta clase gobierna la sesión completa. Repartes el tiempo con puntos de control, escribes casos de prueba antes del cuerpo, identificas de qué tipo es un bloqueo y sales de él con un límite, recibes una pista sin ignorarla y recortas alcance a la vista. Cuatro casos inventados de 15, 30, 45 y 60 minutos (asistencias, límite de solicitudes, conciliación de pagos y reservas que vencen) traen código ejecutado, pistas graduadas y rúbrica. Quien entrevista aprende a calibrar la duración y a registrar qué ayuda entregó.
+
+### [B15-C20 · Revisión de código y defensa de decisiones técnicas](B15-C20.md)
+
+Te entregan un cambio ajeno: ¿qué dices primero? El embudo ordena corrección, seguridad, diseño, pruebas y estilo según la consecuencia de no verlo. Practicas reconstruir la intención, demostrar un defecto con un caso que falla, escribir comentarios con severidad y propuesta, y defender tu corrección diciendo qué cuesta y qué la cambiaría. El ejemplo de un descuento en pedidos esconde un límite mal puesto, un error convertido en cero y un acceso sin control. Entregas una carpeta de revisión. Quien selecciona recibe una forma de puntuar que no premia la cantidad de comentarios.
+
+### [B15-C21 · Gestión de proyectos en la entrevista técnica](B15-C21.md)
+
+"Cuénteme un proyecto" se responde con cuatro frentes: qué entraba y qué no, cómo se llegaba a la fecha, qué podía fallar y quién se enteraba. La clase añade decisiones fechadas, separando lo que sabías entonces de lo que sabes ahora. Calculas una ruta crítica, estimas un plazo como rango a partir del avance pasado y preparas el mensaje de un atraso con opciones. No exige haber sido jefatura: se delimita si lideraste, coordinaste o ejecutaste. Entregas un tablero de una página de un caso propio anonimizado o ficticio rotulado.
+
 ## Cómo estudiarlo
 
 - Empieza por C01 aunque tu cargo no sea de desarrollo: la práctica de pensar en voz alta se usa en casi todo lo demás.
-- Elige después una ruta. Desarrollo: C02, C05, C08, C09 y C10. Datos e IA: C02, C03, C13, C16 y C18. Interfaces: C04, C05 y C15. Infraestructura y soporte: C06, C07, C10, C11 y C12. Análisis y producto: C03, C14, C15 y C16. Cargo senior: tu ruta técnica y C17.
+- Elige después una ruta. Desarrollo: C19, C20, C02, C05, C08, C09 y C10. Datos e IA: C02, C03, C13, C16 y C18. Interfaces: C04, C05 y C15. Infraestructura y soporte: C06, C07, C10, C11 y C12. Análisis y producto: C03, C14, C15, C16 y C21. Cargo senior: tu ruta técnica, C21 y C17.
 - Si dominas el contenido técnico, salta a la práctica y a la mirada de quien entrevista: lo que se entrena es la respuesta hablada, no la lectura.
 - Graba tus respuestas y repítelas ante repreguntas de otra persona. Usa escenarios inventados y no cuentes detalles reservados de un empleador.
 - Como entregable integrador, arma una carpeta privada con tres fichas de tu ruta, sus autoevaluaciones y dos episodios propios delimitados.
@@ -159,7 +175,7 @@ Cuando sube la responsabilidad, preguntan cómo decides entre respuestas razonab
 
 No es un curso de ningún lenguaje, base de datos, nube ni biblioteca, y no certifica competencia. Los ejemplos son pequeños y de cifras inventadas: SQLite no representa a todos los motores y el código de arquitectura u operación no demuestra comportamiento distribuido. La documentación de bibliotecas, estándares de accesibilidad y guías de seguridad cambia; revisa la versión vigente. Las pautas de puntuación son propuestas del curso sin validación como instrumentos de selección. Los formatos de entrevista varían entre equipos y países, y quien necesite ajustes por discapacidad o salud debe poder pedirlos según las reglas aplicables.
 
-<!-- fuentes: behroozi2020, ford2017, campion1997, roth2005, sretroubleshooting2016, parnas1972, wcag22, wang1996, sre_postmortem -->
+<!-- fuentes: behroozi2020, ford2017, campion1997, roth2005, sretroubleshooting2016, parnas1972, wcag22, wang1996, sre_postmortem, b15e_bacchelli2013, b15e_kanban -->
 
 <!-- guía: fin -->
 
@@ -185,6 +201,9 @@ No es un curso de ningún lenguaje, base de datos, nube ni biblioteca, y no cert
 | [B15-C16](B15-C16.md) | Comunicación con negocio |
 | [B15-C17](B15-C17.md) | Liderazgo técnico y entrevista senior |
 | [B15-C18](B15-C18.md) | Gobernanza de datos y reportería en la entrevista |
+| [B15-C19](B15-C19.md) | Programación en vivo |
+| [B15-C20](B15-C20.md) | Revisión de código y defensa de decisiones técnicas |
+| [B15-C21](B15-C21.md) | Gestión de proyectos en la entrevista técnica |
 
 ## Fuentes del bloque
 
@@ -197,6 +216,8 @@ No es un curso de ningún lenguaje, base de datos, nube ni biblioteca, y no cert
 - World Wide Web Consortium (W3C). Web Content Accessibility Guidelines (WCAG) 2.2. Recomendación. <https://www.w3.org/TR/WCAG22/>
 - Wang, R. Y., & Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. Journal of Management Information Systems, 12(4), 5–33. <https://doi.org/10.1080/07421222.1996.11518099>
 - Google. Postmortem culture: Learning from failure. Site Reliability Engineering (libro en línea). <https://sre.google/sre-book/postmortem-culture/>
+- Bacchelli, A., & Bird, C. (2013). Expectations, outcomes, and challenges of modern code review. 35th International Conference on Software Engineering (ICSE), 712–721. <https://doi.org/10.1109/ICSE.2013.6606617>
+- Kanban Guides. The Kanban Guide (versión de mayo de 2025; consultada el 09-12-2026). <https://kanbanguides.org/english/>
 
 Cada clase tiene además su propia sección de fuentes.
 

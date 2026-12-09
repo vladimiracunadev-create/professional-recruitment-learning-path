@@ -93,5 +93,100 @@
   "termino": "Elemento huérfano",
   "definicion": "Requisito o evaluación sin conexión con una tarea o un uso.",
   "clase": "B03-C12"
+ },
+ {
+  "termino": "Destreza",
+  "definicion": "Habilidad en que pesa la precisión o fluidez de la ejecución, a menudo manual.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Aptitud",
+  "definicion": "Facilidad relativamente estable para aprender o rendir en cierto tipo de tarea.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Talento",
+  "definicion": "Palabra de uso amplio para una capacidad destacada o para personas; conviene precisar cuál se quiere decir.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia directiva",
+  "definicion": "Actuación eficaz al conducir el trabajo de otras personas.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Competencia funcional",
+  "definicion": "Competencia propia de una función o área de la organización.",
+  "clase": "B03-C01"
+ },
+ {
+  "termino": "Hard skill",
+  "definicion": "Habilidad ligada a un campo, con procedimiento y resultado comprobables.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Soft skill",
+  "definicion": "Habilidad de relación, autogestión o juicio descrita fuera de una técnica concreta.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Habilidad transversal",
+  "definicion": "Habilidad útil en muchas ocupaciones y sectores; no asegura que se transfiera sola.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "Metacognición",
+  "definicion": "Conocimiento y vigilancia que una persona ejerce sobre sus propios procesos de pensamiento.",
+  "clase": "B03-C13"
+ },
+ {
+  "termino": "KSAO",
+  "definicion": "Sigla en inglés de conocimientos, habilidades, capacidades y otras características que una tarea requiere.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "Taxonomía de habilidades",
+  "definicion": "Clasificación ordenada o relacional de habilidades; no equivale a un perfil de cargo.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "Marco de competencias",
+  "definicion": "Diccionario de competencias más niveles, reglas de uso y propósito.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "Competencia implícita",
+  "definicion": "La que el trabajo exige y ningún texto nombra.",
+  "clase": "B03-C14"
+ },
+ {
+  "termino": "Matriz de habilidades",
+  "definicion": "Tabla de personas por habilidades, con nivel y respaldo, para ver cobertura y brechas.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Upskilling",
+  "definicion": "Profundizar o actualizar habilidades para el mismo campo o rol.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Reskilling",
+  "definicion": "Aprender habilidades para desempeñar un rol distinto.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Cross-skilling",
+  "definicion": "Aprender tareas de un rol vecino para apoyar o cubrir.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Perfil en T",
+  "definicion": "Metáfora de una persona con profundidad en un área y amplitud para colaborar con otras; no es un diagnóstico.",
+  "clase": "B03-C15"
+ },
+ {
+  "termino": "Contratación basada en habilidades",
+  "definicion": "Selección que evalúa directamente las habilidades pertinentes en vez de usar título o años como filtro por defecto.",
+  "clase": "B03-C16"
  }
 ]

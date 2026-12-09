@@ -113,5 +113,20 @@
     "termino": "Cadena de rastros",
     "definicion": "Huellas ordenadas que cubren petición, acuerdo, ejecución, entrega y cierre de un encargo.",
     "clase": "B05-C12"
-  }
+  },
+ {
+   "termino": "Punto de decisión",
+   "definicion": "Momento de un episodio en que había más de un camino posible y se eligió uno.",
+   "clase": "B05-C13"
+ },
+ {
+   "termino": "Traducción a competencia",
+   "definicion": "Inferencia argumentada desde una acción concreta hasta una conducta y una competencia, sin cambiar los hechos.",
+   "clase": "B05-C13"
+ },
+ {
+   "termino": "Conocimiento tácito",
+   "definicion": "Lo que una persona aplica en su trabajo sin tenerlo formulado.",
+   "clase": "B05-C13"
+ }
 ]

@@ -1,12 +1,14 @@
 # B17 — Casos prácticos
 
-**Etapa 4 · Demostrar en evaluaciones** · 13 clases, de lo básico a lo avanzado.
+**Etapa 4 · Demostrar en evaluaciones** · 15 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
 Muchos procesos de selección ponen sobre la mesa una situación: un servicio que falla, unas cifras a medio explicar, un plazo encima y la pregunta "¿qué harías?". La tentación es responder con la primera solución que suena sensata. Este bloque enseña otra forma de trabajar: decir cuál es el problema, leer lo que muestran los datos, estimar lo que falta, proponer causas que se puedan contrastar, abrir alternativas, comprobar qué es posible, priorizar, mirar los riesgos, decidir, implementar, validar y sacar lecciones.
+
+Dos clases de práctica cronometrada repiten ese recorrido con casos nuevos, desde diez minutos hasta cuatro horas, en familias ocupacionales distintas.
 
 Está pensado para quien postula a cualquier área y tendrá que resolver un caso hablando o por escrito, y también para quien diseña o evalúa esos ejercicios. Casi todas las clases siguen un mismo caso inventado, la cooperativa Los Aromos, que recibe reclamos por entregas atrasadas. Mantener el caso permite ver cómo cada decisión hereda lo que se hizo antes: una definición descuidada se convierte después en un piloto que mide otra cosa.
 
@@ -16,9 +18,9 @@ El bloque viene después de [B16, evaluaciones por familia ocupacional](../B16/R
 
 ## Mapa del bloque
 
-![Diagrama en forma de recorrido en serpiente con tres filas. Fila 1, entender: C01 definición del problema, C02 leer datos, C03 estimación y C04 causa raíz. Fila 2, elegir, de derecha a izquierda: C05 alternativas, C06 restricciones, C07 priorización, C08 riesgos y C09 decisión. Fila 3, hacer y aprender: C10 implementación, C11 validación y C13 lecciones, con una flecha de retorno desde C13 hacia C01. Aparte, un carril de interrupción muestra C12, urgencias y seguridad de las personas, que puede detener el recorrido en cualquier punto.](img/mapa.svg)
+![Diagrama en forma de recorrido en serpiente con tres filas. Fila 1, entender: C01 definición del problema, C02 leer datos, C03 estimación y C04 causa raíz. Fila 2, elegir, de derecha a izquierda: C05 alternativas, C06 restricciones, C07 priorización, C08 riesgos y C09 decisión. Fila 3, hacer y aprender: C10 implementación, C11 validación y C15 lecciones, con una flecha de retorno desde C15 hacia C01. Una cuarta fila agrega el entrenamiento con reloj: C13, casos de 10 a 60 minutos, y C14, casos de 90, 120 y 240 minutos. Aparte, un carril de interrupción muestra C12, urgencias y seguridad de las personas, que puede detener el recorrido en cualquier punto.](img/mapa.svg)
 
-**Cómo leer la figura.** Sigue las flechas desde C01: la primera fila produce comprensión, la segunda convierte esa comprensión en una elección y la tercera la lleva a la práctica. La línea que vuelve desde C13 indica que una lección puede obligarte a redefinir el problema. C12 está fuera del camino a propósito: no es un paso más, sino una condición que suspende el análisis cuando una persona puede resultar herida.
+**Cómo leer la figura.** Sigue las flechas desde C01: la primera fila produce comprensión, la segunda convierte esa comprensión en una elección y la tercera la lleva a la práctica. La línea que vuelve desde C15 indica que una lección puede obligarte a redefinir el problema. La fila inferior no añade pasos: ejercita los anteriores bajo distintos límites de tiempo. C12 está fuera del camino a propósito: no es un paso más, sino una condición que suspende el análisis cuando una persona puede resultar herida.
 
 ## Qué sabrás hacer al terminar
 
@@ -30,6 +32,8 @@ El bloque viene después de [B16, evaluaciones por familia ocupacional](../B16/R
 - Planificar un piloto con responsables, señales de uso y criterios de parada, y concluir sin exagerar lo que mostró.
 - Reconocer cuándo una situación deja de ser un caso para analizar y exige proteger y avisar.
 - Presentar el caso completo en unos siete minutos y responder repreguntas.
+- Ajustar la profundidad de la respuesta a 10, 15, 30, 45 o 60 minutos sin quedarte sin decisión.
+- Sostener un caso de 90, 120 o 240 minutos con hitos, revisiones, entrega y defensa.
 
 ## Ideas que atraviesan el bloque
 
@@ -51,7 +55,9 @@ El bloque viene después de [B16, evaluaciones por familia ocupacional](../B16/R
 
 **Tramo 3. Llevarlo a la práctica (C10 y C11).** Pilotear y comprobar. Pregunta de control: si el indicador mejora, ¿cómo sabrías si se usó lo acordado y si no empeoró otra cosa?
 
-**Tramo 4. Cuidar y aprender (C12 y C13).** Cambiar de modo ante una emergencia y convertir lo ocurrido en reglas de acción. Pregunta de control: ¿qué harás distinto la próxima vez, en qué condiciones y cómo lo comprobarás?
+**Tramo 4. Cuidar y aprender (C12 y C15).** Cambiar de modo ante una emergencia y convertir lo ocurrido en reglas de acción. Pregunta de control: ¿qué harás distinto la próxima vez, en qué condiciones y cómo lo comprobarás?
+
+**Tramo 5. Entrenar con reloj (C13 y C14).** Aplicar el recorrido a casos que no conoces. Pregunta de control: si te detienen ahora, ¿qué puedes entregar y qué declararías como no comprobado?
 
 ## Clase por clase
 
@@ -103,19 +109,27 @@ Terminado el piloto llega la pregunta "¿funcionó?". Primero se revisa el dato;
 
 Un informe que vence apremia; un olor a gas amenaza a alguien. Cuando hay peligro, el orden del bloque se invierte: proteger, avisar, asistir solo dentro de lo que te corresponde y registrar, siempre subordinado al protocolo oficial. Resume, con fecha y fuentes, aspectos chilenos sobre riesgo grave e inminente y accidentes graves o fatales, y te pide ubicar el plan de emergencia de tu lugar antes de necesitarlo. No es un protocolo ni un curso de primeros auxilios. También se trabaja la presión de una meta que empuja a postergar el aviso, y cómo anotar hechos sin mezclarlos con suposiciones.
 
-### [B17-C13 · Lecciones](B17-C13.md)
+### [B17-C13 · Banco de casos cronometrados de 10 a 60 minutos](B17-C13.md)
+
+Diez minutos y una hora no piden la misma respuesta. La clase propone una respuesta mínima de cuatro frases y una escalera en la que cada duración agrega una capa: un cálculo, alternativas, causas y riesgos, un plan. Trae seis casos originales e inventados de administración, salud, comercio, operaciones, tecnologías de la información y sector público, cada uno con reparto del tiempo, criterios, resolución razonada, rúbrica, errores frecuentes y mejora. Conviene resolver antes de abrir la solución. Quien evalúa ve cómo escribir la pauta antes de oír la primera respuesta y por qué un caso publicado no sirve para seleccionar.
+
+### [B17-C14 · Casos largos de 90, 120 y 240 minutos](B17-C14.md)
+
+En un caso largo aparecen otros problemas: perder el hilo, anclarse en la primera hipótesis y quedarse sin tiempo para entregar. Aquí se trabaja con bloques, puntos de control y una línea de resumen siempre al día. Los tres casos ficticios son un análisis de atrasos donde cambia la mezcla de envíos, un plan con arquitectura para el catálogo de una biblioteca y un integrador sobre comedores comunitarios con informe, presentación y defensa. Cada uno trae reparto, resolución y rúbrica. Planifica en tres o más sesiones y compara tus minutos reales con los previstos.
+
+### [B17-C15 · Lecciones](B17-C15.md)
 
 El cierre convierte la experiencia en reglas de acción con condición, responsable y forma de comprobación, revisando las decisiones según lo que se sabía en cada momento y sin buscar culpables. Luego integras las piezas en una presentación de siete minutos, ensayas repreguntas y aprendes a no confundir un caso ficticio con experiencia propia ni a revelar información confidencial. La rúbrica sirve a quien presenta y a quien evalúa. Es el entregable integrador del bloque. Terminas comparando una grabación hecha al comienzo de la clase con la forma en que contarías ahora el mismo caso.
 
 ## Cómo estudiarlo
 
-Sigue el orden: las clases comparten el caso y las cifras de una alimentan la siguiente. Abre desde el comienzo un documento único de caso y añade en él cada producto; al llegar a C13 tendrás armada la presentación. Si ya manejas lectura de datos, resuelve las preguntas de comprobación de C02 y C03 y entra por C04, pero no saltes C01: el enunciado que se usa después nace allí. C12 puede estudiarse en cualquier momento. Para practicar transferencia, repite el recorrido en paralelo con un caso inventado de tu área y cronometra una versión corta: dos minutos de problema, tres de análisis y dos de decisión. Si evalúas personas, escribe tus criterios antes de escuchar la primera respuesta.
+Sigue el orden: las clases comparten el caso y las cifras de una alimentan la siguiente. Abre desde el comienzo un documento único de caso y añade en él cada producto; al llegar a C15 tendrás armada la presentación. Si ya manejas lectura de datos, resuelve las preguntas de comprobación de C02 y C03 y entra por C04, pero no saltes C01: el enunciado que se usa después nace allí. C13 y C14 se pueden resolver después de C09, antes de las lecciones, y repetir cuando quieras entrenar. C12 puede estudiarse en cualquier momento. Para practicar transferencia, repite el recorrido en paralelo con un caso inventado de tu área y cronometra una versión corta: dos minutos de problema, tres de análisis y dos de decisión. Si evalúas personas, escribe tus criterios antes de escuchar la primera respuesta.
 
 ## Límites
 
-El caso Los Aromos, sus cifras, probabilidades y resultados son inventados; no muestran que las acciones propuestas reduzcan atrasos reales. Las plantillas, matrices, rutinas de tiempo y rúbricas son propuestas del curso, no instrumentos validados de selección. El bloque no enseña inferencia estadística ni gestión formal de proyectos, y varias fuentes provienen de salud o de experimentos, de modo que su traslado a otros contextos es una inferencia. Lo referido a seguridad y normas chilenas debe confirmarse en el texto y protocolo vigentes. Presentar bien un caso muestra una parte de lo que una persona puede hacer, no todo.
+El caso Los Aromos, los casos cronometrados, sus cifras, probabilidades y resultados son inventados; no muestran que las acciones propuestas reduzcan atrasos reales. Las plantillas, matrices, rutinas de tiempo y rúbricas son propuestas del curso, no instrumentos validados de selección. El bloque no enseña inferencia estadística ni gestión formal de proyectos, y varias fuentes provienen de salud o de experimentos, de modo que su traslado a otros contextos es una inferencia. Lo referido a seguridad y normas chilenas debe confirmarse en el texto y protocolo vigentes. Presentar bien un caso muestra una parte de lo que una persona puede hacer, no todo.
 
-<!-- fuentes: simon1973, tversky1974, b17n_cleveland1984, card2017, simon1955, iso31000, taylor2014pdsa, ellis2005, b14n_cl_ct184bis -->
+<!-- fuentes: simon1973, tversky1974, b17n_cleveland1984, card2017, simon1955, iso31000, taylor2014pdsa, ellis2005, b14n_cl_ct184bis, b14e_maule2000, b14e_albulescu2022 -->
 
 <!-- guía: fin -->
 
@@ -135,7 +149,9 @@ El caso Los Aromos, sus cifras, probabilidades y resultados son inventados; no m
 | [B17-C10](B17-C10.md) | Implementación |
 | [B17-C11](B17-C11.md) | Validación |
 | [B17-C12](B17-C12.md) | Urgencias y seguridad de las personas |
-| [B17-C13](B17-C13.md) | Lecciones |
+| [B17-C13](B17-C13.md) | Banco de casos cronometrados de 10 a 60 minutos |
+| [B17-C14](B17-C14.md) | Casos largos de 90, 120 y 240 minutos |
+| [B17-C15](B17-C15.md) | Lecciones |
 
 ## Fuentes del bloque
 
@@ -148,6 +164,8 @@ El caso Los Aromos, sus cifras, probabilidades y resultados son inventados; no m
 - Taylor, M. J., McNicholas, C., Nicolay, C., Darzi, A., Bell, D., & Reed, J. E. (2014). Systematic review of the application of the plan-do-study-act method to improve quality in healthcare. BMJ Quality & Safety, 23(4), 290–298. <https://doi.org/10.1136/bmjqs-2013-001862>
 - Ellis, S., & Davidi, I. (2005). After-event reviews: Drawing lessons from successful and failed experience. Journal of Applied Psychology, 90(5), 857–871. <https://doi.org/10.1037/0021-9010.90.5.857>
 - Chile. Código del Trabajo, art. 184 bis (riesgo grave e inminente). Texto publicado por la Superintendencia de Seguridad Social; consultado el 04-12-2026. <https://www.suseso.gob.cl/612/w3-propertyvalue-71596.html>
+- Maule, A. J., Hockey, G. R. J., & Bdzola, L. (2000). Effects of time-pressure on decision-making under uncertainty: Changes in affective state and information processing strategy. Acta Psychologica, 104(3), 283–301. <https://doi.org/10.1016/S0001-6918(00)00033-0>
+- Albulescu, P., Macsinga, I., Rusu, A., Sulea, C., Bodnaru, A., & Tulbure, B. T. (2022). "Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. PLOS ONE, 17(8), e0272460. <https://doi.org/10.1371/journal.pone.0272460>
 
 Cada clase tiene además su propia sección de fuentes.
 

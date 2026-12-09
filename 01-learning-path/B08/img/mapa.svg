@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img">
 <title>Mapa del bloque B08: formatos de entrevista</title>
-<desc>Cuatro capas. Grado de estructura: C01 estructurada, C02 semiestructurada, C03 no estructurada. Tipo de pregunta: C04 conductual y C05 situacional. Escenario: C06 panel y C07 visita presencial. Dentro de cualquier conversación: C08 escuchar, C09 repreguntar, C10 cerrar.</desc>
+<desc>Cuatro capas. Grado de estructura: C01 estructurada, C02 semiestructurada, C03 no estructurada. Tipo de pregunta: C04 conductual, C05 situacional y C10 de caso. Escenario: C06 panel y C07 visita presencial. Dentro de cualquier conversación: C08 escuchar, C09 repreguntar, C11 cerrar.</desc>
 <rect width="900" height="540" fill="#fbfaf7"/>
 <g fill="#1f2a37">
 <text x="30" y="38" font-size="20" font-weight="700">Tres elecciones que se combinan y tres destrezas que siempre ocurren</text>
@@ -16,11 +16,12 @@
 <text x="155" y="147">C01 Estructurada</text><text x="450" y="147">C02 Semiestructurada</text><text x="745" y="147">C03 No estructurada</text>
 </g>
 <g fill="#fff4de" stroke="#a96a12" stroke-width="2">
-<rect x="30" y="202" width="405" height="52" rx="6"/><rect x="465" y="202" width="405" height="52" rx="6"/>
+<rect x="30" y="202" width="250" height="52" rx="6"/><rect x="325" y="202" width="250" height="52" rx="6"/><rect x="620" y="202" width="250" height="52" rx="6"/>
 </g>
 <g fill="#1f2a37" font-size="15" text-anchor="middle">
-<text x="232" y="224">C04 Conductual</text><text x="232" y="244">¿Qué hiciste? (episodio pasado)</text>
-<text x="667" y="224">C05 Situacional</text><text x="667" y="244">¿Qué harías? (escenario del puesto)</text>
+<text x="155" y="224">C04 Conductual</text><text x="155" y="244">¿Qué hiciste? (episodio)</text>
+<text x="450" y="224">C05 Situacional</text><text x="450" y="244">¿Qué harías? (escenario)</text>
+<text x="745" y="224">C10 Caso</text><text x="745" y="244">Resuélvelo en voz alta</text>
 </g>
 <g fill="#e8f3e6" stroke="#3d7a37" stroke-width="2">
 <rect x="30" y="302" width="405" height="64" rx="32"/><rect x="465" y="302" width="405" height="64" rx="32"/>
@@ -39,6 +40,6 @@
 <g fill="#1f2a37" font-size="15" text-anchor="middle">
 <text x="155" y="463">C08 Escuchar</text><text x="155" y="485">comprender y comprobar</text>
 <text x="450" y="463">C09 Repreguntar</text><text x="450" y="485">completar sin inducir</text>
-<text x="745" y="463">C10 Cerrar</text><text x="745" y="485">próximos pasos y registro</text>
+<text x="745" y="463">C11 Cerrar</text><text x="745" y="485">próximos pasos y registro</text>
 </g>
 </svg>

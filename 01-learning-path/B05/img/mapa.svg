@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>Mapa del bloque B05: banco de casos en capas</title>
-<desc>De abajo hacia arriba: cimiento (C01, C02), lecturas de un caso (C03 a C06), respaldo (C07, C08, C11, C12), filtro de protección (C09) y portafolio (C10).</desc>
+<desc>De abajo hacia arriba: cimiento (C01, C02), lecturas de un caso (C03 a C06), respaldo (C07, C08, C11, C12), filtro de protección (C09) y, arriba, lo que se muestra: portafolio (C10) y contribución contada (C13).</desc>
 <defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
 <rect width="900" height="680" fill="#fbfaf7"/>
 <rect x="70" y="550" width="810" height="110" rx="4" fill="#e7dccb" stroke="#8a6d3b" stroke-width="1.5"/><text x="84" y="574" font-size="15" text-anchor="start" font-weight="700" fill="#1f2937">Capa 1 · Cimiento: fechar y fichar</text>
@@ -19,8 +19,9 @@
 <rect x="678" y="333" width="180" height="64" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="768.0" y="360.0" font-size="15" text-anchor="middle" font-weight="700" fill="#1f2937">C12</text><text x="768.0" y="379.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2937">Experiencia informal</text>
 <rect x="70" y="165" width="810" height="120" rx="4" fill="#fbe5e1" stroke="#b0483a" stroke-width="1.5"/><text x="84" y="189" font-size="15" text-anchor="start" font-weight="700" fill="#1f2937">Capa 4 · Filtro: nada sube sin revisar terceros, reserva y derechos</text>
 <rect x="325" y="200" width="300" height="70" rx="8" fill="#ffffff" stroke="#b0483a" stroke-width="1.5"/><text x="475.0" y="230.0" font-size="15" text-anchor="middle" font-weight="700" fill="#1f2937">C09</text><text x="475.0" y="249.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2937">Anonimización</text>
-<rect x="240" y="20" width="470" height="130" rx="4" fill="#e8f4e6" stroke="#3f7d4a" stroke-width="1.5"/><text x="254" y="44" font-size="15" text-anchor="start" font-weight="700" fill="#1f2937">Lo que se muestra</text>
-<rect x="325" y="58" width="300" height="76" rx="8" fill="#ffffff" stroke="#3f7d4a" stroke-width="1.5"/><text x="475.0" y="91.0" font-size="15" text-anchor="middle" font-weight="700" fill="#1f2937">C10</text><text x="475.0" y="110.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2937">Portafolio de evidencia</text>
+<rect x="70" y="20" width="810" height="130" rx="4" fill="#e8f4e6" stroke="#3f7d4a" stroke-width="1.5"/><text x="84" y="44" font-size="15" text-anchor="start" font-weight="700" fill="#1f2937">Lo que se muestra</text>
+<rect x="140" y="58" width="300" height="76" rx="8" fill="#ffffff" stroke="#3f7d4a" stroke-width="1.5"/><text x="290.0" y="91.0" font-size="15" text-anchor="middle" font-weight="700" fill="#1f2937">C10</text><text x="290.0" y="110.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2937">Portafolio de evidencia</text>
+<rect x="510" y="58" width="300" height="76" rx="8" fill="#ffffff" stroke="#3f7d4a" stroke-width="1.5"/><text x="660.0" y="91.0" font-size="15" text-anchor="middle" font-weight="700" fill="#1f2937">C13</text><text x="660.0" y="110.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2937">Contar tu contribución</text>
 <path d="M38,650 L38,40" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)"/>
 <text transform="translate(22,345) rotate(-90)" font-size="14" text-anchor="middle" fill="#1f2937">el material sube capa a capa</text>
 </svg>

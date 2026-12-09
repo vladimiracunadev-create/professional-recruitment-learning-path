@@ -98,5 +98,40 @@
     "termino": "Telemetría",
     "definicion": "Registro de clics, tiempos y movimientos durante una evaluación digital.",
     "clase": "B13-C18"
+  },
+  {
+    "termino": "Congruencia de intereses",
+    "definicion": "Grado en que los intereses de una persona se parecen a los que caracterizan un entorno de trabajo.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Inteligencia emocional como habilidad",
+    "definicion": "Capacidad de resolver problemas con información emocional, medida mediante tareas puntuables.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Inteligencia emocional como rasgo",
+    "definicion": "Conjunto de disposiciones y capacidades emocionales que la persona percibe en sí misma.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Modelo mixto de inteligencia emocional",
+    "definicion": "Enfoque que reúne bajo un mismo nombre habilidades percibidas, disposiciones y competencias sociales, medidas habitualmente por autoinforme.",
+    "clase": "B13-C21"
+  },
+  {
+    "termino": "Development center",
+    "definicion": "Conjunto de ejercicios observados cuya finalidad es el aprendizaje de quien participa, con devolución y práctica posterior.",
+    "clase": "B13-C22"
+  },
+  {
+    "termino": "Evaluación multifuente (360 grados)",
+    "definicion": "Recogida de valoraciones sobre una persona desde distintas posiciones, además de la propia.",
+    "clase": "B13-C22"
+  },
+  {
+    "termino": "Familiarización",
+    "definicion": "Conocer formato, instrucciones y herramienta de una evaluación sin acceder a su contenido protegido.",
+    "clase": "B13-C23"
   }
 ]

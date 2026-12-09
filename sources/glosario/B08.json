@@ -102,6 +102,21 @@
  {
   "termino": "Señal de resultado",
   "definicion": "Gesto o frase que sugiere aprobación o rechazo sin que sea información autorizada sobre el proceso.",
-  "clase": "B08-C10"
+  "clase": "B08-C11"
+ },
+ {
+   "termino": "Entrevista de caso",
+   "definicion": "Entrevista en que se resuelve en diálogo un problema con datos, desde aclararlo hasta recomendar y revisar.",
+   "clase": "B08-C10"
+ },
+ {
+   "termino": "Ayuda graduada",
+   "definicion": "Pista prevista en niveles, que se entrega con la misma regla a todas las personas y queda registrada.",
+   "clase": "B08-C10"
+ },
+ {
+   "termino": "Dato bajo pedido",
+   "definicion": "Información de un caso que se entrega solo cuando quien lo resuelve la solicita.",
+   "clase": "B08-C10"
  }
 ]

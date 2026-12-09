@@ -1,22 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>B15: líneas de preparación según el cargo</title>
-<desc>Desde C01 salen cuatro líneas: construcción (C04, C05, C08, C09), datos e IA (C02, C03, C13, C18), operación (C06, C07, C10, C11, C12) y negocio (C14, C15, C16). Todas terminan en C17.</desc>
+<desc>Desde C01 salen cuatro líneas: construcción (C19, C20, C04, C05, C08, C09), datos e IA (C02, C03, C13, C18), operación (C06, C07, C10, C11, C12) y negocio (C14, C15, C16, C21). Todas terminan en C17.</desc>
 <rect width="900" height="640" fill="#ffffff"/>
 <text x="30" y="32" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">Elige tu línea: todas parten en C01 y llegan a C17</text>
 <path d="M80 320 L170 110 H710 L810 320" fill="none" stroke="#1d4ed8" stroke-width="7" stroke-linejoin="round"/>
 <text x="190" y="86" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="start">Construcción</text>
-<circle cx="230.0" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
-<text x="230.0" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C04</text>
-<text x="230.0" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Interfaces</text>
-<circle cx="376.66666666666663" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
-<text x="376.66666666666663" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C05</text>
-<text x="376.66666666666663" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Calidad</text>
-<circle cx="523.3333333333333" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
-<text x="523.3333333333333" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C08</text>
-<text x="523.3333333333333" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Arquitectura</text>
-<circle cx="670.0" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
-<text x="670.0" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C09</text>
-<text x="670.0" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Sistemas</text>
+<circle cx="210" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="210" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C19</text>
+<text x="210" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">En vivo</text>
+<circle cx="304" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="304" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C20</text>
+<text x="304" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Revisión</text>
+<circle cx="398" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="398" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C04</text>
+<text x="398" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Interfaces</text>
+<circle cx="492" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="492" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C05</text>
+<text x="492" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Calidad</text>
+<circle cx="586" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="586" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C08</text>
+<text x="586" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Arquitectura</text>
+<circle cx="680" cy="110" r="11" fill="#ffffff" stroke="#1d4ed8" stroke-width="5"/>
+<text x="680" y="141" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C09</text>
+<text x="680" y="159" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Sistemas</text>
 <path d="M80 320 L170 240 H710 L810 320" fill="none" stroke="#047857" stroke-width="7" stroke-linejoin="round"/>
 <text x="190" y="216" font-size="15" font-weight="700" fill="#047857" text-anchor="start">Datos e IA</text>
 <circle cx="230.0" cy="240" r="11" fill="#ffffff" stroke="#047857" stroke-width="5"/>
@@ -50,15 +56,18 @@
 <text x="670.0" y="439" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Incidentes</text>
 <path d="M80 320 L170 530 H710 L810 320" fill="none" stroke="#a21caf" stroke-width="7" stroke-linejoin="round"/>
 <text x="190" y="506" font-size="15" font-weight="700" fill="#a21caf" text-anchor="start">Negocio</text>
-<circle cx="230.0" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
-<text x="230.0" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C14</text>
-<text x="230.0" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Análisis</text>
-<circle cx="450.0" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
-<text x="450.0" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C15</text>
-<text x="450.0" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Producto</text>
-<circle cx="670.0" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
-<text x="670.0" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C16</text>
-<text x="670.0" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Comunicación</text>
+<circle cx="230" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
+<text x="230" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C14</text>
+<text x="230" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Análisis</text>
+<circle cx="377" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
+<text x="377" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C15</text>
+<text x="377" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Producto</text>
+<circle cx="524" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
+<text x="524" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C16</text>
+<text x="524" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Comunicación</text>
+<circle cx="671" cy="530" r="11" fill="#ffffff" stroke="#a21caf" stroke-width="5"/>
+<text x="671" y="561" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">C21</text>
+<text x="671" y="579" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Proyectos</text>
 <circle cx="80" cy="320" r="22" fill="#0f172a"/>
 <text x="80" y="325" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">C01</text>
 <circle cx="810" cy="320" r="22" fill="#0f172a"/>

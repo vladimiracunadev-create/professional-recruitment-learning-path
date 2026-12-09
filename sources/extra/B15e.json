@@ -1,0 +1,14 @@
+{
+ "b15e_fox2011": {"cita": "Fox, M. C., Ericsson, K. A., & Best, R. (2011). Do procedures for verbal reporting of thinking have to be reactive? A meta-analysis and recommendations for best reporting methods. Psychological Bulletin, 137(2), 316–344.", "url": "https://doi.org/10.1037/a0021663"},
+ "b15e_heapq": {"cita": "Python Software Foundation. heapq — Heap queue algorithm. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/heapq.html"},
+ "b15e_graphlib": {"cita": "Python Software Foundation. graphlib — Functionality to operate with graph-like structures. Documentación oficial de Python.", "url": "https://docs.python.org/3/library/graphlib.html"},
+ "b15e_bacchelli2013": {"cita": "Bacchelli, A., & Bird, C. (2013). Expectations, outcomes, and challenges of modern code review. 35th International Conference on Software Engineering (ICSE), 712–721.", "url": "https://doi.org/10.1109/ICSE.2013.6606617"},
+ "b15e_mantyla2009": {"cita": "Mäntylä, M. V., & Lassenius, C. (2009). What types of defects are really discovered in code reviews? IEEE Transactions on Software Engineering, 35(3), 430–448.", "url": "https://doi.org/10.1109/TSE.2008.71"},
+ "b15e_sadowski2018": {"cita": "Sadowski, C., Söderberg, E., Church, L., Sipko, M., & Bacchelli, A. (2018). Modern code review: A case study at Google. ICSE: Software Engineering in Practice, 181–190.", "url": "https://doi.org/10.1145/3183519.3183525"},
+ "b15e_google_buscar": {"cita": "Google. What to look for in a code review. Engineering Practices Documentation.", "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html"},
+ "b15e_google_estandar": {"cita": "Google. The standard of code review. Engineering Practices Documentation.", "url": "https://google.github.io/eng-practices/review/reviewer/standard.html"},
+ "b15e_owasp_review": {"cita": "OWASP Foundation. Secure Code Review Cheat Sheet.", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Code_Review_Cheat_Sheet.html"},
+ "b15e_kanban": {"cita": "Kanban Guides. The Kanban Guide (versión de mayo de 2025; consultada el 09-12-2026).", "url": "https://kanbanguides.org/english/"},
+ "b15e_orangebook": {"cita": "Government Finance Function y HM Treasury (Reino Unido). The Orange Book: Management of risk – principles and concepts (consultado el 09-12-2026).", "url": "https://www.gov.uk/government/publications/orange-book"},
+ "b15e_kahneman1993": {"cita": "Kahneman, D., & Lovallo, D. (1993). Timid choices and bold forecasts: A cognitive perspective on risk taking. Management Science, 39(1), 17–31.", "url": "https://doi.org/10.1287/mnsc.39.1.17"}
+}

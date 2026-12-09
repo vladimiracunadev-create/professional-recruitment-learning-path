@@ -102,6 +102,9 @@
  {
   "termino": "Lección",
   "definicion": "Regla de acción apoyada en lo ocurrido, con las condiciones en que vale.",
-  "clase": "B17-C13"
- }
+  "clase": "B17-C15"
+ },
+{"termino": "Caso cronometrado", "definicion": "Situación que se resuelve con un tope fijo de minutos y un producto definido.", "clase": "B17-C13"},
+{"termino": "Respuesta mínima", "definicion": "Contestación completa y angosta: problema, decisión, razón y límite.", "clase": "B17-C13"},
+{"termino": "Línea de resumen", "definicion": "Respuesta provisoria en pocas frases que se mantiene actualizada durante un caso largo.", "clase": "B17-C14"}
 ]

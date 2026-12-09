@@ -18,5 +18,10 @@
 {"termino":"Atribución","definicion":"Lo que el puesto puede decidir por sí mismo; lo demás se escala con antecedentes.","clase":"B14-C10"},
 {"termino":"Punto de detención","definicion":"Momento de una tarea práctica en que no se avanza sin haber comprobado algo.","clase":"B14-C11"},
 {"termino":"Defensa oral","definicion":"Diálogo posterior a una entrega en que se examinan decisiones, alternativas y límites.","clase":"B14-C12"},
-{"termino":"Transferencia","definicion":"Uso de lo aprendido en una tarea distinta de aquella en que se practicó.","clase":"B14-C13"}
+{"termino":"Transferencia","definicion":"Uso de lo aprendido en una tarea distinta de aquella en que se practicó.","clase":"B14-C15"},
+{"termino": "Encargo asíncrono", "definicion": "Tarea de evaluación que se resuelve fuera de la vista de quien evalúa y se entrega dentro de un plazo.", "clase": "B14-C13"},
+{"termino": "Declaración de alcance", "definicion": "Texto breve que dice qué se hará, qué no y bajo qué supuestos.", "clase": "B14-C13"},
+{"termino": "Paquete de entrega", "definicion": "Conjunto de archivos, instrucciones y notas que otra persona necesita para abrir y comprobar un trabajo.", "clase": "B14-C13"},
+{"termino": "Herramienta autorizada", "definicion": "Ayuda que la consigna o quien evalúa permiten de forma expresa en una prueba.", "clase": "B14-C14"},
+{"termino": "Declaración de uso de herramientas", "definicion": "Relato breve de qué ayuda se usó, para qué, cómo se comprobó y qué se decidió por cuenta propia.", "clase": "B14-C14"}
 ]
