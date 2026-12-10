@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 from build import ROOT, STAGES, curriculum
@@ -44,6 +45,16 @@ def browser():
     return found
 
 
+def wait_pdf(path, seconds=300):
+    """Edge puede devolver el control antes de terminar de escribir: espera el archivo completo."""
+    limit = time.monotonic() + seconds
+    while time.monotonic() < limit:
+        if path.exists() and path.read_bytes()[-1024:].rstrip().endswith(b"%%EOF"):
+            return True
+        time.sleep(0.5)
+    return False
+
+
 def section(source):
     """Una página Markdown lista para imprimir: imágenes absolutas y respuestas desplegadas."""
     body = convert(source)
@@ -67,10 +78,10 @@ def render(name, title, subtitle, sources, work):
     html_file.write_text(page, encoding="utf-8")
     target = OUT / f"{name}.pdf"
     target.unlink(missing_ok=True)
-    subprocess.run([browser(), "--headless", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
+    subprocess.run([browser(), "--headless=new", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
                     "--no-pdf-header-footer", f"--print-to-pdf={target}", html_file.as_uri()],
                    check=True, capture_output=True, timeout=600)
-    if not target.exists():
+    if not wait_pdf(target):
         sys.exit(f"No se generó {target.name}")
     print(f"{target.name}: {target.stat().st_size / 1e6:.1f} MB")
 

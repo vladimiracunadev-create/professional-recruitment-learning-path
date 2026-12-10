@@ -72,7 +72,7 @@ a{color:#4c1d95;text-decoration:none;overflow-wrap:anywhere} section{margin-top:
 """
 
 # Orden de lectura del documento completo: primero lo que se usa en la entrevista.
-ORDER = ["04", "10", "09", "05", "08", "00", "11", "07", "06", "01", "02", "03"]
+ORDER = ["04", "13", "10", "09", "05", "08", "00", "11", "07", "06", "01", "02", "03"]
 
 
 def page(title, files, index=False):
@@ -84,6 +84,19 @@ def page(title, files, index=False):
         toc = f'<div class="indice"><p><b>{title} · documento privado. En orden de lectura:</b></p><ol>{items}</ol></div>'
     return (f'<!doctype html><html lang="es"><meta charset="utf-8"><title>{title}</title><style>{CSS}</style>'
             f"{toc}{body}</html>")
+
+
+def gray(pdf):
+    """Copia en blanco y negro para imprimir (requiere PyMuPDF; sin él se omite)."""
+    try:
+        import fitz
+    except ImportError:
+        print("Sin PyMuPDF: no se creó la copia en blanco y negro")
+        return
+    document = fitz.open(pdf)
+    document.recolor(components=1)
+    document.save(pdf.with_name(f"{pdf.stem}-bn.pdf"), garbage=4, deflate=True)
+    document.close()
 
 
 def export(name, base=BASE):
@@ -107,16 +120,18 @@ def export(name, base=BASE):
             html_file = work / f"{target}.html"
             html = page("Preparación de la entrevista" if index else target, files, index)
             if target.startswith("entrega-"):  # hoja para repartir
-                html += ("<style>body{font-size:12pt}table{font-size:10.5pt}h1{font-size:18pt}"
+                html += ("<style>body{font-size:12pt}table{font-size:10.5pt}h1{font-size:18pt}ol:last-of-type{font-size:10pt}"
                          "img{width:100%;display:block;margin:4px auto}</style>")
             html_file.write_text(html, encoding="utf-8")
             pdf = out / f"{target}.pdf"
-            subprocess.run([build_pdf.browser(), "--headless", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
+            subprocess.run([build_pdf.browser(), "--headless=new", "--disable-gpu", f"--user-data-dir={work / 'perfil'}",
                             "--no-pdf-header-footer", f"--print-to-pdf={pdf}", html_file.as_uri()],
                            check=True, capture_output=True, timeout=600)
-            if not pdf.exists():
+            if not build_pdf.wait_pdf(pdf):
                 sys.exit(f"No se generó {pdf.name}")
             print(pdf.relative_to(source))
+            if index or target.startswith("entrega-"):
+                gray(pdf)
 
 
 def main():
