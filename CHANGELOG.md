@@ -2,6 +2,12 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.7.0
+| Área | Cambio |
+|---|---|
+| Aplicaciones | [Descargas sin conexión](docs/APLICACIONES.md) para Windows, Linux, macOS y Android, más un ZIP portable, verificadas por dentro |
+| Releases | Cada release lleva las aplicaciones, sus sumas de comprobación y los PDF |
+
 ## 0.6.2
 | Área | Cambio |
 |---|---|

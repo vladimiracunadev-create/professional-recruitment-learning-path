@@ -23,7 +23,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-sitio%20vivo-222?style=flat-square&logo=githubpages&logoColor=white)](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/)
 [![Sin dependencias](https://img.shields.io/badge/validación-sin%20dependencias-0078D4?style=flat-square)](.github/workflows/ci.yml)
 
-[🌐 Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) · [📚 Malla](01-learning-path/README.md) · [📋 Índice completo de clases](CURRICULUM.md) · [🧭 Rutas](#-rutas-sugeridas-según-tu-situación) · [📖 Glosario](docs/GLOSARIO.md) · [⬇️ Todo en un PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/programa-completo.pdf) · [📕 PDF por partes](docs/pdf/README.md) · [🔗 Fuentes](SOURCES.md) · [👥 Roles](docs/ROLES_Y_PROFESIONALES.md) · [🎓 Estándar pedagógico](docs/PEDAGOGICAL_STANDARD.md) · [⚖️ Alcance y ética](docs/ETHICS_AND_LIMITATIONS.md) · [📊 Estado](STATUS.md) · [🗺️ Versiones](ROADMAP.md) · [📂 Documentación](docs/README.md)
+[🌐 Portal](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) · [📚 Malla](01-learning-path/README.md) · [📋 Índice completo de clases](CURRICULUM.md) · [🧭 Rutas](#-rutas-sugeridas-según-tu-situación) · [📖 Glosario](docs/GLOSARIO.md) · [⬇️ Todo en un PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/programa-completo.pdf) · [📕 PDF por partes](docs/pdf/README.md) · [💻 Aplicaciones](docs/APLICACIONES.md) · [🔗 Fuentes](SOURCES.md) · [👥 Roles](docs/ROLES_Y_PROFESIONALES.md) · [🎓 Estándar pedagógico](docs/PEDAGOGICAL_STANDARD.md) · [⚖️ Alcance y ética](docs/ETHICS_AND_LIMITATIONS.md) · [📊 Estado](STATUS.md) · [🗺️ Versiones](ROADMAP.md) · [📂 Documentación](docs/README.md)
 
 </div>
 
@@ -307,6 +307,7 @@ El detalle de cada ruta (para quién es, error a evitar, tres fases con sus clas
 | 🧭 rutas por situación y rol | 30 | [rutas](docs/RUTAS.md) |
 | 📖 términos de glosario | 930 | [glosario](docs/GLOSARIO.md) |
 | 📕 archivos PDF | 36 | [descargas](docs/pdf/README.md), incluido [todo en uno](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/programa-completo.pdf) |
+| 💻 aplicaciones sin conexión | Windows, Linux, macOS, Android y ZIP | [descargas](docs/APLICACIONES.md) |
 | 🪑 escenarios de salas y protocolo | 121 | [atlas](docs/atlas/README.md) y [guías](docs/guias/README.md) |
 | 🧪 preguntas de práctica | 160 | [banco](05-question-bank/README.md) y [simulador](09-interview-simulator/README.md) |
 | 🌐 portal web | 1 | [abrir](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) |

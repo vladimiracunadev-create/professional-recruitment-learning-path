@@ -40,7 +40,7 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
 <a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/atlas/index.html">Atlas</a>
 <a href="{base}docs/guias/index.html">Guías</a>
-<a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}docs/pdf/index.html">PDF</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
+<a href="{base}docs/APLICACIONES.html">Apps</a><a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}docs/pdf/index.html">PDF</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
 </body></html>"""
 
 

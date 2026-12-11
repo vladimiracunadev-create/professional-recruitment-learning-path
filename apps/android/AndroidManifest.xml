@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sin permisos: el contenido va dentro del APK y no se conecta a ningún servidor. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.github.vladimiracunadevcreate.reclutamiento">
+    <application
+        android:label="Reclutamiento"
+        android:icon="@drawable/icono"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.DeviceDefault.DayNight">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

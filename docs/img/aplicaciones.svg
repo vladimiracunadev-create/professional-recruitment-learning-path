@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Qué aplicación descargar según tu equipo</title>
+<desc>Windows usa un ejecutable, Linux y macOS un archivo comprimido con el programa, Android un APK, y cualquier equipo con navegador puede usar el ZIP portable. Todas llevan las mismas 449 clases y funcionan sin conexión.</desc>
+<rect width="900" height="380" fill="#f8fafc"/>
+<text x="450" y="36" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="700">Elige según tu equipo</text>
+<g stroke-width="2">
+<rect x="20" y="64" width="164" height="150" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="194" y="64" width="164" height="150" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<rect x="368" y="64" width="164" height="150" rx="12" fill="#ede9fe" stroke="#7c3aed"/>
+<rect x="542" y="64" width="164" height="150" rx="12" fill="#ccfbf1" stroke="#0d9488"/>
+<rect x="716" y="64" width="164" height="150" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="700">
+<text x="102" y="100">Windows</text><text x="276" y="100">Linux</text><text x="450" y="100">macOS</text><text x="624" y="100">Android</text><text x="798" y="100">Cualquiera</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="102" y="136">un .exe:</text><text x="102" y="156">doble clic</text><text x="102" y="188">64 bits</text>
+<text x="276" y="136">.tar.gz:</text><text x="276" y="156">extraer y ejecutar</text><text x="276" y="188">64 bits</text>
+<text x="450" y="136">.tar.gz:</text><text x="450" y="156">extraer y abrir</text><text x="450" y="188">Apple e Intel</text>
+<text x="624" y="136">un .apk:</text><text x="624" y="156">instalar</text><text x="624" y="188">Android 7 o más</text>
+<text x="798" y="136">.zip portable:</text><text x="798" y="156">abrir index.html</text><text x="798" y="188">en el navegador</text>
+</g>
+<g fill="none" stroke="#475569" stroke-width="2">
+<path d="M102 216V244H798V216"/><path d="M276 216V244"/><path d="M450 216V270"/><path d="M624 216V244"/>
+</g>
+<rect x="200" y="270" width="500" height="86" rx="12" fill="#ffffff" stroke="#6e40c9" stroke-width="2"/>
+<text x="450" y="302" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">El mismo contenido en todas</text>
+<text x="450" y="326" font-size="14" text-anchor="middle" fill="#475569">449 clases con diagramas, atlas, guías, glosario y simulador</text>
+<text x="450" y="345" font-size="14" text-anchor="middle" fill="#475569">sin conexión, sin cuentas y sin enviar datos</text>
+</svg>

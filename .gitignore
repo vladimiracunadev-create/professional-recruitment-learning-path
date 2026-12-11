@@ -7,3 +7,4 @@ __pycache__/
 site/
 # Los PDF se publican como archivos de cada release (tools/publish_pdf.py)
 docs/pdf/*.pdf
+dist/

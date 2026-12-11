@@ -10,6 +10,7 @@
 | [Atlas de espacios y escenarios](atlas/README.md) | ¿qué haría en esta sala? |
 | [Glosario](GLOSARIO.md) | ¿qué significa este término? |
 | [PDF](pdf/README.md) | ¿cómo leo sin conexión? |
+| [Aplicaciones](APLICACIONES.md) | ¿cómo lo instalo en mi equipo? |
 | [Cómo se navega](NAVIGATION.md) | ¿dónde está cada cosa? |
 
 ## Para enseñar, revisar y contribuir

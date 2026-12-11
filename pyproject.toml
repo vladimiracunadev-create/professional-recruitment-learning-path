@@ -1,8 +1,9 @@
 [project]
 name = "professional-recruitment-learning-path"
-version = "0.6.2"
+version = "0.7.0"
 requires-python = ">=3.10"
 dependencies = []
 
 [dependency-groups]
 site = ["markdown>=3.6", "pypdf>=5"]
+apps = ["pyinstaller>=6"]

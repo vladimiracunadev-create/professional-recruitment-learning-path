@@ -250,6 +250,8 @@
       lines.push(`- ${name}: ${s.value === "" ? "sin puntuar" : s.value + "/5"}`);
     });
     lines.push("", "## Plan de mejora", $("mejora").value.trim() || "(sin anotar)", "", `> ${rubrica.aviso}`, "");
+    // En la aplicación de Android no hay descargas: el informe se entrega a otra aplicación.
+    if (window.AppAndroid) { window.AppAndroid.compartir(`practica-${base.id}.md`, lines.join("\n")); return; }
     const link = el("a");
     link.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" }));
     link.download = `practica-${base.id}.md`;
