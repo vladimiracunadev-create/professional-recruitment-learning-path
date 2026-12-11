@@ -3,7 +3,7 @@
 **Etapa 4 · Demostrar en evaluaciones** · 15 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B17-C01](B17-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B17.pdf)
+[▶️ Empezar: B17-C01](B17-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B17.pdf)
 
 <!-- guía: inicio -->
 

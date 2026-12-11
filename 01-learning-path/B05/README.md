@@ -3,7 +3,7 @@
 **Etapa 2 · Conocerse y ordenar evidencia** · 13 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B05-C01](B05-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B05.pdf)
+[▶️ Empezar: B05-C01](B05-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B05.pdf)
 
 <!-- guía: inicio -->
 

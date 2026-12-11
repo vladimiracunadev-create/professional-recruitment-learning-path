@@ -3,7 +3,7 @@
 **Etapa 6 · Decidir, ingresar y evolucionar** · 18 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B26-C01](B26-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B26.pdf)
+[▶️ Empezar: B26-C01](B26-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B26.pdf)
 
 <!-- guía: inicio -->
 

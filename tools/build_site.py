@@ -78,9 +78,7 @@ def convert(source):
             return f'href="{os.path.relpath(page_name(target), source.parent.resolve()).replace(os.sep, "/")}{anchor}"'
         if target.is_relative_to(ROOT / "09-interview-simulator" / "web"):
             return f'href="{os.path.relpath(target, source.parent.resolve()).replace(os.sep, "/")}"'
-        # Los PDF se descargan: la vista previa del repositorio no muestra el documento completo.
-        view = "raw" if target.suffix == ".pdf" else "blob"
-        return f'href="{REPO}/{view}/main/{target.relative_to(ROOT).as_posix()}"'
+        return f'href="{REPO}/blob/main/{target.relative_to(ROOT).as_posix()}"'
 
     return re.sub(r'href="([^"]+)"', fix, body)
 

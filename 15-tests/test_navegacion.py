@@ -1,4 +1,5 @@
 """Ninguna página deja al lector sin salida: cadena completa de clases y pies de navegación."""
+import json
 import re
 import sys
 import unittest
@@ -76,9 +77,11 @@ class Navegacion(unittest.TestCase):
         linked = set()
         for path in [ROOT / "README.md", *ROOT.glob("14-documents/*.md"), ROOT / "docs" / "pdf" / "README.md",
                      *PATH.glob("B*/README.md")]:
-            linked |= set(re.findall(r"/raw/main/(docs/pdf/[\w-]+\.pdf)", path.read_text(encoding="utf-8")))
-        self.assertIn("docs/pdf/programa-completo.pdf", linked)
-        self.assertEqual(linked, {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs" / "pdf").glob("*.pdf")})
+            linked |= set(re.findall(r"/releases/latest/download/([\w-]+)\.pdf", path.read_text(encoding="utf-8")))
+        self.assertIn("programa-completo", linked)
+        # Los PDF viven en la release, no en el repositorio: se comparan con el índice de lo generado.
+        index = json.loads((ROOT / "docs" / "pdf" / "indice.json").read_text(encoding="utf-8"))
+        self.assertEqual(linked, set(index))
 
     def test_las_paginas_de_descarga_explican_con_graficos(self):
         page = (ROOT / "docs" / "pdf" / "README.md").read_text(encoding="utf-8")

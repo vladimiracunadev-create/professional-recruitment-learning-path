@@ -3,7 +3,7 @@
 **Etapa 7 · Diseñar y conducir la selección** · 8 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B28-C01](B28-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B28.pdf)
+[▶️ Empezar: B28-C01](B28-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B28.pdf)
 
 <!-- guía: inicio -->
 

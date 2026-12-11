@@ -8,7 +8,7 @@ Cada enlace **descarga** el archivo para leerlo completo en tu lector: la vista 
 
 Las 449 clases con sus diagramas, las guías de bloque, las rutas, el manual de salas, el atlas, el material de apoyo y el glosario. Los marcadores del lector permiten saltar de un bloque a otro.
 
-**[⬇️ Descargar todo el programa](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/programa-completo.pdf)** · 5.442 páginas · 32,5 MB
+**[⬇️ Descargar todo el programa](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/programa-completo.pdf)** · 5.442 páginas · 32,5 MB
 
 ## Guía y práctica de salas
 
@@ -18,7 +18,7 @@ Para orientarse antes de estudiar: la malla, las rutas según tu situación, cad
 
 ![El programa en 8 etapas](../img/programa.svg)
 
-**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/00-guia-del-programa.pdf)** · 234 páginas · 5,9 MB
+**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/00-guia-del-programa.pdf)** · 234 páginas · 5,9 MB
 
 ### Manual de salas y protocolo
 
@@ -26,7 +26,7 @@ Qué hacer antes, al llegar, durante y al cerrar una entrevista o reunión, pres
 
 ![El ciclo de una reunión](../img/ciclo-reunion.svg)
 
-**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/espacios-manual.pdf)** · 14 páginas · 0,2 MB
+**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/espacios-manual.pdf)** · 14 páginas · 0,2 MB
 
 ### Atlas de espacios y escenarios
 
@@ -34,7 +34,7 @@ Planos de sala comentados y escenarios ficticios con objetivo, roles, problema, 
 
 ![Cómo se usa el atlas](../img/atlas-recorrido.svg)
 
-**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/espacios-atlas.pdf)** · 278 páginas · 4,8 MB
+**[⬇️ Descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/espacios-atlas.pdf)** · 278 páginas · 4,8 MB
 
 ## Un PDF por bloque
 
@@ -48,7 +48,7 @@ Quien participa en un proceso de selección suele ver solo su tramo: un aviso, u
 
 ![Mapa del bloque B01](../../01-learning-path/B01/img/mapa.svg)
 
-15 clases · **[⬇️ Descargar B01](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B01.pdf)** · 164 páginas · 2,6 MB
+15 clases · **[⬇️ Descargar B01](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B01.pdf)** · 164 páginas · 2,6 MB
 
 ### B02 — Psicología laboral
 
@@ -56,7 +56,7 @@ En selección se habla todo el tiempo de personas con palabras que suenan inform
 
 ![Mapa del bloque B02](../../01-learning-path/B02/img/mapa.svg)
 
-11 clases · **[⬇️ Descargar B02](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B02.pdf)** · 135 páginas · 2,1 MB
+11 clases · **[⬇️ Descargar B02](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B02.pdf)** · 135 páginas · 2,1 MB
 
 ### B03 — Competencias
 
@@ -64,7 +64,7 @@ En selección se habla todo el tiempo de personas con palabras que suenan inform
 
 ![Mapa del bloque B03](../../01-learning-path/B03/img/mapa.svg)
 
-16 clases · **[⬇️ Descargar B03](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B03.pdf)** · 201 páginas · 3,1 MB
+16 clases · **[⬇️ Descargar B03](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B03.pdf)** · 201 páginas · 3,1 MB
 
 ## Etapa 2 · Conocerse y ordenar evidencia
 
@@ -74,7 +74,7 @@ Casi todas las preguntas de una selección piden lo mismo por distintos caminos:
 
 ![Mapa del bloque B04](../../01-learning-path/B04/img/mapa.svg)
 
-10 clases · **[⬇️ Descargar B04](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B04.pdf)** · 118 páginas · 1,8 MB
+10 clases · **[⬇️ Descargar B04](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B04.pdf)** · 118 páginas · 1,8 MB
 
 ### B05 — Experiencias profesionales y evidencia
 
@@ -82,7 +82,7 @@ Casi todas las preguntas de una selección piden lo mismo por distintos caminos:
 
 ![Mapa del bloque B05](../../01-learning-path/B05/img/mapa.svg)
 
-13 clases · **[⬇️ Descargar B05](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B05.pdf)** · 165 páginas · 2,8 MB
+13 clases · **[⬇️ Descargar B05](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B05.pdf)** · 165 páginas · 2,8 MB
 
 ### B06 — CV y marca profesional
 
@@ -90,7 +90,7 @@ Una buena experiencia puede perderse en el camino: porque el currículum obliga 
 
 ![Mapa del bloque B06](../../01-learning-path/B06/img/mapa.svg)
 
-11 clases · **[⬇️ Descargar B06](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B06.pdf)** · 138 páginas · 2,0 MB
+11 clases · **[⬇️ Descargar B06](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B06.pdf)** · 138 páginas · 2,0 MB
 
 ### B07 — Estrategia de búsqueda de empleo
 
@@ -98,7 +98,7 @@ Buscar trabajo puede llenar los días sin dejar aprendizaje: muchos avisos leíd
 
 ![Mapa del bloque B07](../../01-learning-path/B07/img/mapa.svg)
 
-14 clases · **[⬇️ Descargar B07](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B07.pdf)** · 145 páginas · 2,6 MB
+14 clases · **[⬇️ Descargar B07](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B07.pdf)** · 145 páginas · 2,6 MB
 
 ## Etapa 3 · Responder y comunicar
 
@@ -108,7 +108,7 @@ Dos personas pueden decir "tuve una entrevista" y haber vivido cosas que casi no
 
 ![Mapa del bloque B08](../../01-learning-path/B08/img/mapa.svg)
 
-16 clases · **[⬇️ Descargar B08](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B08.pdf)** · 178 páginas · 2,6 MB
+16 clases · **[⬇️ Descargar B08](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B08.pdf)** · 178 páginas · 2,6 MB
 
 ### B09 — Métodos de respuesta
 
@@ -116,7 +116,7 @@ Dos personas pueden decir "tuve una entrevista" y haber vivido cosas que casi no
 
 ![Mapa del bloque B09](../../01-learning-path/B09/img/mapa.svg)
 
-12 clases · **[⬇️ Descargar B09](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B09.pdf)** · 136 páginas · 2,1 MB
+12 clases · **[⬇️ Descargar B09](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B09.pdf)** · 136 páginas · 2,1 MB
 
 ### B10 — Comunicación
 
@@ -124,7 +124,7 @@ Puedes tener buena experiencia y un método para ordenarla, y aun así no llegar
 
 ![Mapa del bloque B10](../../01-learning-path/B10/img/mapa.svg)
 
-20 clases · **[⬇️ Descargar B10](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B10.pdf)** · 217 páginas · 3,1 MB
+20 clases · **[⬇️ Descargar B10](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B10.pdf)** · 217 páginas · 3,1 MB
 
 ### B11 — Habilidades sociales y autorregulación
 
@@ -132,7 +132,7 @@ Puedes tener buena experiencia y un método para ordenarla, y aun así no llegar
 
 ![Mapa del bloque B11](../../01-learning-path/B11/img/mapa.svg)
 
-21 clases · **[⬇️ Descargar B11](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B11.pdf)** · 235 páginas · 3,4 MB
+21 clases · **[⬇️ Descargar B11](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B11.pdf)** · 235 páginas · 3,4 MB
 
 ### B12 — Entrevistas remotas y accesibles
 
@@ -140,7 +140,7 @@ Una entrevista por pantalla o teléfono parece la misma conversación en otro lu
 
 ![Mapa del bloque B12](../../01-learning-path/B12/img/mapa.svg)
 
-17 clases · **[⬇️ Descargar B12](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B12.pdf)** · 188 páginas · 2,8 MB
+17 clases · **[⬇️ Descargar B12](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B12.pdf)** · 188 páginas · 2,8 MB
 
 ## Etapa 4 · Demostrar en evaluaciones
 
@@ -150,7 +150,7 @@ Una entrevista por pantalla o teléfono parece la misma conversación en otro lu
 
 ![Mapa del bloque B13](../../01-learning-path/B13/img/mapa.svg)
 
-24 clases · **[⬇️ Descargar B13](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B13.pdf)** · 276 páginas · 4,3 MB
+24 clases · **[⬇️ Descargar B13](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B13.pdf)** · 276 páginas · 4,3 MB
 
 ### B14 — Evaluaciones técnicas
 
@@ -158,7 +158,7 @@ Una prueba técnica es una porción de trabajo hecha en condiciones que no elegi
 
 ![Mapa del bloque B14](../../01-learning-path/B14/img/mapa.svg)
 
-15 clases · **[⬇️ Descargar B14](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B14.pdf)** · 186 páginas · 2,6 MB
+15 clases · **[⬇️ Descargar B14](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B14.pdf)** · 186 páginas · 2,6 MB
 
 ### B15 — Entrevistas TI
 
@@ -166,7 +166,7 @@ En una entrevista de tecnología rara vez basta con saber hacer algo: alguien ob
 
 ![Mapa del bloque B15](../../01-learning-path/B15/img/mapa.svg)
 
-22 clases · **[⬇️ Descargar B15](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B15.pdf)** · 286 páginas · 3,7 MB
+22 clases · **[⬇️ Descargar B15](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B15.pdf)** · 286 páginas · 3,7 MB
 
 ### B16 — Evaluaciones por familia ocupacional
 
@@ -174,7 +174,7 @@ El cuidado de una persona, una ronda de seguridad, una venta, un despacho y una 
 
 ![Mapa del bloque B16](../../01-learning-path/B16/img/mapa.svg)
 
-8 clases · **[⬇️ Descargar B16](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B16.pdf)** · 84 páginas · 1,3 MB
+8 clases · **[⬇️ Descargar B16](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B16.pdf)** · 84 páginas · 1,3 MB
 
 ### B17 — Casos prácticos
 
@@ -182,7 +182,7 @@ Muchos procesos de selección ponen sobre la mesa una situación: un servicio qu
 
 ![Mapa del bloque B17](../../01-learning-path/B17/img/mapa.svg)
 
-15 clases · **[⬇️ Descargar B17](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B17.pdf)** · 169 páginas · 2,6 MB
+15 clases · **[⬇️ Descargar B17](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B17.pdf)** · 169 páginas · 2,6 MB
 
 ## Etapa 5 · Contextos y derechos
 
@@ -192,7 +192,7 @@ En una empresa, buena parte del proceso de selección se decide sobre la marcha.
 
 ![Mapa del bloque B18](../../01-learning-path/B18/img/mapa.svg)
 
-18 clases · **[⬇️ Descargar B18](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B18.pdf)** · 145 páginas · 2,9 MB
+18 clases · **[⬇️ Descargar B18](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B18.pdf)** · 145 páginas · 2,9 MB
 
 ### B19 — Empleo público: regímenes especiales
 
@@ -200,7 +200,7 @@ Después de aprender el concurso del Estatuto Administrativo es fácil creer que
 
 ![Mapa del bloque B19](../../01-learning-path/B19/img/mapa.svg)
 
-7 clases · **[⬇️ Descargar B19](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B19.pdf)** · 79 páginas · 1,1 MB
+7 clases · **[⬇️ Descargar B19](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B19.pdf)** · 79 páginas · 1,1 MB
 
 ### B20 — Sector privado y tipos de organización
 
@@ -208,7 +208,7 @@ En el concurso público hay bases: un documento que dice qué se pide, cómo se 
 
 ![Mapa del bloque B20](../../01-learning-path/B20/img/mapa.svg)
 
-14 clases · **[⬇️ Descargar B20](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B20.pdf)** · 153 páginas · 2,3 MB
+14 clases · **[⬇️ Descargar B20](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B20.pdf)** · 153 páginas · 2,3 MB
 
 ### B21 — Contratos y trabajo no estándar
 
@@ -216,7 +216,7 @@ Casi todo lo que aprendiste sobre buscar trabajo supone, sin decirlo, una escena
 
 ![Mapa del bloque B21](../../01-learning-path/B21/img/mapa.svg)
 
-4 clases · **[⬇️ Descargar B21](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B21.pdf)** · 45 páginas · 0,6 MB
+4 clases · **[⬇️ Descargar B21](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B21.pdf)** · 45 páginas · 0,6 MB
 
 ### B22 — Derechos, ética e integridad
 
@@ -224,7 +224,7 @@ Una selección es una relación desigual: quien postula entrega información, ti
 
 ![Mapa del bloque B22](../../01-learning-path/B22/img/mapa.svg)
 
-14 clases · **[⬇️ Descargar B22](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B22.pdf)** · 159 páginas · 2,3 MB
+14 clases · **[⬇️ Descargar B22](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B22.pdf)** · 159 páginas · 2,3 MB
 
 ### B23 — Inclusión y trayectorias diversas
 
@@ -232,7 +232,7 @@ Decir que un proceso es "para todas las personas" no cuesta nada. Cuesta más ca
 
 ![Mapa del bloque B23](../../01-learning-path/B23/img/mapa.svg)
 
-5 clases · **[⬇️ Descargar B23](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B23.pdf)** · 56 páginas · 0,9 MB
+5 clases · **[⬇️ Descargar B23](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B23.pdf)** · 56 páginas · 0,9 MB
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 
@@ -242,7 +242,7 @@ Decir que un proceso es "para todas las personas" no cuesta nada. Cuesta más ca
 
 ![Mapa del bloque B24](../../01-learning-path/B24/img/mapa.svg)
 
-17 clases · **[⬇️ Descargar B24](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B24.pdf)** · 146 páginas · 2,7 MB
+17 clases · **[⬇️ Descargar B24](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B24.pdf)** · 146 páginas · 2,7 MB
 
 ### B25 — Incorporación y primeros 90 días
 
@@ -250,7 +250,7 @@ Aceptar una oferta cierra la selección y abre un periodo que suele quedar sin m
 
 ![Mapa del bloque B25](../../01-learning-path/B25/img/mapa.svg)
 
-16 clases · **[⬇️ Descargar B25](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B25.pdf)** · 166 páginas · 2,5 MB
+16 clases · **[⬇️ Descargar B25](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B25.pdf)** · 166 páginas · 2,5 MB
 
 ### B26 — Transiciones de carrera
 
@@ -258,7 +258,7 @@ Los consejos de búsqueda suelen suponer una persona con un recorrido continuo, 
 
 ![Mapa del bloque B26](../../01-learning-path/B26/img/mapa.svg)
 
-18 clases · **[⬇️ Descargar B26](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B26.pdf)** · 191 páginas · 2,8 MB
+18 clases · **[⬇️ Descargar B26](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B26.pdf)** · 191 páginas · 2,8 MB
 
 ### B27 — Liderazgo y conflictos
 
@@ -266,7 +266,7 @@ Dirigir trabajo, reunirse y atravesar conflictos suele describirse con adjetivos
 
 ![Mapa del bloque B27](../../01-learning-path/B27/img/mapa.svg)
 
-15 clases · **[⬇️ Descargar B27](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B27.pdf)** · 169 páginas · 2,4 MB
+15 clases · **[⬇️ Descargar B27](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B27.pdf)** · 169 páginas · 2,4 MB
 
 ## Etapa 7 · Diseñar y conducir la selección
 
@@ -276,7 +276,7 @@ Cubrir un puesto parece empezar cuando alguien publica un aviso, pero las decisi
 
 ![Mapa del bloque B28](../../01-learning-path/B28/img/mapa.svg)
 
-8 clases · **[⬇️ Descargar B28](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B28.pdf)** · 95 páginas · 1,5 MB
+8 clases · **[⬇️ Descargar B28](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B28.pdf)** · 95 páginas · 1,5 MB
 
 ### B29 — Diseño de selección
 
@@ -284,7 +284,7 @@ Tener candidaturas no resuelve cómo elegir entre ellas. Sin diseño, cada entre
 
 ![Mapa del bloque B29](../../01-learning-path/B29/img/mapa.svg)
 
-17 clases · **[⬇️ Descargar B29](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B29.pdf)** · 192 páginas · 3,0 MB
+17 clases · **[⬇️ Descargar B29](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B29.pdf)** · 192 páginas · 3,0 MB
 
 ### B30 — IA y selección
 
@@ -292,7 +292,7 @@ La inteligencia artificial ya está en ambos lados de la mesa: quien postula la 
 
 ![Mapa del bloque B30](../../01-learning-path/B30/img/mapa.svg)
 
-14 clases · **[⬇️ Descargar B30](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B30.pdf)** · 162 páginas · 2,4 MB
+14 clases · **[⬇️ Descargar B30](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B30.pdf)** · 162 páginas · 2,4 MB
 
 ### B31 — Organizaciones pequeñas y ciclo posterior a la contratación
 
@@ -300,7 +300,7 @@ Muchos métodos de selección se escriben pensando en organizaciones con un áre
 
 ![Mapa del bloque B31](../../01-learning-path/B31/img/mapa.svg)
 
-7 clases · **[⬇️ Descargar B31](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B31.pdf)** · 78 páginas · 1,2 MB
+7 clases · **[⬇️ Descargar B31](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B31.pdf)** · 78 páginas · 1,2 MB
 
 ## Etapa 8 · Integrar y mejorar
 
@@ -310,7 +310,7 @@ Saber cómo se responde una pregunta conductual no es lo mismo que responderla c
 
 ![Mapa del bloque B32](../../01-learning-path/B32/img/mapa.svg)
 
-15 clases · **[⬇️ Descargar B32](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B32.pdf)** · 172 páginas · 2,8 MB
+15 clases · **[⬇️ Descargar B32](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B32.pdf)** · 172 páginas · 2,8 MB
 
 <!-- navegación: pie -->
 ---

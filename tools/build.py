@@ -106,7 +106,7 @@ COMPLETE_PDF = "programa-completo"
 
 def pdf_url(name):
     """Enlace que descarga el archivo; la vista de GitHub solo muestra unas pocas páginas."""
-    return f"{REPO}/raw/main/docs/pdf/{name}.pdf"
+    return f"{REPO}/releases/latest/download/{name}.pdf"
 
 
 def block_summary(block):

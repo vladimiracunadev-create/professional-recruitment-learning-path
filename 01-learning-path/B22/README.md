@@ -3,7 +3,7 @@
 **Etapa 5 · Contextos y derechos** · 14 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B22-C01](B22-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B22.pdf)
+[▶️ Empezar: B22-C01](B22-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B22.pdf)
 
 <!-- guía: inicio -->
 

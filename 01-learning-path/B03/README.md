@@ -3,7 +3,7 @@
 **Etapa 1 · Comprender el sistema** · 16 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B03-C01](B03-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B03.pdf)
+[▶️ Empezar: B03-C01](B03-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/B03.pdf)
 
 <!-- guía: inicio -->
 

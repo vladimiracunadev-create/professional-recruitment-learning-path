@@ -11,9 +11,9 @@ Las versiones de estudio y teleprompter personales deben conservarse localmente 
 
 | Documento publicado | Formato |
 |---|---|
-| [Manual y guías de salas y protocolo](../docs/guias/README.md) | Markdown y [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/espacios-manual.pdf) |
-| Todo el programa en un archivo | [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/programa-completo.pdf) |
-| [Atlas de espacios](../docs/atlas/README.md) | Markdown, SVG y [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/espacios-atlas.pdf) |
+| [Manual y guías de salas y protocolo](../docs/guias/README.md) | Markdown y [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/espacios-manual.pdf) |
+| Todo el programa en un archivo | [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/programa-completo.pdf) |
+| [Atlas de espacios](../docs/atlas/README.md) | Markdown, SVG y [descargar PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/releases/latest/download/espacios-atlas.pdf) |
 
 <!-- navegación: pie -->
 ---
