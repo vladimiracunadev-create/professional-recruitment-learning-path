@@ -1,0 +1,606 @@
+[
+ {
+  "id": "negociacion-01",
+  "titulo": "La oferta llega bajo el rango conversado",
+  "categoria": "negociacion",
+  "nivel": "intermedio",
+  "perfil": "profesional TI",
+  "sector": "privado",
+  "contexto": "Reunión de oferta en una empresa de software ficticia. La jefatura (asiento 2) está en el lado contiguo de una mesa pequeña, tú en el asiento 1. En la primera entrevista se habló de un rango más alto.",
+  "objetivo": "Señalar la diferencia con respeto, pedir su explicación y responder desde un piso y una alternativa que definiste antes.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 4,
+   "disposicion": "angular",
+   "asientos": 2,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.85
+   },
+   "ventanas": [
+    "arriba"
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     2
+    ],
+    "nota": "Jefatura que ofrece"
+   }
+  ],
+  "situacion": "Te entregan una hoja con una renta bruta menor que el piso de lo conversado y la jefatura agrega, sonriendo: «Es una muy buena oportunidad para crecer, ¿contamos contigo?».",
+  "decisiones": [
+   {
+    "texto": "Aceptar en el momento para no parecer difícil y negociar cuando ya estés dentro.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Después de aceptar tienes menos margen y no hay garantía de revisión. Aceptar puede ser legítimo si lo necesitas, pero conviene decidirlo y no hacerlo por apuro."
+   },
+   {
+    "texto": "Agradecer, recordar el rango conversado y preguntar qué cambió en la evaluación.",
+    "valoracion": "recomendable",
+    "explicacion": "Abre la conversación sin acusar. La respuesta puede revelar una banda, un nivel de cargo distinto o un margen que no estaba a la vista."
+   },
+   {
+    "texto": "Pedir la oferta completa por escrito y un plazo breve para responder.",
+    "valoracion": "recomendable",
+    "explicacion": "Permite comparar componentes y pensar sin presión. Es habitual y razonable; acuerda una fecha y cúmplela."
+   },
+   {
+    "texto": "Proponer de inmediato una cifra, apoyada en tu investigación y en las funciones del cargo.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede orientar la conversación si estás preparado. Sin datos ni piso claro, arriesgas pedir menos de lo posible o una cifra que no puedes sostener."
+   }
+  ],
+  "expresiones": [
+   "Gracias por la propuesta. En la primera conversación hablamos de otro rango; ¿qué cambió?",
+   "Con estas funciones esperaba una renta en torno a la cifra que conversamos.",
+   "¿Me la envían por escrito? Les contesto el viernes."
+  ],
+  "recomendable": [
+   "Llegar con piso, objetivo y alternativa pensados.",
+   "Preguntar por los componentes y las condiciones de revisión.",
+   "Hacer una pausa antes de contestar."
+  ],
+  "desaconsejable": [
+   "Inventar otra oferta para presionar.",
+   "Tomar la diferencia como una ofensa personal."
+  ],
+  "variaciones": "En algunas empresas las bandas son fijas y en otras se conversa caso a caso. También cambia quién puede decidir: pregunta si la persona con quien hablas aprueba cambios.",
+  "accesibilidad": "Si te cuesta procesar cifras habladas, pide verlas escritas y tomar notas; es una solicitud corriente en una negociación y no requiere justificación.",
+  "reflexion": [
+   "¿Cuál es tu piso y de dónde sale?",
+   "¿Qué harías si la respuesta es que no hay margen?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "claridad",
+   "escucha",
+   "aclaraciones",
+   "integridad"
+  ],
+  "fuentes": [
+   "b24a_pinkley1994",
+   "b18c_galinsky2001",
+   "b18c_ames2015"
+  ],
+  "clases": [
+   "B24-C08",
+   "B24-C11",
+   "B20-C12"
+  ]
+ },
+ {
+  "id": "negociacion-02",
+  "titulo": "Te dan hasta esta tarde para firmar",
+  "categoria": "negociacion",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Primera oferta como asistente administrativo en una importadora ficticia. Estás frente al escritorio (asiento 2) de la persona encargada de personas, con el contrato impreso.",
+  "objetivo": "Leer antes de firmar y pedir un plazo realista, sin rechazar la oferta ni quedar atrapado en la urgencia.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 3.5,
+   "disposicion": "escritorio",
+   "asientos": 2,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.8
+   }
+  },
+  "participantes": [
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     1
+    ],
+    "nota": "Encargada de personas"
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ],
+    "nota": "Eres tú"
+   }
+  ],
+  "situacion": "«Si no firmas antes de las seis, llamamos a la siguiente persona», dice. El contrato tiene un horario distinto al del aviso y una cláusula que no entiendes. Esperas además otra respuesta el lunes.",
+  "decisiones": [
+   {
+    "texto": "Señalar el horario distinto y la cláusula, preguntar por ellos y pedir hasta mañana para revisar.",
+    "valoracion": "recomendable",
+    "explicacion": "Se centra en razones concretas para pedir tiempo. Una empresa puede decir que no, y esa respuesta también te informa cómo trabaja."
+   },
+   {
+    "texto": "Firmar sin leer porque es tu primer trabajo y no quieres perderlo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Quedas obligado a condiciones que no conoces. Preguntar antes es mucho más fácil que cambiar un contrato firmado."
+   },
+   {
+    "texto": "Aceptar de palabra y pedir firmar el primer día.",
+    "valoracion": "aceptable",
+    "explicacion": "Gana tiempo, pero genera una expectativa que sería incómodo deshacer si llega la otra oferta, y las condiciones siguen sin aclararse."
+   },
+   {
+    "texto": "Decir que en ese plazo no puedes decidir y asumir que quizá la oferta se pierda.",
+    "valoracion": "aceptable",
+    "explicacion": "Es una decisión válida si las dudas son serias. Conviene tomarla sabiendo cuál es tu alternativa real y no confiando en que llamarán."
+   }
+  ],
+  "expresiones": [
+   "Me interesa. Antes de firmar quiero entender este horario, porque el aviso decía otro.",
+   "¿Puedo responderle mañana a las diez?",
+   "¿Qué significa exactamente esta cláusula?"
+  ],
+  "recomendable": [
+   "Leer el contrato completo y pedir copia.",
+   "Verificar dudas en un canal oficial o con alguien que sepa."
+  ],
+  "desaconsejable": [
+   "Mentir sobre una oferta que todavía no tienes.",
+   "Dejar la cláusula sin preguntar por vergüenza."
+  ],
+  "variaciones": "Los plazos para responder varían mucho. Una urgencia puede deberse a una necesidad real o a una forma de presionar; no se puede saber por el tono, así que fíjate en si responden tus preguntas.",
+  "accesibilidad": "Pide el contrato en digital si usas lector de pantalla o necesitas ampliarlo, y un lugar sin interrupciones para leerlo. Puedes solicitar que otra persona te ayude a revisarlo.",
+  "reflexion": [
+   "¿Qué cosas del contrato no aceptarías aunque necesites el trabajo?",
+   "¿A quién podrías consultar en pocas horas?"
+  ],
+  "rubrica": [
+   "aclaraciones",
+   "contexto",
+   "integridad",
+   "claridad"
+  ],
+  "fuentes": [
+   "b07m_lau2014",
+   "b07m_insead2011"
+  ],
+  "clases": [
+   "B07-C14",
+   "B21-C01",
+   "B24-C11"
+  ]
+ },
+ {
+  "id": "negociacion-03",
+  "titulo": "Turnos y cuidado: pedir un cambio sin victimizarte",
+  "categoria": "negociacion",
+  "nivel": "intermedio",
+  "perfil": "salud",
+  "sector": "privado",
+  "contexto": "Conversación en un centro médico ficticio. Eres técnico en enfermería con turnos rotativos (asiento 1); se sientan contigo tu jefatura (asiento 2) y una persona de gestión de personas (asiento 3) en una mesa redonda.",
+  "objetivo": "Pedir una modificación de turnos con una propuesta que cuide la cobertura, entregando solo la información personal necesaria.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 4,
+   "disposicion": "redonda",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     2
+    ],
+    "nota": "Jefatura de enfermería"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3
+    ],
+    "nota": "Gestión de personas"
+   }
+  ],
+  "situacion": "Desde el próximo mes no puedes hacer noches durante la semana por el cuidado de un familiar. La jefatura responde antes de que termines: «Si te lo doy a ti, todos van a pedir lo mismo».",
+  "decisiones": [
+   {
+    "texto": "Explicar en detalle el diagnóstico y la situación de tu familiar para que se entienda la urgencia.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede generar comprensión, pero entregas datos sensibles que quizá no hacen falta. Decide cuánto contar; casi siempre basta con la restricción y su duración."
+   },
+   {
+    "texto": "Presentar una propuesta de cobertura, con plazo de prueba y fecha para revisarla.",
+    "valoracion": "recomendable",
+    "explicacion": "Ofrece una forma de decir que sí con riesgo limitado y responde a la preocupación por la equidad con condiciones aplicables a otros."
+   },
+   {
+    "texto": "Advertir que si no aceptan presentarás licencias.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Una amenaza daña la relación y usar una licencia como moneda de cambio es contrario a su finalidad."
+   },
+   {
+    "texto": "Preguntar qué criterio se aplica a estas solicitudes y qué antecedentes necesitan para evaluarla.",
+    "valoracion": "recomendable",
+    "explicacion": "Pasa de una impresión a un procedimiento. Permite saber si existe un derecho o una norma interna que corresponda revisar."
+   }
+  ],
+  "expresiones": [
+   "No puedo hacer noches de lunes a viernes desde el 1; sí puedo cubrir fines de semana alternados.",
+   "Entiendo la preocupación. ¿Qué criterio podría valer para cualquiera en mi situación?",
+   "¿Lo probamos tres meses y lo revisamos?"
+  ],
+  "recomendable": [
+   "Llegar con alternativas escritas.",
+   "Averiguar antes si la ley o el reglamento interno reconocen algo para tu caso."
+  ],
+  "desaconsejable": [
+   "Comparar tu necesidad con la vida de tus compañeros.",
+   "Dar el acuerdo por hecho sin dejarlo escrito."
+  ],
+  "variaciones": "Los derechos asociados al cuidado dependen de las condiciones legales de cada situación y cambian en el tiempo. Verifica la norma vigente en un canal oficial antes de afirmar que te corresponde.",
+  "accesibilidad": "Puedes pedir que la reunión sea en un lugar privado y que te acompañe alguien de confianza, si la institución lo permite. Solicita el acuerdo por escrito en lenguaje claro.",
+  "reflexion": [
+   "¿Qué información necesita saber tu jefatura y cuál es solo tuya?",
+   "¿Qué alternativa tienes si la respuesta es no?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "claridad",
+   "escucha",
+   "desacuerdos",
+   "contexto"
+  ],
+  "fuentes": [
+   "b20a_dedreu2000",
+   "b20a_thompson2010"
+  ],
+  "clases": [
+   "B24-C04",
+   "B27-C04",
+   "B11-C08"
+  ]
+ },
+ {
+  "id": "negociacion-04",
+  "titulo": "Tu tarifa frente a dos socios que no coinciden",
+  "categoria": "negociacion",
+  "nivel": "avanzado",
+  "perfil": "consultoría",
+  "sector": "privado",
+  "contexto": "Cierre de una propuesta de consultoría en una mesa enfrentada. Tú (asiento 1) y tu socia (asiento 2) presentan a los dos dueños de una viña ficticia (asientos 3 y 4).",
+  "objetivo": "Descubrir qué valora cada contraparte antes de ceder precio, y ofrecer opciones que cambien alcance y no solo la tarifa.",
+  "espacio": {
+   "ancho": 6,
+   "largo": 4.5,
+   "disposicion": "enfrentadas",
+   "asientos": 4,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2
+    ],
+    "nota": "Tu socia"
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     3,
+     4
+    ],
+    "nota": "Dos dueños de la viña"
+   }
+  ],
+  "situacion": "Uno de los dueños dice que el precio es el doble de lo pensado; el otro, que lo importante es llegar antes de la vendimia. Se contradicen entre sí y el primero pide un 30 % de descuento.",
+  "decisiones": [
+   {
+    "texto": "Ofrecer el descuento para no perder el proyecto.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Rebajar sin pedir nada a cambio enseña que el precio era arbitrario y deja tu margen sin resolver la urgencia que planteó el otro dueño."
+   },
+   {
+    "texto": "Preguntar qué resultado necesitan antes de la vendimia y qué puede esperar.",
+    "valoracion": "recomendable",
+    "explicacion": "Hace que la contraparte ordene sus prioridades y descubre dónde hay intercambio posible entre alcance, plazo y precio."
+   },
+   {
+    "texto": "Presentar dos o tres alternativas equivalentes para ti, con distinto alcance, plazo y precio.",
+    "valoracion": "recomendable",
+    "explicacion": "Permite elegir sin discutir solo una cifra y muestra qué prefieren. Requiere haber calculado antes que todas te convienen por igual."
+   },
+   {
+    "texto": "Mantener el precio, explicar cómo se compone y dejar que lo conversen entre ellos.",
+    "valoracion": "aceptable",
+    "explicacion": "Es legítimo si tu piso está cerca de la oferta. Corres el riesgo de que se retiren, así que ten claro qué harás en ese caso."
+   }
+  ],
+  "expresiones": [
+   "Antes de hablar de precio: ¿qué tiene que estar funcionando para marzo?",
+   "Puedo bajar el monto si dejamos la capacitación para una segunda etapa.",
+   "Les dejo dos opciones; ambas nos acomodan, ustedes elijan según su prioridad."
+  ],
+  "recomendable": [
+   "Acordar con tu socia quién habla de precio.",
+   "Resumir lo acordado antes de levantarse."
+  ],
+  "desaconsejable": [
+   "Aprovechar el desacuerdo entre los dueños para enfrentarlos.",
+   "Prometer el plazo sin revisar tu capacidad."
+  ],
+  "variaciones": "El regateo directo es esperado en algunos rubros y regiones y mal visto en otros. En negocios familiares puede decidir alguien que no está en la mesa; pregúntalo.",
+  "accesibilidad": "Entrega las alternativas por escrito y con letra legible, y no dependas del color para distinguirlas. Si alguien escucha mejor de un lado, ofrece cambiar de asiento.",
+  "reflexion": [
+   "¿Qué podrías entregar que te cueste poco y valga mucho para ellos?",
+   "¿Cuándo conviene no cerrar?"
+  ],
+  "rubrica": [
+   "escucha",
+   "aclaraciones",
+   "claridad",
+   "preparacion",
+   "desacuerdos"
+  ],
+  "fuentes": [
+   "b18c_leonardelli2019",
+   "b24b_froman1970",
+   "b24b_mason2013"
+  ],
+  "clases": [
+   "B24-C15",
+   "B24-C10",
+   "B24-C17"
+  ]
+ },
+ {
+  "id": "negociacion-05",
+  "titulo": "Tu colega cede algo que no podían ceder",
+  "categoria": "negociacion",
+  "nivel": "profesional",
+  "perfil": "gestión comercial",
+  "sector": "privado",
+  "contexto": "Negociación de renovación entre una empresa de transporte ficticia y su principal cliente, tres contra tres. Coordinas tu equipo desde el asiento 2, al centro; a tu lado, en el asiento 3, está tu colega de operaciones.",
+  "objetivo": "Corregir una concesión no autorizada sin desautorizar a tu colega delante de la contraparte ni dar por cerrado lo que no puedes cumplir.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 5,
+   "disposicion": "enfrentadas",
+   "asientos": 6,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.05
+   },
+   "ventanas": [
+    "arriba"
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "asientos": [
+     1,
+     3
+    ],
+    "nota": "Finanzas y operaciones de tu equipo"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     2
+    ],
+    "nota": "Eres tú, coordinas"
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     4,
+     5,
+     6
+    ],
+    "nota": "Equipo del cliente"
+   }
+  ],
+  "situacion": "Tu colega dice: «Tranquilos, el servicio de fin de semana va incluido sin costo». No estaba acordado, no es rentable y la contraparte ya lo está anotando.",
+  "decisiones": [
+   {
+    "texto": "Intervenir enseguida: aclarar que ese punto está por evaluar y que responderán con condiciones.",
+    "valoracion": "recomendable",
+    "explicacion": "Corrige antes de que se instale como acuerdo. Formulado como precisión del equipo, no expone a tu colega."
+   },
+   {
+    "texto": "Pedir un receso breve, conversar fuera de la mesa y volver con una posición única.",
+    "valoracion": "recomendable",
+    "explicacion": "Permite entender por qué lo ofreció y qué alternativa hay. Al volver, hay que decir con claridad qué queda y qué no."
+   },
+   {
+    "texto": "Dejarlo pasar y resolverlo cuando se redacte el contrato.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La contraparte habrá contado con ello y retirarlo después parecerá mala fe. El costo de corregir crece con las horas."
+   },
+   {
+    "texto": "Decir en la mesa que tu colega no tiene atribuciones para ofrecer eso.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Resuelve el punto a costa de la persona y muestra un equipo dividido que la contraparte puede aprovechar."
+   }
+  ],
+  "expresiones": [
+   "Preciso un punto: el fin de semana lo tenemos que costear antes de comprometerlo.",
+   "¿Nos permiten diez minutos para revisarlo entre nosotros?",
+   "Podemos incluirlo si revisamos el volumen mínimo mensual."
+  ],
+  "recomendable": [
+   "Definir antes quién puede conceder y hasta dónde.",
+   "Pactar una señal o frase para pedir receso."
+  ],
+  "desaconsejable": [
+   "Hacer señas o tocar a tu colega para que calle.",
+   "Reprocharle en voz baja mientras la otra parte escucha."
+  ],
+  "variaciones": "En algunas culturas de negocio una oferta verbal se considera compromiso y en otras todo vale solo por escrito. Deja claro al inicio que los acuerdos se confirman en documento.",
+  "accesibilidad": "Un receso ayuda también a quien necesita descansar, moverse o revisar sus apoyos; ofrécelo como parte normal de la agenda y no solo en las crisis.",
+  "reflexion": [
+   "¿Qué falló en la preparación del equipo?",
+   "¿Cómo conversarías con tu colega después, sin humillar?"
+  ],
+  "rubrica": [
+   "turnos",
+   "claridad",
+   "integridad",
+   "desacuerdos",
+   "preparacion"
+  ],
+  "fuentes": [
+   "b24b_kwon2004",
+   "b20a_curhan2006",
+   "b24c_movius2008"
+  ],
+  "clases": [
+   "B24-C17",
+   "B24-C10",
+   "B27-C04"
+  ]
+ },
+ {
+  "id": "negociacion-06",
+  "titulo": "Cargo público: pedir más de lo que fijan las bases",
+  "categoria": "negociacion",
+  "nivel": "intermedio",
+  "perfil": "función pública",
+  "sector": "publico",
+  "contexto": "Última etapa para un cargo profesional en un servicio ficticio. Estás en el asiento 1; al otro lado de la mesa, quien lleva el proceso (asiento 2) y la jefatura del área (asiento 3). Las bases indican grado y renta.",
+  "objetivo": "Resolver dudas sobre la remuneración dentro de lo que las bases permiten, sin condicionar tu respuesta a algo que quizá no puede modificarse.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "rectangular",
+   "asientos": 3,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     2
+    ],
+    "nota": "Encargada del proceso"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     3
+    ],
+    "nota": "Jefatura del área"
+   }
+  ],
+  "situacion": "Te preguntan si aceptarías el cargo. En el sector privado ganas más y te dicen que «el grado es el que sale publicado». La jefatura agrega que quizá más adelante se pueda mejorar.",
+  "decisiones": [
+   {
+    "texto": "Aceptar contando con la mejora que mencionó la jefatura.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Un comentario verbal no compromete cambios de grado, que siguen reglas formales. Decide sobre lo que está publicado."
+   },
+   {
+    "texto": "Preguntar qué componentes integran la renta del cargo y en qué meses se pagan las asignaciones.",
+    "valoracion": "recomendable",
+    "explicacion": "Aclara cuánto recibirías realmente, porque el monto mensual puede variar a lo largo del año. Es una consulta legítima."
+   },
+   {
+    "texto": "Decir que necesitas revisar las cifras y responder dentro del plazo indicado.",
+    "valoracion": "aceptable",
+    "explicacion": "Da espacio para comparar con calma. Confirma el plazo y el canal, ya que en un concurso los tiempos pueden ser estrictos."
+   },
+   {
+    "texto": "Explicar que con esa renta no podrías aceptar y declinar con respeto.",
+    "valoracion": "aceptable",
+    "explicacion": "Es honesto y evita que el proceso avance sobre una base falsa. Antes de hacerlo, confirma el monto anual y no solo el mensual."
+   }
+  ],
+  "expresiones": [
+   "¿Me pueden detallar la renta bruta mensual y los meses con asignación?",
+   "¿Cuál es el plazo y el canal para responder?",
+   "Entiendo que el grado está fijado en las bases; lo evaluaré con esa información."
+  ],
+  "recomendable": [
+   "Leer las bases y la escala publicada antes de la entrevista.",
+   "Pedir que las respuestas queden en un canal formal."
+  ],
+  "desaconsejable": [
+   "Presionar a la comisión con ofertas del sector privado.",
+   "Pedir un arreglo informal fuera del concurso."
+  ],
+  "variaciones": "No todos los cargos públicos tienen la misma forma de fijar la renta: hay plantas, contratas, honorarios y regímenes especiales. Pregunta cuál aplica antes de comparar.",
+  "accesibilidad": "Si la información salarial está en tablas poco legibles, pide el desglose en texto. Puedes consultar por escrito si te resulta más accesible que preguntar en la sala.",
+  "reflexion": [
+   "¿Cuánto es tu costo real de cambiarte?",
+   "¿Qué valoras del cargo además de la renta y cuánto pesa?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "aclaraciones",
+   "integridad",
+   "contexto"
+  ],
+  "fuentes": [
+   "B18d_dipres_remu",
+   "B18d_dl249"
+  ],
+  "clases": [
+   "B18-C15",
+   "B18-C03",
+   "B24-C06"
+  ]
+ }
+]

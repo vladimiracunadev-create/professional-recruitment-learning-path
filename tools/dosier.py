@@ -22,7 +22,7 @@ REPORTS = {
     "01-postulacion-y-admisibilidad": ("Postulación y admisibilidad", "Qué envié|Requisitos excluyentes|Documentos que puedo tener que acreditar"),
     "02-pruebas-en-linea": ("Pruebas en línea", "Qué pruebas anuncia el aviso|Cómo me preparo|Resultado y aprendizajes"),
     "03-filtro-curricular": ("Filtro curricular", "Criterios publicados|Cómo se ve mi currículum|Dudas que puede generar"),
-    "04-entrevista-comision": ("Entrevista con la comisión", "Presentación de entrada|Preguntas probables|Relatos con evidencia|Brechas y cómo explicarlas|Preguntas que haré"),
+    "04-entrevista-comision": ("Entrevista con la comisión", "Presentación de entrada|Sala, comisión y protocolo|Preguntas probables|Relatos con evidencia|Brechas y cómo explicarlas|Preguntas que haré"),
     "05-prueba-tecnica": ("Prueba técnica", "Temas del aviso|Ejercicios|Cómo explicar mi razonamiento"),
     "06-evaluacion-psicolaboral": ("Evaluación psicolaboral", "Qué esperar|Mis derechos|Cómo prepararme sin fingir"),
     "07-cierre-y-condiciones": ("Cierre y condiciones", "Renta y calidad contractual|Resultados posibles|Seguimiento"),

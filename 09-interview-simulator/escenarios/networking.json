@@ -1,0 +1,640 @@
+[
+ {
+  "id": "networking-01",
+  "titulo": "Un grupo ya conversa y quieres sumarte",
+  "categoria": "networking",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Encuentro de una comunidad ficticia de analistas. Llegas sin conocer a nadie y, de pie junto al café, cuatro personas conversan formando una ronda que todavía deja un hueco.",
+  "objetivo": "Entrar a una conversación sin interrumpir y aportar algo breve.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 5,
+   "disposicion": "circulo",
+   "asientos": 5,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "nota": "De pie, en ronda."
+   },
+   {
+    "rol": "postulante",
+    "de_pie": [
+     [
+      2.5,
+      4.0
+     ]
+    ],
+    "nota": "Tú, junto al hueco de la ronda."
+   }
+  ],
+  "situacion": "El lugar 1 del dibujo es el hueco. Te acercas, nadie deja de hablar y una persona te mira un segundo. Dudas entre quedarte, presentarte encima de la frase de otro o seguir de largo.",
+  "decisiones": [
+   {
+    "texto": "Te presentas de inmediato y cuentas que estás buscando trabajo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Pide algo antes de que exista conversación y obliga al grupo a cambiar de tema. Tu búsqueda cabe más adelante, cuando alguien pregunte en qué estás."
+   },
+   {
+    "texto": "Buscas a alguien que también esté solo y empiezas ahí.",
+    "valoracion": "aceptable",
+    "explicacion": "Suele ser la entrada más fácil y es igual de legítima. No necesitas conquistar el grupo más grande para que el encuentro te sirva."
+   },
+   {
+    "texto": "Te acercas al hueco, escuchas y esperas una pausa para presentarte en una frase.",
+    "valoracion": "recomendable",
+    "explicacion": "Permite entender de qué hablan y no corta a nadie. La mirada de una persona suele bastar para entrar; si el grupo se abre, ocupas el lugar."
+   },
+   {
+    "texto": "Preguntas si puedes sumarte.",
+    "valoracion": "aceptable",
+    "explicacion": "Es directo y casi siempre bien recibido. Interrumpe un instante, y en una conversación privada la respuesta puede ser que necesitan un momento: acéptalo sin tomarlo como rechazo."
+   }
+  ],
+  "expresiones": [
+   "¿Puedo sumarme? Los escuchaba hablar de calidad de datos.",
+   "Hola, soy nuevo en estos encuentros. ¿Ustedes venían de antes?",
+   "Los dejo seguir; fue un gusto."
+  ],
+  "recomendable": [
+   "Escuchar el tema antes de opinar.",
+   "Decir tu nombre y una línea sobre lo que haces o estudias."
+  ],
+  "desaconsejable": [
+   "Meterte entre dos personas que hablan de frente.",
+   "Repartir tu currículum a toda la ronda."
+  ],
+  "variaciones": "En algunas comunidades se presenta a quien llega de inmediato; en otras nadie lo hace y se espera iniciativa. La distancia cómoda entre personas también cambia.",
+  "accesibilidad": "Estar de pie en una sala ruidosa excluye a muchas personas. Es válido proponer sentarse o moverse a un lugar tranquilo, y una ronda con espacio permite que entre una silla de ruedas.",
+  "reflexion": [
+   "¿Qué frase de entrada te resulta propia y no forzada?",
+   "Cuando estás en la ronda, ¿cómo haces sitio a quien llega?"
+  ],
+  "rubrica": [
+   "turnos",
+   "escucha",
+   "contexto",
+   "espacio"
+  ],
+  "fuentes": [
+   "esc1_ingram2007",
+   "esc1_boothby2018"
+  ],
+  "clases": [
+   "B11-C20",
+   "B10-C15",
+   "B07-C05"
+  ]
+ },
+ {
+  "id": "networking-02",
+  "titulo": "En la feria laboral pides orientación",
+  "categoria": "networking",
+  "nivel": "inicial",
+  "perfil": "oficios",
+  "sector": "mixto",
+  "contexto": "Feria laboral comunal ficticia con tres puestos. Terminaste un curso de soldadura y haces fila para hablar con la representante de una maestranza; detrás de ti esperan más personas.",
+  "objetivo": "Usar un minuto de conversación para presentarte, preguntar algo útil y acordar un paso siguiente.",
+  "espacio": {
+   "ancho": 9,
+   "largo": 6,
+   "disposicion": "feria",
+   "asientos": 9,
+   "mesas": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   }
+  },
+  "participantes": [
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     1
+    ],
+    "nota": "Representante de la maestranza."
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3,
+     5,
+     6,
+     8,
+     9
+    ]
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     4,
+     7
+    ]
+   }
+  ],
+  "situacion": "Cuando llega tu turno te dice «cuéntame» mientras ordena folletos. Tienes muchas dudas, no tienes experiencia formal y la fila presiona.",
+  "decisiones": [
+   {
+    "texto": "Dices qué estudiaste, qué sabes hacer y preguntas qué piden para empezar.",
+    "valoracion": "recomendable",
+    "explicacion": "Da información concreta en poco tiempo y obtiene un criterio que puedes usar en cualquier postulación. Anota la respuesta al salir de la fila."
+   },
+   {
+    "texto": "Entregas tu currículum, preguntas por dónde postular y dejas paso.",
+    "valoracion": "aceptable",
+    "explicacion": "Es eficiente y correcto si hay mucha gente. Obtienes menos orientación; puedes volver cuando baje la fila."
+   },
+   {
+    "texto": "Relatas toda tu historia para que se acuerde de ti.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Consume el tiempo de otras personas y suele diluir lo importante. Que te recuerden depende más de una pregunta precisa que de la duración."
+   },
+   {
+    "texto": "Pides que te asegure una entrevista porque necesitas el trabajo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Probablemente no puede prometerlo y la presión cierra la conversación. Preguntar por el proceso y sus plazos sí es posible."
+   }
+  ],
+  "expresiones": [
+   "Terminé un curso de soldadura al arco y busco mi primera práctica. ¿Qué miran ustedes?",
+   "¿La postulación es por la página o le dejo el currículum?",
+   "Gracias, voy a postular esta semana."
+  ],
+  "recomendable": [
+   "Llevar copias del currículum y una pregunta preparada.",
+   "Confirmar el canal oficial antes de entregar datos adicionales."
+  ],
+  "desaconsejable": [
+   "Entregar fotocopia del carnet a un puesto sin saber para qué se usa.",
+   "Saltarte la fila porque conoces a alguien."
+  ],
+  "variaciones": "En ferias de universidades se conversa más largo; en ferias municipales muy concurridas basta un intercambio corto. Algunas empresas solo reciben postulaciones en línea.",
+  "accesibilidad": "Las filas de pie y el ruido son barreras: pide atención preferente, un asiento o intercambiar por escrito. Los puestos deberían ser alcanzables también desde una silla de ruedas.",
+  "reflexion": [
+   "¿Cuál es tu presentación de veinte segundos?",
+   "¿Qué pregunta te daría información que no está en el folleto?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "claridad",
+   "pertinencia",
+   "turnos"
+  ],
+  "fuentes": [
+   "wanberg2000",
+   "vanhoye2009"
+  ],
+  "clases": [
+   "B07-C06",
+   "B08-C15",
+   "B11-C20"
+  ]
+ },
+ {
+  "id": "networking-03",
+  "titulo": "Quieres salir de una charla que no termina",
+  "categoria": "networking",
+  "nivel": "intermedio",
+  "perfil": "comercio",
+  "sector": "privado",
+  "contexto": "Cóctel de una cámara de comercio ficticia, con mesas altas. Llevas veinte minutos con una persona amable que habla sin pausa, y al otro lado está quien viniste a conocer, a punto de irse.",
+  "objetivo": "Cerrar una conversación con respeto y claridad, sin excusas falsas ni desaparecer.",
+  "espacio": {
+   "ancho": 8,
+   "largo": 6,
+   "disposicion": "cafeteria",
+   "asientos": 8,
+   "mesas": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.92
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2
+    ],
+    "nota": "Habla sin pausa."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "rol": "autoridad",
+    "asientos": [
+     7
+    ],
+    "nota": "Dirigente de la cámara, a quien quieres saludar."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     8
+    ]
+   }
+  ],
+  "situacion": "Cada vez que intentas despedirte empieza otra anécdota. Ves que la dirigente toma su abrigo en otra mesa y te quedan un par de minutos.",
+  "decisiones": [
+   {
+    "texto": "Miras el teléfono y respondes con monosílabos esperando que lo note.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Es una señal ambigua que puede no entender y que sí puede ofender. Además la otra persona se está yendo mientras tanto."
+   },
+   {
+    "texto": "Aprovechas el final de una frase, agradeces, dices que quieres saludar a alguien antes de que se vaya y te despides.",
+    "valoracion": "recomendable",
+    "explicacion": "Es honesto y no desprecia lo conversado. Si quieres seguir el contacto, propón un canal; si no, un buen deseo es suficiente."
+   },
+   {
+    "texto": "Invitas a la persona a acompañarte y haces las presentaciones.",
+    "valoracion": "aceptable",
+    "explicacion": "La incluye y puede interesarle. Compartes el poco tiempo disponible, así que conviene solo si el tema le toca y no alarga la despedida de la otra."
+   },
+   {
+    "texto": "Dices que vas al baño y no vuelves.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Resuelve el momento, pero se nota cuando te ven conversando a dos metros. Una frase verdadera es tan corta como la excusa."
+   }
+  ],
+  "expresiones": [
+   "Me gustó oír sobre su local. Voy a saludar a alguien antes de que se vaya; que esté muy bien.",
+   "¿Me acompaña? Quiero presentarme con la presidenta.",
+   "Le interrumpo para despedirme."
+  ],
+  "recomendable": [
+   "Nombrar algo concreto de la conversación al cerrar.",
+   "Decir el motivo real en términos sencillos."
+  ],
+  "desaconsejable": [
+   "Prometer que volverás si no piensas hacerlo.",
+   "Retirarte mientras la persona está contando algo delicado."
+  ],
+  "variaciones": "Las despedidas son más largas en unos lugares que en otros, y ante personas mayores puede esperarse más ceremonia. Una interrupción cortés suele aceptarse en recepciones, donde circular es lo esperado.",
+  "accesibilidad": "Desplazarse entre mesas altas con bastón o silla de ruedas toma tiempo; pedir a quien organiza que haga el puente es una opción tan válida como ir.",
+  "reflexion": [
+   "¿Cómo te gustaría que alguien cerrara una conversación contigo?",
+   "¿Qué señal tuya indica que ya quieres irte?"
+  ],
+  "rubrica": [
+   "turnos",
+   "claridad",
+   "contexto",
+   "integridad"
+  ],
+  "fuentes": [
+   "esc1_mastroianni2021",
+   "esc1_boothby2018"
+  ],
+  "clases": [
+   "B11-C20",
+   "B10-C18",
+   "B11-C07"
+  ]
+ },
+ {
+  "id": "networking-04",
+  "titulo": "Te piden el número de otra persona",
+  "categoria": "networking",
+  "nivel": "avanzado",
+  "perfil": "gestión de datos",
+  "sector": "privado",
+  "contexto": "En un coworking ficticio, durante un encuentro de ocho personas del área de datos, alguien que conociste hace una hora sabe que trabajaste con una reclutadora a quien le interesa llegar.",
+  "objetivo": "Ayudar a conectar sin entregar datos de terceros ni comprometer a nadie sin su acuerdo.",
+  "espacio": {
+   "ancho": 8,
+   "largo": 6,
+   "disposicion": "coworking",
+   "asientos": 8,
+   "mesas": 2,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.92
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2
+    ],
+    "nota": "Pide el contacto."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "situacion": "Abre su teléfono: «dame su número, le digo que voy de tu parte». Ayer también preguntó a otros del grupo por contactos, y tú apenas sabes cómo trabaja.",
+  "decisiones": [
+   {
+    "texto": "Sugieres que le escriba por el canal profesional público que ella usa, sin invocar tu nombre.",
+    "valoracion": "recomendable",
+    "explicacion": "Facilita el contacto sin entregar datos privados ni avalar un trabajo que no conoces. Es una buena opción cuando el vínculo es reciente."
+   },
+   {
+    "texto": "Le das el número porque en el área todo se sabe.",
+    "valoracion": "desaconsejable",
+    "explicacion": "El número no es tuyo para repartirlo y ella no autorizó ese uso. Si el contacto sale mal, tu nombre queda asociado."
+   },
+   {
+    "texto": "Dices que prefieres no hacer presentaciones todavía.",
+    "valoracion": "aceptable",
+    "explicacion": "Es un límite legítimo y claro. Cierra una ayuda posible, así que puedes acompañarlo con otra: una comunidad, una oferta o un consejo."
+   },
+   {
+    "texto": "Ofreces preguntarle primero a la reclutadora y, si acepta, hacer la presentación.",
+    "valoracion": "recomendable",
+    "explicacion": "Respeta la decisión de la persona ausente y protege tu relación con ella. Cumple luego, o avisa que no hubo respuesta."
+   }
+  ],
+  "expresiones": [
+   "No comparto números sin permiso, pero le pregunto si quiere que los presente.",
+   "Ella publica sus búsquedas en su perfil profesional; escríbele por ahí.",
+   "Todavía no conozco tu trabajo; cuéntame y vemos cómo te ayudo."
+  ],
+  "recomendable": [
+   "Pedir permiso antes de dar cualquier dato personal.",
+   "Decir con exactitud qué ofreces: avisar, presentar o recomendar."
+  ],
+  "desaconsejable": [
+   "Prometer una recomendación que no piensas dar.",
+   "Reenviar la conversación o el currículum a terceros sin consentimiento."
+  ],
+  "variaciones": "Hay redes donde compartir contactos es muy habitual y otras donde se pide siempre una presentación previa. La normativa de datos personales aplicable cambia según el país.",
+  "accesibilidad": "Quien no puede escribir o leer rápido en el momento puede pedir que le manden la solicitud por mensaje y responder después, sin la presión del teléfono abierto.",
+  "reflexion": [
+   "¿Qué diferencia hay entre presentar y recomendar?",
+   "¿A quién de tu red le preguntarías antes de dar su contacto?"
+  ],
+  "rubrica": [
+   "integridad",
+   "claridad",
+   "contexto",
+   "evidencias"
+  ],
+  "fuentes": [
+   "ley19628",
+   "granovetter1973",
+   "rajkumar2022"
+  ],
+  "clases": [
+   "B07-C05",
+   "B11-C20",
+   "B22-C02"
+  ]
+ },
+ {
+  "id": "networking-05",
+  "titulo": "Tu pregunta al final de la charla",
+  "categoria": "networking",
+  "nivel": "profesional",
+  "perfil": "docencia",
+  "sector": "mixto",
+  "contexto": "Seminario ficticio sobre formación técnica, en un auditorio. La expositora abre una ronda breve de preguntas ante unas quince personas, entre ellas posibles empleadores de tu rubro.",
+  "objetivo": "Preguntar en público de forma breve y útil para la sala, sin convertir el turno en autopromoción.",
+  "espacio": {
+   "ancho": 9,
+   "largo": 9,
+   "disposicion": "auditorio",
+   "asientos": 15,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      1.2,
+      1.2
+     ]
+    ]
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     1
+    ],
+    "nota": "Expositora."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     9
+    ],
+    "nota": "Tú."
+   }
+  ],
+  "situacion": "Quien habló antes se extendió cinco minutos sobre su propio proyecto. Queda tiempo para una intervención, levantas la mano y la moderación pide «muy corto».",
+  "decisiones": [
+   {
+    "texto": "Dices tu nombre y haces una sola pregunta ligada a algo que ella expuso.",
+    "valoracion": "recomendable",
+    "explicacion": "Respeta el tiempo, aporta a la sala y muestra que escuchaste. Después puedes acercarte a conversar lo personal."
+   },
+   {
+    "texto": "Cedes tu turno y la abordas al terminar.",
+    "valoracion": "aceptable",
+    "explicacion": "Es una buena alternativa si tu duda es muy particular o si hablar en público te cuesta demasiado hoy. Puede que ella deba irse, así que no cuentes con la conversación."
+   },
+   {
+    "texto": "Explicas tu trayectoria antes de preguntar para que te conozcan.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La sala percibe un anuncio y se acaba el tiempo de la respuesta. Una línea de contexto es útil solo si la pregunta no se entiende sin ella."
+   },
+   {
+    "texto": "Haces tu pregunta dando un ejemplo de tu aula en dos frases.",
+    "valoracion": "aceptable",
+    "explicacion": "El ejemplo concreto puede enriquecer la respuesta. Cuida el reloj y no expongas a estudiantes de forma identificable."
+   }
+  ],
+  "expresiones": [
+   "Soy docente de liceo técnico. ¿Cómo evaluaron que la práctica mejorara?",
+   "Mi duda es larga; ¿puedo planteársela al terminar?",
+   "Gracias, con eso me queda claro."
+  ],
+  "recomendable": [
+   "Escribir la pregunta antes de levantar la mano.",
+   "Usar el micrófono cuando lo ofrezcan, para que toda la sala oiga."
+  ],
+  "desaconsejable": [
+   "Encadenar tres preguntas en un turno.",
+   "Usar la pregunta para desacreditar a la expositora."
+  ],
+  "variaciones": "En algunos eventos las preguntas se envían por escrito o a través de la moderación; en otros se valora el debate abierto. El tratamiento hacia quien expone cambia según la formalidad.",
+  "accesibilidad": "Micrófono, bucle auditivo o subtitulado, además de poder preguntar por escrito, permiten participar a más personas. No des por hecho que quien no se pone de pie no quiere hablar.",
+  "reflexion": [
+   "¿Qué hace que una pregunta sirva a la sala y no solo a quien la formula?",
+   "¿Cómo moderarías la intervención de cinco minutos?"
+  ],
+  "rubrica": [
+   "pertinencia",
+   "claridad",
+   "turnos",
+   "escucha",
+   "inclusion"
+  ],
+  "fuentes": [
+   "stivers2009",
+   "w3c_presentaciones"
+  ],
+  "clases": [
+   "B11-C20",
+   "B10-C05",
+   "B10-C19"
+  ]
+ },
+ {
+  "id": "networking-06",
+  "titulo": "Debes presentar a alguien y olvidaste su nombre",
+  "categoria": "networking",
+  "nivel": "intermedio",
+  "perfil": "consultoría",
+  "sector": "privado",
+  "contexto": "Recepción de un encuentro de un gremio ficticio. Conversas con una persona que conociste en un proyecto cuando se acerca tu jefatura y espera que hagas las presentaciones.",
+  "objetivo": "Presentar con naturalidad y reparar un olvido sin incomodar.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 5,
+   "disposicion": "libre",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú, de pie."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2
+    ],
+    "nota": "Cuyo nombre olvidaste."
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     3
+    ]
+   }
+  ],
+  "situacion": "Recuerdas el proyecto, la ciudad y hasta su café preferido, pero no el nombre. Ambos te miran. Tienes unos segundos para decidir qué decir.",
+  "decisiones": [
+   {
+    "texto": "Dices un nombre que te parece probable.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Si fallas, el error es más visible que el olvido y puede confundir a tu jefatura, que quizá lo use después."
+   },
+   {
+    "texto": "Te quedas hablando del proyecto sin presentarlos.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Deja a ambos sin saber cómo dirigirse al otro y alarga la incomodidad que querías evitar."
+   },
+   {
+    "texto": "Reconoces con sencillez que se te fue el nombre y lo pides, destacando algo del proyecto.",
+    "valoracion": "recomendable",
+    "explicacion": "Es honesto y el detalle recordado demuestra que la persona te importó. Una disculpa corta basta y se sigue con las presentaciones."
+   },
+   {
+    "texto": "Presentas primero a tu jefatura para que la otra persona responda con su nombre.",
+    "valoracion": "aceptable",
+    "explicacion": "Funciona a menudo y evita el apuro. Si no dice su nombre, tendrás que preguntarlo igual; no sigas fingiendo."
+   }
+  ],
+  "expresiones": [
+   "Perdón, se me escapó tu nombre; me acuerdo perfecto del proyecto en el puerto.",
+   "Te presento a mi jefa; ella lleva el área de procesos.",
+   "Trabajamos juntos el año pasado. ¿Se presentan?"
+  ],
+  "recomendable": [
+   "Añadir a cada presentación un dato que abra conversación.",
+   "Preguntar cómo prefiere que la llamen y usarlo."
+  ],
+  "desaconsejable": [
+   "Culpar a tu memoria durante largo rato.",
+   "Dar datos personales de alguien como tema de conversación."
+  ],
+  "variaciones": "El orden de las presentaciones y el uso de nombre, apellido, título o pronombre varían según cultura, edad y formalidad. En eventos con credenciales, leerla sin disimulo es perfectamente aceptable.",
+  "accesibilidad": "Olvidar nombres es frecuente y puede serlo más con ciertas condiciones. Las credenciales con letra grande y las presentaciones dichas en voz clara ayudan también a quien no ve u oye bien.",
+  "reflexion": [
+   "¿Qué haces para retener un nombre cuando lo oyes?",
+   "¿Cómo reaccionas cuando olvidan el tuyo?"
+  ],
+  "rubrica": [
+   "claridad",
+   "integridad",
+   "contexto",
+   "escucha"
+  ],
+  "fuentes": [
+   "esc1_boothby2018"
+  ],
+  "clases": [
+   "B10-C18",
+   "B11-C21",
+   "B11-C20"
+  ]
+ }
+]

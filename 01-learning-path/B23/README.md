@@ -1,12 +1,12 @@
 # B23 — Inclusión y trayectorias diversas
 
-**Etapa 5 · Contextos y derechos** · 4 clases, de lo básico a lo avanzado.
+**Etapa 5 · Contextos y derechos** · 5 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
-Decir que un proceso es "para todas las personas" no cuesta nada. Cuesta más calcular cuántas personas con discapacidad debe tener contratadas una empresa, quitar de un aviso una edad escondida en "nativo digital", evitar que un sistema de agenda exponga un nombre que alguien no usa o descubrir que el turno ofrecido a una persona de 16 años no está permitido. Este bloque trabaja cuatro situaciones concretas en que una trayectoria distinta de la que el proceso imaginó choca con su diseño.
+Decir que un proceso es "para todas las personas" no cuesta nada. Cuesta más calcular cuántas personas con discapacidad debe tener contratadas una empresa, quitar de un aviso una edad escondida en "nativo digital", evitar que un sistema de agenda exponga un nombre que alguien no usa o descubrir que el turno ofrecido a una persona de 16 años no está permitido. Este bloque trabaja cinco situaciones concretas en que una trayectoria o una forma de participar distinta de la que el proceso imaginó choca con su diseño.
 
 Se dirige sobre todo a quien selecciona o dirige, porque la mayoría de las correcciones están en formularios, pautas, avisos y calendarios que esa persona controla. También a quien postula, y a su familia en el caso de adolescentes, para saber qué puede esperar, qué puede preguntar y qué decide contar o reservarse. Al terminar, deberías dejar de pensar la inclusión como una buena intención o como un grupo al que "se ayuda", y pasar a revisar exigencias, evidencia, exposición de datos y condiciones legales, caso por caso y sin atribuirle a una persona lo que se supone de un colectivo.
 
@@ -14,9 +14,9 @@ Llegas desde [B22](../B22/README.md), que entregó el marco antidiscriminación 
 
 ## Mapa del bloque
 
-![Diagrama radial. En el centro, el proceso de selección con sus cuatro preguntas: qué exige el cargo, qué dato aparece, quién lo ve y qué norma aplica. Alrededor, cuatro situaciones: C01 cuota de inclusión, una obligación positiva con número y plazos; C02 edad, convertir supuestos en evidencia; C03 identidad de género, orientación sexual y pueblos originarios, evitar exposición no consentida; C04 adolescentes, protecciones que condicionan si se puede contratar](img/mapa.svg)
+![Diagrama radial. En el centro, el proceso de selección con sus cuatro preguntas: qué exige el cargo, qué dato aparece, quién lo ve y qué norma aplica. Alrededor, cinco situaciones: C01 cuota de inclusión, una obligación positiva con número y plazos; C02 edad, convertir supuestos en evidencia; C03 identidad de género, orientación sexual y pueblos originarios, evitar exposición no consentida; C04 adolescentes, protecciones que condicionan si se puede contratar; C05 neurodiversidad y cultura al reunirse, admitir varias formas de participar](img/mapa.svg)
 
-**Cómo leer la figura.** El centro es lo común: un mismo proceso que se revisa con las mismas preguntas. Cada brazo es una situación con su propia lógica (obligar, desmontar supuestos, proteger información, proteger a la persona), y no se reemplazan entre sí. Una misma persona puede estar en varias a la vez o en ninguna, por eso los brazos no son categorías para clasificar gente.
+**Cómo leer la figura.** El centro es lo común: un mismo proceso que se revisa con las mismas preguntas. Cada brazo es una situación con su propia lógica (obligar, desmontar supuestos, proteger información, proteger a la persona, admitir formas distintas de participar), y no se reemplazan entre sí. Una misma persona puede estar en varias a la vez o en ninguna, por eso los brazos no son categorías para clasificar gente.
 
 ## Qué sabrás hacer al terminar
 
@@ -26,6 +26,7 @@ Llegas desde [B22](../B22/README.md), que entregó el marco antidiscriminación 
 - Recorrer un proceso marcando dónde un dato sobre la persona se expone sin que ella lo decida, y corregirlo.
 - Verificar edad, autorización, tareas, lugar y jornada antes de ofrecer un puesto a un adolescente.
 - Reconocer cuándo detener un ingreso o pedir asesoría.
+- Separar una conducta de sus lecturas posibles y aclararla sin pedir diagnóstico ni origen.
 
 ## Ideas que atraviesan el bloque
 
@@ -42,6 +43,8 @@ Llegas desde [B22](../B22/README.md), que entregó el marco antidiscriminación 
 **Tramo 1. Obligaciones y supuestos en el diseño (C01 y C02).** Qué debe hacer la organización y qué atajos debe abandonar. Pregunta de control: ¿puedes justificar cada requisito de un aviso con una tarea del cargo?
 
 **Tramo 2. Información y protección de la persona (C03 y C04).** Qué circula sobre alguien y qué condiciones deben existir antes del primer día. Pregunta de control: ¿quién verá cada dato y quién comprobó que el puesto puede ofrecerse?
+
+**Tramo 3. Reunirse entre personas distintas (C05).** Cómo evitar que un estilo se lea como falta de interés o de capacidad. Pregunta de control: ¿qué otra explicación tiene lo que viste?
 
 ## Clase por clase
 
@@ -61,9 +64,13 @@ Son tres asuntos distintos, con normas e historias propias; los une un problema 
 
 Con menos de 18 años no basta con que ambas partes quieran. Se revisan en orden tres puertas: edad (cuatro tramos), tarea y lugar (trabajo peligroso o prohibido, según el reglamento) y condiciones (autorización, escolaridad, jornada, riesgos y registro). Si una no abre, las otras no la compensan. La oferta ficticia de un minimarket para alguien de 16 años, con caja, reparto, carga y turnos largos, se cae en varios puntos y se rediseña. La clase trata aparte la práctica profesional y propone una entrevista adecuada a la edad. Terminas con una lista de verificación y sabiendo a quién consultar antes de empezar.
 
+### [B23-C05 · Neurodiversidad y diferencias culturales al reunirse](B23-C05.md)
+
+Una pausa larga, una mirada baja o una interrupción admiten varias explicaciones. La clase muestra que el malentendido puede ser mutuo, revisa con sus límites la investigación sobre la doble empatía, las primeras impresiones y la distancia interpersonal, y convierte reglas implícitas en acuerdos que admiten más de una forma de participar. Practicas la pregunta que aclara una lectura, cómo reparar un malentendido y cómo quitar de una pauta lo que es estilo y no exigencia del cargo, sin pedir diagnósticos ni usar un país como guion.
+
 ## Cómo estudiarlo
 
-Las cuatro clases son bastante independientes: puedes empezar por la que se parezca a tu próxima decisión. Si no has leído B22-C01 y B22-C02, hazlo antes de C02 y C03. En C01 y C04 resuelve los ejercicios de cálculo y clasificación a mano antes de abrir las soluciones, porque ahí se descubren las intuiciones equivocadas. Como entregable integrador, diseña el proceso de una organización inventada de unas 150 personas: cálculo de cuota, un aviso sin supuestos de edad, un mapa de exposición de datos y la revisión de un puesto de verano.
+Las cinco clases son bastante independientes: puedes empezar por la que se parezca a tu próxima decisión. Si no has leído B22-C01 y B22-C02, hazlo antes de C02 y C03. En C01 y C04 resuelve los ejercicios de cálculo y clasificación a mano antes de abrir las soluciones, porque ahí se descubren las intuiciones equivocadas. Como entregable integrador, diseña el proceso de una organización inventada de unas 150 personas: cálculo de cuota, un aviso sin supuestos de edad, un mapa de exposición de datos y la revisión de un puesto de verano.
 
 ## Límites
 
@@ -81,6 +88,7 @@ El bloque no agota la inclusión: no trata en particular migración, género, re
 | [B23-C02](B23-C02.md) | Edad en la selección, de jóvenes a mayores |
 | [B23-C03](B23-C03.md) | Identidad de género, orientación sexual y pueblos originarios |
 | [B23-C04](B23-C04.md) | Adolescentes y primer ingreso protegido |
+| [B23-C05](B23-C05.md) | Neurodiversidad y diferencias culturales al reunirse |
 
 ## Fuentes del bloque
 

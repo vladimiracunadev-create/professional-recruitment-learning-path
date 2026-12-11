@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Circuito de una reunión: decidir si convocar, convocatoria, agenda, reunión, acta y seguimiento que vuelve a la agenda</title>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Un circuito que se cierra: lo no cumplido vuelve a la agenda</text>
+<path d="M110 70L200 130L110 190L20 130Z" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="110" y="126" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Hace falta</text>
+<text x="110" y="146" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">reunirse?</text>
+<path d="M110 192V250" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="124" y="224" font-size="13" fill="#0f172a">no</text>
+<rect x="20" y="254" width="180" height="66" rx="8" fill="#f1f5f9" stroke="#334155"/>
+<text x="110" y="282" font-size="13" text-anchor="middle" fill="#0f172a">Mensaje, llamada</text>
+<text x="110" y="304" font-size="13" text-anchor="middle" fill="#0f172a">o documento</text>
+<path d="M202 130H274" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="236" y="120" font-size="13" text-anchor="middle" fill="#0f172a">sí</text>
+<rect x="278" y="92" width="210" height="82" rx="40" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="383" y="126" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Convocatoria</text>
+<text x="383" y="150" font-size="13" text-anchor="middle" fill="#0f172a">fin, papeles, apoyos</text>
+<rect x="640" y="92" width="210" height="82" rx="40" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="745" y="126" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Agenda</text>
+<text x="745" y="150" font-size="13" text-anchor="middle" fill="#0f172a">preguntas y tiempos</text>
+<rect x="640" y="288" width="210" height="82" rx="40" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="745" y="322" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Reunión</text>
+<text x="745" y="346" font-size="13" text-anchor="middle" fill="#0f172a">se conduce (C12)</text>
+<rect x="450" y="398" width="210" height="82" rx="40" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="555" y="432" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Acta breve</text>
+<text x="555" y="456" font-size="13" text-anchor="middle" fill="#0f172a">qué, quién, cuándo</text>
+<rect x="278" y="288" width="210" height="82" rx="40" fill="#fce7f3" stroke="#9d174d" stroke-width="2"/>
+<text x="383" y="322" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Seguimiento</text>
+<text x="383" y="346" font-size="13" text-anchor="middle" fill="#0f172a">cumplido o reprogramado</text>
+<path d="M490 133H636" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M745 176V284" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M745 372C745 420 720 440 664 440" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M448 440C400 440 383 420 383 374" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M383 286V178" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#f)"/>
+<text x="397" y="228" font-size="13" fill="#0f172a">lo pendiente y lo aprendido</text>
+<text x="397" y="248" font-size="13" fill="#0f172a">preparan la siguiente</text>
+</svg>

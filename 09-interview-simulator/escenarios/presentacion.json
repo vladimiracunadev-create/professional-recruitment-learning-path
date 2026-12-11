@@ -1,0 +1,839 @@
+[
+ {
+  "id": "presentacion-01",
+  "titulo": "Falla el proyector con la sala ya sentada",
+  "categoria": "presentacion",
+  "nivel": "inicial",
+  "perfil": "administración",
+  "sector": "privado",
+  "contexto": "Presentas a nueve compañeras y compañeros de una empresa ficticia el nuevo procedimiento de compras, en mesas en U (diez lugares, uno libre). Te pones de pie en la abertura, bajo el espacio para la pantalla.",
+  "objetivo": "Continuar sin las láminas, apoyándote en tres ideas y un ejemplo, y dar una salida a la falla sin que se coma la reunión.",
+  "espacio": {
+   "ancho": 8,
+   "largo": 7,
+   "disposicion": "u",
+   "asientos": 10,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.95
+   },
+   "elementos": [
+    {
+     "tipo": "proyector",
+     "lado": "arriba"
+    },
+    {
+     "tipo": "pizarra",
+     "lado": "derecha"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "de_pie": [
+     [
+      4.0,
+      1.0
+     ]
+    ],
+    "nota": "Eres tú, exponiendo de pie"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     5
+    ],
+    "nota": "Jefatura"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "nota": "Equipo"
+   }
+  ],
+  "situacion": "El proyector no enciende. Llevas tres minutos probando cables mientras la sala conversa, y la jefatura dice «no tenemos toda la mañana». Tu material completo está solo en las láminas.",
+  "decisiones": [
+   {
+    "texto": "Seguir probando hasta que funcione, porque sin láminas no se entiende.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La audiencia se dispersa y el tiempo se consume. La falla pasa a ser el tema de la reunión."
+   },
+   {
+    "texto": "Explicar las tres ideas centrales de pie, con un ejemplo en la pizarra, y enviar las láminas después.",
+    "valoracion": "recomendable",
+    "explicacion": "Mantiene el propósito. Requiere conocer la estructura sin mirarla, algo que se logra ensayando una vez sin pantalla."
+   },
+   {
+    "texto": "Pedir ayuda a alguien para el equipo mientras tú comienzas con preguntas al grupo sobre cómo compran hoy.",
+    "valoracion": "recomendable",
+    "explicacion": "Aprovecha el rato y conecta con su experiencia. Funciona si luego retomas el hilo y no dejas la conversación sin rumbo."
+   },
+   {
+    "texto": "Proponer reagendar para mostrar los formularios con calma.",
+    "valoracion": "aceptable",
+    "explicacion": "Es sensato cuando lo que debían ver es indispensable. Si podías explicar la idea general, se pierde la reunión por un equipo."
+   }
+  ],
+  "expresiones": [
+   "No lo vamos a esperar; parto por lo que cambia desde el lunes.",
+   "¿Me ayudas a revisar el cable mientras comienzo?",
+   "Los formularios se los envío hoy en la tarde, con un ejemplo llenado."
+  ],
+  "recomendable": [
+   "Llevar una página impresa con la estructura.",
+   "Probar el equipo antes de que llegue la audiencia."
+  ],
+  "desaconsejable": [
+   "Disculparte una y otra vez por la falla.",
+   "Dictar el contenido de las láminas desde tu computador."
+  ],
+  "variaciones": "Hay lugares donde la formalidad pide esperar y reagendar; en otros se improvisa sin problema. Si es una instancia evaluada, pregunta si el tiempo perdido se repone.",
+  "accesibilidad": "Sin pantalla, lo visual desaparece para todos: dicta con claridad nombres de formularios y fechas, y escríbelos grande en la pizarra para quien no escucha bien.",
+  "reflexion": [
+   "¿Podrías explicar tu tema en tres frases sin mirar nada?",
+   "¿Qué llevarías siempre impreso?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "claridad",
+   "contexto",
+   "espacio"
+  ],
+  "fuentes": [
+   "sweller1988",
+   "b10n_kosslyn2012"
+  ],
+  "clases": [
+   "B10-C20",
+   "B10-C10",
+   "B32-C14"
+  ]
+ },
+ {
+  "id": "presentacion-02",
+  "titulo": "Auditorio: una pregunta que se vuelve discurso",
+  "categoria": "presentacion",
+  "nivel": "avanzado",
+  "perfil": "relatoría",
+  "sector": "mixto",
+  "contexto": "Relatas una charla sobre atención a usuarios ante veinte personas en un auditorio pequeño de una corporación ficticia. Estás al frente (asiento 1); hay una moderadora y una intérprete de lengua de señas a tu lado.",
+  "objetivo": "Cortar con respeto una intervención extensa y hostil, rescatar la pregunta y devolver el tiempo a la audiencia.",
+  "espacio": {
+   "ancho": 9,
+   "largo": 8,
+   "disposicion": "auditorio",
+   "asientos": 21,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.07
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú, relatas"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "nota": "Audiencia"
+   },
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      2.2,
+      1.0
+     ]
+    ],
+    "nota": "Moderadora"
+   },
+   {
+    "rol": "interprete",
+    "de_pie": [
+     [
+      6.0,
+      0.9
+     ]
+    ],
+    "nota": "Intérprete de lengua de señas"
+   }
+  ],
+  "situacion": "Un asistente toma la palabra, lleva cuatro minutos criticando tu enfoque desde su experiencia y no formula ninguna pregunta. Otras tres personas tenían la mano levantada y la moderadora no se mueve.",
+  "decisiones": [
+   {
+    "texto": "Responder punto por punto hasta que quede sin argumentos.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Convierte la charla en un duelo, deja fuera al resto y rara vez convence a quien venía a objetar."
+   },
+   {
+    "texto": "Aprovechar una pausa para resumir su punto, contestar lo central en un minuto y ofrecer seguir al final.",
+    "valoracion": "recomendable",
+    "explicacion": "Muestra que escuchaste y protege el turno de las demás personas. Cumple lo ofrecido y quédate disponible."
+   },
+   {
+    "texto": "Pedir a la moderadora que gestione los turnos.",
+    "valoracion": "recomendable",
+    "explicacion": "Usa el rol previsto y evita que parezca que silencias una crítica. Conviene acordar con ella antes cómo harán estas señales."
+   },
+   {
+    "texto": "Dejar que termine y luego agradecer sin entrar en el fondo.",
+    "valoracion": "aceptable",
+    "explicacion": "Evita el conflicto y puede bastar si el tiempo sobra. Con otras personas esperando, suele sentirse como falta de conducción."
+   }
+  ],
+  "expresiones": [
+   "Le entiendo que en su unidad el problema es el tiempo por persona. ¿Esa es su pregunta?",
+   "Quiero dar lugar a las tres manos levantadas; lo conversamos al cierre.",
+   "Su experiencia es distinta a los casos que mostré y eso es un límite de la charla."
+  ],
+  "recomendable": [
+   "Anunciar al inicio cómo y cuándo habrá preguntas.",
+   "Repetir cada pregunta antes de contestar."
+  ],
+  "desaconsejable": [
+   "Ironizar para ganar la complicidad de la sala.",
+   "Quitarle el micrófono sin avisar."
+  ],
+  "variaciones": "En algunos auditorios las preguntas largas son costumbre y se toleran; en otros el moderador corta con reloj. Averigua la práctica y acuerda un tiempo por intervención.",
+  "accesibilidad": "La intérprete necesita luz, un lugar visible y que no hablen dos a la vez. Confirma con ella las pausas y entrégale antes el material y los términos técnicos.",
+  "reflexion": [
+   "¿Qué hay de válido en la crítica que te molestó?",
+   "¿Cómo distingues una objeción de una toma de la palabra?"
+  ],
+  "rubrica": [
+   "turnos",
+   "escucha",
+   "desacuerdos",
+   "inclusion"
+  ],
+  "fuentes": [
+   "w3c_presentaciones",
+   "weger2014"
+  ],
+  "clases": [
+   "B11-C17",
+   "B10-C14",
+   "B27-C12"
+  ]
+ },
+ {
+  "id": "presentacion-03",
+  "titulo": "Clase demostrativa: «eso ya lo sabemos»",
+  "categoria": "presentacion",
+  "nivel": "intermedio",
+  "perfil": "docencia",
+  "sector": "publico",
+  "contexto": "Clase demostrativa de quince minutos en un concurso de un liceo técnico ficticio. Ocho personas hacen de estudiantes, dos puestos quedan libres y la comisión de dos se sienta al fondo (asientos 12 y 13).",
+  "objetivo": "Responder a una interrupción dentro del rol docente, ajustando la actividad sin abandonar el objetivo de aprendizaje.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "aula",
+   "asientos": 13,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.95
+   },
+   "elementos": [
+    {
+     "tipo": "pizarra",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú, haces la clase"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "nota": "Hacen de estudiantes"
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     12
+    ],
+    "nota": "Comisión"
+   },
+   {
+    "rol": "presidencia",
+    "asientos": [
+     13
+    ],
+    "nota": "Preside la comisión"
+   }
+  ],
+  "situacion": "A los tres minutos, quien está en el asiento 3 dice en voz alta «eso ya lo vimos, qué fome», otros se ríen y tú todavía no explicas la actividad que preparaste.",
+  "decisiones": [
+   {
+    "texto": "Pedir a esa persona que explique lo que recuerda y usar su respuesta para subir el nivel del ejemplo.",
+    "valoracion": "recomendable",
+    "explicacion": "Convierte la objeción en diagnóstico. Hay que cuidar que no suene a prueba para dejarla en evidencia."
+   },
+   {
+    "texto": "Plantear de inmediato un problema aplicado en parejas y ver desde ahí qué dominan.",
+    "valoracion": "recomendable",
+    "explicacion": "Cambia a una actividad que muestra lo que saben y da algo que hacer a quienes ya lo vieron. Exige tener el ejercicio listo y controlar el tiempo."
+   },
+   {
+    "texto": "Salir del rol para explicar a la comisión que la actuación no estaba prevista.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La comisión suele querer ver cómo manejas la situación. Salir del rol deja ese manejo sin mostrar."
+   },
+   {
+    "texto": "Pedir respeto y continuar tal como lo planificaste.",
+    "valoracion": "aceptable",
+    "explicacion": "Marca una norma de convivencia, que es parte del oficio. Si además no ajustas nada, desaprovechas la señal de que el nivel quizá no calza."
+   }
+  ],
+  "expresiones": [
+   "Buena señal: cuéntame qué recuerdas y partimos desde ahí.",
+   "Probemos si resiste un caso real; tienen tres minutos en parejas.",
+   "Acá podemos decir que algo aburre, y lo decimos sin burlas."
+  ],
+  "recomendable": [
+   "Tener una variante más exigente de la actividad.",
+   "Mirar al curso completo y no solo a quien interrumpe."
+  ],
+  "desaconsejable": [
+   "Responder con sarcasmo.",
+   "Ignorar a todos salvo a la comisión."
+  ],
+  "variaciones": "Las pautas de una clase demostrativa difieren: algunas no incluyen estudiantes simulados y otras piden planificación escrita. Revisa las bases y pregunta por la duración y los recursos.",
+  "accesibilidad": "Escribe la consigna en la pizarra además de decirla. Si hay estudiantes con apoyos, o si tú los necesitas, pídelos antes de la fecha por el canal del concurso.",
+  "reflexion": [
+   "¿Qué harías distinto con un curso real que ya conoces?",
+   "¿Cómo cuidas a quien interrumpe sin premiar la burla?"
+  ],
+  "rubrica": [
+   "claridad",
+   "contexto",
+   "escucha",
+   "inclusion",
+   "preparacion"
+  ],
+  "fuentes": [
+   "rowe1986",
+   "hattie2007"
+  ],
+  "clases": [
+   "B13-C17",
+   "B16-C02",
+   "B19-C04"
+  ]
+ },
+ {
+  "id": "presentacion-04",
+  "titulo": "Proyecto final: te quedan dos minutos",
+  "categoria": "presentacion",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Demostración de proyectos de un curso de programación ficticio, con seis personas en semicírculo que incluyen reclutadoras de empresas inventadas. Presentas de pie al frente una aplicación de inventario.",
+  "objetivo": "Priorizar en el momento lo que demuestra tu trabajo y cerrar con claridad, aunque no muestres todo.",
+  "espacio": {
+   "ancho": 6,
+   "largo": 5,
+   "disposicion": "semicirculo",
+   "asientos": 6,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.07
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "de_pie": [
+     [
+      3.0,
+      0.8
+     ]
+    ],
+    "nota": "Eres tú, presentando"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "nota": "Compañeros y relatores"
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     3,
+     4
+    ],
+    "nota": "Reclutadoras"
+   }
+  ],
+  "situacion": "Dedicaste seis de los ocho minutos a la instalación y a las tecnologías. Avisan que quedan dos y todavía no muestras la aplicación funcionando ni lo que resolviste tú.",
+  "decisiones": [
+   {
+    "texto": "Saltar a la demostración de un solo flujo y decir qué parte hiciste tú.",
+    "valoracion": "recomendable",
+    "explicacion": "Muestra el resultado y tu contribución, que es lo que la audiencia no puede deducir sola. Ten el flujo ya abierto."
+   },
+   {
+    "texto": "Explicar de palabra el problema resuelto y ofrecer mostrar la aplicación al terminar.",
+    "valoracion": "aceptable",
+    "explicacion": "Es útil si la demostración es lenta o inestable. Se pierde la evidencia visible, por lo que conviene una captura de respaldo."
+   },
+   {
+    "texto": "Pedir cinco minutos más y seguir en el mismo orden.",
+    "valoracion": "desaconsejable",
+    "explicacion": "El tiempo es compartido con quienes presentan después, y pedir más sin reordenar no soluciona la prioridad."
+   }
+  ],
+  "expresiones": [
+   "Con dos minutos, les muestro cómo se registra una entrada y qué evita el error.",
+   "El diseño de la base de datos fue mío; la interfaz la hicimos en pareja.",
+   "Si quieren ver la instalación, está documentada y la reviso al final."
+  ],
+  "recomendable": [
+   "Poner la demostración antes que los detalles técnicos.",
+   "Ensayar con cronómetro y una versión corta."
+  ],
+  "desaconsejable": [
+   "Atribuirte lo que hizo todo el grupo.",
+   "Terminar con «y eso sería» sin cierre."
+  ],
+  "variaciones": "En una feria de egreso se espera algo breve y conversado; en una evaluación académica puede pesar el detalle técnico. Pregunta qué criterios usará quien mira.",
+  "accesibilidad": "Agranda la letra del sistema, describe lo que haces con el cursor y no uses solo color para señalar un error; así lo siguen quienes están atrás o tienen baja visión.",
+  "reflexion": [
+   "¿Qué querrías que recordaran una semana después?",
+   "¿Qué de tu presentación existe por costumbre y no por utilidad?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "pertinencia",
+   "claridad",
+   "evidencias",
+   "integridad"
+  ],
+  "fuentes": [
+   "b10n_garner2013",
+   "b10n_kosslyn2012"
+  ],
+  "clases": [
+   "B10-C07",
+   "B14-C12",
+   "B26-C01"
+  ]
+ },
+ {
+  "id": "presentacion-05",
+  "titulo": "Feria: presentar tu portafolio en un minuto",
+  "categoria": "presentacion",
+  "nivel": "intermedio",
+  "perfil": "diseño y comunicaciones",
+  "sector": "mixto",
+  "contexto": "Muestra de proyectos en una feria laboral ficticia con tres puestos. Atiendes el puesto central (asiento 4) con tu portafolio en un cuaderno y una tableta; una persona de una empresa inventada llega al frente (asiento 5).",
+  "objetivo": "Adaptar tu presentación al interés de quien se detiene y acordar un siguiente paso sin retenerla.",
+  "espacio": {
+   "ancho": 9,
+   "largo": 5,
+   "disposicion": "feria",
+   "asientos": 7,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.95
+   },
+   "mesas": 3
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     4
+    ],
+    "nota": "Eres tú, en tu puesto"
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     5
+    ],
+    "nota": "Persona de una empresa"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     3,
+     6,
+     7
+    ],
+    "nota": "Otros expositores y visitantes"
+   }
+  ],
+  "situacion": "La visitante dice «cuéntame rápido, tengo otra reunión», mira el reloj y pregunta si sabes de impresión, algo que apenas tocaste en un proyecto. Los puestos vecinos hacen ruido.",
+  "decisiones": [
+   {
+    "texto": "Recitar completo el discurso que traías ensayado.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No responde lo que preguntó y es probable que se vaya antes del final. Un discurso fijo sirve de base, no de guion obligatorio."
+   },
+   {
+    "texto": "Responder lo que sabes de impresión, con su límite, y mostrar la pieza que más se acerca.",
+    "valoracion": "recomendable",
+    "explicacion": "Contesta la pregunta real con evidencia. Decir hasta dónde llega tu experiencia evita una expectativa falsa."
+   },
+   {
+    "texto": "Preguntar qué tipo de trabajos hacen y elegir en función de eso qué mostrar.",
+    "valoracion": "recomendable",
+    "explicacion": "Gasta unos segundos y ahorra explicar lo que no interesa. Si la persona tiene mucha prisa, basta una pregunta cerrada."
+   },
+   {
+    "texto": "Entregar tu enlace de portafolio y proponer conversar otro día.",
+    "valoracion": "aceptable",
+    "explicacion": "Respeta su tiempo y puede funcionar. Sin una frase que te distinga, es fácil que quede entre muchos contactos."
+   }
+  ],
+  "expresiones": [
+   "Hago diseño para piezas informativas; ¿ustedes trabajan más en papel o en pantalla?",
+   "En impresión he preparado un solo proyecto: este tríptico, con acompañamiento.",
+   "No la retengo; ¿le sirve que le escriba el jueves por el canal que prefiera?"
+  ],
+  "recomendable": [
+   "Tener versiones de 20 y 60 segundos.",
+   "Anotar después qué le interesó."
+  ],
+  "desaconsejable": [
+   "Afirmar dominio de algo para no perder la oportunidad.",
+   "Seguirla por el pasillo hablando."
+  ],
+  "variaciones": "En unas ferias se entregan currículos en papel y en otras solo se escanean códigos. La forma de saludar y de pedir contacto cambia según el rubro y el país.",
+  "accesibilidad": "Si estar de pie mucho rato no es posible, siéntate y mantén la tableta a la altura de quien visita. En lugares ruidosos, ofrece texto breve visible y pide moverse un poco al costado.",
+  "reflexion": [
+   "¿Qué pieza elegirías si solo pudieras mostrar una?",
+   "¿Cómo terminas una conversación para que ambos sepan qué sigue?"
+  ],
+  "rubrica": [
+   "escucha",
+   "pertinencia",
+   "claridad",
+   "integridad",
+   "contexto"
+  ],
+  "fuentes": [
+   "beam2016",
+   "stevens1995"
+  ],
+  "clases": [
+   "B07-C06",
+   "B10-C05",
+   "B11-C20"
+  ]
+ },
+ {
+  "id": "presentacion-06",
+  "titulo": "Presentar desde tu silla de ruedas y sin atril",
+  "categoria": "presentacion",
+  "nivel": "avanzado",
+  "perfil": "función pública",
+  "sector": "publico",
+  "contexto": "Expones un plan de atención a la comunidad ante nueve personas de un municipio ficticio, en herradura. Usas silla de ruedas y presentas desde el lugar 10, junto al extremo abierto y cerca de la pantalla.",
+  "objetivo": "Pedir y acordar con naturalidad los apoyos para presentar, sin convertir tu condición en el tema de la reunión.",
+  "espacio": {
+   "ancho": 8,
+   "largo": 7,
+   "disposicion": "herradura",
+   "asientos": 10,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.9
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "asientos": [
+     10
+    ],
+    "nota": "Eres tú, expones"
+   },
+   {
+    "rol": "autoridad",
+    "asientos": [
+     4
+    ],
+    "nota": "Autoridad local ficticia"
+   },
+   {
+    "rol": "secretaria",
+    "asientos": [
+     1
+    ],
+    "nota": "Acta"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "nota": "Direcciones y equipos"
+   }
+  ],
+  "silla_de_ruedas": [
+   10
+  ],
+  "restricciones": [
+   "El control remoto no funciona y el computador está conectado en un mesón alto al otro lado de la sala."
+  ],
+  "situacion": "Al comenzar descubres que las láminas solo se pueden avanzar desde un mesón fuera de tu alcance. Un colega, sin preguntar, empieza a empujar tu silla para acercarte.",
+  "decisiones": [
+   {
+    "texto": "Pedirle que no mueva la silla y acordar que él avance las láminas cuando se lo indiques.",
+    "valoracion": "recomendable",
+    "explicacion": "Resuelve el problema y pone un límite claro y amable sobre tu espacio. Acordar una señal evita interrumpirte en cada cambio."
+   },
+   {
+    "texto": "Pedir que traigan el computador a tu lugar o un cable más largo antes de partir.",
+    "valoracion": "recomendable",
+    "explicacion": "Te devuelve el control de tu exposición. Es razonable tomarse un minuto para ello, y la organización debió preverlo."
+   },
+   {
+    "texto": "Dejar las láminas y exponer de palabra con una hoja de apoyo.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede salir bien si conoces el contenido. No debería ser la salida por defecto, porque renuncias a un recurso por una falla de la sala."
+   },
+   {
+    "texto": "No decir nada y estirarte hacia el mesón para no causar molestias.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Arriesgas una caída o un esfuerzo innecesario y el problema se repetirá en la próxima reunión."
+   }
+  ],
+  "expresiones": [
+   "Gracias, no muevas la silla; te pido que avances las láminas cuando diga «siguiente».",
+   "Necesito el computador a mi alcance; tomará un minuto.",
+   "Para la próxima, dejemos un control probado en este lugar."
+  ],
+  "recomendable": [
+   "Visitar o preguntar por la sala antes.",
+   "Dejar por escrito el ajuste que funcionó."
+  ],
+  "desaconsejable": [
+   "Tocar o mover una ayuda técnica sin permiso.",
+   "Comentar el hecho como anécdota ante el grupo."
+  ],
+  "variaciones": "El trato a las autoridades puede exigir saludos y orden de palabra particulares según la institución. Ningún protocolo justifica quitarle a alguien el control de su desplazamiento.",
+  "accesibilidad": "Revisa con anticipación recorrido, ancho de paso, alcance de equipos y altura de mesas. La persona usuaria decide dónde ubicarse; el esquema no comprueba que el lugar sea accesible.",
+  "reflexion": [
+   "¿Qué apoyos darías por hechos que otra persona necesita pedir?",
+   "¿Cómo ofreces ayuda sin imponerla?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "claridad",
+   "espacio",
+   "contexto"
+  ],
+  "fuentes": [
+   "w3c_presentaciones",
+   "b18n_senadis21690"
+  ],
+  "clases": [
+   "B12-C17",
+   "B18-C11",
+   "B10-C20"
+  ]
+ },
+ {
+  "id": "presentacion-07",
+  "titulo": "Presentan en equipo y tu compañera se bloquea",
+  "categoria": "presentacion",
+  "nivel": "integrador",
+  "perfil": "consultoría",
+  "sector": "privado",
+  "contexto": "Entrega de resultados de una consultoría ficticia a siete personas del cliente, en mesas en L. Presentas de pie junto a tu compañera, cerca de la pantalla; a ella le toca la parte de recomendaciones.",
+  "objetivo": "Apoyar a una persona del equipo sin quitarle su lugar, y sostener la presentación si no puede continuar.",
+  "espacio": {
+   "ancho": 8,
+   "largo": 6,
+   "disposicion": "l",
+   "asientos": 7,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.95
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "derecha"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "de_pie": [
+     [
+      6.8,
+      1.0
+     ]
+    ],
+    "nota": "Eres tú, de pie"
+   },
+   {
+    "rol": "colaborador",
+    "de_pie": [
+     [
+      5.8,
+      1.0
+     ]
+    ],
+    "nota": "Tu compañera"
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "nota": "Equipo del cliente"
+   }
+  ],
+  "situacion": "Ella se queda en silencio a mitad de una frase, mira la lámina y no logra seguir. Pasan varios segundos y alguien del cliente pregunta: «¿Seguimos o no?».",
+  "decisiones": [
+   {
+    "texto": "Tomar el control y exponer tú el resto sin mirarla.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Salva el contenido pero la deja fuera sin consultarle y puede hacer más difícil que vuelva. Hay formas de ayudar que le dejan la puerta abierta."
+   },
+   {
+    "texto": "Darle un punto de apoyo concreto, como repetir su última idea, y ver si retoma.",
+    "valoracion": "recomendable",
+    "explicacion": "Le entrega el hilo sin quitarle la palabra y el cliente lo percibe como trabajo en equipo."
+   },
+   {
+    "texto": "Esperar unos segundos más en silencio antes de intervenir.",
+    "valoracion": "aceptable",
+    "explicacion": "Muchas pausas se resuelven solas. Pasado un rato, y con la sala preguntando, esperar sin hacer nada la deja expuesta."
+   },
+   {
+    "texto": "Ofrecer tú la siguiente recomendación y preguntarle si quiere sumar algo después.",
+    "valoracion": "recomendable",
+    "explicacion": "Cubre el momento y mantiene su participación. Funciona mejor si acordaron antes que cada quien conoce la parte del otro."
+   }
+  ],
+  "expresiones": [
+   "Veníamos en el segundo hallazgo, el de los tiempos de despacho.",
+   "Yo tomo esta lámina y tú complementas con el caso que revisaste.",
+   "Un momento, por favor; seguimos con las recomendaciones."
+  ],
+  "recomendable": [
+   "Acordar antes cómo pedir relevo.",
+   "Conversar después en privado y preguntar qué apoyo prefiere."
+  ],
+  "desaconsejable": [
+   "Decir al cliente que ella está nerviosa.",
+   "Reprocharle el bloqueo frente a otras personas."
+  ],
+  "variaciones": "En algunos equipos se espera que cada quien responda por su parte; en otros se releva con libertad. Con clientes muy formales conviene que una persona conduzca y dé las transiciones.",
+  "accesibilidad": "Un silencio puede tener muchas causas, incluida una dificultad del habla o una condición que no conoces. No la interpretes: ofrece apoyo y deja que ella decida.",
+  "reflexion": [
+   "¿Cómo te gustaría que te ayudaran si te pasara?",
+   "¿Qué debe saber cada integrante de la parte de los demás?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "turnos",
+   "preparacion",
+   "claridad"
+  ],
+  "fuentes": [
+   "rowe1986",
+   "b11n_powell2018"
+  ],
+  "clases": [
+   "B11-C10",
+   "B11-C21",
+   "B10-C10"
+  ]
+ }
+]

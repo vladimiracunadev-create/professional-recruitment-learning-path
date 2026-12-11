@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulador de espacios, protocolo y reuniones</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="salto" href="#principal">Saltar al contenido</a>
+<header>
+  <h1>Simulador de espacios, protocolo y reuniones</h1>
+  <p>Funciona en tu equipo, sin conexión ni cuentas. Nada de lo que escribas se envía ni se guarda: si cierras la página, se pierde.
+  Es entrenamiento: no evalúa personalidad ni idoneidad, y los planos son esquemas, no certificaciones.</p>
+</header>
+<main id="principal">
+  <section aria-labelledby="h-elegir">
+    <h2 id="h-elegir">1. Elige una situación</h2>
+    <div class="campos">
+      <label>Categoría <select id="f-categoria"></select></label>
+      <label>Nivel <select id="f-nivel"></select></label>
+      <label class="ancho">Escenario <select id="escenario"></select></label>
+    </div>
+    <p id="contexto"></p>
+    <p><strong>Tu objetivo:</strong> <span id="objetivo"></span></p>
+  </section>
+
+  <section aria-labelledby="h-sala">
+    <h2 id="h-sala">2. Configura la sala y las personas</h2>
+    <form id="config">
+      <div class="campos">
+        <label>Disposición <select id="disposicion"></select></label>
+        <label>Ancho (m) <input id="ancho" type="number" min="2" max="30" step="0.5"></label>
+        <label>Largo (m) <input id="largo" type="number" min="2" max="30" step="0.5"></label>
+        <label>Mesas o puestos <input id="mesas" type="number" min="0" max="16" step="1"></label>
+        <label>Sillas (N) <input id="asientos" type="number" min="1" max="80" step="1"></label>
+        <label>Evaluadores <input id="n-evaluador" type="number" min="0" max="40" step="1"></label>
+        <label>Postulantes <input id="n-postulante" type="number" min="0" max="40" step="1"></label>
+        <label>Observadores <input id="n-observador" type="number" min="0" max="20" step="1"></label>
+        <label>Moderación <input id="n-moderador" type="number" min="0" max="4" step="1"></label>
+        <label>Anfitriones <input id="n-anfitrion" type="number" min="0" max="10" step="1"></label>
+        <label>Acompañantes <input id="n-acompanante" type="number" min="0" max="10" step="1"></label>
+        <label>Intérpretes <input id="n-interprete" type="number" min="0" max="4" step="1"></label>
+      </div>
+      <div class="botones">
+        <button type="submit">Aplicar configuración</button>
+        <button type="button" id="otra">Probar otra configuración</button>
+        <button type="button" id="restaurar">Volver a la del escenario</button>
+      </div>
+    </form>
+    <p id="avisos" class="aviso" role="status" aria-live="polite"></p>
+    <fieldset class="modo">
+      <legend>Al elegir un lugar en el plano</legend>
+      <label><input type="radio" name="modo" value="yo" checked> es donde me siento</label>
+      <label><input type="radio" name="modo" value="interlocutor"> es con quién hablo</label>
+      <label><input type="radio" name="modo" value="mover"> muevo a alguien (elige origen y destino)</label>
+    </fieldset>
+    <div id="plano"></div>
+    <p id="leyenda" class="leyenda"></p>
+    <p id="eleccion" role="status" aria-live="polite"></p>
+  </section>
+
+  <section aria-labelledby="h-practica">
+    <h2 id="h-practica">3. Decide y practica</h2>
+    <p id="situacion"></p>
+    <fieldset>
+      <legend>¿Qué harías primero?</legend>
+      <label><input type="radio" name="tipo" value="intervenir"> Intervenir</label>
+      <label><input type="radio" name="tipo" value="preguntar"> Preguntar</label>
+      <label><input type="radio" name="tipo" value="pedir una aclaración"> Pedir una aclaración</label>
+      <label><input type="radio" name="tipo" value="esperar y observar"> Esperar y observar</label>
+    </fieldset>
+    <fieldset>
+      <legend>Alternativas</legend>
+      <div id="decisiones"></div>
+    </fieldset>
+    <div class="botones">
+      <button type="button" id="responder">Ver retroalimentación</button>
+      <button type="button" id="comparar">Comparar todas las alternativas</button>
+    </div>
+    <div id="retro" aria-live="polite"></div>
+    <label class="bloque">Dilo con tus palabras (ensáyalo en voz alta)
+      <textarea id="frase" rows="3"></textarea>
+    </label>
+    <details>
+      <summary>Frases de ejemplo para comparar</summary>
+      <ul id="expresiones"></ul>
+    </details>
+    <details>
+      <summary>Recomendable, desaconsejable, variaciones y accesibilidad</summary>
+      <h3>Recomendable</h3><ul id="recomendable"></ul>
+      <h3>Desaconsejable</h3><ul id="desaconsejable"></ul>
+      <h3>Variaciones</h3><p id="variaciones"></p>
+      <h3>Accesibilidad</h3><p id="accesibilidad"></p>
+      <h3>Para reflexionar</h3><ul id="reflexion"></ul>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-evaluar">
+    <h2 id="h-evaluar">4. Autoevalúate y exporta tu informe</h2>
+    <p id="escala"></p>
+    <div id="rubrica"></div>
+    <label class="bloque">Qué harías distinto la próxima vez
+      <textarea id="mejora" rows="3"></textarea>
+    </label>
+    <div class="botones"><button type="button" id="exportar">Descargar informe privado (.md)</button></div>
+    <p>El archivo se crea en tu navegador. Guárdalo en un lugar privado y no escribas datos de terceros.</p>
+  </section>
+</main>
+<script src="datos.js"></script>
+<script src="motor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

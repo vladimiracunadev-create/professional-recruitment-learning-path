@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "grupal-01",
+  "titulo": "Dinámica sin líder: alguien acapara",
+  "categoria": "grupal",
+  "nivel": "intermedio",
+  "perfil": "comercio",
+  "sector": "privado",
+  "contexto": "Dinámica de selección para jefaturas de turno en una cadena de tiendas (ficticia). Seis postulantes en círculo deben acordar en quince minutos cómo cubrir un fin de semana con poca dotación. Dos personas observan desde los costados.",
+  "objetivo": "Abrir espacio a otras voces sin disputar el liderazgo ni quedarte fuera.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 7,
+   "disposicion": "circulo",
+   "asientos": 6,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "rol": "observador",
+    "de_pie": [
+     [
+      0.6,
+      1.2
+     ],
+     [
+      6.4,
+      1.2
+     ]
+    ]
+   }
+  ],
+  "situacion": "A los cuatro minutos una persona lleva casi toda la conversación y ya anuncia la solución. Dos participantes no han hablado y el reloj avanza.",
+  "decisiones": [
+   {
+    "texto": "Reconoces su propuesta y preguntas por nombre a quienes faltan qué ven distinto.",
+    "valoracion": "recomendable",
+    "explicacion": "Suma información que el grupo no ha escuchado sin descalificar a nadie. El grupo decide mejor cuando circula lo que cada uno sabe."
+   },
+   {
+    "texto": "Propones una ronda corta: un minuto para que cada persona diga un riesgo.",
+    "valoracion": "recomendable",
+    "explicacion": "Cambia la regla y no apunta a un individuo. Es útil si preguntar directamente puede incomodar."
+   },
+   {
+    "texto": "Hablas más fuerte para recuperar tiempo de palabra.",
+    "valoracion": "desaconsejable",
+    "explicacion": "El problema se duplica: dos personas compiten y las demás siguen fuera."
+   },
+   {
+    "texto": "Guardas silencio para no parecer conflictivo.",
+    "valoracion": "aceptable",
+    "explicacion": "Evita el choque, pero nadie podrá observar tu aporte. Basta una intervención breve para cambiar eso."
+   }
+  ],
+  "expresiones": [
+   "Me sirve esa idea; antes de cerrarla, ¿qué ven distinto quienes no han hablado?",
+   "¿Hacemos una ronda de un riesgo por persona?"
+  ],
+  "recomendable": [
+   "Usar los nombres de los demás participantes.",
+   "Proponer un control del tiempo y un cierre."
+  ],
+  "desaconsejable": [
+   "Ordenar callar a otro postulante.",
+   "Actuar para quienes observan en vez de resolver la tarea."
+  ],
+  "variaciones": "En algunos equipos interrumpir es habitual y en otros se espera turno. Las dinámicas pueden asignar roles; si existe moderación, apóyate en ella.",
+  "accesibilidad": "Personas que procesan más lento, tartamudean o tienen hipoacusia necesitan turnos claros; la ronda ordenada las favorece sin señalarlas.",
+  "reflexion": [
+   "¿Cómo invitas a hablar sin obligar a nadie?",
+   "¿Qué aporte tuyo sería observable aunque hables poco?"
+  ],
+  "rubrica": [
+   "turnos",
+   "inclusion",
+   "escucha",
+   "desacuerdos"
+  ],
+  "fuentes": [
+   "b13m_maclaren2020",
+   "b29n_stasser1985"
+  ],
+  "clases": [
+   "B13-C15",
+   "B32-C08",
+   "B10-C19"
+  ]
+ },
+ {
+  "id": "grupal-02",
+  "titulo": "Silencio total al empezar la actividad",
+  "categoria": "grupal",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Selección para un primer empleo en un centro de atención telefónica (ficticio). Cinco postulantes reciben una lista de reclamos para ordenar por urgencia. La facilitadora entrega la hoja y se retira a un costado.",
+  "objetivo": "Iniciar la conversación con una propuesta sencilla de método, sin adueñarte del grupo.",
+  "espacio": {
+   "ancho": 6,
+   "largo": 5,
+   "disposicion": "redonda",
+   "asientos": 5,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      5.2,
+      0.7
+     ]
+    ]
+   }
+  ],
+  "situacion": "Pasa casi un minuto y nadie habla. Todos leen la hoja, miran a la facilitadora o se miran entre sí. Tienes diez minutos en total.",
+  "decisiones": [
+   {
+    "texto": "Propones un método: leer en voz alta, acordar qué significa urgente y luego ordenar.",
+    "valoracion": "recomendable",
+    "explicacion": "Da un punto de partida que cualquiera puede mejorar y no impone una respuesta."
+   },
+   {
+    "texto": "Preguntas «¿Alguien quiere partir? Si no, leo el primer reclamo».",
+    "valoracion": "recomendable",
+    "explicacion": "Invita a otros y a la vez asegura que el grupo avance."
+   },
+   {
+    "texto": "Esperas a que otra persona comience, observando.",
+    "valoracion": "aceptable",
+    "explicacion": "Algunas personas aportan mejor después de leer. Conviene fijarte un límite para entrar."
+   },
+   {
+    "texto": "Escribes tú solo el orden completo y lo anuncias como decisión del grupo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No es un acuerdo grupal y quita a los demás la posibilidad de participar."
+   }
+  ],
+  "expresiones": [
+   "¿Partimos definiendo qué es urgente para nosotros?",
+   "Leo el primero y me dicen si lo ven igual."
+  ],
+  "recomendable": [
+   "Mostrar la hoja de modo que todos la vean.",
+   "Anotar los acuerdos a medida que aparecen."
+  ],
+  "desaconsejable": [
+   "Proclamarte líder del grupo.",
+   "Burlarte del silencio o presionar a una persona específica."
+  ],
+  "variaciones": "Hay grupos y culturas donde hablar primero se ve como imposición. El criterio no es quién habla antes, sino cómo se construye la respuesta.",
+  "accesibilidad": "Leer en voz alta ayuda a quien tiene baja visión o dislexia; pregunta si la letra se ve y ofrece tiempo antes de discutir.",
+  "reflexion": [
+   "¿Qué frase te cuesta menos para romper el silencio?",
+   "¿Cómo sabrás que ya hablaste demasiado?"
+  ],
+  "rubrica": [
+   "turnos",
+   "claridad",
+   "inclusion",
+   "pertinencia"
+  ],
+  "fuentes": [
+   "salas2005",
+   "acguidelines2015"
+  ],
+  "clases": [
+   "B13-C15",
+   "B11-C10",
+   "B13-C14"
+  ]
+ },
+ {
+  "id": "grupal-03",
+  "titulo": "Caso de presupuesto: dos bandos y poco tiempo",
+  "categoria": "grupal",
+  "nivel": "avanzado",
+  "perfil": "consultoría",
+  "sector": "mixto",
+  "contexto": "Evaluación grupal para consultoría (ficticia). Seis postulantes deben repartir un presupuesto escaso entre tres proyectos sociales y recomendar una opción. Se sientan en una mesa redonda con dos observadoras de pie.",
+  "objetivo": "Convertir un desacuerdo de posiciones en una comparación de criterios que permita decidir.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "redonda",
+   "asientos": 6,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.9
+   },
+   "elementos": [
+    {
+     "tipo": "pizarra",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "rol": "observador",
+    "de_pie": [
+     [
+      0.7,
+      1.0
+     ],
+     [
+      0.7,
+      5.0
+     ]
+    ]
+   }
+  ],
+  "situacion": "El grupo se partió en dos: unos defienden el proyecto de mayor alcance y otros el que atiende la necesidad más grave. Ya se repiten los mismos argumentos y quedan cinco minutos.",
+  "decisiones": [
+   {
+    "texto": "Propones anotar dos o tres criterios, ponderarlos juntos y aplicar cada proyecto a esa tabla.",
+    "valoracion": "recomendable",
+    "explicacion": "Hace visible en qué difieren los grupos y permite decidir con un procedimiento que ambos aceptaron."
+   },
+   {
+    "texto": "Sugieres un reparto mixto y explicitas qué se pierde con él.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede ser una buena decisión si el costo queda claro. Repartir solo para evitar el desacuerdo debilita los tres proyectos."
+   },
+   {
+    "texto": "Pides votar de inmediato para no perder tiempo.",
+    "valoracion": "aceptable",
+    "explicacion": "Cierra a tiempo, pero la mayoría decide sin comparar criterios. Registra al menos la objeción de la minoría."
+   },
+   {
+    "texto": "Apoyas al bando donde hay más gente para terminar del lado ganador.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Renuncias a tu juicio y la dinámica no obtiene un aporte tuyo; el grupo pierde una verificación."
+   }
+  ],
+  "expresiones": [
+   "Parece que discutimos criterios distintos: ¿alcance o gravedad?",
+   "Dejemos escrita la objeción; así la recomendación es honesta."
+  ],
+  "recomendable": [
+   "Resumir las dos posturas de forma que sus autores las reconozcan.",
+   "Avisar cuánto tiempo queda."
+  ],
+  "desaconsejable": [
+   "Atacar las motivaciones de quienes piensan distinto.",
+   "Inventar datos del caso para reforzar tu postura."
+  ],
+  "variaciones": "En el sector público la ponderación puede venir fijada por bases y no se renegocia; en una consultoría los criterios suelen acordarse con la contraparte.",
+  "accesibilidad": "Usar la pizarra con letra grande y leer lo escrito permite participar a quien no ve bien o se pierde en una discusión rápida.",
+  "reflexion": [
+   "¿Qué criterio estás usando sin haberlo dicho?",
+   "¿Cuándo un consenso es solo cansancio?"
+  ],
+  "rubrica": [
+   "desacuerdos",
+   "evidencias",
+   "turnos",
+   "escucha"
+  ],
+  "fuentes": [
+   "b20a_schulzhardt2006",
+   "dewit2012"
+  ],
+  "clases": [
+   "B13-C14",
+   "B27-C05",
+   "B17-C07"
+  ]
+ },
+ {
+  "id": "grupal-04",
+  "titulo": "Doce personas y presentaciones de un minuto",
+  "categoria": "grupal",
+  "nivel": "inicial",
+  "perfil": "oficios",
+  "sector": "privado",
+  "contexto": "Selección masiva para temporada en una empresa de logística (ficticia). Doce postulantes en semicírculo se presentan de a uno ante dos reclutadoras. Te toca de los últimos.",
+  "objetivo": "Presentarte en un minuto con algo propio aunque otros ya hayan dicho lo mismo que tú.",
+  "espacio": {
+   "ancho": 10,
+   "largo": 9,
+   "disposicion": "semicirculo",
+   "asientos": 12,
+   "puerta": {
+    "lado": "arriba",
+    "pos": 0.05
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     3
+    ],
+    "nota": "Eres tú, noveno en hablar"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "de_pie": [
+     [
+      4.2,
+      2.4
+     ],
+     [
+      5.8,
+      2.4
+     ]
+    ],
+    "nota": "Reclutadoras de pie al frente"
+   }
+  ],
+  "restricciones": [
+   "En un semicírculo amplio los extremos pueden oírse mal entre sí: conviene hablar mirando a todo el grupo."
+  ],
+  "situacion": "Las ocho primeras personas dijeron que son responsables, puntuales y que trabajan bien en equipo. Tenías preparado exactamente eso.",
+  "decisiones": [
+   {
+    "texto": "Cambias los adjetivos por un hecho breve: una situación en que cumpliste un turno difícil.",
+    "valoracion": "recomendable",
+    "explicacion": "Un ejemplo concreto se distingue sin competir con los demás y da algo que preguntar después."
+   },
+   {
+    "texto": "Dices tu disponibilidad y la tarea que ya sabes hacer, en tres frases.",
+    "valoracion": "recomendable",
+    "explicacion": "Entrega información útil para la decisión. Ser breve es una cortesía cuando son muchos."
+   },
+   {
+    "texto": "Repites lo preparado, aunque coincida con otros.",
+    "valoracion": "aceptable",
+    "explicacion": "Es verdadero y evita quedarte en blanco, pero aporta poco para diferenciarte."
+   },
+   {
+    "texto": "Comentas que, a diferencia de los demás, tú sí eres puntual.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Descalifica a personas presentes sin ninguna base."
+   }
+  ],
+  "expresiones": [
+   "El verano pasado cubrí el turno de cierre y cuadré el inventario cada noche.",
+   "Tengo disponibilidad de fin de semana y sé usar la pistola lectora."
+  ],
+  "recomendable": [
+   "Escuchar las presentaciones sin ensayar en voz baja.",
+   "Respetar el minuto asignado."
+  ],
+  "desaconsejable": [
+   "Exagerar experiencia para destacar entre tantos.",
+   "Conversar con la persona de al lado mientras otros hablan."
+  ],
+  "variaciones": "Algunas selecciones masivas piden ponerse de pie y otras permiten hablar sentado. Con grupos grandes puede haber ronda por filas o formularios en vez de exposición.",
+  "accesibilidad": "Puedes presentarte sentado sin justificarlo. Si no escuchas a los de atrás o te cuesta esperar tu turno de pie, avisa a quien organiza.",
+  "reflexion": [
+   "¿Qué hecho tuyo cabe en dos frases y muestra cómo trabajas?",
+   "¿Qué harías si te cortan antes de terminar?"
+  ],
+  "rubrica": [
+   "claridad",
+   "evidencias",
+   "turnos",
+   "preparacion"
+  ],
+  "fuentes": [
+   "campion1997",
+   "acguidelines2015"
+  ],
+  "clases": [
+   "B20-C10",
+   "B10-C06",
+   "B13-C15"
+  ]
+ },
+ {
+  "id": "grupal-05",
+  "titulo": "El computador del equipo se apaga",
+  "categoria": "grupal",
+  "nivel": "intermedio",
+  "perfil": "profesional TI",
+  "sector": "privado",
+  "contexto": "Ejercicio grupal técnico en una empresa (ficticia): dos equipos preparan una solución en mesas separadas y luego la exponen. Tu equipo trabaja en un solo computador prestado.",
+  "objetivo": "Sostener la colaboración ante una falla técnica sin buscar culpables.",
+  "espacio": {
+   "ancho": 9,
+   "largo": 7,
+   "disposicion": "separadas",
+   "asientos": 8,
+   "mesas": 2,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2,
+     3,
+     4
+    ],
+    "nota": "Tu equipo"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "nota": "Otro equipo"
+   },
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      4.5,
+      0.8
+     ]
+    ]
+   }
+  ],
+  "situacion": "Faltan seis minutos y el computador se apaga sin batería. La persona que escribía había guardado solo una parte y se ve muy afectada.",
+  "decisiones": [
+   {
+    "texto": "Avisas a la moderación y mientras tanto reconstruyen el diseño en papel, repartiendo partes.",
+    "valoracion": "recomendable",
+    "explicacion": "Informa el problema, que puede afectar la igualdad entre equipos, y no deja de avanzar."
+   },
+   {
+    "texto": "Propones exponer de palabra con un esquema dibujado, y declaras qué quedó sin terminar.",
+    "valoracion": "recomendable",
+    "explicacion": "Entrega razonamiento y honestidad sobre el estado real, que es evaluable."
+   },
+   {
+    "texto": "Dices a la persona que debió guardar y tomas el control de todo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No recupera el trabajo y reduce la participación de quien más conoce lo escrito."
+   },
+   {
+    "texto": "Esperan en silencio a que alguien traiga un cargador.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede resolverse en un momento, pero conviene aprovecharlo en ordenar ideas."
+   }
+  ],
+  "expresiones": [
+   "Se apagó el equipo; ¿hay un cargador o se ajusta el tiempo?",
+   "No pasa nada: tú dicta la estructura y yo la dibujo."
+  ],
+  "recomendable": [
+   "Repartir tareas según lo que cada persona recuerda.",
+   "Contar en la exposición qué falló y qué alcanzaron."
+  ],
+  "desaconsejable": [
+   "Presentar como terminado algo que no lo está.",
+   "Usar el trabajo del otro equipo como referencia sin permiso."
+  ],
+  "variaciones": "Quien facilita puede dar tiempo extra o no; la regla debe ser la misma para ambos equipos. En una prueba individual el tratamiento sería otro.",
+  "accesibilidad": "Si alguien del equipo usa lector de pantalla o software en ese computador, la falla lo deja sin herramienta: pregunta qué necesita para seguir.",
+  "reflexion": [
+   "¿Cómo repartes tareas en dos minutos?",
+   "¿Qué dirías a la persona que se siente responsable?"
+  ],
+  "rubrica": [
+   "desacuerdos",
+   "turnos",
+   "contexto",
+   "integridad"
+  ],
+  "fuentes": [
+   "salas2005",
+   "tannenbaum2013"
+  ],
+  "clases": [
+   "B11-C10",
+   "B11-C21",
+   "B32-C08"
+  ]
+ },
+ {
+  "id": "grupal-06",
+  "titulo": "El grupo trabaja de pie y tú usas silla de ruedas",
+  "categoria": "grupal",
+  "nivel": "intermedio",
+  "perfil": "relatoría",
+  "sector": "privado",
+  "contexto": "Taller de selección para relatores en una organización de capacitación (ficticia). Cuatro postulantes deben diseñar una actividad frente a una pizarra. La facilitadora invita a «pararse todos junto a la pizarra».",
+  "objetivo": "Pedir una forma de trabajo en la que puedas ver, escribir y aportar en igualdad.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "semicirculo",
+   "asientos": 4,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.9
+   },
+   "elementos": [
+    {
+     "tipo": "pizarra",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "de_pie": [
+     [
+      2.4,
+      0.9
+     ],
+     [
+      3.5,
+      0.9
+     ],
+     [
+      4.6,
+      0.9
+     ]
+    ]
+   },
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      6.2,
+      1.4
+     ]
+    ]
+   }
+  ],
+  "silla_de_ruedas": [
+   2
+  ],
+  "restricciones": [
+   "El frente de la pizarra no debe quedar bloqueado para quien participa sentado."
+  ],
+  "situacion": "Los otros tres se paran delante de la pizarra y escriben a la altura de sus hombros. Desde tu lugar no ves nada y la conversación sigue sin ti.",
+  "decisiones": [
+   {
+    "texto": "Pides que se abra un espacio al frente y que escriban a una altura visible para todos.",
+    "valoracion": "recomendable",
+    "explicacion": "Soluciona la barrera con un cambio sencillo y el equipo puede seguir de inmediato."
+   },
+   {
+    "texto": "Propones trabajar en la mesa con papelógrafo y pasar a la pizarra al final.",
+    "valoracion": "recomendable",
+    "explicacion": "Cambia el soporte para que todos escriban. Es válido si la pizarra no se puede ajustar."
+   },
+   {
+    "texto": "Te ofreces como quien dicta y ordena ideas desde tu lugar.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede ser un buen rol si lo eliges tú y ves lo escrito; no debe ser el único disponible para ti."
+   },
+   {
+    "texto": "Te quedas atrás en silencio para no complicar la actividad.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No es tu obligación absorber una barrera del diseño y no se podrá observar tu trabajo."
+   }
+  ],
+  "expresiones": [
+   "Desde aquí no veo; ¿dejan un espacio y escriben un poco más abajo?",
+   "¿Trabajamos en la mesa para que todos podamos anotar?"
+  ],
+  "recomendable": [
+   "Decir qué necesitas en términos de la tarea.",
+   "Quienes facilitan: preguntar por ajustes antes y durante la actividad."
+  ],
+  "desaconsejable": [
+   "Empujar o mover la silla de otra persona sin permiso.",
+   "Dar por hecho que quien usa silla de ruedas no quiere escribir."
+  ],
+  "variaciones": "Algunas actividades usan notas adhesivas, tableros digitales o mesas. Cualquier formato sirve si todas las personas pueden ver y modificar.",
+  "accesibilidad": "El lugar marcado deja holgura en el esquema, pero no verifica giros ni alturas reales. Pregunta a la persona qué le sirve.",
+  "reflexion": [
+   "¿Qué actividades de tu trabajo suponen que todos pueden estar de pie?",
+   "¿Cómo rediseñarías esta para no depender de un pedido?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "espacio",
+   "claridad",
+   "turnos"
+  ],
+  "fuentes": [
+   "ley20422",
+   "oit_discapacidad2002"
+  ],
+  "clases": [
+   "B12-C17",
+   "B29-C09",
+   "B13-C15"
+  ]
+ },
+ {
+  "id": "grupal-07",
+  "titulo": "Presentan tu idea como propia",
+  "categoria": "grupal",
+  "nivel": "avanzado",
+  "perfil": "arquitectura de software",
+  "sector": "privado",
+  "contexto": "Evaluación grupal para un equipo de plataforma (ficticio): seis postulantes en una mesa en U diseñan la respuesta a una caída de servicio. Los evaluadores observan desde el frente abierto.",
+  "objetivo": "Recuperar tu aporte sin convertir la dinámica en una disputa de autoría.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "u",
+   "asientos": 6,
+   "puerta": {
+    "lado": "arriba",
+    "pos": 0.95
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     3
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "rol": "observador",
+    "de_pie": [
+     [
+      2.8,
+      0.8
+     ],
+     [
+      4.2,
+      0.8
+     ]
+    ]
+   }
+  ],
+  "situacion": "Sugeriste primero cortar el despliegue y revertir. Nadie reaccionó. Tres minutos después otra persona dice lo mismo, más fuerte, y el grupo la felicita.",
+  "decisiones": [
+   {
+    "texto": "Te sumas y desarrollas el siguiente paso: «Coincide con la reversión que planteé; para hacerla habría que...».",
+    "valoracion": "recomendable",
+    "explicacion": "Deja constancia en media frase y muestra de inmediato que dominas la idea con un aporte nuevo."
+   },
+   {
+    "texto": "Apoyas la decisión y sigues adelante sin mencionar la autoría.",
+    "valoracion": "aceptable",
+    "explicacion": "Prioriza la tarea. Si ocurre varias veces, conviene nombrar tus aportes para que se puedan observar."
+   },
+   {
+    "texto": "Interrumpes para exigir que reconozcan que fue tu idea.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Detiene el trabajo y centra la sesión en el mérito. La otra persona quizá ni te escuchó."
+   },
+   {
+    "texto": "Dejas de participar porque sientes que no vale la pena.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Pierdes el resto de la dinámica, donde aún puedes mostrar cómo trabajas."
+   }
+  ],
+  "expresiones": [
+   "Coincide con lo que propuse de revertir; agrego cómo comprobar que quedó estable.",
+   "Retomo la reversión: ¿quién avisa a soporte mientras tanto?"
+  ],
+  "recomendable": [
+   "Reconocer también las ideas ajenas por su nombre.",
+   "Agregar valor sobre lo que el grupo ya aceptó."
+  ],
+  "desaconsejable": [
+   "Acusar a otra persona de robar ideas.",
+   "Repetir tu propuesta cada vez más fuerte."
+  ],
+  "variaciones": "Quien observa suele registrar quién dijo qué, pero no puedes contar con ello. Con moderación, también puede pedirse que se anoten los aportes con autor.",
+  "accesibilidad": "Las voces suaves o con dificultades de habla quedan fácilmente tapadas: una pizarra compartida con iniciales ayuda a todo el grupo.",
+  "reflexion": [
+   "¿Alguna vez repetiste una idea ajena sin notarlo?",
+   "¿Cómo ayudarías a que se escuche el aporte de otra persona?"
+  ],
+  "rubrica": [
+   "turnos",
+   "desacuerdos",
+   "pertinencia",
+   "escucha"
+  ],
+  "fuentes": [
+   "b13m_anderson2009",
+   "b20a_detertedmondson2011"
+  ],
+  "clases": [
+   "B11-C07",
+   "B27-C14",
+   "B11-C17"
+  ]
+ },
+ {
+  "id": "grupal-08",
+  "titulo": "Vocero de una decisión que no compartes",
+  "categoria": "grupal",
+  "nivel": "profesional",
+  "perfil": "jefatura",
+  "sector": "publico",
+  "contexto": "Etapa grupal de un proceso para jefaturas en un servicio público (ficticio). Cinco postulantes en herradura deciden cómo reorganizar la atención de público y luego uno expone a la comisión.",
+  "objetivo": "Representar con fidelidad un acuerdo del grupo y dejar a salvo tu discrepancia sin desautorizarlo.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "herradura",
+   "asientos": 5,
+   "puerta": {
+    "lado": "arriba",
+    "pos": 0.5
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     3
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1,
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "de_pie": [
+     [
+      1.0,
+      1.0
+     ],
+     [
+      6.0,
+      1.0
+     ]
+    ]
+   }
+  ],
+  "situacion": "El grupo acordó eliminar la atención presencial dos días por semana. Argumentaste en contra por las personas sin acceso digital. Ahora te piden ser quien presente el acuerdo.",
+  "decisiones": [
+   {
+    "texto": "Aceptas, expones el acuerdo con sus razones y añades como riesgo discutido el acceso de quienes no usan canales digitales.",
+    "valoracion": "recomendable",
+    "explicacion": "Representa al grupo con honestidad y aporta a la comisión un riesgo real, sin presentarlo como voto personal escondido."
+   },
+   {
+    "texto": "Pides que otra persona que lo apoye sea vocera y ofreces complementar con el riesgo.",
+    "valoracion": "recomendable",
+    "explicacion": "Es una salida franca si no puedes defenderlo con fidelidad. Conviene decirlo antes de que empiece la exposición."
+   },
+   {
+    "texto": "Expones tu propuesta original como si fuera el acuerdo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Falsea lo decidido ante la comisión y rompe la confianza del grupo."
+   },
+   {
+    "texto": "Presentas el acuerdo con ironía para que se note que no estás de acuerdo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Ni representa al grupo ni argumenta tu objeción; la comisión no sabrá qué decidieron."
+   }
+  ],
+  "expresiones": [
+   "El grupo acordó esto por estas razones; discutimos además un riesgo que dejo planteado.",
+   "Prefiero que presente alguien que lo defienda mejor; yo complemento."
+  ],
+  "recomendable": [
+   "Preguntar al grupo si el riesgo puede incluirse en la exposición.",
+   "Separar con palabras lo acordado de tu opinión."
+  ],
+  "desaconsejable": [
+   "Negar en la sala que participaste en la decisión.",
+   "Omitir el efecto en usuarios para evitar preguntas."
+  ],
+  "variaciones": "Algunos grupos permiten informar voto de minoría y otros piden una sola voz. En la administración real, reducir atención presencial exige revisar obligaciones y consultas formales.",
+  "accesibilidad": "El riesgo planteado es también de accesibilidad: no todas las personas usuarias pueden operar en línea, por discapacidad, conectividad o idioma.",
+  "reflexion": [
+   "¿Qué diferencia hay entre acatar un acuerdo y avalar algo indebido?",
+   "¿Cómo formularías el riesgo en una frase?"
+  ],
+  "rubrica": [
+   "integridad",
+   "desacuerdos",
+   "claridad",
+   "inclusion"
+  ],
+  "fuentes": [
+   "morrison2014",
+   "edmondson1999"
+  ],
+  "clases": [
+   "B27-C12",
+   "B13-C15",
+   "B27-C10"
+  ]
+ },
+ {
+  "id": "grupal-09",
+  "titulo": "Te piden ordenar a tus compañeros de dinámica",
+  "categoria": "grupal",
+  "nivel": "integrador",
+  "perfil": "salud",
+  "sector": "mixto",
+  "contexto": "Cierre de una evaluación grupal para un programa de salud (ficticio). Quedan tres postulantes en una mesa cuadrada. La facilitadora pide a cada uno ordenar a los otros dos según su desempeño y explicar en voz alta.",
+  "objetivo": "Entregar una apreciación basada en conductas observadas y poner límites a juicios sobre la persona.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 5,
+   "disposicion": "cuadrada",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3
+    ]
+   },
+   {
+    "rol": "moderador",
+    "de_pie": [
+     [
+      4.2,
+      0.8
+     ]
+    ]
+   }
+  ],
+  "situacion": "La facilitadora insiste: «Di quién fue el peor y por qué». Uno de los dos habló muy poco y no sabes si le faltaron ideas o si hubo otra razón.",
+  "decisiones": [
+   {
+    "texto": "Describes lo que cada uno hizo en la tarea y lo que habría ayudado, sin calificar su forma de ser.",
+    "valoracion": "recomendable",
+    "explicacion": "Entrega evidencia observable y es útil para quien recibe el comentario. No supone motivos que no conoces."
+   },
+   {
+    "texto": "Preguntas si puedes comentar fortalezas y mejoras en vez de nombrar a un peor.",
+    "valoracion": "recomendable",
+    "explicacion": "Pone un límite razonable y propone una alternativa que cumple el propósito de la evaluación."
+   },
+   {
+    "texto": "Cumples el orden pedido y lo fundas solo en conductas de la actividad, aclarando que viste poco.",
+    "valoracion": "aceptable",
+    "explicacion": "Responde a la consigna con honestidad sobre el alcance de lo observado, aunque ordenar personas con tan poca muestra tiene valor limitado."
+   },
+   {
+    "texto": "Dices que quien habló poco es tímido y no sirve para el cargo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Es una inferencia sobre personalidad y competencia que quince minutos no permiten hacer."
+   }
+  ],
+  "expresiones": [
+   "Vi que propuso dos controles al final; habría ayudado oírlos antes.",
+   "¿Puedo responder con una fortaleza y una mejora de cada uno?"
+  ],
+  "recomendable": [
+   "Citar momentos concretos de la tarea.",
+   "Hablar a la persona y no solo sobre ella."
+  ],
+  "desaconsejable": [
+   "Pactar entre postulantes calificarse bien.",
+   "Mencionar acento, aspecto, edad u otros rasgos personales."
+  ],
+  "variaciones": "No toda evaluación incluye comentarios entre postulantes. Si te incomoda, puedes preguntar cómo se usará y quién tendrá acceso a lo que digas.",
+  "accesibilidad": "Hablar poco puede deberse a barreras de audición, idioma o habla que no se ven. La apreciación debe centrarse en la tarea y las condiciones ofrecidas.",
+  "reflexion": [
+   "¿Qué conducta observaste y qué interpretaste?",
+   "¿Qué comentario te serviría recibir a ti?"
+  ],
+  "rubrica": [
+   "evidencias",
+   "integridad",
+   "inclusion",
+   "claridad"
+  ],
+  "fuentes": [
+   "acguidelines2015",
+   "thornton2009"
+  ],
+  "clases": [
+   "B10-C14",
+   "B13-C14",
+   "B29-C13"
+  ]
+ }
+]

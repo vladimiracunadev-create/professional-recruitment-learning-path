@@ -1,12 +1,12 @@
 # B25 — Incorporación y primeros 90 días
 
-**Etapa 6 · Decidir, ingresar y evolucionar** · 14 clases, de lo básico a lo avanzado.
+**Etapa 6 · Decidir, ingresar y evolucionar** · 16 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
-Aceptar una oferta cierra la selección y abre un periodo que suele quedar sin método. En pocas semanas tienes que entregar documentos, entender qué esperan de ti, no accidentarte, aprender un vocabulario ajeno, mostrar algo útil y soportar la duda de si elegiste bien. Este bloque convierte ese periodo en algo que puedes preparar, observar y revisar.
+Aceptar una oferta cierra la selección y abre un periodo que suele quedar sin método. En pocas semanas tienes que entregar documentos, entender qué esperan de ti, no accidentarte, convivir en un lugar con reglas propias, sentarte en reuniones donde no conoces las siglas, aprender un vocabulario ajeno, mostrar algo útil y soportar la duda de si elegiste bien. Este bloque convierte ese periodo en algo que puedes preparar, observar y revisar.
 
 Está pensado para quien entra a un trabajo nuevo, sea el primero o el décimo, y también para quien recibe a esa persona: varias clases miran la misma situación desde la jefatura. No supone una oficina. Hay clases para turnos, terreno y puestos operativos, y para quien necesita apoyos por discapacidad, neurodivergencia o responsabilidades de cuidado.
 
@@ -16,7 +16,7 @@ Viene después de [B24](../B24/README.md), donde se negocian la remuneración y 
 
 ## Mapa del bloque
 
-![Mapa del bloque en cuatro columnas sucesivas: antes y arranque (C01 antes del primer día, C02 acuerdos con la jefatura, C03 riesgos antes de operar); entender (C04 personas y sistemas, C05 dominio, C06 pedir ayuda); aportar y corregir (C07 contribuciones, C08 comentarios, C09 errores); revisar (C12 desajuste, C13 revisión de 90 días, C14 salida). Una flecha vuelve de la revisión al arranque, y una franja inferior muestra C10 ajustes y C11 turnos como capas que modifican todo el recorrido.](img/mapa.svg)
+![Mapa del bloque en cuatro columnas sucesivas: antes y arranque (C01 antes del primer día, C02 acuerdos con la jefatura, C03 riesgos antes de operar, C16 espacios comunes); entender (C04 personas y sistemas, C05 dominio, C06 pedir ayuda, C15 primeras reuniones); aportar y corregir (C07 contribuciones, C08 comentarios, C09 errores); revisar (C12 desajuste, C13 revisión de 90 días, C14 salida). Una flecha vuelve de la revisión al arranque, y una franja inferior muestra C10 ajustes y C11 turnos como capas que modifican todo el recorrido.](img/mapa.svg)
 
 **Cómo leer la figura.** Lee las columnas de izquierda a derecha como un orden de preocupaciones, no como fechas fijas: se pide ayuda desde el primer día y un riesgo puede aparecer en la semana diez. La flecha punteada indica que lo visto en la revisión vuelve a los acuerdos. La franja inferior no es un apéndice: si necesitas ajustes o trabajas por turnos, cambia cómo se hace cada columna.
 
@@ -27,6 +27,8 @@ Viene después de [B24](../B24/README.md), donde se negocian la remuneración y 
 - Pedir la información de riesgos antes de operar y notar cuando una firma no prueba que entendiste.
 - Dibujar de qué personas y sistemas depende tu trabajo, y consultar a quien corresponde.
 - Formular preguntas con contexto, intentos previos y una petición concreta.
+- Participar en tus primeras reuniones: escuchar, preguntar y proponer según lo que ya sabes.
+- Pedir y acordar condiciones de convivencia en un espacio compartido.
 - Elegir una contribución pequeña, útil y reversible, y avisar un error con claridad y a tiempo.
 - Presentar un dossier de 90 días con logros comprobables, brechas y plan siguiente.
 - Ordenar una renuncia: aviso, ratificación, traspaso, finiquito y plazos.
@@ -45,15 +47,15 @@ Viene después de [B24](../B24/README.md), donde se negocian la remuneración y 
 
 ## Recorrido
 
-### Antes y arranque (C01 a C03)
+### Antes y arranque (C01 a C03 y C16)
 
-Se ordena lo que ya está acordado, lo que se espera de ti y lo que necesitas saber para no dañarte. Son las bases sin las cuales el resto se improvisa.
+Se ordena lo que ya está acordado, lo que se espera de ti, lo que necesitas saber para no dañarte y cómo se comparte el lugar. Son las bases sin las cuales el resto se improvisa.
 
 **Pregunta de control:** ¿Puedes citar quién dijo cada expectativa y sabes qué riesgos tiene tu primera tarea?
 
-### Entender el lugar (C04 a C06)
+### Entender el lugar (C04 a C06 y C15)
 
-Antes de proponer hay que saber de qué depende el trabajo, aprender las reglas del dominio y consultar bien.
+Antes de proponer hay que saber de qué depende el trabajo, aprender las reglas del dominio, consultar bien y encontrar tu voz en las reuniones.
 
 **Pregunta de control:** Si tu principal fuente de ayuda faltara mañana, ¿a quién y a qué documento recurrirías?
 
@@ -133,9 +135,17 @@ A los tres meses alguien preguntará cómo va, y la memoria reciente no es buena
 
 Una salida voluntaria concentra aviso, traspaso, documentos y emoción, y es fácil firmar sin leer. La clase recorre la decisión previa, el aviso de al menos treinta días, la ratificación, el traspaso, lo que puedes llevarte, el finiquito (diez días hábiles desde la separación), la reserva de derechos y los plazos para reclamar, con base en el Código del Trabajo y fichas de la Dirección del Trabajo. Distingue renuncia de mutuo acuerdo y de un "favor" pedido bajo presión. Armas una cuenta regresiva y una carpeta propia. No cubre seguro de cesantía ni autodespido; para tu caso, busca asesoría.
 
+### [B25-C15 · Tus primeras reuniones en el puesto](B25-C15.md)
+
+Hablar demasiado pronto o no hablar nunca son los dos temores. La clase propone averiguar para qué es cada reunión, observar sin sacar conclusiones sobre las personas y avanzar desde aclarar hacia informar tu estado, aportar casos y proponer algo pequeño, sin un plazo fijo para opinar. Los riesgos, los datos expuestos y el acoso no esperan. También mira qué puede hacer quien recibe para que la persona nueva participe. Las técnicas de conducción están en [B27-C12](../B27/B27-C12.md). Sales con una ficha de tus primeras tres reuniones.
+
+### [B25-C16 · Convivencia en oficina abierta, coworking y espacios comunes](B25-C16.md)
+
+Llamadas en altavoz, audífonos que no se sabe qué significan, salas tomadas y comida en la cocina compartida producen roces que la inducción no cubre. Aprendes a distinguir regla escrita de costumbre supuesta, a pedir un cambio con hecho, efecto y petición, y a redactar acuerdos por zona con fecha de revisión. Resume lo que la investigación muestra, con sus límites, sobre oficinas abiertas, ruido e interrupciones, e incluye necesidades de accesibilidad y salud. Entregas una planta simple de un lugar inventado con sus acuerdos.
+
 ## Cómo estudiarlo
 
-Si estás por ingresar, haz C01 a C03 antes del primer día y no dejes C10 o C11 para el final si te aplican: léelas junto con C02. Si ya llevas semanas, empieza por escribir tu acuerdo (C02) y tu mapa (C04), y salta después a lo que te esté doliendo. C14 puede leerse aparte cuando la salida sea una posibilidad.
+Si estás por ingresar, haz C01 a C03 antes del primer día, revisa C16 si compartirás espacio y C15 antes de tu primera reunión, y no dejes C10 o C11 para el final si te aplican: léelas junto con C02. Si ya llevas semanas, empieza por escribir tu acuerdo (C02) y tu mapa (C04), y salta después a lo que te esté doliendo. C14 puede leerse aparte cuando la salida sea una posibilidad.
 
 El hilo integrador es un cuaderno privado: expectativas, acuerdo, mapa, preguntas, comentarios y errores alimentan el dossier de C13. No guardes en el repositorio datos reales de personas, clientes u organizaciones. Si no estás trabajando, inventa un cargo y mantenlo en todas las clases.
 
@@ -143,7 +153,7 @@ El hilo integrador es un cuaderno privado: expectativas, acuerdo, mapa, pregunta
 
 Las normas citadas son chilenas, se revisaron en diciembre de 2026 (algunas mediante resúmenes de herramienta) y no constituyen asesoría legal. El sector público, los honorarios y las actividades reguladas tienen reglas propias. El plazo de 90 días, las fichas, la rúbrica, los peldaños y las matrices son herramientas pedagógicas no validadas. Los estudios describen asociaciones o efectos en contextos concretos. Una buena preparación no compensa una organización que recibe mal.
 
-<!-- fuentes: bauer2007, b25a_louis1980, b25a_morrison1993, b25a_chao1994, edmondson1999, frese2015, b25n_ds44, b25n_ct, b25a_cross2004 -->
+<!-- fuentes: bauer2007, b25a_louis1980, b25a_morrison1993, b25a_chao1994, edmondson1999, frese2015, b25n_ds44, b25n_ct, b25a_cross2004, pw5_miller1991, pw5_bernstein2018, pw5_kim2013 -->
 
 <!-- guía: fin -->
 
@@ -165,6 +175,8 @@ Las normas citadas son chilenas, se revisaron en diciembre de 2026 (algunas medi
 | [B25-C12](B25-C12.md) | Señales de desajuste |
 | [B25-C13](B25-C13.md) | Revisión de 90 días |
 | [B25-C14](B25-C14.md) | Salir bien: renuncia, entrega y finiquito |
+| [B25-C15](B25-C15.md) | Tus primeras reuniones en el puesto |
+| [B25-C16](B25-C16.md) | Convivencia en oficina abierta, coworking y espacios comunes |
 
 ## Fuentes del bloque
 
@@ -177,6 +189,9 @@ Las normas citadas son chilenas, se revisaron en diciembre de 2026 (algunas medi
 - Chile. Decreto 44, reglamento sobre gestión preventiva de los riesgos laborales (publicado el 27-07-2024, vigente desde el 01-02-2025), arts. 13, 15, 16 y 18. Impresión de LeyChile generada el 22-01-2025, alojada por la Subsecretaría de Previsión Social. Consultada el 07-12-2026. <https://previsionsocial.gob.cl/wp-content/uploads/2025/01/Decreto-44_27-JUL-2024.pdf>
 - Dirección del Trabajo (Chile). Código del Trabajo, texto editado por la DT, edición de diciembre de 2026 (incluye modificaciones hasta la Ley 21.839, D.O. 14-09-2026). Consultado el 07-12-2026. <https://www.dt.gob.cl/legislacion/1624/articles-95516_recurso_1.pdf>
 - Cross, R., & Cummings, J. N. (2004). Tie and network correlates of individual performance in knowledge-intensive work. Academy of Management Journal, 47(6), 928–937. <https://doi.org/10.2307/20159632>
+- Miller, V. D., & Jablin, F. M. (1991). Information seeking during organizational entry: Influences, tactics, and a model of the process. Academy of Management Review, 16(1), 92–120. <https://doi.org/10.5465/amr.1991.4278997>
+- Bernstein, E. S., & Turban, S. (2018). The impact of the 'open' workspace on human collaboration. Philosophical Transactions of the Royal Society B, 373(1753), 20170239. <https://doi.org/10.1098/rstb.2017.0239>
+- Kim, J., & de Dear, R. (2013). Workspace satisfaction: The privacy-communication trade-off in open-plan offices. Journal of Environmental Psychology, 36, 18–26. <https://doi.org/10.1016/j.jenvp.2013.06.007>
 
 Cada clase tiene además su propia sección de fuentes.
 

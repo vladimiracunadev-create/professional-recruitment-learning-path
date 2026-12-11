@@ -1,6 +1,6 @@
 # Currículo completo
 
-413 clases en orden de estudio.
+449 clases en orden de estudio.
 
 ![El programa en 8 etapas](docs/img/programa.svg)
 
@@ -134,6 +134,11 @@
 - [B08-C09 · Repreguntas: cómo formularlas](01-learning-path/B08/B08-C09.md)
 - [B08-C10 · Entrevista de caso](01-learning-path/B08/B08-C10.md)
 - [B08-C11 · Cierre](01-learning-path/B08/B08-C11.md)
+- [B08-C12 · Salas, mesas y asientos: dónde ubicarse en una entrevista](01-learning-path/B08/B08-C12.md)
+- [B08-C13 · Antes y al llegar: traslado, recepción y sala de espera](01-learning-path/B08/B08-C13.md)
+- [B08-C14 · Presentación personal, vestimenta e higiene sin prejuicios](01-learning-path/B08/B08-C14.md)
+- [B08-C15 · Entrevistas en cafeterías, ferias y lugares no convencionales](01-learning-path/B08/B08-C15.md)
+- [B08-C16 · Después del encuentro: despedida, seguimiento y registro propio](01-learning-path/B08/B08-C16.md)
 
 ### B09 — Métodos de respuesta
 
@@ -166,6 +171,12 @@
 - [B10-C12 · Traspaso de turno e información operativa](01-learning-path/B10/B10-C12.md)
 - [B10-C13 · Escucha de repreguntas](01-learning-path/B10/B10-C13.md)
 - [B10-C14 · Retroalimentación](01-learning-path/B10/B10-C14.md)
+- [B10-C15 · Proxémica: distancias y espacio interpersonal](01-learning-path/B10/B10-C15.md)
+- [B10-C16 · Postura, movimiento, pertenencias y objetos en la mesa](01-learning-path/B10/B10-C16.md)
+- [B10-C17 · Voz y paralenguaje: tono, volumen, ritmo y entonación](01-learning-path/B10/B10-C17.md)
+- [B10-C18 · Saludos, presentaciones y tratamiento](01-learning-path/B10/B10-C18.md)
+- [B10-C19 · Conversar con varias personas: turnos, miradas y preguntas dirigidas](01-learning-path/B10/B10-C19.md)
+- [B10-C20 · Presentar con pizarra, pantalla y documentos en la sala](01-learning-path/B10/B10-C20.md)
 
 ### B11 — Habilidades sociales y autorregulación
 
@@ -183,6 +194,13 @@
 - [B11-C12 · Integridad cotidiana bajo presión social](01-learning-path/B11/B11-C12.md)
 - [B11-C13 · Trabajar con diferencias culturales, generacionales y de idioma](01-learning-path/B11/B11-C13.md)
 - [B11-C14 · Reflexión](01-learning-path/B11/B11-C14.md)
+- [B11-C15 · Protocolo, etiqueta, urbanidad y buenas costumbres](01-learning-path/B11/B11-C15.md)
+- [B11-C16 · Inteligencia social, emocional, cultural y de contexto](01-learning-path/B11/B11-C16.md)
+- [B11-C17 · Interrupciones, silencios y desacuerdos en la mesa](01-learning-path/B11/B11-C17.md)
+- [B11-C18 · Consentimiento, contacto físico y seguridad psicológica](01-learning-path/B11/B11-C18.md)
+- [B11-C19 · Comidas profesionales: mesa, conversación y cuenta](01-learning-path/B11/B11-C19.md)
+- [B11-C20 · Networking, actos y recepciones](01-learning-path/B11/B11-C20.md)
+- [B11-C21 · Imprevistos: errores, accidentes y situaciones incómodas](01-learning-path/B11/B11-C21.md)
 
 ### B12 — Entrevistas remotas y accesibles
 
@@ -200,6 +218,9 @@
 - [B12-C12 · Entrevista en otro idioma](01-learning-path/B12/B12-C12.md)
 - [B12-C13 · Entrevista híbrida](01-learning-path/B12/B12-C13.md)
 - [B12-C14 · Evaluaciones en línea supervisadas](01-learning-path/B12/B12-C14.md)
+- [B12-C15 · Etiqueta en videollamadas con varias personas](01-learning-path/B12/B12-C15.md)
+- [B12-C16 · Reuniones híbridas: igualar sala y pantalla](01-learning-path/B12/B12-C16.md)
+- [B12-C17 · Espacios accesibles: recorrido, sala, apoyos e intérpretes](01-learning-path/B12/B12-C17.md)
 
 ## Etapa 4 · Demostrar en evaluaciones
 
@@ -271,6 +292,7 @@
 - [B15-C19 · Programación en vivo](01-learning-path/B15/B15-C19.md)
 - [B15-C20 · Revisión de código y defensa de decisiones técnicas](01-learning-path/B15/B15-C20.md)
 - [B15-C21 · Gestión de proyectos en la entrevista técnica](01-learning-path/B15/B15-C21.md)
+- [B15-C22 · Reuniones técnicas: pizarra, arquitectura y revisión entre varios](01-learning-path/B15/B15-C22.md)
 
 ### B16 — Evaluaciones por familia ocupacional
 
@@ -321,6 +343,8 @@
 - [B18-C14 · Dosier de una oferta: investigar la institución y preparar cada etapa](01-learning-path/B18/B18-C14.md)
 - [B18-C15 · Renta pública: estamento, grado y asignación de modernización](01-learning-path/B18/B18-C15.md)
 - [B18-C16 · Contraparte técnica de consultorías y compras públicas](01-learning-path/B18/B18-C16.md)
+- [B18-C17 · Protocolo institucional y precedencia en el Estado](01-learning-path/B18/B18-C17.md)
+- [B18-C18 · Ante autoridades y comisiones: trato, documentos y probidad](01-learning-path/B18/B18-C18.md)
 
 ### B19 — Empleo público: regímenes especiales
 
@@ -347,6 +371,7 @@
 - [B20-C11 · Oferta en el sector privado](01-learning-path/B20/B20-C11.md)
 - [B20-C12 · Negociación salarial en el sector privado](01-learning-path/B20/B20-C12.md)
 - [B20-C13 · Onboarding](01-learning-path/B20/B20-C13.md)
+- [B20-C14 · Reuniones con directorio y alta dirección](01-learning-path/B20/B20-C14.md)
 
 ### B21 — Contratos y trabajo no estándar
 
@@ -378,6 +403,7 @@
 - [B23-C02 · Edad en la selección, de jóvenes a mayores](01-learning-path/B23/B23-C02.md)
 - [B23-C03 · Identidad de género, orientación sexual y pueblos originarios](01-learning-path/B23/B23-C03.md)
 - [B23-C04 · Adolescentes y primer ingreso protegido](01-learning-path/B23/B23-C04.md)
+- [B23-C05 · Neurodiversidad y diferencias culturales al reunirse](01-learning-path/B23/B23-C05.md)
 
 ## Etapa 6 · Decidir, ingresar y evolucionar
 
@@ -399,6 +425,7 @@
 - [B24-C14 · Pedir revisión salarial en el empleo actual](01-learning-path/B24/B24-C14.md)
 - [B24-C15 · Fijar tarifa como independiente](01-learning-path/B24/B24-C15.md)
 - [B24-C16 · Simulación de negociación](01-learning-path/B24/B24-C16.md)
+- [B24-C17 · La mesa de negociación: lugar, turnos y silencios](01-learning-path/B24/B24-C17.md)
 
 ### B25 — Incorporación y primeros 90 días
 
@@ -416,6 +443,8 @@
 - [B25-C12 · Señales de desajuste](01-learning-path/B25/B25-C12.md)
 - [B25-C13 · Revisión de 90 días](01-learning-path/B25/B25-C13.md)
 - [B25-C14 · Salir bien: renuncia, entrega y finiquito](01-learning-path/B25/B25-C14.md)
+- [B25-C15 · Tus primeras reuniones en el puesto](01-learning-path/B25/B25-C15.md)
+- [B25-C16 · Convivencia en oficina abierta, coworking y espacios comunes](01-learning-path/B25/B25-C16.md)
 
 ### B26 — Transiciones de carrera
 
@@ -451,6 +480,10 @@
 - [B27-C09 · Cambio organizacional](01-learning-path/B27/B27-C09.md)
 - [B27-C10 · Decisiones difíciles](01-learning-path/B27/B27-C10.md)
 - [B27-C11 · Responsabilidad](01-learning-path/B27/B27-C11.md)
+- [B27-C12 · Participar, moderar y facilitar reuniones](01-learning-path/B27/B27-C12.md)
+- [B27-C13 · Preparar y cerrar una reunión: propósito, agenda y acuerdos](01-learning-path/B27/B27-C13.md)
+- [B27-C14 · Roles formales e informales, jerarquía y horizontalidad](01-learning-path/B27/B27-C14.md)
+- [B27-C15 · Diplomacia profesional](01-learning-path/B27/B27-C15.md)
 
 ## Etapa 7 · Diseñar y conducir la selección
 
@@ -483,6 +516,7 @@
 - [B29-C14 · Registro de decisiones](01-learning-path/B29/B29-C14.md)
 - [B29-C15 · Validar con pocos casos](01-learning-path/B29/B29-C15.md)
 - [B29-C16 · Auditoría del proceso de selección](01-learning-path/B29/B29-C16.md)
+- [B29-C17 · Diseñar la sala de entrevista: espacio, comisión y equidad](01-learning-path/B29/B29-C17.md)
 
 ### B30 — IA y selección
 
@@ -528,3 +562,5 @@
 - [B32-C11 · Autoevaluación](01-learning-path/B32/B32-C11.md)
 - [B32-C12 · Plan de mejora](01-learning-path/B32/B32-C12.md)
 - [B32-C13 · Proyecto final](01-learning-path/B32/B32-C13.md)
+- [B32-C14 · Simulación integral de una reunión: antes, durante y después](01-learning-path/B32/B32-C14.md)
+- [B32-C15 · Simulación ante comisión con sala configurable](01-learning-path/B32/B32-C15.md)

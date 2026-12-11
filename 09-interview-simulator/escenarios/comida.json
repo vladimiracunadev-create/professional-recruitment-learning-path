@@ -1,0 +1,624 @@
+[
+ {
+  "id": "comida-01",
+  "titulo": "Llega la cuenta del almuerzo de selección",
+  "categoria": "comida",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Última etapa para un puesto de asistente comercial en una empresa ficticia: un almuerzo con quien sería tu jefatura y una persona del equipo. Ellos eligieron el local y te invitaron por correo.",
+  "objetivo": "Actuar con cortesía al momento de pagar sin generar una disputa ni dar nada por seguro de forma torpe.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "cafeteria",
+   "asientos": 3,
+   "mesas": 1,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     2
+    ],
+    "nota": "Futura jefatura; hizo la invitación."
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     3
+    ]
+   }
+  ],
+  "situacion": "Ponen la cuenta en el centro de la mesa. Nadie la toma durante un momento, ellos siguen conversando y tú no sabes si ofrecer tu parte, sacar la tarjeta o ignorarla.",
+  "decisiones": [
+   {
+    "texto": "Preguntas antes de pedir, y no al final, cómo suelen organizar estos almuerzos.",
+    "valoracion": "aceptable",
+    "explicacion": "Despeja la duda temprano y evita pedir según una suposición. Puede sonar raro si la invitación ya era explícita; entonces basta con agradecerla."
+   },
+   {
+    "texto": "Esperas a que quien invitó la tome y al salir agradeces el almuerzo.",
+    "valoracion": "recomendable",
+    "explicacion": "Quien invita suele pagar y no hace falta disputar la cuenta. El agradecimiento concreto cierra bien; si te piden tu parte, la pagas sin comentarios."
+   },
+   {
+    "texto": "Ofreces una vez pagar lo tuyo y aceptas de inmediato la respuesta.",
+    "valoracion": "aceptable",
+    "explicacion": "Es cortés en muchos contextos. Insistir convierte el gesto en un forcejeo, y en algunas culturas el ofrecimiento del invitado incluso puede incomodar."
+   },
+   {
+    "texto": "Tomas la cuenta y pagas todo para demostrar iniciativa.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Altera la invitación, puede incomodar a quienes te evalúan y te cuesta dinero que no correspondía gastar. La iniciativa se muestra mejor en la conversación."
+   }
+  ],
+  "expresiones": [
+   "Muchas gracias por la invitación, fue una buena ocasión para conocer cómo trabajan.",
+   "¿Me permiten pagar lo mío?",
+   "Perfecto, muchas gracias entonces."
+  ],
+  "recomendable": [
+   "Pedir un plato de precio moderado y fácil de comer mientras conversas.",
+   "Llevar un medio de pago por si la organización es otra."
+  ],
+  "desaconsejable": [
+   "Pelear por la cuenta después de que respondieron.",
+   "Pedir lo más caro de la carta porque no pagas tú."
+  ],
+  "variaciones": "En unos países y equipos cada quien paga lo suyo; en otros paga la jefatura o quien convoca. En el sector público las invitaciones tienen reglas de probidad que cambian la respuesta.",
+  "accesibilidad": "Si necesitas que la carta sea legible, un asiento determinado o más tiempo para comer, dilo al confirmar. No tienes que comer igual cantidad ni ritmo que los demás.",
+  "reflexion": [
+   "¿Qué costumbre sobre la cuenta traes de tu casa y podría no ser la del equipo?",
+   "¿Cómo agradecerías sin exagerar?"
+  ],
+  "rubrica": [
+   "contexto",
+   "claridad",
+   "preparacion"
+  ],
+  "fuentes": [
+   "esc1_woolley2019",
+   "esc1_kniffin2015"
+  ],
+  "clases": [
+   "B11-C19",
+   "B11-C15",
+   "B08-C15"
+  ]
+ },
+ {
+  "id": "comida-02",
+  "titulo": "No puedes comer lo que ya pidieron para todos",
+  "categoria": "comida",
+  "nivel": "intermedio",
+  "perfil": "relatoría",
+  "sector": "privado",
+  "contexto": "Te sumas como relator externo a la comida de cierre de una capacitación en una cooperativa ficticia. La anfitriona preordenó un menú único para la mesa redonda y no preguntó por restricciones.",
+  "objetivo": "Comunicar una restricción alimentaria con claridad y sin que la comida entera gire en torno a ella.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4.5,
+   "disposicion": "redonda",
+   "asientos": 5,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú, relator invitado."
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     2
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "situacion": "Traen el plato de fondo y contiene un ingrediente que no puedes comer. La anfitriona dice orgullosa que eligió ella misma el menú, y una persona de la mesa bromea con que «hoy nadie se pone mañoso».",
+  "decisiones": [
+   {
+    "texto": "Pruebas un poco para no desairar a quien eligió el menú.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Arriesga tu salud o tus convicciones por una cortesía que la anfitriona probablemente no querría a ese precio. Se puede agradecer sin comer."
+   },
+   {
+    "texto": "Reclamas en voz alta que debieron consultar antes.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La observación tiene fondo, pero así avergüenza a la anfitriona y no consigue el plato. Puedes sugerirlo después, en privado, para la próxima actividad."
+   },
+   {
+    "texto": "Dices en voz baja que no puedes comer ese ingrediente y pides una alternativa sencilla.",
+    "valoracion": "recomendable",
+    "explicacion": "Informa lo necesario a quien puede resolverlo. Si es una alergia, conviene decirlo con esa palabra para que la cocina tome en serio la contaminación cruzada."
+   },
+   {
+    "texto": "Comes solo lo que sí puedes y respondes si alguien pregunta.",
+    "valoracion": "aceptable",
+    "explicacion": "Es discreto y suficiente cuando es una preferencia y el plato se separa fácil. Con una alergia o intolerancia importante no es seguro: apartar el ingrediente puede no bastar."
+   }
+  ],
+  "expresiones": [
+   "Gracias por organizarlo. No puedo comer frutos secos; ¿podrían traerme otra cosa?",
+   "No se preocupe, con la ensalada estoy bien.",
+   "Es una alergia, así que necesito que confirmen en la cocina."
+  ],
+  "recomendable": [
+   "Avisar la restricción al confirmar asistencia siempre que sea posible.",
+   "Dar solo la información que se necesita para servirte con seguridad."
+  ],
+  "desaconsejable": [
+   "Bromear de vuelta minimizando una alergia propia.",
+   "Preguntar o discutir por qué otra persona no come algo."
+  ],
+  "variaciones": "Las razones para no comer algo pueden ser médicas, religiosas, éticas o de gusto, y ninguna exige una explicación en la mesa. En comidas donde se comparten fuentes conviene separar tu porción desde el inicio.",
+  "accesibilidad": "Las restricciones también incluyen texturas, dificultad para tragar o necesidad de comer a ciertas horas. Preguntar antes con opciones abiertas permite que cada persona responda en privado.",
+  "reflexion": [
+   "Si organizas tú, ¿qué preguntarías en la invitación?",
+   "¿Cómo cortarías una broma sobre la comida de alguien sin armar un conflicto?"
+  ],
+  "rubrica": [
+   "claridad",
+   "contexto",
+   "inclusion"
+  ],
+  "fuentes": [
+   "esc1_woolley2019",
+   "esc1_kniffin2015"
+  ],
+  "clases": [
+   "B11-C19",
+   "B11-C18",
+   "B27-C15"
+  ]
+ },
+ {
+  "id": "comida-03",
+  "titulo": "Un proveedor quiere invitarte a almorzar",
+  "categoria": "comida",
+  "nivel": "profesional",
+  "perfil": "función pública",
+  "sector": "publico",
+  "contexto": "Eres contraparte técnica de un servicio público ficticio. Después de una visita de trabajo, el representante de un proveedor con contrato vigente propone seguir conversando en un restaurante y pagar él.",
+  "objetivo": "Declinar o encauzar una invitación cuidando la probidad y la relación de trabajo.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "cuadrada",
+   "asientos": 4,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú, contraparte técnica."
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     3
+    ],
+    "nota": "Representante del proveedor."
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2
+    ],
+    "nota": "Colega de tu unidad."
+   }
+  ],
+  "situacion": "«Es solo un almuerzo, nadie va a pensar mal», insiste. Tu colega ya revisa la carta y faltan semanas para que informes si el proveedor cumplió los plazos del contrato.",
+  "decisiones": [
+   {
+    "texto": "Dices que debes consultar la norma interna y respondes después por correo.",
+    "valoracion": "recomendable",
+    "explicacion": "Es prudente cuando no conoces el criterio de tu institución. Mientras no tengas respuesta, no aceptes, e informa a tu jefatura que la invitación existió."
+   },
+   {
+    "texto": "Aceptas porque la comida es modesta y tu informe será igual de objetivo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La intención no despeja el conflicto: recibir beneficios en razón del cargo está restringido y la apariencia importa. Además queda difícil objetar atrasos después."
+   },
+   {
+    "texto": "Almuerzas pagando tu parte y sin tratar materias del contrato.",
+    "valoracion": "aceptable",
+    "explicacion": "Evita el beneficio, pero la reunión informal con un proveedor evaluado puede cuestionarse igual. Solo tiene sentido si las reglas de tu institución lo permiten y queda transparente."
+   },
+   {
+    "texto": "Agradeces, declinas la invitación y ofreces continuar en una reunión de trabajo registrada.",
+    "valoracion": "recomendable",
+    "explicacion": "Separa el trato cordial de un beneficio que puede afectar, o parecer que afecta, tu informe. La alternativa concreta muestra que no cortas la colaboración."
+   }
+  ],
+  "expresiones": [
+   "Muchas gracias, pero no puedo aceptar invitaciones de proveedores.",
+   "Veamos los pendientes en una reunión formal; le envío la citación.",
+   "Lo consulto y le confirmo por escrito."
+  ],
+  "recomendable": [
+   "Responder con la misma cortesía aunque la respuesta sea no.",
+   "Informar a tu jefatura y dejar registro según el procedimiento de tu servicio."
+  ],
+  "desaconsejable": [
+   "Aceptar en privado lo que declinarías con testigos.",
+   "Dar a entender que el almuerzo podría influir en los plazos."
+  ],
+  "variaciones": "Las normas sobre atenciones de cortesía y actos protocolares difieren entre instituciones, países y tipo de función. Entre dos empresas privadas suele regir una política interna, a veces con montos máximos.",
+  "accesibilidad": "Si la alternativa es una reunión formal, ofrécela en una sala y formato que todas las personas puedan usar, con la opción de participar a distancia.",
+  "reflexion": [
+   "¿Cómo se vería este almuerzo para otro proveedor del mismo concurso?",
+   "¿Qué harías si tu colega acepta?"
+  ],
+  "rubrica": [
+   "integridad",
+   "claridad",
+   "contexto",
+   "desacuerdos"
+  ],
+  "fuentes": [
+   "cl_dfl29_2004",
+   "b18n_ea_cgr"
+  ],
+  "clases": [
+   "B18-C16",
+   "B18-C09",
+   "B11-C19",
+   "B27-C15"
+  ]
+ },
+ {
+  "id": "comida-04",
+  "titulo": "Volcaste el café sobre sus notas",
+  "categoria": "comida",
+  "nivel": "inicial",
+  "perfil": "comercio",
+  "sector": "privado",
+  "contexto": "Conversación de selección en una cafetería, para vendedor en terreno de una distribuidora ficticia. La mesa es pequeña y la persona entrevistadora dejó su libreta junto a las tazas.",
+  "objetivo": "Reaccionar a un accidente reparando lo posible y volviendo a la conversación sin dramatizar.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "cafeteria",
+   "asientos": 2,
+   "mesas": 1,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "Al mover las manos mientras explicas una venta, golpeas tu taza. El café moja su libreta y gotea hacia su pantalón. Ella se levanta de golpe y tú sientes que ya arruinaste la entrevista.",
+  "decisiones": [
+   {
+    "texto": "Pides disculpas una vez, alcanzas servilletas, preguntas si se quemó y avisas al local.",
+    "valoracion": "recomendable",
+    "explicacion": "Prioriza a la persona y luego el daño. Después de ofrecer ayuda concreta, volver al tema demuestra que puedes recuperarte de un error."
+   },
+   {
+    "texto": "Te disculpas varias veces y explicas que estabas muy nervioso.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La atención pasa a tu angustia y la otra persona termina consolándote mientras aún está mojada. Una disculpa clara basta."
+   },
+   {
+    "texto": "Limpias la mesa y propones cambiarse a otra antes de continuar.",
+    "valoracion": "aceptable",
+    "explicacion": "Resuelve el desorden y da una pausa. Conviene preguntar primero si quiere seguir o necesita ir al baño; quizá prefiera unos minutos."
+   },
+   {
+    "texto": "Tomas su libreta y secas las hojas una por una sin preguntar.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Puede contener apuntes sobre otras personas candidatas. Ofrece servilletas y deja que sea ella quien manipule sus documentos."
+   }
+  ],
+  "expresiones": [
+   "Perdón. ¿Se quemó? Voy por servilletas.",
+   "Dejo que usted vea la libreta; ¿necesita unos minutos?",
+   "Si le parece, retomo donde iba: la visita a ese cliente."
+  ],
+  "recomendable": [
+   "Atender primero la posible quemadura y después los objetos.",
+   "Retomar la historia con una frase, sin volver a disculparte."
+  ],
+  "desaconsejable": [
+   "Culpar a la mesa o al local para quitarte responsabilidad.",
+   "Tocar su ropa para ayudar a limpiarla."
+  ],
+  "variaciones": "Ofrecer pagar la tintorería es esperable en algunos contextos y excesivo en otros; puedes ofrecerlo una vez. Si el local es muy formal, deja que el personal limpie.",
+  "accesibilidad": "Con temblor, movilidad reducida o baja visión puedes pedir una mesa amplia, vaso con tapa o despejar el centro antes de empezar. Un derrame no dice nada sobre tu competencia.",
+  "reflexion": [
+   "¿Qué error público te cuesta más soltar?",
+   "¿Qué dirías si fuera la otra persona quien te moja a ti?"
+  ],
+  "rubrica": [
+   "contexto",
+   "claridad",
+   "escucha"
+  ],
+  "fuentes": [
+   "brooks2014",
+   "b11n_powell2018"
+  ],
+  "clases": [
+   "B11-C21",
+   "B11-C19",
+   "B08-C15"
+  ]
+ },
+ {
+  "id": "comida-05",
+  "titulo": "El comentario sobre quien no está en la mesa",
+  "categoria": "comida",
+  "nivel": "avanzado",
+  "perfil": "profesional TI",
+  "sector": "privado",
+  "contexto": "Almuerzo de equipo en tu segunda semana en una empresa de software ficticia. Alrededor de una mesa ovalada están la jefatura y colegas, y la conversación se mueve a una persona ausente.",
+  "objetivo": "No sumarte a una burla y elegir una intervención proporcionada a tu posición.",
+  "espacio": {
+   "ancho": 5.5,
+   "largo": 4.5,
+   "disposicion": "ovalada",
+   "asientos": 7,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "colaborador",
+    "asientos": [
+     1
+    ],
+    "nota": "Tú, recién ingresado."
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2
+    ],
+    "nota": "Hace el comentario."
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     5
+    ]
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     3,
+     4,
+     6,
+     7
+    ]
+   }
+  ],
+  "situacion": "Un colega imita la forma de hablar de alguien de otra área y se burla de su acento. Varios ríen, la jefatura sonríe sin decir nada y alguien te mira esperando tu reacción.",
+  "decisiones": [
+   {
+    "texto": "No ríes, cambias el tema y lo conversas después con alguien de confianza.",
+    "valoracion": "aceptable",
+    "explicacion": "Es una opción realista siendo nuevo: no refuerzas la burla y buscas entender el contexto. La persona ausente queda sin defensa en el momento, así que no la descartes como único paso si se repite."
+   },
+   {
+    "texto": "Dices con calma que no te acomoda reírse de cómo habla alguien.",
+    "valoracion": "recomendable",
+    "explicacion": "Marca un límite claro y a otras personas puede facilitarles apoyarlo. Hablar de la conducta y no del carácter del colega reduce la escalada."
+   },
+   {
+    "texto": "Hablas en privado con tu jefatura y describes lo que se dijo, sin adjetivos.",
+    "valoracion": "recomendable",
+    "explicacion": "Pone el asunto en manos de quien debe cuidar el ambiente. Es especialmente pertinente si se repite o si la persona aludida puede estar enterada; existen además canales formales."
+   },
+   {
+    "texto": "Te ríes y agregas otra anécdota para integrarte.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Te asocia a la burla y puede dañar a alguien que luego será tu colega. La pertenencia conseguida así cuesta más de deshacer que un silencio."
+   }
+  ],
+  "expresiones": [
+   "A mí esa broma no me acomoda.",
+   "No lo conozco todavía; prefiero no opinar así.",
+   "Oigan, ¿cómo les fue con la entrega de ayer?"
+  ],
+  "recomendable": [
+   "Elegir la intervención según tu seguridad y la gravedad de lo dicho.",
+   "Describir hechos y palabras cuando lo informes."
+  ],
+  "desaconsejable": [
+   "Grabar o difundir la conversación sin criterio ni necesidad.",
+   "Responder con una burla contra quien habló."
+  ],
+  "variaciones": "El humor aceptado cambia entre equipos y países, pero burlarse del acento u origen de alguien puede constituir un trato discriminatorio. Revisa el protocolo de tu organización para acoso y violencia.",
+  "accesibilidad": "En mesas largas u ovaladas, quien tiene hipoacusia puede perder el comentario y reírse por seguir al grupo; resumir lo hablado y respetar turnos ayuda a todos.",
+  "reflexion": [
+   "¿Qué te haría hablar en el momento y qué te haría esperar?",
+   "Si fueras la jefatura, ¿qué dirías en ese segundo?"
+  ],
+  "rubrica": [
+   "desacuerdos",
+   "integridad",
+   "inclusion",
+   "contexto"
+  ],
+  "fuentes": [
+   "ley21643",
+   "b22n_c190",
+   "spence2022"
+  ],
+  "clases": [
+   "B11-C12",
+   "B11-C19",
+   "B25-C16",
+   "B23-C05"
+  ]
+ },
+ {
+  "id": "comida-06",
+  "titulo": "Cena larga con brindis, alcohol y alguien aislado",
+  "categoria": "comida",
+  "nivel": "integrador",
+  "perfil": "jefatura",
+  "sector": "mixto",
+  "contexto": "Diriges la cena anual de un proyecto en una consultora ficticia, con catorce personas en una mesa larga: tu equipo, dos contrapartes del cliente y una persona que ingresó hace pocos días.",
+  "objetivo": "Conducir una comida donde participar no dependa de beber ni de conocer los códigos del grupo.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 5,
+   "disposicion": "rectangular",
+   "asientos": 14,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.92
+   }
+  },
+  "participantes": [
+   {
+    "rol": "jefatura",
+    "asientos": [
+     7
+    ],
+    "nota": "Tú, en la cabecera."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     14
+    ],
+    "nota": "Ingresó hace pocos días; quedó en la otra cabecera."
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     1,
+     8
+    ]
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ],
+  "alternativas_de_ubicacion": [
+   {
+    "asiento": 2,
+    "motivo": "Un puesto al costado y cerca de ti permite presentar a quien llegó sin dejarlo en la punta."
+   }
+  ],
+  "situacion": "Alguien llena todas las copas para el brindis y empuja a quien llegó hace poco: «acá se toma». Esa persona, en la cabecera opuesta, tapa su copa, mira el teléfono y no entra en ninguna conversación.",
+  "decisiones": [
+   {
+    "texto": "Insistes en que pruebe un poco para que se integre.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Ejerces presión desde la jefatura sobre una decisión privada, que puede deberse a salud, fe, embarazo o preferencia. No necesita explicarlo."
+   },
+   {
+    "texto": "No intervienes en el brindis y más tarde conversas con quien insistió.",
+    "valoracion": "aceptable",
+    "explicacion": "Evita una escena delante del cliente, pero deja sola a la persona en el momento. Sirve como complemento si ya cesó la presión."
+   },
+   {
+    "texto": "Propones el brindis con lo que cada quien tenga e incluyes a la persona nueva con una pregunta abierta.",
+    "valoracion": "recomendable",
+    "explicacion": "Retira la presión sin señalar a nadie y abre una puerta de entrada. La pregunta debe poder responderse con poco, para no convertirla en una exposición."
+   },
+   {
+    "texto": "Te acercas, cambias de puesto o pides a alguien cercano que converse y haga las presentaciones.",
+    "valoracion": "recomendable",
+    "explicacion": "Actúa sobre la disposición, que está produciendo parte del aislamiento. Funciona mejor si es natural y no un anuncio de que alguien está solo."
+   }
+  ],
+  "expresiones": [
+   "Brindemos con lo que cada uno tenga en la mano.",
+   "Aquí cada quien toma lo que quiere. ¿Pedimos más agua y jugo?",
+   "Ven, te presento a quien lleva la parte que vas a trabajar."
+  ],
+  "recomendable": [
+   "Prever opciones sin alcohol servidas con la misma naturalidad.",
+   "Definir antes quién acompaña a las personas que llegan."
+  ],
+  "desaconsejable": [
+   "Comentar en voz alta por qué alguien no bebe.",
+   "Dar por hecho que quien habla poco no quiere participar."
+  ],
+  "variaciones": "El brindis tiene reglas distintas según país, religión y organización; en algunas instituciones no se sirve alcohol en actividades de trabajo. La cabecera no tiene el mismo peso en todos los grupos.",
+  "accesibilidad": "Una mesa de catorce dificulta oír y leer labios: ayudan menos ruido, una sola conversación en los anuncios y un puesto elegido por quien lo necesita.",
+  "reflexion": [
+   "¿Qué parte de tus celebraciones deja fuera a alguien sin que lo notes?",
+   "¿Cómo pararías una insistencia que viene del cliente?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "contexto",
+   "turnos",
+   "desacuerdos",
+   "integridad"
+  ],
+  "fuentes": [
+   "esc1_kniffin2015",
+   "ley21643",
+   "edmondson1999"
+  ],
+  "clases": [
+   "B11-C19",
+   "B25-C15",
+   "B27-C14"
+  ]
+ }
+]

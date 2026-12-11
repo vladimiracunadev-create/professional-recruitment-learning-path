@@ -103,5 +103,24 @@
     "termino": "Contribución a un error",
     "definicion": "Parte de las causas que pasa por una conducta propia; no equivale a culpa total.",
     "clase": "B27-C11"
-  }
+  },
+  {"termino": "Moderar", "definicion": "Administrar turnos, tiempo y foco de una conversación según reglas conocidas, sin decidir el fondo por ese solo hecho.", "clase": "B27-C12"},
+  {"termino": "Facilitar", "definicion": "Diseñar y conducir el proceso para que un grupo explore y llegue a un resultado.", "clase": "B27-C12"},
+  {"termino": "Bloqueo de producción", "definicion": "Pérdida de ideas al esperar el turno cuando solo una persona puede hablar a la vez.", "clase": "B27-C12"},
+  {"termino": "Información no compartida", "definicion": "Dato que tiene una sola persona del grupo y que puede quedar sin mencionarse al discutir.", "clase": "B27-C12"},
+  {"termino": "Regla de decisión", "definicion": "Forma anunciada de decidir: consenso, mayoría, consulta o consentimiento.", "clase": "B27-C12"},
+  {"termino": "Propósito de reunión", "definicion": "Enunciado de para qué se reúne un grupo y qué debe quedar al terminar.", "clase": "B27-C13"},
+  {"termino": "Agenda", "definicion": "Orden de los puntos de una reunión con resultado esperado, responsable y tiempo.", "clase": "B27-C13"},
+  {"termino": "Minuta", "definicion": "Registro breve de decisiones, acciones y pendientes de una reunión.", "clase": "B27-C13"},
+  {"termino": "Acuerdo verificable", "definicion": "Compromiso con acción, responsable, fecha y señal de término.", "clase": "B27-C13"},
+  {"termino": "Intención de implementación", "definicion": "Plan del tipo «si ocurre esta situación, haré esta conducta».", "clase": "B27-C13"},
+  {"termino": "Rol informal", "definicion": "Función que alguien cumple en un grupo sin haber sido nombrado para ella.", "clase": "B27-C14"},
+  {"termino": "Estatus", "definicion": "Respeto o estima que otras personas conceden a alguien.", "clase": "B27-C14"},
+  {"termino": "Prestigio", "definicion": "Vía de influencia basada en que otros reconocen conocimiento o habilidad y siguen de forma voluntaria.", "clase": "B27-C14"},
+  {"termino": "Jerarquía", "definicion": "Orden de posiciones según autoridad, poder o estatus.", "clase": "B27-C14"},
+  {"termino": "Horizontalidad", "definicion": "Reparto amplio de voz y decisiones, con responsables identificables.", "clase": "B27-C14"},
+  {"termino": "Diplomacia profesional", "definicion": "Decir lo que otra persona necesita saber para actuar, cuidando su dignidad y sin ocultar la verdad ni inventar certezas.", "clase": "B27-C15"},
+  {"termino": "Imagen social", "definicion": "Estima pública que cada persona quiere preservar al relacionarse (en inglés, «face»).", "clase": "B27-C15"},
+  {"termino": "Atenuador", "definicion": "Palabra o giro que reduce la fuerza de un mensaje, como «quizás» o «un poco».", "clase": "B27-C15"},
+  {"termino": "Efecto MUM", "definicion": "Reticencia a comunicar noticias indeseables a quien afectan.", "clase": "B27-C15"}
 ]

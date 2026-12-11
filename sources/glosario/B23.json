@@ -73,5 +73,25 @@
     "termino": "Trabajo peligroso",
     "definicion": "El que probablemente dañe la salud, seguridad o desarrollo del adolescente por su naturaleza o condiciones.",
     "clase": "B23-C04"
+  },
+  {
+    "termino": "Doble empatía",
+    "definicion": "Propuesta según la cual la dificultad para entenderse entre personas autistas y no autistas es mutua.",
+    "clase": "B23-C05"
+  },
+  {
+    "termino": "Neurodivergente",
+    "definicion": "Persona cuyo funcionamiento difiere de las normas cognitivas dominantes; suele ser autoidentificación.",
+    "clase": "B23-C05"
+  },
+  {
+    "termino": "Convención de reunión",
+    "definicion": "Expectativa compartida sobre cómo participar, que varía entre grupos y puede cambiarse.",
+    "clase": "B23-C05"
+  },
+  {
+    "termino": "Lectura de una conducta",
+    "definicion": "Inferencia que atribuye intención o estado a algo observado.",
+    "clase": "B23-C05"
   }
 ]

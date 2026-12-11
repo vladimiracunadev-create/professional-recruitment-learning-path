@@ -1,6 +1,6 @@
 # B11 — Habilidades sociales y autorregulación
 
-**Etapa 3 · Responder y comunicar** · 14 clases, de lo básico a lo avanzado.
+**Etapa 3 · Responder y comunicar** · 21 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -12,13 +12,15 @@ Está pensado para las dos sillas. Si postulas, aprenderás a manejar momentos d
 
 Esa última distinción es la columna del bloque: ninguna habilidad personal compensa una dotación insuficiente, y manejar bien una emoción no obliga a aguantar lo que debe corregirse o denunciarse. Tampoco es un programa terapéutico; cada vez que un tema roza la salud, la clase indica cuándo corresponde pedir ayuda profesional.
 
+Las siete clases finales (C15 a C21) llevan esas habilidades a la sala, la mesa y el evento: qué es obligatorio y qué es costumbre, cómo leer una situación sin adivinar, cómo recuperar la palabra, pedir permiso para el contacto, compartir una comida de trabajo, conversar en una recepción y reaccionar cuando algo sale mal. Ninguna presenta una costumbre como universal.
+
 El bloque cierra la parte de la etapa 3 dedicada a la conducta bajo exigencia. Se apoya en [B10](../B10/README.md), donde trabajaste cómo comunicar, y añade qué ocurre cuando comunicar cuesta. Después, [B12](../B12/README.md) lleva todo eso a un terreno concreto: la entrevista remota y accesible, con sus fallas, sus pantallas y sus ajustes.
 
 ## Mapa del bloque
 
-![Tres marcos anidados. El interior, "Contigo", reúne autocontrol C01, ansiedad ante la evaluación C03, frustración C04, resiliencia C05 y tolerancia a la presión C06. El marco intermedio, "Con otra persona", reúne empatía C02, asertividad C07 y límites C08. El exterior, "Con equipos y público", reúne adaptación C09, colaboración C10, reclamos del público C11, integridad C12 y diferencias C13. Debajo, la reflexión C14 recoge los tres niveles y devuelve una prueba concreta al siguiente episodio.](img/mapa.svg)
+![Tres marcos anidados. El interior, "Contigo", reúne autocontrol C01, ansiedad ante la evaluación C03, frustración C04, resiliencia C05 y presión C06. El intermedio, "Con otra persona", reúne empatía C02, lectura de la situación C16, asertividad C07, límites C08, interrupciones C17 y consentimiento C18. El exterior, "Con equipos y público", reúne adaptación C09, colaboración C10, reclamos del público C11, integridad C12 y diferencias C13. Debajo, la franja "En la ocasión" reúne protocolo C15, comidas C19, actos y networking C20 e imprevistos C21. La reflexión C14 recoge todo y devuelve una prueba nueva.](img/mapa.svg)
 
-**Cómo leer la figura.** Empieza por el marco interior y avanza hacia fuera: cuantas más personas intervienen, menos depende el resultado de tu autorregulación y más de acuerdos, canales y condiciones. Los marcos no son etapas estrictas (la empatía es la segunda clase, aunque mira hacia otra persona). La banda inferior indica que la reflexión no añade una habilidad nueva: revisa un hecho con las anteriores como lentes.
+**Cómo leer la figura.** Empieza por el marco interior y avanza hacia fuera: cuantas más personas intervienen, menos depende el resultado de tu autorregulación y más de acuerdos, canales y condiciones. Los marcos no son etapas estrictas (la empatía es la segunda clase, aunque mira hacia otra persona). La franja inferior aplica lo anterior a ocasiones concretas. La reflexión no añade una habilidad nueva: revisa un hecho con las demás como lentes.
 
 ## Qué sabrás hacer al terminar
 
@@ -29,6 +31,10 @@ El bloque cierra la parte de la etapa 3 dedicada a la conducta bajo exigencia. S
 - Atender a una persona alterada sin prometer de más y saber en qué punto dejas de conversar y proteges o derivas.
 - Negarte a validar algo que no revisaste sin mentir ni acusar sin pruebas.
 - Evaluar candidaturas con anclas que no premien la impasibilidad, el volumen de voz, la afinidad ni haber soportado maltrato.
+- Distinguir cortesía, convención, regla institucional y obligación legal antes de exigir o cumplir algo.
+- Leer una situación como hipótesis que se comprueban, y recuperar la palabra o discrepar sin romper la reunión.
+- Pedir, dar y negar permiso para el contacto y saber qué hacer cuando una conducta cruza el límite.
+- Participar en una comida o un acto profesional, y reaccionar ante un imprevisto sin agravarlo.
 - Revisar un episodio separando hechos de interpretaciones y cerrar con una prueba fechada.
 
 ## Ideas que atraviesan el bloque
@@ -50,6 +56,9 @@ El bloque cierra la parte de la etapa 3 dedicada a la conducta bajo exigencia. S
 | Regularte ante lo difícil | C01 a C06 | ¿Puedes describir una situación exigente sin usar adjetivos sobre ti? |
 | Decir y sostener | C07 y C08 | ¿Sabes qué defenderás, con qué frase y por qué vía si no basta? |
 | Trabajar con otros | C09 a C13 | ¿Distingues un problema de acuerdos de uno de seguridad o de integridad? |
+| Entender el ambiente | C15 y C16 | ¿Sabes qué es obligatorio aquí y qué es solo una hipótesis tuya? |
+| Estar en la mesa | C17 y C18 | ¿Puedes retomar tu turno y decir que no a un contacto sin dar explicaciones? |
+| Ocasiones e imprevistos | C19 a C21 | ¿Participas sin que la forma tape el contenido? |
 | Aprender de lo vivido | C14 | ¿Cambiarás algo concreto y sabrás comprobar si sirvió? |
 
 C02, empatía, va dentro del primer tramo porque se construye sobre la distinción entre sentir, expresar y actuar.
@@ -112,9 +121,37 @@ Un mensaje de una línea se lee como enojo; un silencio en la reunión, como acu
 
 Acumular entrevistas o conflictos no garantiza aprender de ellos. El cierre ofrece un método: separar situación, acción, respuesta, estado y resultado; buscar al menos una explicación alternativa; vigilar el sesgo retrospectivo (creer previsible lo que no se sabía) y transformar la conclusión en una prueba con fecha. Incluye cómo dar y recibir retroalimentación, revisiones en equipo sin caza de culpables y la diferencia entre reflexionar y rumiar. Un ejercicio de memoria te pide definir las habilidades anteriores antes de volver a mirarlas, y el caso integrador las usa juntas sobre un mismo hecho. También sugiere anotar predicciones antes de conocer un resultado.
 
+### [B11-C15 · Protocolo, etiqueta, urbanidad y buenas costumbres](B11-C15.md)
+
+"Es de mala educación" puede referirse a un gesto opcional, a la costumbre de una oficina, a un reglamento o a la ley, y confundirlos tiene costos. La clase define las cuatro palabras, ordena las normas en cuatro anillos de obligatoriedad (cortesía, convención, regla institucional y obligación legal) y enseña a preguntar dónde está escrito algo, a quién protege y qué excepciones admite. Distingue lo que la gente hace de lo que aprueba y revisa cuándo una conducta social puede puntuarse al seleccionar. Terminas con una ficha de normas de un lugar inventado y frases para preguntar sin fingir que ya sabes.
+
+### [B11-C16 · Inteligencia social, emocional, cultural y de contexto](B11-C16.md)
+
+Quien dice "sé leer a la gente" rara vez comprueba cuánto acierta. La clase aclara qué respaldo tiene cada una de esas cuatro etiquetas y propone un ciclo: observar hechos, formular al menos dos hipótesis, comprobar sin invadir y ajustar de forma reversible. Explica por qué sobrestimamos lo que se nos nota y por qué preguntar informa más que imaginar la perspectiva ajena. En selección reemplaza la intuición sobre estados internos por una tarea con anclas. Sales con tres ciclos escritos y preguntas que no ponen a nadie en aprietos.
+
+### [B11-C17 · Interrupciones, silencios y desacuerdos en la mesa](B11-C17.md)
+
+Te cortan, nadie contesta o todos asienten ante algo que sabes equivocado. La clase separa apoyo, solapamiento e interrupción, ofrece una escalera de seis respuestas desde terminar la frase hasta pedir apoyo a quien conduce, enseña a anunciar y sostener un silencio y arma el desacuerdo en cuatro movimientos. Revisa lo que dicen los estudios sobre turnos y pausas, y cómo evitar que una dinámica premie a quien más habla. El entregable es un guion de mesa para ensayar en parejas.
+
+### [B11-C18 · Consentimiento, contacto físico y seguridad psicológica](B11-C18.md)
+
+Un abrazo de celebración, una foto o una mano en la silla de ruedas ajena comparten una pregunta: ¿se podía decir que no? La clase define consentimiento para situaciones laborales, muestra por qué la asimetría lo vuelve frágil, da frases para pedir, negar y retirar un permiso y ordena las conductas en un semáforo con su canal de actuación. Resume en términos generales el marco chileno contra el acoso, explica qué es y qué no es la seguridad psicológica y qué puede hacer un testigo. Se enlaza con límites (C08) y con el acoso durante la selección.
+
+### [B11-C19 · Comidas profesionales: mesa, conversación y cuenta](B11-C19.md)
+
+El miedo a usar mal un cubierto puede comerse la atención que necesitaba la conversación. Verás qué averiguar antes, dónde sentarte, qué pedir, cómo declinar alcohol, avisar una alergia y resolver cuenta y propina, y cómo organizar una comida accesible que no funcione como examen encubierto ni como lugar donde se decide a espaldas de quien no pudo ir. La etiqueta se presenta como convención local. Produces una ficha completa para un caso ficticio.
+
+### [B11-C20 · Networking, actos y recepciones](B11-C20.md)
+
+Entrar a un grupo de pie, sostener la charla y salir sin huir son tres destrezas separadas. La clase enseña a reconocer disposiciones abiertas y cerradas, a usar preguntas de seguimiento, a cerrar con claridad y a escribir después solo cuando hay motivo. Trata la incomodidad de "hacer contactos", mantiene expectativas proporcionadas sobre lo que un evento puede dar y propone diseños que no dejen fuera a quien no oye bien, no puede estar de pie o no conoce a nadie. Se complementa con las redes de contacto de la búsqueda.
+
+### [B11-C21 · Imprevistos: errores, accidentes y situaciones incómodas](B11-C21.md)
+
+Un vaso volcado, un nombre equivocado, un atraso, alguien que se desmaya o un comentario que hiere: ningún guion los cubre todos. La clase propone detener y proteger, reconocer, reparar y seguir, y lo aplica a seis casos. Incluye cuándo pedir ayuda de emergencia, cómo disculparse en proporción, cuándo aclarar antes de admitir una falta y por qué nunca se provoca un incidente para observar a alguien. Quedas con una tarjeta de imprevistos de una página.
+
 ## Cómo estudiarlo
 
-Haz C01 primero: sus distinciones se dan por sabidas. Después puedes ordenar según tu urgencia. Si tienes una evaluación pronto, toma C03 y C06; si hay un conflicto en tu trabajo, C07, C08 y C12; si atiendes público, C01, C02 y C11; si diriges un equipo, C06, C10 y C13. Si ya manejas entrevistas por competencias, usa en cada clase la sección de evaluación y salta a la práctica.
+Haz C01 primero: sus distinciones se dan por sabidas. Después puedes ordenar según tu urgencia. Si tienes una evaluación pronto, toma C03 y C06; si hay un conflicto en tu trabajo, C07, C08 y C12; si atiendes público, C01, C02 y C11; si diriges un equipo, C06, C10 y C13; si tienes una reunión, una comida o un evento cerca, C15 y luego C17, C19 o C20, con C21 como respaldo. Si ya manejas entrevistas por competencias, usa en cada clase la sección de evaluación y salta a la práctica.
 
 Trabaja con episodios leves o inventados. Ninguna actividad requiere exponer experiencias dolorosas ni datos de salud, y conviene guardar tus notas en privado, sin nombres de terceros.
 
@@ -122,9 +159,9 @@ Trabaja con episodios leves o inventados. Ninguna actividad requiere exponer exp
 
 ## Límites
 
-El bloque no es terapia, no diagnostica ni mide salud mental y no entrena en contención física ni intervención en crisis. Los estudios citados informan promedios o asociaciones en contextos particulares, a menudo fuera de la selección, y varios se leyeron solo en resúmenes. Las anclas, escaleras, plantillas y frases son recomendaciones del curso sin validación como instrumentos. Las referencias legales son generales, de Chile y fechadas: verifica el texto vigente y busca asesoría competente ante un caso real.
+El bloque no es terapia, no diagnostica ni mide salud mental y no entrena en contención física ni intervención en crisis. Los estudios citados informan promedios o asociaciones en contextos particulares, a menudo fuera de la selección, y varios se leyeron solo en resúmenes. Las costumbres de mesa, saludo y evento varían entre lugares y personas, y ninguna se presenta como universal. Las anclas, escaleras, plantillas y frases son recomendaciones del curso sin validación como instrumentos. Las referencias legales son generales, de Chile y fechadas: verifica el texto vigente y busca asesoría competente ante un caso real.
 
-<!-- fuentes: gross1998, davis1983, bonanno2004, karasek1979, speed2018, salas2005, edmondson1999, kluger1996, ley21643, ellis2005 -->
+<!-- fuentes: gross1998, davis1983, bonanno2004, karasek1979, speed2018, salas2005, edmondson1999, kluger1996, ley21643, ellis2005, pw3_cialdini1990, eyal2018 -->
 
 <!-- guía: fin -->
 
@@ -146,6 +183,13 @@ El bloque no es terapia, no diagnostica ni mide salud mental y no entrena en con
 | [B11-C12](B11-C12.md) | Integridad cotidiana bajo presión social |
 | [B11-C13](B11-C13.md) | Trabajar con diferencias culturales, generacionales y de idioma |
 | [B11-C14](B11-C14.md) | Reflexión |
+| [B11-C15](B11-C15.md) | Protocolo, etiqueta, urbanidad y buenas costumbres |
+| [B11-C16](B11-C16.md) | Inteligencia social, emocional, cultural y de contexto |
+| [B11-C17](B11-C17.md) | Interrupciones, silencios y desacuerdos en la mesa |
+| [B11-C18](B11-C18.md) | Consentimiento, contacto físico y seguridad psicológica |
+| [B11-C19](B11-C19.md) | Comidas profesionales: mesa, conversación y cuenta |
+| [B11-C20](B11-C20.md) | Networking, actos y recepciones |
+| [B11-C21](B11-C21.md) | Imprevistos: errores, accidentes y situaciones incómodas |
 
 ## Fuentes del bloque
 
@@ -159,6 +203,8 @@ El bloque no es terapia, no diagnostica ni mide salud mental y no entrena en con
 - Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. <https://doi.org/10.1037/0033-2909.119.2.254>
 - Chile. Ley 21.643, modifica el Código del Trabajo y otros cuerpos legales en materia de prevención, investigación y sanción del acoso laboral, sexual o de violencia en el trabajo (publicada el 15-01-2024). Biblioteca del Congreso Nacional. <https://www.bcn.cl/leychile/navegar?idNorma=1200096>
 - Ellis, S., & Davidi, I. (2005). After-event reviews: Drawing lessons from successful and failed experience. Journal of Applied Psychology, 90(5), 857–871. <https://doi.org/10.1037/0021-9010.90.5.857>
+- Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015–1026. <https://doi.org/10.1037/0022-3514.58.6.1015>
+- Eyal, T., Steffel, M., & Epley, N. (2018). Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective. Journal of Personality and Social Psychology, 114(4), 547–571. <https://doi.org/10.1037/pspa0000115>
 
 Cada clase tiene además su propia sección de fuentes.
 

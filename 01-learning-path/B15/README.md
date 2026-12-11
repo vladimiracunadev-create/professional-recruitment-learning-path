@@ -1,6 +1,6 @@
 # B15 — Entrevistas TI
 
-**Etapa 4 · Demostrar en evaluaciones** · 21 clases, de lo básico a lo avanzado.
+**Etapa 4 · Demostrar en evaluaciones** · 22 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -8,7 +8,7 @@
 
 En una entrevista de tecnología rara vez basta con saber hacer algo: alguien observa cómo llegas a una respuesta, qué preguntas antes, qué das por cierto y qué haces cuando no sabes. Este bloque no enseña a programar, administrar redes ni diseñar productos. Enseña a prepararte para que te pregunten por esas cosas y a responder de manera que quien escucha pueda seguir tu razonamiento y comprobarlo.
 
-Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, gobernanza de datos y reportería, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. Incluye además la sesión de código en vivo, la revisión de un cambio ajeno y la conversación sobre proyectos. No necesitas las veintiuna clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
+Sirve para perfiles muy distintos: desarrollo, bases de datos y análisis, gobernanza de datos y reportería, interfaces y móvil, calidad, infraestructura, soporte, arquitectura, seguridad, operación, inteligencia artificial, análisis funcional, producto y cargos con mayor responsabilidad. Incluye además las reuniones técnicas con varios interlocutores, la sesión de código en vivo, la revisión de un cambio ajeno y la conversación sobre proyectos. No necesitas las veintidós clases: cada familia de cargo tiene su ruta. También sirve a quien entrevista, porque las clases proponen cómo puntuar una respuesta por conductas observables, sin premiar la fluidez, la memorización de nombres de herramientas o la antigüedad.
 
 Al terminar, deberías sustituir la reacción de recitar o saltar a una solución por un recorrido visible: acotar, declarar supuestos, comprobar, comparar opciones, nombrar lo que se sacrifica y decir qué evidencia te haría cambiar de idea. Y podrás separar con honestidad lo que has operado en un trabajo real, lo que solo practicaste y lo que desconoces. Esa distinción protege tu credibilidad cuando llegan las repreguntas.
 
@@ -16,7 +16,7 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 
 ## Mapa del bloque
 
-![Diagrama con forma de plano de metro. Una estación inicial común, C01 programación, enseña a conversar mientras se resuelve. De ella salen cuatro líneas. La línea de construcción pasa por C19 programación en vivo, C20 revisión de código, C04 interfaces, C05 calidad, C08 arquitectura y C09 diseño de sistemas. La línea de datos pasa por C02 bases de datos, C03 datos, C18 gobernanza y reportería y C13 inteligencia artificial. La línea de operación pasa por C06 redes, C07 soporte, C10 seguridad, C11 DevOps y C12 incidentes. La línea de negocio pasa por C14 análisis funcional, C15 producto, C16 comunicación y C21 gestión de proyectos. Todas llegan a C17, liderazgo técnico.](img/mapa.svg)
+![Diagrama con forma de plano de metro. Una estación inicial común, C01 programación, enseña a conversar mientras se resuelve. De ella salen cuatro líneas. La línea de construcción pasa por C19 programación en vivo, C20 revisión de código, C04 interfaces, C05 calidad, C08 arquitectura y C09 diseño de sistemas. La línea de datos pasa por C02 bases de datos, C03 datos, C18 gobernanza y reportería y C13 inteligencia artificial. La línea de operación pasa por C06 redes, C07 soporte, C10 seguridad, C11 DevOps y C12 incidentes. La línea de negocio pasa por C14 análisis funcional, C15 producto, C16 comunicación, C21 gestión de proyectos y C22 reuniones técnicas. Todas llegan a C17, liderazgo técnico.](img/mapa.svg)
 
 **Cómo leer la figura.** C01 es la parada que conviene a todos, porque instala la forma de pensar en voz alta. Luego eliges la línea más cercana a tu cargo y, si te queda tiempo, haces transbordo: un puesto de desarrollo suele cruzarse con datos y seguridad; uno de soporte, con redes e incidentes. C17 está al final porque supone que ya tienes episodios propios que contar.
 
@@ -31,6 +31,7 @@ El bloque continúa [B14](../B14/README.md), que trató la prueba que se resuelv
 - Traducir una situación técnica a la decisión que debe tomar alguien no técnico.
 - Resolver con reloj dejando una versión que corre, y revisar un cambio ajeno ordenando los hallazgos por riesgo.
 - Mostrar alcance, plazo, riesgo y avisos de un proyecto con decisiones fechadas.
+- Explicar y discutir una solución en pizarra con interlocutores de distinto rol, y revisar un diseño entre varios sin convertirlo en juicio personal.
 - Contar un episodio propio delimitando tu aporte, sin inflar la experiencia ni revelar información reservada.
 
 ## Ideas que atraviesan el bloque
@@ -73,7 +74,7 @@ Para cargos de desarrollo, [C19](B15-C19.md) y [C20](B15-C20.md) llevan lo anter
 
 **Pregunta de control:** ¿qué problema existe, para quién, con qué evidencia y cómo sabrás que quedó resuelto?
 
-### Tramo 7 · Explicar y liderar (C16, C21 y C17)
+### Tramo 7 · Explicar y liderar (C16, C21, C22 y C17)
 
 **Pregunta de control:** ¿qué decisión permite tu explicación y qué parte del episodio que cuentas fue realmente tuya?
 
@@ -163,10 +164,14 @@ Te entregan un cambio ajeno: ¿qué dices primero? El embudo ordena corrección,
 
 "Cuénteme un proyecto" se responde con cuatro frentes: qué entraba y qué no, cómo se llegaba a la fecha, qué podía fallar y quién se enteraba. La clase añade decisiones fechadas, separando lo que sabías entonces de lo que sabes ahora. Calculas una ruta crítica, estimas un plazo como rango a partir del avance pasado y preparas el mensaje de un atraso con opciones. No exige haber sido jefatura: se delimita si lideraste, coordinaste o ejecutaste. Entregas un tablero de una página de un caso propio anonimizado o ficticio rotulado.
 
+### [B15-C22 · Reuniones técnicas: pizarra, arquitectura y revisión entre varios](B15-C22.md)
+
+A una misma pizarra le preguntan cosas distintas quien opera, quien paga, quien prueba y quien cuida los datos. La clase propone cuatro franjas (problema, esquema, decisiones y pendientes), una forma de contestar en el nivel de cada rol sin perder el hilo, frases para decir "no sé" o cambiar de opinión, reglas para criticar el trabajo y no a la persona, y pautas para quien conduce y quien evalúa. Se apoya en estudios sobre bocetos de diseño y revisión de código, y deja el contenido técnico a C08, C09, C19 y C20.
+
 ## Cómo estudiarlo
 
 - Empieza por C01 aunque tu cargo no sea de desarrollo: la práctica de pensar en voz alta se usa en casi todo lo demás.
-- Elige después una ruta. Desarrollo: C19, C20, C02, C05, C08, C09 y C10. Datos e IA: C02, C03, C13, C16 y C18. Interfaces: C04, C05 y C15. Infraestructura y soporte: C06, C07, C10, C11 y C12. Análisis y producto: C03, C14, C15, C16 y C21. Cargo senior: tu ruta técnica, C21 y C17.
+- Elige después una ruta. Desarrollo: C19, C20, C02, C05, C08, C09 y C10. Datos e IA: C02, C03, C13, C16 y C18. Interfaces: C04, C05 y C15. Infraestructura y soporte: C06, C07, C10, C11 y C12. Análisis y producto: C03, C14, C15, C16 y C21. Cargo senior: tu ruta técnica, C21, C22 y C17.
 - Si dominas el contenido técnico, salta a la práctica y a la mirada de quien entrevista: lo que se entrena es la respuesta hablada, no la lectura.
 - Graba tus respuestas y repítelas ante repreguntas de otra persona. Usa escenarios inventados y no cuentes detalles reservados de un empleador.
 - Como entregable integrador, arma una carpeta privada con tres fichas de tu ruta, sus autoevaluaciones y dos episodios propios delimitados.
@@ -204,6 +209,7 @@ No es un curso de ningún lenguaje, base de datos, nube ni biblioteca, y no cert
 | [B15-C19](B15-C19.md) | Programación en vivo |
 | [B15-C20](B15-C20.md) | Revisión de código y defensa de decisiones técnicas |
 | [B15-C21](B15-C21.md) | Gestión de proyectos en la entrevista técnica |
+| [B15-C22](B15-C22.md) | Reuniones técnicas: pizarra, arquitectura y revisión entre varios |
 
 ## Fuentes del bloque
 

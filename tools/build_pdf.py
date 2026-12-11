@@ -17,6 +17,9 @@ from build import ROOT, STAGES, curriculum
 from build_site import convert
 
 OUT = ROOT / "docs" / "pdf"
+GUIDES = ["MANUAL", "antes-de-una-entrevista", "ante-comisiones", "reuniones-remotas",
+          "reuniones-ejecutivas", "comidas-profesionales",
+          "accesibilidad-e-inclusion", "cuaderno-de-ejercicios"]
 
 CSS = """
 @page{size:A4;margin:16mm 15mm}
@@ -104,6 +107,13 @@ def main():
                 "10-ai-agents", "12-knowledge-base", "13-evaluation", "14-documents")]
             render("00-guia-del-programa", "Guía del programa",
                    "Malla, rutas, los 32 bloques explicados y glosario", docs, work)
+        if not wanted or "espacios" in wanted:
+            guides = ROOT / "docs" / "guias"
+            render("espacios-manual", "Manual de espacios, protocolo y comportamiento", "Manual integral, guías y cuaderno de ejercicios",
+                   [guides / f"{n}.md" for n in GUIDES], work)
+            atlas_dir = ROOT / "docs" / "atlas"
+            render("espacios-atlas", "Atlas de espacios y escenarios", "Configuraciones de sala y escenarios ficticios",
+                   [atlas_dir / "configuraciones.md"] + sorted((atlas_dir / "escenarios").glob("*.md")), work)
         for block, name in names.items():
             if wanted and block not in wanted:
                 continue

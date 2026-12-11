@@ -1,0 +1,708 @@
+[
+  {
+    "id": "hibrida-01",
+    "titulo": "La entrevistadora remota queda fuera",
+    "categoria": "hibrida",
+    "nivel": "intermedio",
+    "perfil": "gestión de datos",
+    "sector": "privado",
+    "contexto": "Entrevista para un cargo de análisis de datos en una aseguradora ficticia. En la sala estás tú, dos entrevistadores y una persona que maneja el equipo; una tercera entrevistadora participa por videollamada.",
+    "objetivo": "Repartir mirada y respuestas para incluir a quien participa a distancia.",
+    "espacio": {
+      "ancho": 5,
+      "largo": 4,
+      "disposicion": "hibrida",
+      "asientos": 4,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.1
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "camara",
+          "lado": "derecha"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "evaluador",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          3
+        ]
+      },
+      {
+        "rol": "asistente",
+        "asientos": [
+          4
+        ],
+        "nota": "maneja el equipo de videollamada"
+      }
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 2,
+        "motivo": "Si no logras ver la pantalla sin torcer el cuerpo, pide girar o mover la silla antes de comenzar."
+      }
+    ],
+    "situacion": "La conversación fluye entre quienes están en la mesa. La entrevistadora remota abre el micrófono dos veces, nadie lo nota y finalmente intenta preguntar mientras otra persona habla.",
+    "decisiones": [
+      {
+        "texto": "Decir con amabilidad que quieres escuchar su pregunta y girarte hacia la cámara para responder.",
+        "valoracion": "recomendable",
+        "explicacion": "Hace visible un problema que desde la sala cuesta notar, sin corregir a quienes conducen. Es breve y mejora la calidad de toda la entrevista."
+      },
+      {
+        "texto": "Esperar a que termine quien habla y retomar tú la pregunta remota.",
+        "valoracion": "aceptable",
+        "explicacion": "Respeta el turno en curso y recupera la intervención. Funciona si la oíste completa; de lo contrario hay que pedir que la repita."
+      },
+      {
+        "texto": "Responder solo a quien está frente a ti, porque son quienes deciden.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Supones un peso que no conoces y dejas a una evaluadora sin información. Además puede oír mal si le das la espalda al micrófono."
+      }
+    ],
+    "expresiones": [
+      "Creo que quedó una pregunta desde la pantalla; me gustaría escucharla.",
+      "Respondo mirando a la cámara y luego completo para ustedes en la mesa.",
+      "¿Se me oye bien desde allá o me acerco al micrófono?"
+    ],
+    "recomendable": [
+      "Preguntar al inicio dónde están el micrófono y la cámara.",
+      "Nombrar a quien preguntó antes de responder."
+    ],
+    "desaconsejable": [
+      "Conversar en voz baja con quien tienes al lado mientras la persona remota espera.",
+      "Corregir a la sala en tono de reproche."
+    ],
+    "variaciones": "En algunas salas una persona de apoyo vigila la pantalla; si existe, basta una señal hacia ella en vez de intervenir tú.",
+    "accesibilidad": "Pide subtítulos o mejor ubicación si el altavoz de la sala distorsiona; ver el rostro remoto en grande ayuda a quien se apoya en la lectura labial.",
+    "reflexion": [
+      "¿Quién tiene más difícil pedir la palabra en una sala mixta?",
+      "¿Qué pedirías si fueras tú la persona conectada a distancia?"
+    ],
+    "rubrica": [
+      "turnos",
+      "inclusion",
+      "escucha",
+      "espacio"
+    ],
+    "fuentes": [
+      "b12n_saatci2020",
+      "b12n_rintel2021",
+      "boland2022"
+    ],
+    "clases": [
+      "B12-C13",
+      "B12-C16",
+      "B10-C19"
+    ]
+  },
+  {
+    "id": "hibrida-02",
+    "titulo": "Pizarra física que en casa no se ve",
+    "categoria": "hibrida",
+    "nivel": "avanzado",
+    "perfil": "profesional TI",
+    "sector": "privado",
+    "contexto": "Reunión de diseño en una empresa ficticia de software de reservas: seis personas en la sala y dos desde sus casas. Llevas poco en el equipo y explicas en la pizarra cómo se sincronizan dos servicios.",
+    "objetivo": "Presentar una solución de modo que sala y pantalla accedan a la misma información.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "hibrida",
+      "asientos": 5,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.1
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "camara",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "pizarra",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "colaborador",
+        "asientos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          5
+        ]
+      },
+      {
+        "rol": "participante",
+        "de_pie": [
+          [
+            2.0,
+            0.7
+          ]
+        ],
+        "nota": "tú, explicando en la pizarra"
+      }
+    ],
+    "situacion": "Una compañera remota escribe que solo ve tu espalda y un reflejo. En la sala todos siguen el dibujo y alguien te pide que continúes.",
+    "decisiones": [
+      {
+        "texto": "Continuar y prometer que enviarás una foto al final.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Las personas remotas pierden la discusión mientras ocurre y ya no podrán influir en el diseño. La foto no reemplaza participar."
+      },
+      {
+        "texto": "Pasar el diagrama a una pizarra digital compartida y proyectarla en la sala.",
+        "valoracion": "recomendable",
+        "explicacion": "Todos ven y pueden anotar en el mismo soporte. Requiere uno o dos minutos y una herramienta que el equipo tenga autorizada."
+      },
+      {
+        "texto": "Apuntar la cámara a la pizarra, escribir más grande y narrar cada trazo.",
+        "valoracion": "aceptable",
+        "explicacion": "Aprovecha lo que ya está dibujado y es rápido. La legibilidad depende de la cámara y quien está lejos sigue sin poder escribir."
+      },
+      {
+        "texto": "Pedir que otra persona transcriba el diagrama en un documento compartido mientras explicas.",
+        "valoracion": "aceptable",
+        "explicacion": "Reparte la carga y deja registro. Introduce retraso y posibles diferencias entre lo dibujado y lo copiado."
+      }
+    ],
+    "expresiones": [
+      "Paremos un minuto: quiero que quienes están en casa vean lo mismo que nosotros.",
+      "Voy a nombrar cada caja y cada flecha mientras dibujo.",
+      "Desde la pantalla, ¿qué parte quedó sin entender?"
+    ],
+    "recomendable": [
+      "Comprobar la vista remota antes de empezar a dibujar.",
+      "Preguntar primero a quienes están a distancia al abrir la discusión."
+    ],
+    "desaconsejable": [
+      "Decir que desde la casa siempre se ve peor y seguir.",
+      "Hablar de cara a la pizarra durante toda la explicación."
+    ],
+    "variaciones": "Hay equipos que acuerdan que, si una persona está remota, todo ocurre en soporte digital; otros mantienen la pizarra y designan quién la transmite.",
+    "accesibilidad": "Describe formas y relaciones además de señalarlas, y no dependas solo de colores para distinguir flujos.",
+    "reflexion": [
+      "¿Qué información de tu reunión existe solo dentro de la sala?",
+      "¿Quién puede detener la explicación cuando algo no se ve?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "claridad",
+      "espacio",
+      "aclaraciones"
+    ],
+    "fuentes": [
+      "b12n_rintel2021",
+      "w3c_presentaciones"
+    ],
+    "clases": [
+      "B10-C20",
+      "B12-C16",
+      "B15-C22"
+    ]
+  },
+  {
+    "id": "hibrida-03",
+    "titulo": "Inducción mixta y una duda de seguridad",
+    "categoria": "hibrida",
+    "nivel": "inicial",
+    "perfil": "oficios",
+    "sector": "privado",
+    "contexto": "Es tu primera semana en una empresa ficticia de aseo industrial. La inducción de seguridad reúne a diez personas en la sala y a varias más por videollamada desde las sucursales.",
+    "objetivo": "Pedir una aclaración sobre un procedimiento aunque alguien ya haya preguntado algo parecido.",
+    "espacio": {
+      "ancho": 8,
+      "largo": 5,
+      "disposicion": "hibrida",
+      "asientos": 10,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "camara",
+          "lado": "derecha"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "de_pie": [
+          [
+            6.8,
+            1.0
+          ]
+        ],
+        "nota": "relatora de la inducción"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          5
+        ],
+        "nota": "tú, de ingreso reciente"
+      }
+    ],
+    "situacion": "Alguien remoto preguntó qué hacer si falta un elemento de protección. La respuesta se oyó cortada. Tú tampoco entendiste a quién se debe avisar y la relatora ya pasa a otro tema.",
+    "decisiones": [
+      {
+        "texto": "Pedir que repita el paso de aviso, diciendo que desde tu lugar no quedó claro.",
+        "valoracion": "recomendable",
+        "explicacion": "Es un asunto de seguridad y probablemente otras personas tengan la misma duda. Decir qué parte no entendiste hace la respuesta más corta y útil."
+      },
+      {
+        "texto": "Anotar la duda y preguntar en privado en la pausa, antes de empezar cualquier tarea.",
+        "valoracion": "aceptable",
+        "explicacion": "Evita detener el ritmo y aclara tu caso. Las personas remotas que no oyeron seguirán sin saberlo, salvo que la relatora lo comunique después."
+      },
+      {
+        "texto": "Asentir, porque preguntar de nuevo daría a entender que no escuchaste.",
+        "valoracion": "desaconsejable",
+        "explicacion": "En el trabajo podrías no saber a quién avisar ante un riesgo. Entender un procedimiento pesa más que la impresión momentánea."
+      },
+      {
+        "texto": "Escribir la pregunta en el chat de la videollamada para que quede registrada.",
+        "valoracion": "aceptable",
+        "explicacion": "Llega a quienes miran el chat y deja constancia. Si nadie lo lee en vivo, la respuesta puede no llegar a tiempo."
+      }
+    ],
+    "expresiones": [
+      "Perdón, no me quedó claro a quién se avisa si falta el equipo; ¿puede repetirlo?",
+      "Para confirmar: primero no inicio la tarea y luego aviso a la supervisión, ¿es así?",
+      "Se oyó cortado; ¿podría decirlo otra vez cerca del micrófono para las sucursales?"
+    ],
+    "recomendable": [
+      "Repetir con tus palabras el paso para comprobarlo.",
+      "Pedir el procedimiento por escrito."
+    ],
+    "desaconsejable": [
+      "Burlarte de la conexión de las sucursales.",
+      "Firmar que entendiste algo que no entendiste."
+    ],
+    "variaciones": "En algunas faenas las dudas se canalizan por una persona monitora o por una evaluación al final; aun así, una duda sobre riesgo conviene resolverla antes de empezar la tarea.",
+    "accesibilidad": "El material debe existir en formato legible y el audio de sala subtitularse cuando sea posible; quien aprende en otro idioma puede pedir tiempo y ejemplos.",
+    "reflexion": [
+      "¿Qué te costaría preguntar siendo nuevo y qué te costaría no hacerlo?",
+      "¿Cómo sabría la relatora que las sucursales entendieron?"
+    ],
+    "rubrica": [
+      "aclaraciones",
+      "escucha",
+      "contexto",
+      "inclusion"
+    ],
+    "fuentes": [
+      "b25n_ds44",
+      "edmondson1999",
+      "b12n_rintel2021"
+    ],
+    "clases": [
+      "B25-C03",
+      "B25-C06",
+      "B12-C16"
+    ]
+  },
+  {
+    "id": "hibrida-04",
+    "titulo": "Acuerdos que solo oyó la sala al salir",
+    "categoria": "hibrida",
+    "nivel": "profesional",
+    "perfil": "consultoría",
+    "sector": "mixto",
+    "contexto": "Una consultora ficticia apoya a una municipalidad también ficticia en la mejora de su atención. Seis personas se reúnen en la sala y dos funcionarios participan desde otra comuna.",
+    "objetivo": "Cerrar una reunión híbrida sin que las decisiones se tomen en la conversación posterior.",
+    "espacio": {
+      "ancho": 7,
+      "largo": 5,
+      "disposicion": "u",
+      "asientos": 6,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "arriba"
+        },
+        {
+          "tipo": "camara",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "cliente",
+        "asientos": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "rol": "secretaria",
+        "asientos": [
+          6
+        ]
+      }
+    ],
+    "situacion": "Cortan la videollamada y, mientras recogen, la contraparte presente pide cambiar el plazo de entrega y tu equipo empieza a aceptar. Los dos funcionarios remotos ya no están conectados.",
+    "decisiones": [
+      {
+        "texto": "Decir que lo anotas como propuesta y que se confirmará por escrito con quienes no están.",
+        "valoracion": "recomendable",
+        "explicacion": "No rechaza la idea ni la da por acordada. Protege a quienes salieron y evita compromisos que después se discutan."
+      },
+      {
+        "texto": "Intentar reconectar a los dos funcionarios por unos minutos.",
+        "valoracion": "aceptable",
+        "explicacion": "Permite decidir con todos si siguen disponibles. Si no responden, no conviene presionar ni resolver sin ellos."
+      },
+      {
+        "texto": "Aceptar, porque quienes pueden decidir parecen ser los presentes.",
+        "valoracion": "desaconsejable",
+        "explicacion": "No sabes qué atribuciones tiene cada persona ni qué restricciones conocen los ausentes. Un plazo cambiado así genera desconfianza."
+      },
+      {
+        "texto": "Escuchar la propuesta, analizar el impacto con tu equipo y ponerla en la agenda siguiente.",
+        "valoracion": "aceptable",
+        "explicacion": "Evita improvisar y permite evaluar costos. Si el plazo es urgente, esperar a la próxima reunión puede ser demasiado."
+      }
+    ],
+    "expresiones": [
+      "Lo registro como propuesta; hoy lo envío a todas las personas para confirmarlo.",
+      "Antes de comprometer la fecha necesitamos la opinión de quienes ya salieron.",
+      "El resumen de acuerdos distinguirá lo decidido de lo pendiente."
+    ],
+    "recomendable": [
+      "Repasar los acuerdos antes de cortar la conexión.",
+      "Enviar el acta por el canal formal acordado."
+    ],
+    "desaconsejable": [
+      "Negociar en el pasillo y omitirlo del acta.",
+      "Dar por aceptada de palabra una modificación del contrato."
+    ],
+    "variaciones": "Si la relación se rige por un contrato o por compras públicas, los cambios de plazo suelen requerir un procedimiento formal que la conversación posterior no reemplaza.",
+    "accesibilidad": "Un resumen escrito claro ayuda a quien perdió parte del audio, usa lector de pantalla o necesita tiempo para procesar antes de opinar.",
+    "reflexion": [
+      "¿En qué momento termina de verdad una reunión de tu equipo?",
+      "¿Quién queda sin voz cuando se decide al salir?"
+    ],
+    "rubrica": [
+      "integridad",
+      "contexto",
+      "turnos",
+      "desacuerdos"
+    ],
+    "fuentes": [
+      "b12n_saatci2020",
+      "B15g_ley19886",
+      "esc4_leach2009"
+    ],
+    "clases": [
+      "B27-C13",
+      "B18-C16",
+      "B12-C16"
+    ]
+  },
+  {
+    "id": "hibrida-05",
+    "titulo": "Panel híbrido y preguntas que llegan cruzadas",
+    "categoria": "hibrida",
+    "nivel": "integrador",
+    "perfil": "docencia",
+    "sector": "mixto",
+    "contexto": "Concurso para un cargo docente en un centro de formación técnica ficticio. Presentas tu propuesta de curso ante cuatro personas presentes y una académica externa conectada a distancia.",
+    "objetivo": "Ordenar preguntas simultáneas de sala y pantalla y responder todas sin atribuirte la conducción.",
+    "espacio": {
+      "ancho": 7,
+      "largo": 5,
+      "disposicion": "semicirculo",
+      "asientos": 4,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "camara",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "proyector",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "presidencia",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "rol": "postulante",
+        "de_pie": [
+          [
+            3.5,
+            0.9
+          ]
+        ],
+        "nota": "presentas tu propuesta"
+      }
+    ],
+    "situacion": "Al abrir las preguntas, una persona de la sala y la académica remota hablan a la vez. Con el retardo, ambas se detienen, vuelven a empezar juntas y te miran.",
+    "decisiones": [
+      {
+        "texto": "Mirar a quien preside y preguntar en qué orden prefiere que respondas.",
+        "valoracion": "recomendable",
+        "explicacion": "La conducción es de quien preside. Resuelve el cruce sin que tengas que elegir entre evaluadoras."
+      },
+      {
+        "texto": "Proponer responder primero a la pantalla, por el retardo, y luego a la sala, dejando espacio para que presidencia corrija.",
+        "valoracion": "aceptable",
+        "explicacion": "Es práctico y muestra manejo de grupo. Como asumes algo de conducción, conviene formularlo como propuesta."
+      },
+      {
+        "texto": "Contestar la pregunta que escuchaste mejor y olvidar la otra.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Una evaluadora queda sin respuesta, y puede ser justo la que está en desventaja técnica. Si no la retuviste, pide que la repitan."
+      }
+    ],
+    "expresiones": [
+      "Se cruzaron dos preguntas; ¿en qué orden quieren que las responda?",
+      "Si les parece, parto por la pregunta desde la pantalla y luego vuelvo a la sala.",
+      "Anoté ambas; ¿me confirma que la suya era sobre la evaluación del curso?"
+    ],
+    "recomendable": [
+      "Anotar una palabra por cada pregunta pendiente.",
+      "Cerrar cada respuesta comprobando si quedó contestada."
+    ],
+    "desaconsejable": [
+      "Dar la espalda a la cámara al responder.",
+      "Interrumpir a quien preside para ordenar tú la sesión."
+    ],
+    "variaciones": "En algunas comisiones las preguntas siguen un orden fijado y cronometrado; en otras la conversación es libre. Pregunta antes si hay turnos.",
+    "accesibilidad": "Puedes pedir las preguntas de a una o por escrito si el cruce de audio te afecta; hacerlo no es señal de menor preparación.",
+    "reflexion": [
+      "¿Cómo retienes dos preguntas sin anotar en exceso?",
+      "¿Cuándo proponer un orden y cuándo esperar a que lo den?"
+    ],
+    "rubrica": [
+      "turnos",
+      "escucha",
+      "aclaraciones",
+      "contexto"
+    ],
+    "fuentes": [
+      "boland2022",
+      "b12n_rintel2021",
+      "campion1997"
+    ],
+    "clases": [
+      "B12-C13",
+      "B10-C19",
+      "B08-C06"
+    ]
+  },
+  {
+    "id": "hibrida-06",
+    "titulo": "El enlace remoto se cae en plena evaluación",
+    "categoria": "hibrida",
+    "nivel": "profesional",
+    "perfil": "jefatura",
+    "sector": "privado",
+    "contexto": "Comité de selección para una jefatura de sucursal en una cooperativa ficticia. Moderas: hay cuatro personas del proceso en la sala, la candidata presente y una integrante del comité por videollamada.",
+    "objetivo": "Mantener la equidad de una evaluación cuando una persona del comité pierde la conexión.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "hibrida",
+      "asientos": 5,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        },
+        {
+          "tipo": "camara",
+          "lado": "derecha"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          3
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          4
+        ]
+      },
+      {
+        "rol": "observador",
+        "asientos": [
+          5
+        ]
+      }
+    ],
+    "situacion": "A mitad de la entrevista se corta el enlace. La integrante remota debía hacer las preguntas sobre manejo de equipos, que forman parte de la pauta común a todas las candidaturas.",
+    "decisiones": [
+      {
+        "texto": "Pausar unos minutos, informar a la candidata y, si no vuelve, que otra persona haga las mismas preguntas.",
+        "valoracion": "recomendable",
+        "explicacion": "Mantiene la pauta y un trato comparable. Hay que registrar quién preguntó y que ese bloque lo evalúe quien lo presenció."
+      },
+      {
+        "texto": "Seguir con otros bloques y retomar ese tramo cuando reconecte.",
+        "valoracion": "aceptable",
+        "explicacion": "Aprovecha el tiempo sin perder contenido. Exige controlar el reloj para que la candidata no quede con menos oportunidad de responder."
+      },
+      {
+        "texto": "Eliminar ese bloque para terminar a la hora.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Esa candidatura quedaría evaluada con menos evidencia que las demás en una competencia relevante del cargo."
+      },
+      {
+        "texto": "Acordar con la candidata una segunda sesión breve solo para ese bloque.",
+        "valoracion": "aceptable",
+        "explicacion": "Preserva la participación de la evaluadora y la pauta. Implica costo para la persona y que pueda llegar sabiendo el tema."
+      }
+    ],
+    "expresiones": [
+      "Se cortó la conexión; esperaremos tres minutos y no se descontará de tu tiempo.",
+      "Haré las preguntas tal como están en la pauta.",
+      "Dejaré registrado el corte y cómo se completó el bloque."
+    ],
+    "recomendable": [
+      "Tener una copia de la pauta en la sala.",
+      "Definir antes quién suple cada bloque."
+    ],
+    "desaconsejable": [
+      "Calificar un bloque que no se alcanzó a presenciar.",
+      "Comentar el desempeño mientras la candidata está en la sala."
+    ],
+    "variaciones": "Si el reglamento del comité exige la participación de todos sus integrantes, puede corresponder suspender; revísalo antes de reemplazar a alguien.",
+    "accesibilidad": "Explica el cambio con palabras claras y por escrito si se reprograma, y no restes tiempo a quien usa ajustes por culpa de la espera.",
+    "reflexion": [
+      "¿Qué hace comparable una entrevista cuando algo falla?",
+      "¿Quién deja constancia de una contingencia y dónde?"
+    ],
+    "rubrica": [
+      "integridad",
+      "contexto",
+      "claridad",
+      "preparacion"
+    ],
+    "fuentes": [
+      "levashina2013",
+      "campion1997",
+      "b12n_rintel2021"
+    ],
+    "clases": [
+      "B29-C14",
+      "B29-C10",
+      "B12-C13"
+    ]
+  }
+]

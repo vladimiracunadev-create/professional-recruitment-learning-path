@@ -1,0 +1,962 @@
+[
+ {
+  "id": "individual-01",
+  "titulo": "Dos sillas libres y nadie te indica dónde",
+  "categoria": "individual",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Primera entrevista para un puesto de apoyo administrativo en una distribuidora ficticia. La encargada ya está sentada tras su escritorio, termina de guardar un archivo y frente a ella hay dos sillas iguales.",
+  "objetivo": "Resolver con naturalidad dónde sentarte sin convertir un detalle en una prueba imaginaria.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 3.5,
+   "disposicion": "escritorio",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "evaluador",
+    "asientos": [
+     1
+    ],
+    "nota": "Encargada de administración, ficticia."
+   }
+  ],
+  "situacion": "La encargada dice «pasa, pasa» sin mirar ni señalar una silla. La silla 2 queda frente a ella, a la izquierda del dibujo; la 3, a la derecha, está más cerca de la puerta. Llevas mochila y carpeta, y no sabes si esperar de pie.",
+  "decisiones": [
+   {
+    "texto": "Te sientas en la silla que te acomode, saludando y diciendo tu nombre mientras lo haces.",
+    "valoracion": "aceptable",
+    "explicacion": "Con dos sillas equivalentes, elegir una es razonable. Conviene que el saludo no quede tapado por el movimiento; si ella tenía otra preferencia, te lo dirá y basta con cambiarte sin disculpas largas."
+   },
+   {
+    "texto": "Preguntas de pie y brevemente cuál prefiere que ocupes, y esperas la respuesta.",
+    "valoracion": "recomendable",
+    "explicacion": "Resuelve la duda en tres segundos y le da tiempo para cerrar lo que estaba haciendo. Depende del tono: una pregunta corta suena cortés; varias consultas seguidas sobre la silla alargan algo que no tiene importancia."
+   },
+   {
+    "texto": "Te quedas de pie en silencio hasta que ella levante la vista y te indique qué hacer.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La espera puede volverse incómoda para ambos y retrasa el inicio. No es una falta grave, pero una frase sencilla la evita y no necesitas permiso expreso para preguntar."
+   },
+   {
+    "texto": "Corres la silla hasta el costado del escritorio para quedar a su lado.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Mover el mobiliario sin consultar invade su zona de trabajo y puede dejar a la vista papeles o pantallas con datos de otras personas. Si necesitas otra ubicación, pídela y explica para qué."
+   }
+  ],
+  "expresiones": [
+   "Buenos días, vengo a la entrevista de las diez. ¿Dónde prefiere que me siente?",
+   "¿Le parece bien si ocupo esta silla?",
+   "¿Puedo dejar la mochila aquí al lado, para no ocupar el escritorio?"
+  ],
+  "recomendable": [
+   "Saludar primero y resolver la silla con una sola frase o con una elección tranquila.",
+   "Dejar la mochila en el suelo y a mano solo lo que vas a mostrar."
+  ],
+  "desaconsejable": [
+   "Interpretar la elección de silla como una prueba oculta que decide la entrevista.",
+   "Ocupar el escritorio con tus cosas o correr muebles sin preguntar."
+  ],
+  "variaciones": "En algunas oficinas se espera la invitación a sentarse; en equipos informales nadie la ofrece. Observa el trato y, si hay duda, pregunta: es válido en ambos contextos.",
+  "accesibilidad": "Si necesitas una silla sin apoyabrazos, más altura, espacio para una ayuda técnica o quedar de un lado por audición o visión, dilo al llegar. No tienes que explicar un diagnóstico para pedirlo.",
+  "reflexion": [
+   "¿Qué harías si hubiera tres sillas y una tuviera documentos encima?",
+   "¿Qué frase tuya sirve para resolver una duda de protocolo sin disculparte de más?"
+  ],
+  "rubrica": [
+   "contexto",
+   "espacio",
+   "claridad",
+   "preparacion"
+  ],
+  "fuentes": [
+   "esc1_sommer1959",
+   "campion1997"
+  ],
+  "clases": [
+   "B08-C12",
+   "B10-C18",
+   "B11-C15"
+  ]
+ },
+ {
+  "id": "individual-02",
+  "titulo": "El sol de la ventana te llega de frente",
+  "categoria": "individual",
+  "nivel": "inicial",
+  "perfil": "administración",
+  "sector": "privado",
+  "contexto": "Entrevista para un puesto de facturación en una oficina pequeña ficticia, con una mesa cuadrada. La persona que evalúa se sienta de espaldas al ventanal y te ofrece la silla de enfrente, a media tarde.",
+  "objetivo": "Pedir un ajuste del lugar por una razón práctica, ofreciendo una alternativa y sin sonar a queja.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 4,
+   "disposicion": "cuadrada",
+   "asientos": 4,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.85
+   },
+   "ventanas": [
+    "arriba"
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     3
+    ],
+    "nota": "Queda a contraluz, delante del ventanal."
+   }
+  ],
+  "alternativas_de_ubicacion": [
+   {
+    "asiento": 2,
+    "motivo": "Deja el ventanal de costado y mantiene una distancia parecida con quien evalúa."
+   }
+  ],
+  "situacion": "Desde la silla 1 el sol te da en los ojos y la cara de quien pregunta queda a contraluz. Entrecierras los ojos, pierdes el hilo y todavía queda casi toda la entrevista. La silla 2, al costado, está libre.",
+  "decisiones": [
+   {
+    "texto": "Aguantas sin decir nada para no parecer una persona complicada.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Es comprensible, pero la molestia suele notarse en pausas y respuestas cortadas, y quien evalúa no puede adivinar la causa. Pedir condiciones razonables para ver y escuchar no resta profesionalismo."
+   },
+   {
+    "texto": "Te levantas, cierras la cortina por tu cuenta y vuelves a sentarte.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Actuar sobre una oficina ajena sin preguntar puede incomodar y deja a la otra persona sin opinar. El mismo resultado se logra preguntando antes."
+   },
+   {
+    "texto": "Dices que la luz te llega de frente y preguntas si puedes pasar a la silla del costado.",
+    "valoracion": "recomendable",
+    "explicacion": "Nombras el problema y propones una solución barata, así la otra persona solo tiene que asentir. Hacerlo en el primer minuto cuesta menos que a mitad de una respuesta."
+   },
+   {
+    "texto": "Preguntas si es posible bajar un poco la cortina, sin cambiarte de lugar.",
+    "valoracion": "aceptable",
+    "explicacion": "Corrige el contraluz, siempre que haya cortina y no moleste a nadie. Depende de que alguien se levante a manipularla; si no funciona, queda la opción de cambiar de silla."
+   }
+  ],
+  "expresiones": [
+   "Me llega el sol directo a los ojos, ¿puedo pasarme a esta silla?",
+   "¿Sería posible bajar un poco la cortina? Así puedo verle bien.",
+   "Gracias, con eso estoy bien. Seguimos."
+  ],
+  "recomendable": [
+   "Pedir el ajuste temprano, con la causa concreta y una alternativa.",
+   "Retomar la conversación en cuanto se resuelva, sin seguir comentando el asunto."
+  ],
+  "desaconsejable": [
+   "Mover cortinas o muebles sin consultar a quien te recibe.",
+   "Disculparte repetidas veces por pedir ver con comodidad."
+  ],
+  "variaciones": "Donde la jerarquía pesa más, formula la petición como consulta y acepta la solución que proponga quien recibe. En una oficina compartida la cortina puede afectar a otras personas y ser preferible cambiar de silla.",
+  "accesibilidad": "El contraluz dificulta la lectura de labios y es especialmente molesto con baja visión, migraña o fotosensibilidad. En esos casos conviene avisar al confirmar la citación qué condiciones de luz necesitas.",
+  "reflexion": [
+   "¿Qué otras molestias del entorno pedirías corregir y cuáles dejarías pasar?",
+   "¿Cómo cambiaría tu frase si la entrevista fuera con tres personas?"
+  ],
+  "rubrica": [
+   "claridad",
+   "espacio",
+   "contexto",
+   "inclusion"
+  ],
+  "fuentes": [
+   "esc1_sommer1959",
+   "ley20422"
+  ],
+  "clases": [
+   "B08-C12",
+   "B11-C07",
+   "B12-C10"
+  ]
+ },
+ {
+  "id": "individual-03",
+  "titulo": "La misma pregunta por tercera vez",
+  "categoria": "individual",
+  "nivel": "intermedio",
+  "perfil": "profesional TI",
+  "sector": "privado",
+  "contexto": "Entrevista para soporte de segundo nivel en una empresa ficticia de logística. Ya contaste cómo se resolvió una caída de impresoras en una bodega y la jefatura vuelve sobre el mismo punto.",
+  "objetivo": "Responder a una repregunta insistente averiguando qué dato falta, sin repetir el relato ni defenderte.",
+  "espacio": {
+   "ancho": 4.5,
+   "largo": 3.5,
+   "disposicion": "escritorio",
+   "asientos": 2,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.8
+   }
+  },
+  "participantes": [
+   {
+    "rol": "jefatura",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "Por tercera vez escuchas «pero, ¿qué hiciste tú?». Cada vez contestaste con lo que hizo el equipo. El tono empieza a sonar impaciente y tú sientes que no te están creyendo.",
+  "decisiones": [
+   {
+    "texto": "Repites el mismo relato más despacio y con más detalles técnicos del sistema.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Más detalle del contexto no responde la pregunta, que apunta a tu contribución. Es probable que la insistencia continúe y se gaste el tiempo de otras materias."
+   },
+   {
+    "texto": "Separas tu parte en primera persona: qué viste, qué decidiste, qué ejecutaste y qué quedó en manos de otros.",
+    "valoracion": "recomendable",
+    "explicacion": "Responde justo lo que faltaba, y reconocer el trabajo ajeno hace la respuesta más precisa, no más débil. Si tu parte fue pequeña, decirlo con exactitud es mejor que agrandarla."
+   },
+   {
+    "texto": "Preguntas qué parte quiere conocer: el diagnóstico, la decisión o la ejecución.",
+    "valoracion": "recomendable",
+    "explicacion": "Evita adivinar y muestra que quieres contestar lo que importa. Funciona mejor si después respondes de inmediato y en pocas frases; usada una y otra vez, parece que ganas tiempo."
+   },
+   {
+    "texto": "Respondes que ya lo explicaste dos veces y propones pasar a otro tema.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Aunque la molestia sea entendible, cierra la puerta a aclarar el punto que más interesa. Se puede marcar un límite sin reprochar la pregunta."
+   }
+  ],
+  "expresiones": [
+   "Mi parte fue aislar la falla y cambiar la configuración; el reemplazo del equipo lo gestionó el proveedor.",
+   "¿Le sirve que me centre en la decisión que tomé yo o en cómo la ejecuté?",
+   "Creo que respondí en plural. Lo que hice personalmente fue lo siguiente."
+  ],
+  "recomendable": [
+   "Pasar del «hicimos» al «hice» con acciones comprobables.",
+   "Reconocer con calma que tu respuesta anterior pudo no ser clara."
+  ],
+  "desaconsejable": [
+   "Atribuirte tareas del equipo para cortar la insistencia.",
+   "Leer la repregunta como una acusación y contestar a la defensiva."
+  ],
+  "variaciones": "Donde se valora el logro colectivo, hablar en primera persona puede sentirse presuntuoso; ayuda decir primero el resultado del equipo y después tu tramo. En selección estructurada la repregunta suele estar prevista para todas las personas.",
+  "accesibilidad": "Quien procesa mejor las preguntas por escrito puede pedir que se la anoten o que la dividan en dos. Una repregunta literal y concreta ayuda más que reformulaciones largas.",
+  "reflexion": [
+   "¿En cuál de tus historias hablas casi siempre en plural?",
+   "¿Qué dato de ese caso no puedes entregar y cómo lo dirías?"
+  ],
+  "rubrica": [
+   "claridad",
+   "escucha",
+   "aclaraciones",
+   "evidencias"
+  ],
+  "fuentes": [
+   "levashina2013",
+   "bangerter2014"
+  ],
+  "clases": [
+   "B08-C09",
+   "B10-C13",
+   "B05-C06"
+  ]
+ },
+ {
+  "id": "individual-04",
+  "titulo": "Te piden abrir un informe de un cliente anterior",
+  "categoria": "individual",
+  "nivel": "avanzado",
+  "perfil": "consultoría",
+  "sector": "mixto",
+  "contexto": "Entrevista para consultoría de procesos en una firma ficticia, sentados en ángulo para revisar material. Mencionaste un rediseño de compras y la persona evaluadora quiere ver el informe real que tienes en tu notebook.",
+  "objetivo": "Proteger información de terceros y aun así dar evidencia útil de tu forma de trabajar.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 3.5,
+   "disposicion": "angular",
+   "asientos": 2,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.8
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "restricciones": [
+   "El informe contiene cifras, nombres y precios de un cliente anterior sujetos a reserva."
+  ],
+  "situacion": "«Ábrelo no más, queda entre nosotros», te dice, acercando su silla para ver la pantalla. El documento está en tu equipo, a dos clics, y temes que negarte suene a que exageraste tu participación.",
+  "decisiones": [
+   {
+    "texto": "Dices que no puedes mostrarlo y propones una referencia o un caso para resolver en el momento.",
+    "valoracion": "aceptable",
+    "explicacion": "Es legítimo y claro. Rinde más si lo acompañas de una alternativa concreta; un «no puedo» a secas deja la pregunta sobre tu experiencia sin responder."
+   },
+   {
+    "texto": "Explicas que es reservado y ofreces reconstruir en una hoja el método y las decisiones, sin datos del cliente.",
+    "valoracion": "recomendable",
+    "explicacion": "Mantienes el compromiso con terceros y entregas algo evaluable ahí mismo. De paso muestras cómo tratarías la información de esta empresa."
+   },
+   {
+    "texto": "Muestras un ejemplo ficticio que preparaste antes y aclaras que no es el informe real.",
+    "valoracion": "aceptable",
+    "explicacion": "Es una buena salida si lo tienes y si la aclaración es explícita. Su límite es que no prueba tu participación en el caso original; compleméntalo explicando qué decidiste tú."
+   },
+   {
+    "texto": "Abres el informe y tapas con la mano los nombres mientras lo recorres.",
+    "valoracion": "desaconsejable",
+    "explicacion": "La reserva no se resuelve tapando a medias: cifras, fechas y diseños permiten reconocer al cliente. Además deja la impresión de que harías lo mismo con la información de quien te contrate."
+   }
+  ],
+  "expresiones": [
+   "Ese informe es del cliente y no puedo mostrarlo, pero le dibujo el método que usamos.",
+   "Tengo un ejemplo inventado con la misma estructura. Le aclaro que no son datos reales.",
+   "Si le sirve, plantéemelo como caso y lo trabajo aquí."
+  ],
+  "recomendable": [
+   "Decir qué no puedes mostrar y qué sí puedes ofrecer en la misma frase.",
+   "Preparar de antemano una muestra ficticia o anonimizada y rotularla como tal."
+  ],
+  "desaconsejable": [
+   "Presentar un ejemplo inventado como si fuera trabajo real.",
+   "Compartir documentos ajenos porque la conversación parece de confianza."
+  ],
+  "variaciones": "Algunas organizaciones revisan portafolios como etapa formal y avisan qué se puede traer; otras lo piden sobre la marcha. Si el trabajo fue publicado oficialmente, puedes mostrar esa versión después de comprobar que es pública.",
+  "accesibilidad": "Si usas lector o magnificador de pantalla, compartir el equipo puede alterar tu configuración. Es válido pedir tiempo para prepararlo o entregar la muestra en un formato accesible.",
+  "reflexion": [
+   "¿Qué muestra de tu trabajo podrías enseñar hoy sin pedir permiso a nadie?",
+   "¿Cómo distinguirías entre anonimizar un documento y solo disimularlo?"
+  ],
+  "rubrica": [
+   "integridad",
+   "evidencias",
+   "claridad",
+   "contexto"
+  ],
+  "fuentes": [
+   "ley19039",
+   "sweeney2002"
+  ],
+  "clases": [
+   "B05-C09",
+   "B05-C10",
+   "B22-C05"
+  ]
+ },
+ {
+  "id": "individual-05",
+  "titulo": "Suena una urgencia en plena respuesta",
+  "categoria": "individual",
+  "nivel": "inicial",
+  "perfil": "oficios",
+  "sector": "privado",
+  "contexto": "Entrevista para mantención eléctrica en la oficina de un taller ficticio. La jefatura de turno te atiende en su escritorio, con el teléfono y la radio encendidos, mientras afuera sigue la producción.",
+  "objetivo": "Manejar una interrupción ajena conservando el hilo y respetando la prioridad operativa.",
+  "espacio": {
+   "ancho": 3.5,
+   "largo": 3,
+   "disposicion": "escritorio",
+   "asientos": 2,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   },
+   "ventanas": [
+    "izquierda"
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "jefatura",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "Vas en la mitad de cómo detectaste un tablero mal rotulado cuando suena la radio. La jefatura levanta la mano, contesta, da instrucciones y al terminar te mira: «¿En qué estábamos?».",
+  "decisiones": [
+   {
+    "texto": "Preguntas si necesita atender el problema antes y ofreces esperar o reagendar.",
+    "valoracion": "recomendable",
+    "explicacion": "Reconoce que en un taller la seguridad y la operación mandan. Es especialmente adecuado si la llamada sonó grave; si fue una consulta menor, bastaba con continuar."
+   },
+   {
+    "texto": "Pides que te recuerde la pregunta y respondes desde ahí.",
+    "valoracion": "aceptable",
+    "explicacion": "Es honesto y puedes pedirlo. Traslada a la otra persona un esfuerzo que quizá no puede hacer en ese momento, por eso conviene que intentes retener tu propio hilo."
+   },
+   {
+    "texto": "Sigues hablando mientras contesta la radio para no perder el ritmo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No podrá escucharte y competir con una instrucción operativa puede provocar un error. Detenerte es parte de entender el lugar de trabajo."
+   },
+   {
+    "texto": "Retomas con una frase que resume lo dicho y completas el final de la historia.",
+    "valoracion": "recomendable",
+    "explicacion": "Le ahorras reconstruir la conversación y muestras que no perdiste el hilo. El resumen debe ser corto: si vuelves a empezar desde cero, consumes un tiempo que ya era escaso."
+   }
+  ],
+  "expresiones": [
+   "Le estaba contando del tablero sin rótulo: lo señalicé y ahora viene a quién avisé.",
+   "Si tiene que ir a verlo, no hay problema, espero donde me indique.",
+   "Quedamos en cómo informé la falla. Sigo desde ahí."
+  ],
+  "recomendable": [
+   "Guardar silencio mientras atiende, sin gestos de impaciencia.",
+   "Retomar con un resumen de una línea."
+  ],
+  "desaconsejable": [
+   "Dar por hecho que la interrupción es desinterés o una prueba.",
+   "Opinar sobre la urgencia sin que te lo pidan."
+  ],
+  "variaciones": "En faenas con protocolos estrictos puede que te pidan salir mientras se atiende una contingencia: sigue la instrucción. En oficinas silenciosas la misma interrupción es rara y suele venir con una disculpa, que basta con aceptar.",
+  "accesibilidad": "Con hipoacusia, el ruido de radio y maquinaria puede hacer inviable la sala; pide cerrar la puerta, otro lugar o preguntas por escrito. Confirma lo que no escuchaste en vez de adivinar.",
+  "reflexion": [
+   "¿Cuál es tu frase de retorno para cuando te cortan una respuesta?",
+   "¿Qué señales distinguirían una urgencia real de una consulta de rutina?"
+  ],
+  "rubrica": [
+   "escucha",
+   "turnos",
+   "contexto",
+   "claridad"
+  ],
+  "fuentes": [
+   "stivers2009",
+   "campion1997"
+  ],
+  "clases": [
+   "B11-C17",
+   "B12-C02",
+   "B08-C07"
+  ]
+ },
+ {
+  "id": "individual-06",
+  "titulo": "Terminas de responder y nadie dice nada",
+  "categoria": "individual",
+  "nivel": "intermedio",
+  "perfil": "docencia",
+  "sector": "mixto",
+  "contexto": "Entrevista para un reemplazo docente en un establecimiento ficticio. La jefatura técnica pregunta y luego escribe a mano frente a ti, en una mesa angosta, sin levantar la vista durante varios segundos.",
+  "objetivo": "Tolerar un silencio de registro sin rellenarlo con contenido que no suma.",
+  "espacio": {
+   "ancho": 3.5,
+   "largo": 3,
+   "disposicion": "enfrentadas",
+   "asientos": 2,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.8
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     2
+    ],
+    "nota": "Toma apuntes a mano."
+   }
+  ],
+  "situacion": "Respondiste cómo manejaste un curso que no entregaba tareas. Pasan diez segundos y solo se oye el lápiz. Tienes ganas de agregar otro ejemplo, de preguntar si estuvo mal o de hacer una broma.",
+  "decisiones": [
+   {
+    "texto": "Preguntas si quiere que profundices en algún punto.",
+    "valoracion": "aceptable",
+    "explicacion": "Devuelve el turno con respeto y es útil cuando el silencio se alarga. Hecha a los dos segundos puede interrumpir sus apuntes; dale primero un momento."
+   },
+   {
+    "texto": "Esperas en silencio, con tus notas a la vista, hasta que termine de escribir.",
+    "valoracion": "recomendable",
+    "explicacion": "Quien registra necesita ese tiempo, y tu respuesta anterior queda intacta. Esperar no significa quedarse rígido: puedes mirar tus apuntes o tomar agua."
+   },
+   {
+    "texto": "Sigues hablando y agregas dos ejemplos más hasta que levante la vista.",
+    "valoracion": "desaconsejable",
+    "explicacion": "El relleno suele diluir lo mejor que dijiste y obliga a la otra persona a anotar cosas que no preguntó. Si tienes algo relevante pendiente, anúncialo en una frase al final."
+   },
+   {
+    "texto": "Preguntas si la respuesta le pareció mala.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Pide una evaluación que la persona quizá no deba adelantar y trata el silencio como un juicio. Un silencio no informa por sí solo qué opina."
+   }
+  ],
+  "expresiones": [
+   "Cuando termine de anotar, puedo detallar la parte que le interese.",
+   "Esa es la idea central. ¿Quiere que desarrolle el seguimiento posterior?",
+   "Me quedó algo breve por agregar, si hay tiempo."
+  ],
+  "recomendable": [
+   "Contar mentalmente unos segundos antes de volver a hablar.",
+   "Ofrecer profundizar una sola vez y respetar la respuesta."
+  ],
+  "desaconsejable": [
+   "Deducir de la mirada baja o del silencio que te fue mal.",
+   "Llenar la pausa criticando al curso, a colegas o a familias."
+  ],
+  "variaciones": "La duración cómoda de una pausa varía entre personas y comunidades lingüísticas. En una entrevista por teléfono conviene confirmar que la llamada sigue; en persona, los apuntes ya lo muestran.",
+  "accesibilidad": "Para quien tartamudea o necesita más tiempo de procesamiento, las pausas propias también deben respetarse; puedes decir que te tomas un momento para ordenar la respuesta.",
+  "reflexion": [
+   "¿Qué sueles decir cuando te incomoda un silencio?",
+   "¿Cómo pedirías unos segundos para pensar antes de responder?"
+  ],
+  "rubrica": [
+   "turnos",
+   "escucha",
+   "pertinencia",
+   "contexto"
+  ],
+  "fuentes": [
+   "rowe1986",
+   "stivers2009"
+  ],
+  "clases": [
+   "B10-C04",
+   "B11-C17",
+   "B16-C02"
+  ]
+ },
+ {
+  "id": "individual-07",
+  "titulo": "Codo a codo revisando tu consulta SQL",
+  "categoria": "individual",
+  "nivel": "profesional",
+  "perfil": "gestión de datos",
+  "sector": "privado",
+  "contexto": "Entrevista técnica para analista de datos en una aseguradora ficticia. En vez de sentarse al frente, el evaluador se pone a tu lado, en sillas contiguas, para mirar la consulta que escribiste en una prueba anterior.",
+  "objetivo": "Explicar y corregir tu trabajo en cercanía, cuidando el turno del teclado y el espacio personal.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 3,
+   "disposicion": "contiguas",
+   "asientos": 2,
+   "puerta": {
+    "lado": "arriba",
+    "pos": 0.85
+   },
+   "elementos": [
+    {
+     "tipo": "pizarra",
+     "lado": "izquierda"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     2
+    ],
+    "nota": "Comparte la pantalla contigo."
+   }
+  ],
+  "situacion": "Señala una unión que duplica filas, toma el mouse sin avisar y empieza a editar tu consulta mientras sigues explicando. Su brazo queda delante del teclado y no alcanzas a mostrar que ya habías visto el problema.",
+  "decisiones": [
+   {
+    "texto": "Dejas que termine su idea y luego pides retomar para mostrar cómo comprobarías el duplicado.",
+    "valoracion": "recomendable",
+    "explicacion": "Respeta su turno y recupera la oportunidad de demostrar tu razonamiento, que es lo que se evalúa. Si hace falta, pide el teclado con palabras en vez de recuperarlo con las manos."
+   },
+   {
+    "texto": "Sigues explicando en voz alta mientras edita y comentas cada cambio.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede resultar una buena revisión conjunta si te escucha. El riesgo es que ambos hablen encima y no quede claro qué detectaste tú; vale la pena decirlo al final."
+   },
+   {
+    "texto": "Recuperas el mouse de inmediato porque la prueba es tuya.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Disputar el control físico genera fricción y puede incluir un contacto no deseado. Pedirlo verbalmente consigue lo mismo."
+   },
+   {
+    "texto": "Propones pasar a la pizarra para dibujar las tablas y la cardinalidad.",
+    "valoracion": "aceptable",
+    "explicacion": "Abre distancia y deja el razonamiento visible. Depende de que haya tiempo y de que no sea necesario ver la ejecución real."
+   }
+  ],
+  "expresiones": [
+   "Buen punto. ¿Me deja el teclado un momento para mostrar cómo lo verificaría?",
+   "Eso lo noté en la segunda corrida; le explico qué pensaba hacer.",
+   "¿Le parece si lo dibujamos para ver de dónde salen las filas repetidas?"
+  ],
+  "recomendable": [
+   "Pedir el control del equipo con una frase y decir para qué lo quieres.",
+   "Admitir el error si no lo habías visto y proponer una comprobación."
+  ],
+  "desaconsejable": [
+   "Asegurar que ya conocías la falla cuando no es cierto.",
+   "Aguantar una cercanía que te incomoda sin proponer separar las sillas."
+  ],
+  "variaciones": "En equipos que programan en parejas es habitual turnarse el teclado, a menudo con un acuerdo previo. En otros, tocar el equipo de alguien sin pedirlo se considera invasivo. Puedes preguntar cómo prefieren trabajar antes de empezar.",
+  "accesibilidad": "Quien usa magnificador, teclado alternativo o atajos propios puede perder su configuración si otra persona opera el equipo; es razonable pedir que las indicaciones sean verbales. Separar las sillas no necesita justificación.",
+  "reflexion": [
+   "¿Cómo explicarías un error tuyo mientras alguien lo está corrigiendo?",
+   "¿Qué distancia de trabajo te permite pensar con comodidad?"
+  ],
+  "rubrica": [
+   "turnos",
+   "aclaraciones",
+   "evidencias",
+   "integridad",
+   "espacio"
+  ],
+  "fuentes": [
+   "ford2017",
+   "behroozi2020"
+  ],
+  "clases": [
+   "B15-C20",
+   "B10-C15",
+   "B15-C02"
+  ]
+ },
+ {
+  "id": "individual-08",
+  "titulo": "Preguntan si piensas tener hijos pronto",
+  "categoria": "individual",
+  "nivel": "avanzado",
+  "perfil": "salud",
+  "sector": "privado",
+  "contexto": "Entrevista para enfermería en una clínica ficticia con turnos rotativos. La conversación ha sido cordial y técnica hasta que la jefatura, sentada al otro lado de la mesa, cambia de tema hacia tu vida familiar.",
+  "objetivo": "Responder a una pregunta improcedente cuidando tus derechos y tu posibilidad de seguir en el proceso.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 3.5,
+   "disposicion": "rectangular",
+   "asientos": 2,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.8
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "«Y dime, en confianza, ¿estás pensando en tener hijos?». Lo dice con tono amable y agrega que al servicio le ha costado cubrir turnos. Necesitas el trabajo y no quieres mentir ni exponer tu vida privada.",
+  "decisiones": [
+   {
+    "texto": "Dices que prefieres no hablar de planes familiares y vuelves a los turnos.",
+    "valoracion": "aceptable",
+    "explicacion": "Es un límite legítimo y claro. Puede quedar un silencio breve; ofrecer enseguida un tema laboral ayuda a seguir. Después puedes registrar lo ocurrido y evaluar un reclamo."
+   },
+   {
+    "texto": "Prometes que no tendrás hijos en los próximos años para tranquilizarla.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Nadie debería pedirte ese compromiso y no puedes garantizarlo. Refuerza una práctica discriminatoria y te deja atada a una promesa sin sustento."
+   },
+   {
+    "texto": "Respondes sobre lo que el cargo necesita: tu disponibilidad para el sistema de turnos informado.",
+    "valoracion": "recomendable",
+    "explicacion": "Atiende la preocupación operativa sin entregar información que no corresponde pedir. Hazlo solo con una disponibilidad que de verdad puedas cumplir."
+   },
+   {
+    "texto": "Preguntas con calma cómo se relaciona eso con las funciones del puesto.",
+    "valoracion": "aceptable",
+    "explicacion": "Marca el límite y puede hacer que la persona reformule. Según el tono, también puede tensar la conversación; evalúa cuánto te importa señalarlo en ese momento."
+   }
+  ],
+  "expresiones": [
+   "Sobre los turnos: puedo cumplir el sistema rotativo que me describió.",
+   "¿Qué parte de las funciones le preocupa cubrir? Prefiero responder sobre eso.",
+   "Mis planes familiares prefiero no comentarlos."
+  ],
+  "recomendable": [
+   "Distinguir la necesidad laboral de la pregunta sobre tu vida privada.",
+   "Anotar después la fecha, la pregunta y quién la hizo, por si decides usar un canal de reclamo."
+  ],
+  "desaconsejable": [
+   "Creer que una pregunta deja de ser improcedente porque se hace con amabilidad.",
+   "Insultar o amenazar en la sala cuando puedes marcar el límite y reclamar después."
+  ],
+  "variaciones": "Lo que se puede preguntar cambia entre países; en Chile las distinciones deben basarse en la capacidad o idoneidad para el cargo. Si la organización publica un canal interno, puedes usarlo además de las vías externas.",
+  "accesibilidad": "La misma lógica aplica a preguntas sobre diagnósticos o tratamientos: puedes hablar de las funciones y de los ajustes que necesitas sin contar tu historia clínica. Pedir un momento antes de responder es válido.",
+  "reflexion": [
+   "¿Qué respuesta te permitiría sostener el límite sin sentir que mientes?",
+   "¿Qué información tendrías que guardar para presentar un reclamo después?"
+  ],
+  "rubrica": [
+   "integridad",
+   "desacuerdos",
+   "claridad",
+   "pertinencia",
+   "contexto"
+  ],
+  "fuentes": [
+   "b13m_ct_eval",
+   "b19a_dt_ord541"
+  ],
+  "clases": [
+   "B22-C03",
+   "B22-C01",
+   "B11-C08"
+  ]
+ },
+ {
+  "id": "individual-09",
+  "titulo": "Psicolaboral: pides saber quién leerá el informe",
+  "categoria": "individual",
+  "nivel": "profesional",
+  "perfil": "función pública",
+  "sector": "publico",
+  "contexto": "Etapa psicolaboral de un concurso de un servicio público ficticio, a cargo de una consultora. La profesional que entrevista te recibe en una mesa redonda con una silla libre y una carpeta con tus antecedentes.",
+  "objetivo": "Aclarar finalidad, destinatarios y canales de la evaluación antes de hablar de asuntos personales.",
+  "espacio": {
+   "ancho": 4,
+   "largo": 4,
+   "disposicion": "redonda",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   }
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "evaluador",
+    "asientos": [
+     2
+    ],
+    "nota": "Psicóloga de una consultora ficticia."
+   }
+  ],
+  "restricciones": [
+   "Las bases del concurso ficticio definen la etapa y señalan los canales de consulta y reclamo."
+  ],
+  "situacion": "Empieza pidiendo que le cuentes un momento difícil de tu vida, laboral o no, y anuncia que tomará apuntes. No dijo quién leerá el informe ni cuánto se conserva, y tú no quieres parecer desconfiado.",
+  "decisiones": [
+   {
+    "texto": "Preguntas antes de empezar para qué se usará el informe, quién lo verá y cómo pedir devolución.",
+    "valoracion": "recomendable",
+    "explicacion": "Es una consulta razonable en una evaluación y puede hacerse con cortesía. La respuesta orienta cuánto contar; si algo no lo sabe, quedan las bases y el canal oficial."
+   },
+   {
+    "texto": "Eliges un episodio laboral difícil, lo cuentas con foco en lo que hiciste y dejas fuera lo íntimo.",
+    "valoracion": "recomendable",
+    "explicacion": "Responde a la pregunta y mantiene el vínculo con el cargo. La amplitud de la invitación no te obliga a usar la parte más privada de tu vida."
+   },
+   {
+    "texto": "Cuentas con todo detalle un problema de salud de un familiar para mostrar sinceridad.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Entrega datos sensibles propios y de terceros que quizá no se necesitan y que quedan por escrito. La sinceridad no se mide por la cantidad de intimidad."
+   },
+   {
+    "texto": "Respondes que no contestarás nada hasta recibir las reglas por escrito.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Convierte una duda legítima en un bloqueo y puede impedir completar la etapa. Consulta las bases y, si no se respetan, reclama por el canal que corresponda."
+   }
+  ],
+  "expresiones": [
+   "Antes de partir, ¿quién recibe el informe y puedo pedir una devolución?",
+   "Voy a usar un caso del trabajo, que es el que puedo contar con propiedad.",
+   "Prefiero no entrar en datos de mi familia; le explico cómo me afectó en lo laboral."
+  ],
+  "recomendable": [
+   "Revisar las bases antes de la etapa y llevar tus dudas anotadas.",
+   "Elegir de antemano un episodio que puedas contar sin exponer a terceros."
+  ],
+  "desaconsejable": [
+   "Inventar una dificultad porque crees que es la respuesta esperada.",
+   "Escribir a integrantes de la comisión por vías privadas para influir en el informe."
+  ],
+  "variaciones": "Cada concurso define sus etapas y qué se informa a quien postula; la entrevista psicolaboral no es la entrevista técnica ni la de apreciación global. En el sector privado el acceso al informe depende de la política de la empresa y de las normas de datos.",
+  "accesibilidad": "Se pueden pedir ajustes de formato, tiempo, intérprete o apoyo, idealmente antes de la citación y según las bases. No corresponde interpretar la postura, la mirada o la inquietud como un rasgo.",
+  "reflexion": [
+   "¿Dónde pones tú el límite entre un ejemplo personal y uno privado?",
+   "¿Qué buscarías en las bases antes de esta etapa?"
+  ],
+  "rubrica": [
+   "aclaraciones",
+   "integridad",
+   "pertinencia",
+   "contexto",
+   "preparacion"
+  ],
+  "fuentes": [
+   "ley19628",
+   "cl_ley19882"
+  ],
+  "clases": [
+   "B13-C07",
+   "B13-C24",
+   "B18-C08",
+   "B22-C02"
+  ]
+ },
+ {
+  "id": "individual-10",
+  "titulo": "Entrevista con intérprete de lengua de señas",
+  "categoria": "individual",
+  "nivel": "integrador",
+  "perfil": "arquitectura de software",
+  "sector": "privado",
+  "contexto": "Eres una persona sorda que postula a arquitectura de software en una empresa ficticia. Pediste intérprete de lengua de señas chilena. Te recibe una jefatura que nunca ha trabajado con intérpretes.",
+  "objetivo": "Orientar la conversación para que la jefatura te hable a ti, haya turnos claros y los términos técnicos se entiendan.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "rectangular",
+   "asientos": 4,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.85
+   },
+   "elementos": [
+    {
+     "tipo": "pizarra",
+     "lado": "izquierda"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     3
+    ]
+   },
+   {
+    "rol": "interprete",
+    "asientos": [
+     4
+    ],
+    "nota": "Junto a quien habla, visible desde tu lugar."
+   }
+  ],
+  "lineas_de_vision": true,
+  "alternativas_de_ubicacion": [
+   {
+    "asiento": 2,
+    "motivo": "Sirve si desde la silla 1 un reflejo o un objeto impide ver con claridad a quien interpreta."
+   }
+  ],
+  "situacion": "La jefatura mira al intérprete y le dice «pregúntale si conoce arquitectura de eventos». Después habla rápido mientras dibuja de espaldas en la pizarra, y tú no puedes mirar a la vez el dibujo y las señas.",
+  "decisiones": [
+   {
+    "texto": "Sugieres compartir por escrito los términos y el diagrama antes de discutirlos.",
+    "valoracion": "aceptable",
+    "explicacion": "Ayuda con siglas y nombres propios y da tiempo para mirar. No reemplaza al intérprete en la conversación, pero lo complementa bien."
+   },
+   {
+    "texto": "Pides que te hable directamente y que explique y dibuje por turnos, no ambas cosas a la vez.",
+    "valoracion": "recomendable",
+    "explicacion": "Resuelve el origen del problema y beneficia a toda la conversación. Planteado como instrucción práctica y temprana, es fácil de adoptar."
+   },
+   {
+    "texto": "Pides que el intérprete explique brevemente cómo trabajar juntos.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede hacerlo bien y alivia tu tarea de explicar. Depende de su acuerdo y de su rol; las decisiones sobre tu entrevista siguen siendo tuyas."
+   },
+   {
+    "texto": "Contestas lo que alcanzaste a captar para no frenar a la jefatura.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Puedes responder otra pregunta y que se evalúe como desconocimiento algo que fue una barrera de comunicación. Pedir repetición es parte del turno."
+   }
+  ],
+  "expresiones": [
+   "Hábleme a mí, por favor; el intérprete traducirá.",
+   "¿Puede dibujar primero y explicarlo cuando termine?",
+   "No alcancé a ver la última parte, ¿la repite?"
+  ],
+  "recomendable": [
+   "Acordar al inicio los turnos, las pausas y la lista de términos técnicos.",
+   "Comprobar cuál fue la pregunta cuando haya duda, antes de responder."
+  ],
+  "desaconsejable": [
+   "Pedir al intérprete que opine sobre tu desempeño o que resuma a su criterio.",
+   "Aceptar que la conversación avance sin que puedas ver las señas."
+  ],
+  "variaciones": "No todas las personas sordas usan lengua de señas: algunas prefieren subtitulado, lectura labial o texto. La disponibilidad y la coordinación de intérpretes cambian según la organización, por eso conviene pedirlo con anticipación y confirmar quién lo gestiona.",
+  "accesibilidad": "Se necesita buena luz sobre las caras, sin contraluz, línea de visión despejada hacia el intérprete y pausas en entrevistas largas. El diagrama muestra ubicaciones posibles, que se ajustan con quienes participan.",
+  "reflexion": [
+   "¿Qué pedirías antes de la citación y qué resolverías en la sala?",
+   "Si evalúas tú, ¿qué cambiarías de tu forma de preguntar?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "turnos",
+   "aclaraciones",
+   "espacio",
+   "claridad"
+  ],
+  "fuentes": [
+   "b12n_ndc_interpretacion",
+   "b12n_alley2024",
+   "ley20422"
+  ],
+  "clases": [
+   "B12-C11",
+   "B12-C17",
+   "B15-C08",
+   "B23-C01"
+  ]
+ }
+]

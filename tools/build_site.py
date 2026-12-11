@@ -38,7 +38,8 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
 <link rel="stylesheet" href="{base}style.css"></head><body>
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
-<a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
+<a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/atlas/index.html">Atlas</a>
+<a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
 </body></html>"""
 
 
@@ -61,9 +62,13 @@ def convert(source):
         link = match.group(1)
         if re.match(r"https?:|#|mailto:", link):
             return match.group(0)
-        target = (source.parent / link.split("#")[0]).resolve()
+        path, _, mark = link.partition("#")
+        target = (source.parent / path).resolve()
         if target.suffix == ".md":
-            return f'href="{os.path.relpath(page_name(target), source.parent.resolve()).replace(os.sep, "/")}"'
+            anchor = f"#{mark}" if mark else ""
+            return f'href="{os.path.relpath(page_name(target), source.parent.resolve()).replace(os.sep, "/")}{anchor}"'
+        if target.is_relative_to(ROOT / "09-interview-simulator" / "web"):
+            return f'href="{os.path.relpath(target, source.parent.resolve()).replace(os.sep, "/")}"'
         return f'href="{REPO}/blob/main/{target.relative_to(ROOT).as_posix()}"'
 
     return re.sub(r'href="([^"]+)"', fix, body)
@@ -80,10 +85,13 @@ def main():
     for source in files:
         target = SITE / page_name(source.relative_to(ROOT))
         target.parent.mkdir(parents=True, exist_ok=True)
-        title = html.escape(source.read_text(encoding="utf-8-sig").splitlines()[0].lstrip("# "))
+        # El primer encabezado, no la primera línea: la portada empieza con un <div>.
+        heading = re.search(r"^#{1,2} (.+)$", source.read_text(encoding="utf-8-sig"), re.M)
+        title = html.escape(heading.group(1) if heading else source.stem)
         base = "../" * (len(target.relative_to(SITE).parts) - 1)
         target.write_text(PAGE.format(title=title, base=base, repo=REPO, body=convert(source)), encoding="utf-8")
-    for image in [*ROOT.glob("01-learning-path/*/img/*.svg"), *ROOT.glob("docs/img/*.svg")]:
+    shutil.copytree(ROOT / "09-interview-simulator" / "web", SITE / "09-interview-simulator" / "web")
+    for image in [*ROOT.glob("01-learning-path/*/img/*.svg"), *ROOT.glob("docs/img/*.svg"), *ROOT.glob("docs/atlas/img/*.svg")]:
         target = SITE / image.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(image, target)

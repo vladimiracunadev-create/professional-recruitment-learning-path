@@ -1,13 +1,13 @@
 {
  "version": 2,
  "resumen": {
-  "clases": 413,
+  "clases": 449,
   "bloques": 32,
   "etapas": 8,
   "actuales": 263,
   "por_accion": {
    "mantener": 180,
-   "nueva": 150,
+   "nueva": 186,
    "ampliar": 81,
    "mover": 2
   },
@@ -1495,6 +1495,66 @@
        "accion": "mantener",
        "diagrama": "Últimos diez minutos en secuencia para ambas partes",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C12",
+       "titulo": "Salas, mesas y asientos: dónde ubicarse en una entrevista",
+       "aporte": "Elegir o pedir un lugar sabiendo qué cambia cada disposición y qué no significa",
+       "depende_de": [
+        "B08-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuatro disposiciones de mesa con la misma entrevista y lo que cada una facilita o dificulta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C13",
+       "titulo": "Antes y al llegar: traslado, recepción y sala de espera",
+       "aporte": "Planificar la llegada y comportarse ante recepción, seguridad y otras personas",
+       "depende_de": [
+        "B08-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Línea de tiempo desde el día anterior hasta que te llaman, con puntos de contingencia",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C14",
+       "titulo": "Presentación personal, vestimenta e higiene sin prejuicios",
+       "aporte": "Decidir cómo presentarse según el contexto y reconocer sesgos de apariencia",
+       "depende_de": [
+        "B08-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz contexto por exigencia: seguridad, uniforme, convención y preferencia ajena",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C15",
+       "titulo": "Entrevistas en cafeterías, ferias y lugares no convencionales",
+       "aporte": "Conservar foco, privacidad y límites fuera de una sala",
+       "depende_de": [
+        "B08-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuatro lugares comparados en ruido, privacidad, control y salida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B08-C16",
+       "titulo": "Después del encuentro: despedida, seguimiento y registro propio",
+       "aporte": "Cerrar, agradecer, seguir por el canal correcto y aprender del encuentro",
+       "depende_de": [
+        "B08-C11"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Calendario de seguimiento con ramas según lo prometido",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -1870,6 +1930,78 @@
        "accion": "ampliar",
        "diagrama": "Mensaje en hecho, efecto, petición y respuesta",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C15",
+       "titulo": "Proxémica: distancias y espacio interpersonal",
+       "aporte": "Usar la distancia con prudencia, con sus límites científicos y culturales",
+       "depende_de": [
+        "B10-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Zonas de Hall como antecedente histórico frente a la variación observada entre países",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C16",
+       "titulo": "Postura, movimiento, pertenencias y objetos en la mesa",
+       "aporte": "Gestionar cuerpo, notas, teléfono, agua y bolso sin teatralizar",
+       "depende_de": [
+        "B10-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Vista de un puesto en la mesa con lo que ayuda y lo que estorba",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C17",
+       "titulo": "Voz y paralenguaje: tono, volumen, ritmo y entonación",
+       "aporte": "Hacerse oír y entender sin imitar una voz ideal",
+       "depende_de": [
+        "B10-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuatro parámetros de la voz como reguladores independientes con su ajuste",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C18",
+       "titulo": "Saludos, presentaciones y tratamiento",
+       "aporte": "Saludar, presentarse y presentar a otros respetando preferencias",
+       "depende_de": [
+        "B10-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Árbol de decisión: saludo físico, tratamiento y nombre",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C19",
+       "titulo": "Conversar con varias personas: turnos, miradas y preguntas dirigidas",
+       "aporte": "Responder a quien pregunta e incluir al resto sin perder el hilo",
+       "depende_de": [
+        "B10-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Mesa con tres interlocutores y el recorrido de una respuesta",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B10-C20",
+       "titulo": "Presentar con pizarra, pantalla y documentos en la sala",
+       "aporte": "Ubicarse, mostrar y entregar material sin dar la espalda ni tapar",
+       "depende_de": [
+        "B10-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Sala vista desde arriba con zona de exposición, visión y recorrido",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -2072,6 +2204,90 @@
        "accion": "mantener",
        "diagrama": "Ciclo de reflexión con evidencia y cambio observable",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C15",
+       "titulo": "Protocolo, etiqueta, urbanidad y buenas costumbres",
+       "aporte": "Distinguir cortesía, convención, regla institucional y obligación legal",
+       "depende_de": [
+        "B11-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Cuatro anillos de obligatoriedad con un ejemplo en cada uno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C16",
+       "titulo": "Inteligencia social, emocional, cultural y de contexto",
+       "aporte": "Leer la situación sin adivinar estados internos",
+       "depende_de": [
+        "B11-C02"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Ciclo observar, hipótesis, comprobar y ajustar",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C17",
+       "titulo": "Interrupciones, silencios y desacuerdos en la mesa",
+       "aporte": "Recuperar la palabra, esperar y discrepar sin romper la reunión",
+       "depende_de": [
+        "B11-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Escalera de respuestas a una interrupción, de la más suave a la más firme",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C18",
+       "titulo": "Consentimiento, contacto físico y seguridad psicológica",
+       "aporte": "Pedir, dar y negar permiso y actuar ante una conducta que cruza el límite",
+       "depende_de": [
+        "B11-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Semáforo de conductas con canal de actuación",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C19",
+       "titulo": "Comidas profesionales: mesa, conversación y cuenta",
+       "aporte": "Participar en una comida de trabajo sin que la etiqueta tape la conversación",
+       "depende_de": [
+        "B11-C15"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Puesto en la mesa y secuencia de la comida",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C20",
+       "titulo": "Networking, actos y recepciones",
+       "aporte": "Entrar, sostener y salir de una conversación en un evento",
+       "depende_de": [
+        "B11-C15"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Grupos de conversación abiertos y cerrados con la forma de sumarse",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B11-C21",
+       "titulo": "Imprevistos: errores, accidentes y situaciones incómodas",
+       "aporte": "Reaccionar y reparar sin agravar",
+       "depende_de": [
+        "B11-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Protocolo de cuatro pasos aplicado a seis imprevistos",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -2269,6 +2485,42 @@
        "origen": [],
        "accion": "nueva",
        "diagrama": "Flujo de datos que captura una supervisión remota",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C15",
+       "titulo": "Etiqueta en videollamadas con varias personas",
+       "aporte": "Turnos, chat, cámara, micrófono y nombres con muchos asistentes",
+       "depende_de": [
+        "B12-C07"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Pantalla de reunión con señales de turno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C16",
+       "titulo": "Reuniones híbridas: igualar sala y pantalla",
+       "aporte": "Evitar que quienes están en remoto queden fuera",
+       "depende_de": [
+        "B12-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Sala y asistentes remotos con tres brechas y su corrección",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B12-C17",
+       "titulo": "Espacios accesibles: recorrido, sala, apoyos e intérpretes",
+       "aporte": "Preparar y pedir condiciones que permitan participar",
+       "depende_de": [
+        "B12-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido accesible desde la entrada hasta el asiento con puntos a comprobar",
        "fuente_pendiente": false
       }
      ]
@@ -3103,6 +3355,18 @@
        "accion": "nueva",
        "diagrama": "Tablero de alcance, plazo, riesgo y comunicación con decisiones fechadas",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B15-C22",
+       "titulo": "Reuniones técnicas: pizarra, arquitectura y revisión entre varios",
+       "aporte": "Explicar y discutir soluciones con distintos interlocutores",
+       "depende_de": [
+        "B15-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Pizarra dividida y roles que preguntan cosas distintas",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -3653,6 +3917,30 @@
        "accion": "nueva",
        "diagrama": "Línea de un contrato ficticio con hitos, entregables y control de la contraparte",
        "fuente_pendiente": true
+      },
+      {
+       "id": "B18-C17",
+       "titulo": "Protocolo institucional y precedencia en el Estado",
+       "aporte": "Separar ceremonial oficial, trato administrativo y entrevista de concurso",
+       "depende_de": [
+        "B18-C08"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Comparación entre acto ceremonial, reunión de trabajo y entrevista de comisión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B18-C18",
+       "titulo": "Ante autoridades y comisiones: trato, documentos y probidad",
+       "aporte": "Presentar propuestas y límites de contacto con integridad",
+       "depende_de": [
+        "B18-C17"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Canales permitidos y no permitidos antes, durante y después del concurso",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -3932,6 +4220,18 @@
        ],
        "accion": "ampliar",
        "diagrama": "Plan de acogida con responsables y circuito de retorno",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B20-C14",
+       "titulo": "Reuniones con directorio y alta dirección",
+       "aporte": "Preparar una intervención breve ante quienes deciden",
+       "depende_de": [
+        "B20-C06"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Mesa de directorio con tiempos y tipos de pregunta",
        "fuente_pendiente": false
       }
      ]
@@ -4248,6 +4548,18 @@
        "accion": "nueva",
        "diagrama": "Tramos de edad con tareas y horarios permitidos",
        "fuente_pendiente": true
+      },
+      {
+       "id": "B23-C05",
+       "titulo": "Neurodiversidad y diferencias culturales al reunirse",
+       "aporte": "Participar y dejar participar sin exigir una única forma de comportarse",
+       "depende_de": [
+        "B23-C03"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Una misma conducta con lecturas distintas y la pregunta que las aclara",
+       "fuente_pendiente": false
       }
      ]
     }
@@ -4478,6 +4790,18 @@
        "accion": "mantener",
        "diagrama": "Fichas de dos partes con información asimétrica",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B24-C17",
+       "titulo": "La mesa de negociación: lugar, turnos y silencios",
+       "aporte": "Conducir presencialmente una conversación de condiciones",
+       "depende_de": [
+        "B24-C16"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Disposiciones enfrentada, angular y contigua frente a la tarea",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -4679,6 +5003,30 @@
        "accion": "nueva",
        "diagrama": "Cuenta regresiva de salida con documentos",
        "fuente_pendiente": true
+      },
+      {
+       "id": "B25-C15",
+       "titulo": "Tus primeras reuniones en el puesto",
+       "aporte": "Saber cuándo escuchar, preguntar y proponer siendo nuevo",
+       "depende_de": [
+        "B25-C04"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Curva de participación en las primeras semanas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B25-C16",
+       "titulo": "Convivencia en oficina abierta, coworking y espacios comunes",
+       "aporte": "Acordar ruido, interrupciones y uso de lo compartido",
+       "depende_de": [
+        "B25-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Planta de oficina con zonas y acuerdos de cada una",
+       "fuente_pendiente": false
       }
      ]
     },
@@ -5105,6 +5453,54 @@
        "accion": "mantener",
        "diagrama": "Reparto de responsabilidad entre rol, sistema y persona",
        "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C12",
+       "titulo": "Participar, moderar y facilitar reuniones",
+       "aporte": "Conducir la palabra y las decisiones de un grupo",
+       "depende_de": [
+        "B27-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Funciones de moderación sobre el curso de una reunión",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C13",
+       "titulo": "Preparar y cerrar una reunión: propósito, agenda y acuerdos",
+       "aporte": "Convocar solo lo necesario y dejar acuerdos verificables",
+       "depende_de": [
+        "B27-C12"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Circuito de convocatoria, agenda, acta y seguimiento",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C14",
+       "titulo": "Roles formales e informales, jerarquía y horizontalidad",
+       "aporte": "Reconocer quién decide, quién influye y cómo tratar a cada uno",
+       "depende_de": [
+        "B27-C01"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Organigrama superpuesto con la red de consultas reales",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B27-C15",
+       "titulo": "Diplomacia profesional",
+       "aporte": "Decir lo difícil cuidando la relación sin ocultar la verdad",
+       "depende_de": [
+        "B27-C05"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Balanza entre claridad y cuidado con cuatro estilos de mensaje",
+       "fuente_pendiente": false
       }
      ]
     }
@@ -5457,6 +5853,18 @@
        ],
        "accion": "mantener",
        "diagrama": "Ficha de hallazgo del criterio a la acción",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B29-C17",
+       "titulo": "Diseñar la sala de entrevista: espacio, comisión y equidad",
+       "aporte": "Disponer el lugar para que no premie ni castigue",
+       "depende_de": [
+        "B29-C10"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Plano de sala con decisiones de diseño anotadas",
        "fuente_pendiente": false
       }
      ]
@@ -5971,6 +6379,30 @@
        ],
        "accion": "ampliar",
        "diagrama": "Mapa que enlaza los entregables de las etapas",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C14",
+       "titulo": "Simulación integral de una reunión: antes, durante y después",
+       "aporte": "Encadenar preparación, conducta y seguimiento en un caso",
+       "depende_de": [
+        "B32-C13"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Recorrido de tres fases con observador y rúbrica",
+       "fuente_pendiente": false
+      },
+      {
+       "id": "B32-C15",
+       "titulo": "Simulación ante comisión con sala configurable",
+       "aporte": "Ensayar con distintas salas, personas y contingencias",
+       "depende_de": [
+        "B32-C14"
+       ],
+       "origen": [],
+       "accion": "nueva",
+       "diagrama": "Matriz de combinaciones de sala, comisión y contingencia",
        "fuente_pendiente": false
       }
      ]

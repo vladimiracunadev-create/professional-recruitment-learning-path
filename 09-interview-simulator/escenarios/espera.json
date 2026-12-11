@@ -1,0 +1,649 @@
+[
+ {
+  "id": "espera-01",
+  "titulo": "Llegaste cuarenta minutos antes",
+  "categoria": "espera",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "privado",
+  "contexto": "Tu primera entrevista es en las oficinas de una empresa de reparto ficticia. Por miedo al atraso saliste muy temprano y la recepción es pequeña, con tres asientos y una sola persona atendiendo.",
+  "objetivo": "Decidir cuándo anunciarte y cómo esperar sin recargar a quien recibe.",
+  "espacio": {
+   "ancho": 4.5,
+   "largo": 4,
+   "disposicion": "recepcion",
+   "asientos": 4,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ],
+    "nota": "Recepciona, contesta el teléfono y anuncia visitas."
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "Son las 9:20 y te citaron a las 10:00. La recepcionista te pregunta a qué vienes mientras contesta dos llamadas. No sabes si pedir que avisen ya, quedarte sentado todo el rato o salir a hacer tiempo.",
+  "decisiones": [
+   {
+    "texto": "Te identificas, aclaras que llegaste temprano y preguntas si prefiere que vuelvas más cerca de la hora.",
+    "valoracion": "recomendable",
+    "explicacion": "Deja la decisión a quien conoce el lugar y evita que anuncien a alguien que aún no pueden recibir. Si te ofrecen asiento, tómalo y no preguntes cada cinco minutos."
+   },
+   {
+    "texto": "Esperas fuera del edificio y entras a anunciarte unos diez minutos antes.",
+    "valoracion": "recomendable",
+    "explicacion": "Evita ocupar un espacio chico y te permite repasar. Conviene si conoces el acceso y cuánto tarda el registro; si hay control de visitas, el margen puede ser mayor."
+   },
+   {
+    "texto": "Pides que avisen de inmediato porque ya estás listo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Puede interrumpir a la persona entrevistadora en otra reunión y presionar un horario que no se acordó. Anunciar tu llegada es útil; exigir adelanto, no."
+   },
+   {
+    "texto": "Te sientas, avisas tu hora de citación y aprovechas de revisar tus notas en silencio.",
+    "valoracion": "aceptable",
+    "explicacion": "Es correcto si nadie indica otra cosa. Ten presente que en la recepción también hay otras personas y que lo que hagas o digas por teléfono se escucha."
+   }
+  ],
+  "expresiones": [
+   "Buenos días, tengo entrevista a las diez; sé que llegué temprano, no hay apuro.",
+   "¿Prefiere que espere aquí o que vuelva en un rato?",
+   "¿Hay un baño que pueda usar mientras tanto?"
+  ],
+  "recomendable": [
+   "Dar nombre, hora y persona que te citó en una sola frase.",
+   "Silenciar el teléfono y guardar comidas o audífonos antes de que te llamen."
+  ],
+  "desaconsejable": [
+   "Hacer llamadas en voz alta o comentar otros procesos en la sala.",
+   "Tratar a la recepción con menos cuidado que a quien te entrevista."
+  ],
+  "variaciones": "En edificios con credencial o en faenas la llegada anticipada puede ser obligatoria para registrarse; revisa la citación. En una oficina pequeña, esperar fuera suele ser un alivio para quien recibe.",
+  "accesibilidad": "Si salir y volver implica escaleras, largas distancias o dolor, es razonable pedir quedarte. Pide que el llamado sea de forma visible o en persona si no vas a oír tu nombre.",
+  "reflexion": [
+   "¿Cuánto margen necesitas tú para llegar sin angustia y dónde lo gastarías?",
+   "¿Qué harías si la recepcionista no sabe de tu cita?"
+  ],
+  "rubrica": [
+   "preparacion",
+   "contexto",
+   "claridad",
+   "espacio"
+  ],
+  "fuentes": [
+   "brooks2014",
+   "ley20422"
+  ],
+  "clases": [
+   "B08-C13",
+   "B11-C15",
+   "B11-C03"
+  ]
+ },
+ {
+  "id": "espera-02",
+  "titulo": "Atraso de 35 minutos y entras a turno",
+  "categoria": "espera",
+  "nivel": "intermedio",
+  "perfil": "comercio",
+  "sector": "privado",
+  "contexto": "Postulas a jefatura de caja en una cadena ficticia de tiendas. Pediste un par de horas en tu trabajo actual, la citación era a las 15:00 y a las 15:35 nadie te ha dicho nada.",
+  "objetivo": "Informar tu límite de tiempo y proponer una salida sin reproches ni mentiras.",
+  "espacio": {
+   "ancho": 4.5,
+   "largo": 4,
+   "disposicion": "recepcion",
+   "asientos": 5,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    },
+    {
+     "tipo": "agua",
+     "lado": "izquierda"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "Debes salir a las 16:00 para llegar a tu turno y la entrevista dura al menos media hora. La persona de recepción repite «ya lo van a atender». No quieres perder la oportunidad ni quedar mal donde trabajas.",
+  "decisiones": [
+   {
+    "texto": "Te vas sin avisar a las 16:00, porque ellos incumplieron primero.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Quien entrevista puede no saber que había un límite y solo verá una ausencia. Avisar cuesta un minuto y deja abierta la posibilidad de reagendar."
+   },
+   {
+    "texto": "Avisas ahora a recepción tu hora de salida y preguntas si conviene esperar o reagendar.",
+    "valoracion": "recomendable",
+    "explicacion": "Entrega la información mientras todavía se puede hacer algo, y permite que consulten a la jefatura. El tono neutro importa: expones un límite, no una queja."
+   },
+   {
+    "texto": "Esperas hasta las 15:45 y entonces pides reprogramar.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede funcionar si el atraso se resuelve pronto, pero deja menos margen para organizar alternativas. Si ya sabes cuánto dura la entrevista, avisar antes es mejor."
+   },
+   {
+    "texto": "Ofreces hacer hoy una parte breve y completar el resto por videollamada otro día.",
+    "valoracion": "aceptable",
+    "explicacion": "Muestra interés y flexibilidad. Depende de que el proceso lo permita en condiciones comparables para todas las personas; acéptalo si no te perjudica."
+   }
+  ],
+  "expresiones": [
+   "Necesito salir a las cuatro. ¿Alcanzamos o prefiere que busquemos otra hora?",
+   "Me interesa el cargo y quiero hacer la entrevista completa; ¿podemos reagendar?",
+   "¿Podría confirmarme por correo la nueva hora?"
+  ],
+  "recomendable": [
+   "Decir la hora límite sin inventar excusas más dramáticas que la real.",
+   "Dejar acordado quién contacta a quién y por qué canal."
+  ],
+  "desaconsejable": [
+   "Descargar la molestia en la recepción, que no controla la agenda.",
+   "Asegurar que no tienes problema de horario y luego salir a mitad de la entrevista."
+  ],
+  "variaciones": "En procesos con bloques fijos o varias etapas el mismo día, reagendar puede no ser posible; pregunta qué ocurre en ese caso. Si la empresa ofrece una disculpa, aceptarla brevemente ayuda a empezar bien.",
+  "accesibilidad": "Una espera larga puede afectar medicación, transporte adaptado, intérprete contratado por horas o energía disponible. Es legítimo mencionar la restricción práctica sin explicar su causa médica.",
+  "reflexion": [
+   "¿Qué información de este atraso usarías tú para evaluar a la empresa, y cuál no?",
+   "¿Cómo dirías tu límite si todavía no quieres que sepan que estás empleado?"
+  ],
+  "rubrica": [
+   "claridad",
+   "contexto",
+   "integridad",
+   "preparacion"
+  ],
+  "fuentes": [
+   "chapman2003",
+   "carless2007"
+  ],
+  "clases": [
+   "B08-C13",
+   "B07-C13",
+   "B11-C07"
+  ]
+ },
+ {
+  "id": "espera-03",
+  "titulo": "Otro postulante pregunta cuánto vas a pedir",
+  "categoria": "espera",
+  "nivel": "intermedio",
+  "perfil": "administración",
+  "sector": "privado",
+  "contexto": "Una empresa ficticia de seguros citó a varias personas para el mismo cargo administrativo con intervalos cortos. En la sala de espera quien se sienta a tu lado empieza a conversar con confianza.",
+  "objetivo": "Ser cordial con otra persona candidata sin entregar datos de tu postulación.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4.5,
+   "disposicion": "recepcion",
+   "asientos": 7,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3
+    ],
+    "nota": "Otra persona citada al mismo cargo."
+   }
+  ],
+  "reservados": [
+   4
+  ],
+  "situacion": "Después de hablar del tráfico, te pregunta cuánta renta vas a pedir, si te llamaron por contacto y qué te preguntaron por teléfono. Lo dice bajito, pero la recepción está a pocos pasos.",
+  "decisiones": [
+   {
+    "texto": "Comentas información pública, como el rango que traía el aviso, sin decir tu cifra.",
+    "valoracion": "aceptable",
+    "explicacion": "Hablar de sueldos no es de por sí indebido y puede ayudar a ambos. Hazlo solo si te acomoda, sin exagerar y pensando en que otros escuchan."
+   },
+   {
+    "texto": "Inventas una pretensión muy alta para que se desanime.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Es un engaño que puede circular y no mejora tu evaluación. Además trata la espera como una competencia que se gana confundiendo."
+   },
+   {
+    "texto": "Respondes con amabilidad que prefieres no comentar tu postulación y cambias a un tema neutro.",
+    "valoracion": "recomendable",
+    "explicacion": "Conserva el buen trato y protege tu información. No hace falta justificarte: un límite corto y una pregunta sobre otra cosa suelen bastar."
+   },
+   {
+    "texto": "Dices que vas a repasar tus notas y te concentras en ellas.",
+    "valoracion": "aceptable",
+    "explicacion": "Es una salida cortés y permite prepararte. Si la otra persona insiste, tendrás que ser más explícito; levantarte a otro asiento también es aceptable."
+   }
+  ],
+  "expresiones": [
+   "Prefiero no comentar mi postulación, pero que te vaya muy bien.",
+   "Voy a repasar un momento antes de que me llamen.",
+   "En el aviso venía un rango; yo me guié por eso."
+  ],
+  "recomendable": [
+   "Marcar el límite en voz baja y sin juzgar la pregunta.",
+   "Desear suerte con sinceridad: otra persona candidata no es tu adversaria."
+  ],
+  "desaconsejable": [
+   "Comentar defectos de la empresa o del proceso donde pueden oírte.",
+   "Revelar nombres de contactos o preguntas que se te pidió reservar."
+  ],
+  "variaciones": "En algunos entornos conversar de sueldos es normal y hasta solidario; en otros se considera íntimo. En procesos con pruebas comunes pueden pedir expresamente no compartir el contenido, y esa instrucción prevalece.",
+  "accesibilidad": "La conversación en una sala con ruido puede exigir un esfuerzo que agota antes de la entrevista. Puedes explicar que necesitas silencio, sin dar más detalles.",
+  "reflexion": [
+   "¿Qué información tuya consideras compartible con otra persona candidata?",
+   "¿Cómo seguirías siendo amable después de decir que no?"
+  ],
+  "rubrica": [
+   "contexto",
+   "integridad",
+   "claridad",
+   "escucha"
+  ],
+  "fuentes": [
+   "ley19628",
+   "stevens1995"
+  ],
+  "clases": [
+   "B08-C13",
+   "B11-C08",
+   "B24-C06"
+  ]
+ },
+ {
+  "id": "espera-04",
+  "titulo": "La lista de postulantes quedó a la vista",
+  "categoria": "espera",
+  "nivel": "avanzado",
+  "perfil": "función pública",
+  "sector": "publico",
+  "contexto": "Concurso de un servicio público ficticio. Te acercas al mostrador a registrarte para la entrevista con la comisión y la planilla de citaciones, con nombres, teléfonos y puntajes, está abierta frente a ti.",
+  "objetivo": "Actuar con probidad ante información ajena y avisar sin exponer a quien atiende.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4.5,
+   "disposicion": "recepcion",
+   "asientos": 5,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "de_pie": [
+     [
+      2.5,
+      2.35
+     ]
+    ],
+    "nota": "De pie frente al mostrador."
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     4
+    ]
+   }
+  ],
+  "restricciones": [
+   "Los antecedentes y puntajes de otras personas del concurso no son para quienes postulan."
+  ],
+  "situacion": "Sin buscarlo alcanzas a leer que una colega tuya aparece con un puntaje mayor. La persona encargada se giró a imprimir tu credencial y otra candidata se acerca desde su asiento.",
+  "decisiones": [
+   {
+    "texto": "Sacas una foto rápida por si más adelante necesitas reclamar.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Registra datos personales de terceros sin autorización y compromete tu probidad. Si crees que hubo un problema, se plantea por los canales de las bases con tu propia información."
+   },
+   {
+    "texto": "Apartas la vista y avisas en voz baja que hay una planilla visible.",
+    "valoracion": "recomendable",
+    "explicacion": "Protege a las demás personas y permite corregirlo de inmediato. Dicho sin dramatizar, ayuda a quien atiende en vez de acusarlo."
+   },
+   {
+    "texto": "Avisas y preguntas, además, por el canal oficial para informarlo si hubo exposición de tus datos.",
+    "valoracion": "recomendable",
+    "explicacion": "Deja constancia donde corresponde y no se queda en un comentario de pasillo. Es útil si otras personas ya vieron la planilla o si tus datos estaban incluidos."
+   },
+   {
+    "texto": "No dices nada y más tarde comentas el puntaje a tu colega.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Difunde información reservada y puede afectar el concurso y la relación. El silencio frente a la planilla, además, permite que otras personas la vean."
+   }
+  ],
+  "expresiones": [
+   "Disculpe, la planilla quedó a la vista; quizá quiera cubrirla.",
+   "No alcancé a revisarla, pero había datos de otras personas.",
+   "¿Cuál es el canal para dejar constancia de esto?"
+  ],
+  "recomendable": [
+   "Avisar de inmediato, en voz baja y solo a quien puede corregirlo.",
+   "No usar ni repetir lo que viste sin querer."
+  ],
+  "desaconsejable": [
+   "Fotografiar, anotar o comentar datos de otras personas.",
+   "Reprender en público a quien atiende."
+  ],
+  "variaciones": "Algunas instituciones publican nóminas o resultados según sus bases, con datos limitados; eso es distinto de una planilla de trabajo con teléfonos. En una empresa privada el deber de cuidado de los datos también existe.",
+  "accesibilidad": "Quien usa magnificador o necesita acercarse mucho para firmar puede ver más de lo que quisiera; pedir que dejen solo tu línea visible resuelve ambas cosas.",
+  "reflexion": [
+   "¿Qué harías si el dato visto te perjudicara de forma clara?",
+   "¿Qué diferencia hay entre reclamar por tu evaluación y usar datos ajenos?"
+  ],
+  "rubrica": [
+   "integridad",
+   "claridad",
+   "contexto",
+   "inclusion"
+  ],
+  "fuentes": [
+   "ley19628",
+   "ley21719",
+   "cl_dfl29_2004"
+  ],
+  "clases": [
+   "B18-C09",
+   "B22-C02",
+   "B18-C10"
+  ]
+ },
+ {
+  "id": "espera-05",
+  "titulo": "La silla de ruedas no tiene dónde quedar",
+  "categoria": "espera",
+  "nivel": "profesional",
+  "perfil": "gestión de datos",
+  "sector": "mixto",
+  "contexto": "Llegas en silla de ruedas a una entrevista para analista en una fundación ficticia. La recepción tiene sillas fijas a un lado, un mostrador alto y cajas apiladas cerca del único rincón libre.",
+  "objetivo": "Pedir lo que necesitas para esperar y entrar, con una indicación concreta y sin asumir que lo saben.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 4,
+   "disposicion": "recepcion",
+   "asientos": 4,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     4
+    ],
+    "nota": "Lugar despejado donde puede quedar la silla de ruedas."
+   }
+  ],
+  "silla_de_ruedas": [
+   4
+  ],
+  "situacion": "La recepcionista, nerviosa, quiere empujar tu silla hacia el rincón y propone hacer la entrevista allí mismo «para no complicarse», porque la sala prevista está al final de un pasillo angosto.",
+  "decisiones": [
+   {
+    "texto": "Dices que todo está bien y que te las arreglarás con el pasillo.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Quizá quieras evitar el momento, pero puedes quedar atrapado, golpearte o llegar agotado a la entrevista. La organización tampoco sabrá que tiene una barrera."
+   },
+   {
+    "texto": "Pides que no empuje la silla, indicas dónde puedes esperar y preguntas por otra sala accesible.",
+    "valoracion": "recomendable",
+    "explicacion": "Mantiene tu autonomía y busca una solución que conserve las condiciones de la entrevista. Una instrucción concreta reduce el nerviosismo de la otra persona."
+   },
+   {
+    "texto": "Aceptas la entrevista en recepción si despejan el área y nadie más escucha.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede ser razonable si tú lo decides y se garantiza privacidad. Si hay tránsito o llamadas, quedas en desventaja respecto de quienes usaron una sala."
+   },
+   {
+    "texto": "Propones reagendar o hacerla por videollamada si hoy no hay una sala adecuada.",
+    "valoracion": "recomendable",
+    "explicacion": "Es una salida válida cuando la barrera no se resuelve en el momento. Pide que quede claro que el cambio se debe al espacio y que no te resta en el proceso."
+   }
+  ],
+  "expresiones": [
+   "Gracias, prefiero moverme por mi cuenta; si necesito ayuda se la pido.",
+   "Necesito un paso despejado y una mesa a la que pueda acercarme. ¿Hay otra sala?",
+   "Si hoy no se puede, coordinemos otra hora con la sala resuelta."
+  ],
+  "recomendable": [
+   "Avisar las necesidades al confirmar la cita y volver a decirlas al llegar si hace falta.",
+   "Pedir ayuda cuando la quieras y describir cómo darla."
+  ],
+  "desaconsejable": [
+   "Permitir que te muevan sin consentimiento por no incomodar.",
+   "Suponer que un edificio accesible en la entrada lo es en todo el recorrido."
+  ],
+  "variaciones": "La responsabilidad de proveer ajustes y la forma de pedirlos cambian según el país y el tipo de empleador. En el sector público las bases suelen indicar cómo solicitar adaptaciones.",
+  "accesibilidad": "El dibujo marca un lugar con espacio alrededor, pero no comprueba anchos de paso, pendientes ni baños. Eso se verifica en el lugar y con la persona usuaria.",
+  "reflexion": [
+   "¿Qué preguntarías antes de ir para evitar esta situación?",
+   "Si recibes tú a la persona, ¿qué ofrecerías sin decidir por ella?"
+  ],
+  "rubrica": [
+   "inclusion",
+   "claridad",
+   "espacio",
+   "contexto"
+  ],
+  "fuentes": [
+   "ley20422",
+   "oit_discapacidad2002"
+  ],
+  "clases": [
+   "B12-C17",
+   "B26-C15",
+   "B08-C13"
+  ]
+ },
+ {
+  "id": "espera-06",
+  "titulo": "Doce citados a la misma hora y pocas sillas",
+  "categoria": "espera",
+  "nivel": "integrador",
+  "perfil": "selección de temporada",
+  "sector": "privado",
+  "contexto": "Una empresa agrícola ficticia citó a doce personas a las 8:30 para selección de temporada. Hay doce asientos contra los muros, un mostrador y una persona mayor que acaba de llegar y quedó de pie.",
+  "objetivo": "Equilibrar cortesía, turno y tus propias necesidades en una espera masiva y desordenada.",
+  "espacio": {
+   "ancho": 5,
+   "largo": 8,
+   "disposicion": "recepcion",
+   "asientos": 13,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.5
+   },
+   "elementos": [
+    {
+     "tipo": "mostrador",
+     "lado": "arriba"
+    },
+    {
+     "tipo": "agua",
+     "lado": "derecha"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "asistente",
+    "asientos": [
+     1
+    ],
+    "nota": "Única persona a cargo del registro."
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     7
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "rol": "participante",
+    "de_pie": [
+     [
+      2.5,
+      6.5
+     ]
+    ],
+    "nota": "Persona mayor sin asiento."
+   }
+  ],
+  "situacion": "Ocupas la silla 7, la más cercana a la puerta por la izquierda. Nadie ordenó la fila, algunos dicen que llegaron primero y la persona mayor se apoya en el muro. Si te levantas, temes perder tu lugar.",
+  "decisiones": [
+   {
+    "texto": "Pides a la persona encargada otra silla y que anote el orden de llegada.",
+    "valoracion": "recomendable",
+    "explicacion": "Ataca la causa y beneficia a todo el grupo sin que nadie ceda a la fuerza. Funciona mejor planteado como una ayuda concreta."
+   },
+   {
+    "texto": "Organizas tú la fila y decides en voz alta quién va primero.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Asumes un rol que no tienes y puedes generar un conflicto o cambiar un criterio que ya existía. Proponer que alguien a cargo lo ordene logra lo mismo."
+   },
+   {
+    "texto": "Permaneces sentado, cuidas tus documentos y esperas instrucciones.",
+    "valoracion": "aceptable",
+    "explicacion": "No es una falta: no sabes qué necesita cada persona. Pierdes la ocasión de resolver algo sencillo, y quizá una frase al mostrador no te costaba el turno."
+   },
+   {
+    "texto": "Ofreces tu asiento y aceptas con naturalidad si responde que no.",
+    "valoracion": "recomendable",
+    "explicacion": "Es un gesto que puede aliviar y que respeta su decisión. Si tú tienes una condición que te obliga a estar sentado, no tienes por qué hacerlo ni explicarlo."
+   }
+  ],
+  "expresiones": [
+   "¿Quiere sentarse? Yo puedo esperar de pie.",
+   "¿Podría traer una silla más y anotar quién va llegando?",
+   "No hay problema, ¿prefiere quedarse donde está?"
+  ],
+  "recomendable": [
+   "Ofrecer sin imponer y sin comentar la edad de nadie.",
+   "Dirigir las dudas de orden a quien lleva el registro."
+  ],
+  "desaconsejable": [
+   "Discutir turnos a gritos o empujar para quedar cerca del mostrador.",
+   "Suponer que una persona necesita ayuda por su apariencia y tratarla como incapaz."
+  ],
+  "variaciones": "Las normas sobre ceder el asiento y tratar a personas mayores varían entre culturas y generaciones. En selecciones con número de atención la discusión del orden desaparece.",
+  "accesibilidad": "Estar de pie mucho rato, el calor o el ruido afectan de formas no visibles. Conviene que el lugar ofrezca asientos, agua, llamado visible y audible, y atención preferente a quien la solicite.",
+  "reflexion": [
+   "¿Cuándo ayudar se convierte en decidir por otra persona?",
+   "Si organizaras esta citación, ¿qué cambiarías?"
+  ],
+  "rubrica": [
+   "contexto",
+   "inclusion",
+   "turnos",
+   "claridad"
+  ],
+  "fuentes": [
+   "ley20422",
+   "oit_discapacidad2002"
+  ],
+  "clases": [
+   "B20-C10",
+   "B23-C02",
+   "B08-C13",
+   "B11-C15"
+  ]
+ }
+]

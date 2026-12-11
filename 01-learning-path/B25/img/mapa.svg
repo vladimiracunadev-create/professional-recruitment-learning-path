@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 534" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>Mapa de B25: incorporación y primeros 90 días</title>
-<desc>Mapa del bloque en cuatro columnas sucesivas: antes y arranque (C01 antes del primer día, C02 acuerdos con la jefatura, C03 riesgos antes de operar); entender (C04 personas y sistemas, C05 dominio, C06 pedir ayuda); aportar y corregir (C07 contribuciones, C08 comentarios, C09 errores); revisar (C12 desajuste, C13 revisión de 90 días, C14 salida). Una flecha vuelve de la revisión al arranque, y una franja inferior muestra C10 ajustes y C11 turnos como capas que modifican todo el recorrido.</desc>
+<desc>Mapa del bloque en cuatro columnas sucesivas: antes y arranque (C01 antes del primer día, C02 acuerdos con la jefatura, C03 riesgos antes de operar, C16 espacios comunes); entender (C04 personas y sistemas, C05 dominio, C06 pedir ayuda, C15 primeras reuniones); aportar y corregir (C07 contribuciones, C08 comentarios, C09 errores); revisar (C12 desajuste, C13 revisión de 90 días, C14 salida). Una flecha vuelve de la revisión al arranque, y una franja inferior muestra C10 ajustes y C11 turnos como capas que modifican todo el recorrido.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
-<rect width="900" height="470" fill="#f8fafc"/>
+<rect width="900" height="534" fill="#f8fafc"/>
 <text x="450" y="34" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Del sí a la salida: la entrada como recorrido que se revisa</text>
-<rect x="20" y="58" width="200" height="240" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<rect x="20" y="58" width="200" height="304" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
 <text x="120" y="84" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes y arranque</text>
 <rect x="28" y="100" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
 <text x="120" y="122" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C01</text>
@@ -16,7 +16,7 @@
 <text x="120" y="250" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C03</text>
 <text x="120" y="270" font-size="14" text-anchor="middle" fill="#0f172a">Riesgos antes de operar</text>
 <path d="M221 178H239" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
-<rect x="240" y="58" width="200" height="240" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<rect x="240" y="58" width="200" height="304" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
 <text x="340" y="84" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Entender</text>
 <rect x="248" y="100" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
 <text x="340" y="122" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C04</text>
@@ -28,7 +28,7 @@
 <text x="340" y="250" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C06</text>
 <text x="340" y="270" font-size="14" text-anchor="middle" fill="#0f172a">Pedir ayuda</text>
 <path d="M441 178H459" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
-<rect x="460" y="58" width="200" height="240" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<rect x="460" y="58" width="200" height="304" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
 <text x="560" y="84" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Aportar y corregir</text>
 <rect x="468" y="100" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
 <text x="560" y="122" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C07</text>
@@ -40,7 +40,7 @@
 <text x="560" y="250" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C09</text>
 <text x="560" y="270" font-size="14" text-anchor="middle" fill="#0f172a">Errores tempranos</text>
 <path d="M661 178H679" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
-<rect x="680" y="58" width="200" height="240" rx="8" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
+<rect x="680" y="58" width="200" height="304" rx="8" fill="#fce7f3" stroke="#334155" stroke-width="1.5"/>
 <text x="780" y="84" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Revisar</text>
 <rect x="688" y="100" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
 <text x="780" y="122" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C12</text>
@@ -51,12 +51,18 @@
 <rect x="688" y="228" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
 <text x="780" y="250" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C14</text>
 <text x="780" y="270" font-size="14" text-anchor="middle" fill="#0f172a">Salir bien, si toca</text>
-<path d="M780 300V322H120V302" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 5"/>
-<text x="450" y="342" font-size="14" text-anchor="middle" fill="#0f172a">Lo observado reajusta los acuerdos: la revisión no es el final</text>
-<rect x="20" y="362" width="860" height="92" rx="8" fill="#ede9fe" stroke="#334155" stroke-width="1.5"/>
-<text x="450" y="388" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Capas que modifican todo el recorrido según tu puesto y tu situación</text>
-<rect x="40" y="402" width="400" height="40" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
-<text x="240" y="427" font-size="14" text-anchor="middle" fill="#0f172a">C10 · Ajustes: discapacidad, neurodivergencia, cuidado</text>
-<rect x="460" y="402" width="400" height="40" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
-<text x="660" y="427" font-size="14" text-anchor="middle" fill="#0f172a">C11 · Turnos, terreno y puestos operativos</text>
+<path d="M780 364V386H120V366" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="450" y="406" font-size="14" text-anchor="middle" fill="#0f172a">Lo observado reajusta los acuerdos: la revisión no es el final</text>
+<rect x="20" y="426" width="860" height="92" rx="8" fill="#ede9fe" stroke="#334155" stroke-width="1.5"/>
+<text x="450" y="452" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Capas que modifican todo el recorrido según tu puesto y tu situación</text>
+<rect x="40" y="466" width="400" height="40" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="240" y="491" font-size="14" text-anchor="middle" fill="#0f172a">C10 · Ajustes: discapacidad, neurodivergencia, cuidado</text>
+<rect x="460" y="466" width="400" height="40" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="660" y="491" font-size="14" text-anchor="middle" fill="#0f172a">C11 · Turnos, terreno y puestos operativos</text>
+<rect x="28" y="292" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="120" y="314" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C16</text>
+<text x="120" y="334" font-size="14" text-anchor="middle" fill="#0f172a">Espacios comunes</text>
+<rect x="248" y="292" width="184" height="54" rx="8" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="340" y="314" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">C15</text>
+<text x="340" y="334" font-size="14" text-anchor="middle" fill="#0f172a">Primeras reuniones</text>
 </svg>

@@ -19,3 +19,4 @@ Instrucciones de rol para practicar con una IA bajo tu control. Se copian en el 
 | [learning-planner](learning-planner.md) | planifica el estudio |
 | [career-memory](career-memory.md) | organiza tu historial |
 | [public-sector-specialist](public-sector-specialist.md) | orienta en sector público |
+| [professional-etiquette-meeting-coach](professional-etiquette-meeting-coach.md) | entrena salas, protocolo y reuniones |

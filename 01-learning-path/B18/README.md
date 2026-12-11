@@ -1,12 +1,12 @@
 # B18 — Empleo público en Chile: el concurso
 
-**Etapa 5 · Contextos y derechos** · 16 clases, de lo básico a lo avanzado.
+**Etapa 5 · Contextos y derechos** · 18 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
-En una empresa, buena parte del proceso de selección se decide sobre la marcha. En el Estado chileno, en cambio, muchas decisiones están sujetas a reglas escritas: quién puede convocar, qué se puede exigir, cómo se puntúa, quién propone, quién nombra y dónde se reclama. Este bloque enseña a leer y aplicar esas reglas, sobre todo las del concurso regido por el Estatuto Administrativo, con una mirada a Alta Dirección Pública. Cierra aplicándolo a una oferta concreta: cómo prepararla etapa por etapa, cómo leer su renta y cómo se responde por un servicio contratado.
+En una empresa, buena parte del proceso de selección se decide sobre la marcha. En el Estado chileno, en cambio, muchas decisiones están sujetas a reglas escritas: quién puede convocar, qué se puede exigir, cómo se puntúa, quién propone, quién nombra y dónde se reclama. Este bloque enseña a leer y aplicar esas reglas, sobre todo las del concurso regido por el Estatuto Administrativo, con una mirada a Alta Dirección Pública. Luego lo aplica a una oferta concreta: cómo prepararla etapa por etapa, cómo leer su renta y cómo se responde por un servicio contratado. Termina en la sala: qué es ceremonial oficial y qué no, y por qué canales se trata con autoridades y comisiones.
 
 Sirve a dos personas que suelen verse desde lados opuestos. La que postula necesita saber qué vínculo le ofrecen, qué documento manda, por qué puede quedar fuera, cómo se calculan sus puntos y qué plazos corren. La que participa en la selección necesita bases claras, pautas previas, actas que expliquen cada puntaje y la capacidad de abstenerse cuando corresponde.
 
@@ -18,9 +18,9 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 
 ## Mapa del bloque
 
-![Diagrama de dos carriles verticales a lo largo del tiempo. Arriba, el marco: C01 institucionalidad y C02 portal Empleos Públicos. Debajo, una columna central con la secuencia del concurso: C03 bases, C04 admisibilidad, C05 evaluación curricular, C06 prueba técnica, C07 entrevista por competencias, C08 comisión que propone y C10 seguimiento y reclamos. A la izquierda, dos garantías que acompañan toda la secuencia: C09 probidad y C11 discapacidad, ajustes y preferencia. A la derecha, dos caminos distintos del concurso de ingreso: C12 carrera funcionaria para quien ya está dentro y C13 prácticas, honorarios, reemplazos y llamados fuera de concurso. Abajo, tres aplicaciones: C14 dosier de una oferta, C15 renta pública y C16 contraparte técnica de consultorías y compras públicas.](img/mapa.svg)
+![Diagrama de dos carriles verticales a lo largo del tiempo. Arriba, el marco: C01 institucionalidad y C02 portal Empleos Públicos. Debajo, una columna central con la secuencia del concurso: C03 bases, C04 admisibilidad, C05 evaluación curricular, C06 prueba técnica, C07 entrevista por competencias, C08 comisión que propone y C10 seguimiento y reclamos. A la izquierda, dos garantías que acompañan toda la secuencia: C09 probidad y C11 discapacidad, ajustes y preferencia. A la derecha, dos caminos distintos del concurso de ingreso: C12 carrera funcionaria para quien ya está dentro y C13 prácticas, honorarios, reemplazos y llamados fuera de concurso. Abajo, tres aplicaciones: C14 dosier de una oferta, C15 renta pública y C16 contraparte técnica de consultorías y compras públicas. Una última fila reúne el trato en persona: C17 protocolo institucional y precedencia, y C18 trato, documentos y probidad ante autoridades y comisiones.](img/mapa.svg)
 
-**Cómo leer la figura.** La columna central es el orden temporal de un concurso: cada etapa filtra o puntúa y deja constancia para la siguiente. Los cuadros de la izquierda no son etapas, sino exigencias que atraviesan todas. Los de la derecha muestran puertas que no siguen esa columna, y por eso no conviene suponer que traen las mismas garantías. La fila inferior aplica lo anterior: preparar una oferta concreta, leer su renta y responder por un servicio contratado.
+**Cómo leer la figura.** La columna central es el orden temporal de un concurso: cada etapa filtra o puntúa y deja constancia para la siguiente. Los cuadros de la izquierda no son etapas, sino exigencias que atraviesan todas. Los de la derecha muestran puertas que no siguen esa columna, y por eso no conviene suponer que traen las mismas garantías. La penúltima fila aplica lo anterior: preparar una oferta concreta, leer su renta y responder por un servicio contratado. La última se ocupa de la conducta: distinguir una ceremonia de una entrevista y saber por dónde entra lo que puede influir en una decisión.
 
 ## Qué sabrás hacer al terminar
 
@@ -33,6 +33,8 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 - Contar un plazo en días hábiles declarando tus supuestos y redactar un reclamo basado en hechos.
 - Distinguir concurso público, promoción interna, proceso para contrata y llamados fuera de concurso.
 - Convertir un aviso en un informe por etapa, leer la renta de un grado y explicar cómo especificarías y recibirías un servicio contratado.
+- Distinguir ceremonial oficial, trato administrativo y entrevista, y reconocer en las bases si te citan a una entrevista técnica, psicolaboral o de apreciación global.
+- Tratar con una comisión o una autoridad por canales que dejen registro y que valgan para todas las candidaturas.
 
 ## Ideas que atraviesan el bloque
 
@@ -61,6 +63,8 @@ Lo normativo de las clases se consultó en diciembre de 2026 y puede haber cambi
 **Tramo 5. Otras puertas (C12 y C13).** Movilidad interna y llamados distintos del concurso de ingreso. Pregunta de control: ¿qué puede exigir la persona y qué solo puede preguntar?
 
 **Tramo 6. Aplicarlo a una oferta (C14 a C16).** Dosier por etapa, lectura de la renta y trabajo como contraparte técnica. Pregunta de control: ¿qué de tu preparación está respaldado por una fuente o un hecho propio, y qué sigue siendo una suposición?
+
+**Tramo 7. En la sala y en los pasillos (C17 y C18).** Protocolo, trato y contacto. Pregunta de control: ¿esta conducta responde a una regla de esta escena, y podría hacerla cualquier otra candidatura?
 
 ## Clase por clase
 
@@ -128,15 +132,23 @@ La cifra de un aviso puede ser un promedio que no coincide con ningún mes. Dist
 
 ¿Cómo sabes que un servicio contratado cumplió? La clase responde antes de que llegue la entrega: especificar con entregables y criterios verificables, distinguir quién evalúa ofertas, quién administra el contrato y quién dicta los actos, supervisar con hitos y bitácora, observar o proponer la recepción y reconocer los límites ante cambios, multas y término. Las referencias a la Ley 19.886 y su reglamento son generales, se consultaron en diciembre de 2026 y no son asesoría legal. Se practica con un contrato inventado de ordenamiento de archivo, un acta de revisión y una respuesta de entrevista.
 
+### [B18-C17 · Protocolo institucional y precedencia en el Estado](B18-C17.md)
+
+¿Hay que saber el orden de las autoridades para rendir una entrevista? La clase separa tres escenas: el ceremonial oficial, regulado por un reglamento que se aplica a actos y ceremonias; el trato administrativo, donde tienes derechos que no dependen de fórmulas solemnes; y la entrevista de concurso, que se rige por bases y pautas. Aprendes a no confundir precedencia con asientos, a distinguir una entrevista técnica, una evaluación psicolaboral y una apreciación global leyendo las bases, y a entrar, presentarte y salir con sencillez. Quien integra un comité revisa cómo impedir que la jerarquía pese en las notas.
+
+### [B18-C18 · Ante autoridades y comisiones: trato, documentos y probidad](B18-C18.md)
+
+¿Puedo escribirle a quien me va a entrevistar? Se ordenan los contactos de antes, durante y después según una idea: lo que pueda influir entra por un canal conocido y con registro. Se estudia en términos generales qué regula la Ley de Lobby y qué deja fuera, cómo presentar una propuesta breve sin prometer lo que no sabes, qué hacer con anexos no previstos, referencias y conocidos, y cómo deja constancia un integrante ante una aproximación indebida. Complementa a C09, que trata las inhabilidades y la abstención.
+
 ## Cómo estudiarlo
 
-Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión entre vínculos se arrastra. De C03 a C07 trabaja con un mismo concurso ficticio y conserva la tabla, porque las bases, mínimos y puntajes se encadenan. Si integras comisiones, lee C09 antes de C08. Si ya estás dentro y buscas moverte, puedes ir a C12 tras C01 y C03. Si ya tienes una convocatoria en curso, ve a [C14](B18-C14.md) después de C03 y arma tu dosier; [C15](B18-C15.md) sirve antes de aceptar la renta y [C16](B18-C16.md) cuando el cargo incluya supervisar proveedores. Como entregable integrador, arma un expediente ficticio: ficha de marco, tabla de bases, decisión de admisibilidad, puntajes de las tres etapas, acta con propuesta y un registro de plazos con una consulta o reclamo redactado. Cuando uses una norma, anota la fecha en que la abriste.
+Haz C01 y C02 antes de todo, aunque ya hayas postulado al Estado: la confusión entre vínculos se arrastra. De C03 a C07 trabaja con un mismo concurso ficticio y conserva la tabla, porque las bases, mínimos y puntajes se encadenan. Si integras comisiones, lee C09 antes de C08. Si ya estás dentro y buscas moverte, puedes ir a C12 tras C01 y C03. Si ya tienes una convocatoria en curso, ve a [C14](B18-C14.md) después de C03 y arma tu dosier; [C15](B18-C15.md) sirve antes de aceptar la renta y [C16](B18-C16.md) cuando el cargo incluya supervisar proveedores. Antes de una entrevista de comisión, lee [C17](B18-C17.md) y [C18](B18-C18.md) junto con C07 y C09. Como entregable integrador, arma un expediente ficticio: ficha de marco, tabla de bases, decisión de admisibilidad, puntajes de las tres etapas, acta con propuesta y un registro de plazos con una consulta o reclamo redactado. Cuando uses una norma, anota la fecha en que la abriste.
 
 ## Límites
 
-El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección Pública; no cubre municipios ni otros estatutos, que van en B19, ni jurisprudencia o dictámenes de forma sistemática, ni la vía judicial. De compras públicas trata solo lo necesario para actuar como contraparte técnica, y de la renta, cómo leerla, no cómo calcular el líquido. Se leyeron artículos seleccionados; algunas normas se consultaron en ediciones anteriores a reformas o mediante resúmenes, como detalla cada clase en sus límites. No se probó una postulación real en el portal ni sus estados de avance. Los casos, bases y puntajes son ficticios y no constituyen criterios oficiales.
+El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección Pública; no cubre municipios ni otros estatutos, que van en B19, ni jurisprudencia o dictámenes de forma sistemática, ni la vía judicial. De compras públicas trata solo lo necesario para actuar como contraparte técnica, y de la renta, cómo leerla, no cómo calcular el líquido. Se leyeron artículos seleccionados; algunas normas se consultaron en ediciones anteriores a reformas o mediante resúmenes, como detalla cada clase en sus límites. No se probó una postulación real en el portal ni sus estados de avance. Los casos, bases y puntajes son ficticios y no constituyen criterios oficiales. El ceremonial se revisó solo en lo necesario para no confundirlo con una entrevista; no sirve para organizar actos oficiales, y las bases reales citadas como ejemplo no describen la práctica actual de ninguna institución.
 
-<!-- fuentes: B18d_ley19553, B18d_ley20285, cl_dfl1_18575, cl_dfl29_2004, cl_ds69_2004, cl_res1_2017_dnsc, cl_ley19882, cl_empleospublicos_ayuda, b17c_ley19880, b17c_cgr922, b18n_ds65, b18n_ley21690 -->
+<!-- fuentes: B18d_ley19553, B18d_ley20285, cl_dfl1_18575, cl_dfl29_2004, cl_ds69_2004, cl_res1_2017_dnsc, cl_ley19882, cl_empleospublicos_ayuda, b17c_ley19880, b17c_cgr922, b18n_ds65, b18n_ley21690, pw6_dec171, pw6_ley20730, pw6_dnsc_bases2017 -->
 
 <!-- guía: fin -->
 
@@ -160,6 +172,8 @@ El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección 
 | [B18-C14](B18-C14.md) | Dosier de una oferta: investigar la institución y preparar cada etapa |
 | [B18-C15](B18-C15.md) | Renta pública: estamento, grado y asignación de modernización |
 | [B18-C16](B18-C16.md) | Contraparte técnica de consultorías y compras públicas |
+| [B18-C17](B18-C17.md) | Protocolo institucional y precedencia en el Estado |
+| [B18-C18](B18-C18.md) | Ante autoridades y comisiones: trato, documentos y probidad |
 
 ## Fuentes del bloque
 
@@ -175,6 +189,9 @@ El bloque se centra en el Estatuto Administrativo y en parte de Alta Dirección 
 - Contraloría General de la República de Chile. Resolución 922 exenta, procedimiento de reclamos de los artículos 160 y 156 de los estatutos administrativos (Diario Oficial, 06-05-2023; versión de LeyChile vigente desde el 01-03-2025; consultado el 04-12-2026). <https://www.bcn.cl/leychile/navegar?idNorma=1191895>
 - Chile. Ministerio del Trabajo y Previsión Social. Decreto 65, reglamento del artículo 45 de la Ley 20.422 (publicado el 01-02-2018; versión vigente desde el 01-04-2018; impresión de LeyChile generada el 16-04-2024, alojada por SENDA). Consultado el 04-12-2026. <https://www.senda.gob.cl/wp-content/uploads/2025/04/Decreto-65_01-FEB-2018.pdf>
 - Chile. Ley 21.690, en materia de inclusión laboral de personas con discapacidad y asignatarias de pensión de invalidez (publicada el 24-08-2024; impresión de LeyChile generada el 08-09-2024, alojada por la USM). Consultado el 04-12-2026. <https://dgdp.usm.cl/wp-content/uploads/sites/27/2024/10/3.-Ley-21690_24-AGO-2024.pdf>
+- Chile. Ministerio de Relaciones Exteriores. Decreto 171 (2016), Reglamento de Ceremonial Público y Protocolo de Estado (texto publicado por el Ministerio, sin las modificaciones posteriores). Consultado el 11-12-2026. <https://www.minrel.gob.cl/minrel/site/docs/20250624/20250624162429/reglamento_de_ceremonial_publico_y_protocolo_de_estado.pdf>
+- Chile. Ley 20.730, regula el lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios (versión del 02-04-2026). BCN LeyChile. Consultado el 11-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=1060115>
+- Chile. Dirección Nacional del Servicio Civil (2017). Bases de concurso público de ingreso, planta profesional (ejemplo de una convocatoria cerrada; no es regla general). Consultado el 11-12-2026. <https://www.serviciocivil.cl/wp-content/uploads/2017/07/Bases-Concurso-de-Ingreso-a-Planta-Profesional_0.pdf>
 
 Cada clase tiene además su propia sección de fuentes.
 

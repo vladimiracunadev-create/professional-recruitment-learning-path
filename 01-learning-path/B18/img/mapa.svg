@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 862" width="900" height="862" role="img" aria-labelledby="t d" font-family="Segoe UI, Arial, sans-serif">
 <title id="t">Mapa del bloque B18: empleo público en Chile</title>
-<desc id="d">C01 y C02 sitúan; C03, C04, C05, C06, C07, C08 y C10 forman la secuencia del concurso; C09 y C11 la atraviesan; C12 y C13 son otras vías; C14, C15 y C16 aplican lo anterior a una oferta, a su renta y al trabajo de contraparte.</desc>
+<desc id="d">C01 y C02 sitúan; C03, C04, C05, C06, C07, C08 y C10 forman la secuencia del concurso; C09 y C11 la atraviesan; C12 y C13 son otras vías; C14, C15 y C16 aplican lo anterior a una oferta, a su renta y al trabajo de contraparte; C17 y C18 tratan el protocolo y el trato con autoridades y comisiones.</desc>
 <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606d"/></marker></defs>
-<rect width="900" height="750" fill="#f7f9fc"/>
+<rect width="900" height="862" fill="#f7f9fc"/>
 <text x="450" y="648" font-size="15" font-weight="700" fill="#1d4e89" text-anchor="middle">De las reglas al caso: preparar, comparar y desempeñar</text>
 <g font-size="14" fill="#1f2933" text-anchor="middle">
 <rect x="30" y="662" width="260" height="70" rx="8" fill="#e3eefc" stroke="#1d4e89" stroke-width="1.5"/><text x="160" y="692" font-weight="700">C14 · Dosier de una oferta</text><text x="160" y="714">un informe por etapa</text>
@@ -35,4 +35,9 @@
 <text x="755" y="150" font-size="15" font-weight="700" fill="#7a4b00" text-anchor="middle">Otras puertas</text>
 <rect x="640" y="166" width="230" height="150" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5" stroke-dasharray="6 4"/><text x="755.0" y="219.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C12 · Carrera</text><text x="755.0" y="237.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">para quien ya está:</text><text x="755.0" y="255.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">promoción, ascenso,</text><text x="755.0" y="273.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">contrata</text>
 <rect x="640" y="336" width="230" height="170" rx="8" fill="#fdf0d5" stroke="#7a4b00" stroke-width="1.5" stroke-dasharray="6 4"/><text x="755.0" y="390.0" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">C13 · Fuera de concurso</text><text x="755.0" y="408.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">prácticas, honorarios,</text><text x="755.0" y="426.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">suplencias,</text><text x="755.0" y="444.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">reemplazos y otros</text><text x="755.0" y="462.0" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle">llamados</text>
+<text x="450" y="762" font-size="15" font-weight="700" fill="#5b2c6f" text-anchor="middle">En persona: protocolo, trato y contacto</text>
+<g font-size="14" fill="#1f2933" text-anchor="middle">
+<rect x="90" y="776" width="340" height="70" rx="8" fill="#f2e8f7" stroke="#5b2c6f" stroke-width="1.5"/><text x="260" y="806" font-weight="700">C17 · Protocolo y precedencia</text><text x="260" y="828">ceremonia, trámite o entrevista</text>
+<rect x="470" y="776" width="340" height="70" rx="8" fill="#f2e8f7" stroke="#5b2c6f" stroke-width="1.5"/><text x="640" y="806" font-weight="700">C18 · Autoridades y comisiones</text><text x="640" y="828">canales, documentos y probidad</text>
+</g>
 </svg>

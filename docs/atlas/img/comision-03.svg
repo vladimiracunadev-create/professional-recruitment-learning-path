@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 581" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Conoces a un integrante de la comisión municipal</title>
+<desc id="d">Espacio de 6 por 4.5 metros, disposición rectangular, 6 lugares. Postulante en 2. Evaluador en 4, 6. Preside en 5. De pie: Secretaría / actas. Libres: 1, 3. Puerta en el muro de abajo.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="581"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Conoces a un integrante de la comisión municipal</text>
+<text class="sub" x="20" y="48" font-size="13">6 × 4.5 m · rectangular · 6 lugares</text>
+<rect class="sala" x="20" y="60" width="620" height="465" stroke-width="2"/>
+<rect class="paso" x="531.5" y="432" width="93" height="93" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="578" y="478.5" font-size="13" text-anchor="middle" dominant-baseline="middle">↑ puerta</text>
+<rect class="mesa" x="213.8" y="240.8" width="232.5" height="103.3" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Libre</title><polygon class="sub" points="252.5,349.4 262.9,360.8 242.1,360.8"/><circle class="libre" cx="252.5" cy="382.4" r="24" stroke-width="1.5"/><text class="txt" x="252.5" y="382.4" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text></g>
+<g><title>Lugar 2: Postulante</title><polygon class="sub" points="330,349.4 340.4,360.8 319.6,360.8"/><circle fill="#2563eb" stroke="#0f172a" cx="330" cy="382.4" r="24" stroke-width="1.5"/><text fill="#ffffff" x="330" y="382.4" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">P 2</text></g>
+<g><title>Lugar 3: Libre</title><polygon class="sub" points="407.5,349.4 417.9,360.8 397.1,360.8"/><circle class="libre" cx="407.5" cy="382.4" r="24" stroke-width="1.5"/><text class="txt" x="407.5" y="382.4" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text></g>
+<g><title>Lugar 4: Evaluador</title><polygon class="sub" points="252.5,235.6 242.1,224.2 262.9,224.2"/><circle fill="#7c3aed" stroke="#0f172a" cx="252.5" cy="202.6" r="24" stroke-width="1.5"/><text fill="#ffffff" x="252.5" y="202.6" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">E 4</text></g>
+<g><title>Lugar 5: Preside</title><polygon class="sub" points="330,235.6 319.6,224.2 340.4,224.2"/><circle fill="#6d28d9" stroke="#0f172a" cx="330" cy="202.6" r="24" stroke-width="1.5"/><text fill="#ffffff" x="330" y="202.6" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">PC 5</text></g>
+<g><title>Lugar 6: Evaluador</title><polygon class="sub" points="407.5,235.6 397.1,224.2 417.9,224.2"/><circle fill="#7c3aed" stroke="#0f172a" cx="407.5" cy="202.6" r="24" stroke-width="1.5"/><text fill="#ffffff" x="407.5" y="202.6" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">E 6</text></g>
+<g><title>Secretaría / actas</title><rect fill="#a855f7" stroke="#0f172a" x="78.7" y="118.7" width="48" height="48" rx="3"/><text fill="#ffffff" x="102.7" y="142.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">S</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#2563eb"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">P</text><text class="txt" x="692" y="91" font-size="13">Postulante</text>
+<circle cx="674" cy="112" r="11" fill="#7c3aed"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">E</text><text class="txt" x="692" y="117" font-size="13">Evaluador</text>
+<circle cx="674" cy="138" r="11" fill="#6d28d9"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">PC</text><text class="txt" x="692" y="143" font-size="13">Preside</text>
+<circle cx="674" cy="164" r="11" fill="#a855f7"/><text x="674" y="164" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">S</text><text class="txt" x="692" y="169" font-size="13">Secretaría / actas</text>
+<text class="sub" x="662" y="195" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="213" font-size="12">punta: hacia dónde mira</text>
+<text class="sub" x="662" y="231" font-size="12">círculo vacío: libre</text>
+<text class="sub" x="662" y="249" font-size="12">cuadrado: de pie</text>
+<path class="linea" d="M20 543h103.3M20 538v10M123.3 538v10" fill="none" stroke-width="2"/><text class="sub" x="131.3" y="547" font-size="12">1 m</text>
+<text class="sub" x="20" y="571" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

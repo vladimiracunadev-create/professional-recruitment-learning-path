@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Cuatro lugares comparados en ruido, privacidad, control y salida</title>
+<desc>Cafetería, stand de feria, vestíbulo y conversación caminando situados en cuatro escalas ilustrativas.</desc>
+<rect width="900" height="570" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="700">Cuatro lugares, cuatro preguntas</text>
+<text x="450" y="52" font-size="13" fill="#52606d" text-anchor="middle">Posiciones ilustrativas, no medidas: a la derecha, mejor condición para conversar.</text>
+<circle cx="140" cy="88" r="13" fill="#2f6f8f" stroke="#1c465a" stroke-width="2"/>
+<text x="140" y="92.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="164" y="93" font-size="14" fill="#1f2933" text-anchor="start">Cafetería</text>
+<rect x="317" y="75" width="26" height="26" rx="3" fill="#a23b3b" stroke="#6d2424" stroke-width="2"/>
+<text x="330" y="92.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<text x="354" y="93" font-size="14" fill="#1f2933" text-anchor="start">Stand de feria</text>
+<path d="M520 71L537 88L520 105L503 88Z" fill="#2f6f45" stroke="#1d472c" stroke-width="2"/>
+<text x="520" y="92.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="544" y="93" font-size="14" fill="#1f2933" text-anchor="start">Vestíbulo</text>
+<path d="M710 71L727 101L693 101Z" fill="#8a6100" stroke="#573d00" stroke-width="2"/>
+<text x="710" y="97" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="734" y="93" font-size="14" fill="#1f2933" text-anchor="start">Caminando</text>
+<text x="30" y="165" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Ruido</text>
+<path d="M190 160H840" fill="none" stroke="#c5ced8" stroke-width="6"/>
+<text x="190" y="194" font-size="13" fill="#52606d" text-anchor="start">mucho</text>
+<text x="840" y="194" font-size="13" fill="#52606d" text-anchor="end">poco</text>
+<rect x="237" y="147" width="26" height="26" rx="3" fill="#a23b3b" stroke="#6d2424" stroke-width="2"/>
+<text x="250" y="164.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="420" cy="160" r="13" fill="#2f6f8f" stroke="#1c465a" stroke-width="2"/>
+<text x="420" y="164.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<path d="M580 143L597 173L563 173Z" fill="#8a6100" stroke="#573d00" stroke-width="2"/>
+<text x="580" y="169" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<path d="M740 143L757 160L740 177L723 160Z" fill="#2f6f45" stroke="#1d472c" stroke-width="2"/>
+<text x="740" y="164.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<text x="30" y="255" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Privacidad</text>
+<path d="M190 250H840" fill="none" stroke="#c5ced8" stroke-width="6"/>
+<text x="190" y="284" font-size="13" fill="#52606d" text-anchor="start">te oyen</text>
+<text x="840" y="284" font-size="13" fill="#52606d" text-anchor="end">reservado</text>
+<rect x="237" y="237" width="26" height="26" rx="3" fill="#a23b3b" stroke="#6d2424" stroke-width="2"/>
+<text x="250" y="254.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<circle cx="400" cy="250" r="13" fill="#2f6f8f" stroke="#1c465a" stroke-width="2"/>
+<text x="400" y="254.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<path d="M520 233L537 250L520 267L503 250Z" fill="#2f6f45" stroke="#1d472c" stroke-width="2"/>
+<text x="520" y="254.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<path d="M660 233L677 263L643 263Z" fill="#8a6100" stroke="#573d00" stroke-width="2"/>
+<text x="660" y="259" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<text x="30" y="345" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Control</text>
+<path d="M190 340H840" fill="none" stroke="#c5ced8" stroke-width="6"/>
+<text x="190" y="374" font-size="13" fill="#52606d" text-anchor="start">nadie decide</text>
+<text x="840" y="374" font-size="13" fill="#52606d" text-anchor="end">puedes ajustar</text>
+<rect x="237" y="327" width="26" height="26" rx="3" fill="#a23b3b" stroke="#6d2424" stroke-width="2"/>
+<text x="250" y="344.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<path d="M390 323L407 353L373 353Z" fill="#8a6100" stroke="#573d00" stroke-width="2"/>
+<text x="390" y="349" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<path d="M560 323L577 340L560 357L543 340Z" fill="#2f6f45" stroke="#1d472c" stroke-width="2"/>
+<text x="560" y="344.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<circle cx="710" cy="340" r="13" fill="#2f6f8f" stroke="#1c465a" stroke-width="2"/>
+<text x="710" y="344.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<text x="30" y="435" font-size="16" fill="#1f2933" text-anchor="start" font-weight="700">Salida</text>
+<path d="M190 430H840" fill="none" stroke="#c5ced8" stroke-width="6"/>
+<text x="190" y="464" font-size="13" fill="#52606d" text-anchor="start">cuesta irse</text>
+<text x="840" y="464" font-size="13" fill="#52606d" text-anchor="end">cierras fácil</text>
+<path d="M290 413L307 443L273 443Z" fill="#8a6100" stroke="#573d00" stroke-width="2"/>
+<text x="290" y="439" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">D</text>
+<circle cx="500" cy="430" r="13" fill="#2f6f8f" stroke="#1c465a" stroke-width="2"/>
+<text x="500" y="434.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text>
+<path d="M650 413L667 430L650 447L633 430Z" fill="#2f6f45" stroke="#1d472c" stroke-width="2"/>
+<text x="650" y="434.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">C</text>
+<rect x="767" y="417" width="26" height="26" rx="3" fill="#a23b3b" stroke="#6d2424" stroke-width="2"/>
+<text x="780" y="434.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">B</text>
+<rect x="20" y="488" width="860" height="66" rx="8" fill="#eef5ff" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="450" y="514" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Mira el indicador más bajo y decide cómo compensarlo antes de aceptar.</text>
+<text x="450" y="538" font-size="13" fill="#52606d" text-anchor="middle">Un mismo local cambia según la hora; pregunta, no supongas.</text>
+</svg>

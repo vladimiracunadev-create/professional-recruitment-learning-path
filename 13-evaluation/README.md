@@ -19,3 +19,7 @@
 | 5 | específico y respaldado |
 
 Máximo 35. Es una herramienta de práctica: no es escala oficial ni diagnóstico.
+
+## Conductas en salas y reuniones
+
+La [rúbrica de conductas](../09-interview-simulator/rubrica-conductas.json) usa la misma escala de 0 a 5 con doce criterios observables: preparación, claridad, escucha, turnos, pertinencia, contexto, espacio, aclaraciones, desacuerdos, integridad, accesibilidad y evidencias. No infiere rasgos ni penaliza discapacidad, neurodivergencia, edad, cultura o acento.

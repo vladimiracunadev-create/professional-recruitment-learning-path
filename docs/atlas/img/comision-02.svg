@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">La misma pregunta, dos veces, en un servicio</title>
+<desc id="d">Espacio de 5 por 4 metros, disposición enfrentadas, 6 lugares. Postulante en 2. Evaluador en 4, 6. Preside en 5. Libres: 1, 3. Puerta en el muro de izquierda.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="612"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">La misma pregunta, dos veces, en un servicio</text>
+<text class="sub" x="20" y="48" font-size="13">5 × 4 m · enfrentadas · 6 lugares</text>
+<rect class="sala" x="20" y="60" width="620" height="496" stroke-width="2"/>
+<rect class="paso" x="20" y="252.2" width="111.6" height="111.6" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="75.8" y="308" font-size="13" text-anchor="middle" dominant-baseline="middle">→ puerta</text>
+<rect class="mesa" x="190.5" y="252.2" width="279" height="111.6" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Libre</title><polygon class="sub" points="237,376.7 247.4,388.1 226.6,388.1"/><circle class="libre" cx="237" cy="409.7" r="24" stroke-width="1.5"/><text class="txt" x="237" y="409.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text></g>
+<g><title>Lugar 2: Postulante</title><polygon class="sub" points="330,376.7 340.4,388.1 319.6,388.1"/><circle fill="#2563eb" stroke="#0f172a" cx="330" cy="409.7" r="24" stroke-width="1.5"/><text fill="#ffffff" x="330" y="409.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">P 2</text></g>
+<g><title>Lugar 3: Libre</title><polygon class="sub" points="423,376.7 433.4,388.1 412.6,388.1"/><circle class="libre" cx="423" cy="409.7" r="24" stroke-width="1.5"/><text class="txt" x="423" y="409.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text></g>
+<g><title>Lugar 4: Evaluador</title><polygon class="sub" points="237,239.3 226.6,227.9 247.4,227.9"/><circle fill="#7c3aed" stroke="#0f172a" cx="237" cy="206.3" r="24" stroke-width="1.5"/><text fill="#ffffff" x="237" y="206.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">E 4</text></g>
+<g><title>Lugar 5: Preside</title><polygon class="sub" points="330,239.3 319.6,227.9 340.4,227.9"/><circle fill="#6d28d9" stroke="#0f172a" cx="330" cy="206.3" r="24" stroke-width="1.5"/><text fill="#ffffff" x="330" y="206.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">PC 5</text></g>
+<g><title>Lugar 6: Evaluador</title><polygon class="sub" points="423,239.3 412.6,227.9 433.4,227.9"/><circle fill="#7c3aed" stroke="#0f172a" cx="423" cy="206.3" r="24" stroke-width="1.5"/><text fill="#ffffff" x="423" y="206.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">E 6</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#2563eb"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">P</text><text class="txt" x="692" y="91" font-size="13">Postulante</text>
+<circle cx="674" cy="112" r="11" fill="#7c3aed"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">E</text><text class="txt" x="692" y="117" font-size="13">Evaluador</text>
+<circle cx="674" cy="138" r="11" fill="#6d28d9"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">PC</text><text class="txt" x="692" y="143" font-size="13">Preside</text>
+<text class="sub" x="662" y="169" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="187" font-size="12">punta: hacia dónde mira</text>
+<text class="sub" x="662" y="205" font-size="12">círculo vacío: libre</text>
+<path class="linea" d="M20 574h124M20 569v10M144 569v10" fill="none" stroke-width="2"/><text class="sub" x="152" y="578" font-size="12">1 m</text>
+<text class="sub" x="20" y="602" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

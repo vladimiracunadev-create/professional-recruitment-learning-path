@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Comparación entre acto ceremonial, reunión de trabajo y entrevista de comisión</title>
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="700">Tres escenas con las mismas personas</text>
+<rect x="20" y="50" width="280" height="410" rx="8" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="160" y="78" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Acto o ceremonia oficial</text>
+<rect x="310" y="50" width="280" height="410" rx="8" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="450" y="78" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Reunión de trabajo</text>
+<rect x="600" y="50" width="280" height="410" rx="8" fill="#eaf6ee" stroke="#2f855a"/>
+<text x="740" y="78" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Entrevista de comisión</text>
+<rect x="40" y="190" width="240" height="14" rx="2" fill="#d9b382" stroke="#b7791f"/>
+<circle cx="70" cy="165" r="16" fill="#b7791f" stroke="none"/>
+<text x="70" y="170" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<circle cx="115" cy="165" r="16" fill="#b7791f" stroke="none"/>
+<text x="115" y="170" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="160" cy="165" r="16" fill="#b7791f" stroke="none"/>
+<text x="160" y="170" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="205" cy="165" r="16" fill="#b7791f" stroke="none"/>
+<text x="205" y="170" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="250" cy="165" r="16" fill="#b7791f" stroke="none"/>
+<text x="250" y="170" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="160" y="232" font-size="12" fill="#52606d" text-anchor="middle">Los números: orden de precedencia</text>
+<circle cx="450" cy="165" r="38" fill="#cfe0f3" stroke="#3b6ea8"/>
+<circle cx="450" cy="108" r="14" fill="#3b6ea8" stroke="none"/>
+<circle cx="507" cy="165" r="14" fill="#3b6ea8" stroke="none"/>
+<circle cx="450" cy="222" r="14" fill="#3b6ea8" stroke="none"/>
+<circle cx="393" cy="165" r="14" fill="#3b6ea8" stroke="none"/>
+<text x="450" y="170" font-size="13" fill="#1f2933" text-anchor="middle">asunto</text>
+<circle cx="690" cy="125" r="15" fill="#2f855a" stroke="none"/>
+<circle cx="740" cy="125" r="15" fill="#2f855a" stroke="none"/>
+<circle cx="790" cy="125" r="15" fill="#2f855a" stroke="none"/>
+<rect x="665" y="148" width="150" height="22" rx="3" fill="#c6e7d1" stroke="#2f855a"/>
+<text x="740" y="164" font-size="12" fill="#1f2933" text-anchor="middle">pauta y notas</text>
+<circle cx="740" cy="210" r="15" fill="#4a5568" stroke="none"/>
+<text x="740" y="242" font-size="12" fill="#52606d" text-anchor="middle">candidatura</text>
+<text x="160" y="272" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué ordena</text>
+<text x="160" y="292" font-size="14" fill="#1f2933" text-anchor="middle">Preeminencia fijada</text>
+<text x="160" y="310" font-size="14" fill="#1f2933" text-anchor="middle">para el acto</text>
+<text x="450" y="272" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué ordena</text>
+<text x="450" y="292" font-size="14" fill="#1f2933" text-anchor="middle">El asunto y el</text>
+<text x="450" y="310" font-size="14" fill="#1f2933" text-anchor="middle">tiempo</text>
+<text x="740" y="272" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué ordena</text>
+<text x="740" y="292" font-size="14" fill="#1f2933" text-anchor="middle">La pauta y las</text>
+<text x="740" y="310" font-size="14" fill="#1f2933" text-anchor="middle">bases</text>
+<text x="160" y="338" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué importa</text>
+<text x="160" y="358" font-size="14" fill="#1f2933" text-anchor="middle">Representar</text>
+<text x="160" y="376" font-size="14" fill="#1f2933" text-anchor="middle">instituciones</text>
+<text x="450" y="338" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué importa</text>
+<text x="450" y="358" font-size="14" fill="#1f2933" text-anchor="middle">Acuerdos y</text>
+<text x="450" y="376" font-size="14" fill="#1f2933" text-anchor="middle">responsables</text>
+<text x="740" y="338" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Qué importa</text>
+<text x="740" y="358" font-size="14" fill="#1f2933" text-anchor="middle">Evidencia</text>
+<text x="740" y="376" font-size="14" fill="#1f2933" text-anchor="middle">comparable</text>
+<text x="160" y="404" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Error típico</text>
+<text x="160" y="424" font-size="14" fill="#1f2933" text-anchor="middle">Usar la lista fuera</text>
+<text x="160" y="442" font-size="14" fill="#1f2933" text-anchor="middle">de un acto</text>
+<text x="450" y="404" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Error típico</text>
+<text x="450" y="424" font-size="14" fill="#1f2933" text-anchor="middle">Salir sin saber</text>
+<text x="450" y="442" font-size="14" fill="#1f2933" text-anchor="middle">quién hace qué</text>
+<text x="740" y="404" font-size="12" fill="#52606d" text-anchor="middle" font-weight="700">Error típico</text>
+<text x="740" y="424" font-size="14" fill="#1f2933" text-anchor="middle">Puntuar deferencia</text>
+<text x="740" y="442" font-size="14" fill="#1f2933" text-anchor="middle">o saludo</text>
+</svg>

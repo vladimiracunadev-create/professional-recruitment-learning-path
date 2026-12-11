@@ -1,24 +1,24 @@
 # B27 — Liderazgo y conflictos
 
-**Etapa 6 · Decidir, ingresar y evolucionar** · 11 clases, de lo básico a lo avanzado.
+**Etapa 6 · Decidir, ingresar y evolucionar** · 15 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
 
-Dirigir trabajo y atravesar conflictos suele describirse con adjetivos: cercano, exigente, conciliador. Ninguno dice qué hará alguien cuando el equipo se atrase, dos personas dejen de hablarse o haya que cancelar un proyecto querido. Este bloque trata el liderazgo como conductas que se pueden describir, situar y revisar por sus efectos.
+Dirigir trabajo, reunirse y atravesar conflictos suele describirse con adjetivos: cercano, exigente, conciliador. Ninguno dice qué hará alguien cuando el equipo se atrase, dos personas dejen de hablarse o haya que cancelar un proyecto querido. Este bloque trata el liderazgo como conductas que se pueden describir, situar y revisar por sus efectos.
 
 No es solo para jefaturas. Priorizar, discrepar, escalar, pedir comentarios o responder por un incumplimiento le toca a cualquiera que trabaje con otros. Sirve también para procesos de selección, desde ambos lados: la persona que postula aprende a contar un episodio con su decisión y su efecto, y quien evalúa aprende a preguntar y puntuar con anclas en vez de premiar el relato más seguro.
 
-Al terminar deberías dejar de responder "me gusta motivar" y poder decir qué observaste, qué opciones tenías, qué hiciste, qué pasó y qué parte te correspondía. También sabrás reconocer cuándo una situación deja de ser un desacuerdo o un problema de desempeño y pasa a un canal formal. El hilo que une las once clases es sencillo: antes de opinar sobre una persona, describe qué ocurrió; antes de actuar, aclara qué te toca decidir a ti y qué no.
+Al terminar deberías dejar de responder "me gusta motivar" y poder decir qué observaste, qué opciones tenías, qué hiciste, qué pasó y qué parte te correspondía. También sabrás reconocer cuándo una situación deja de ser un desacuerdo o un problema de desempeño y pasa a un canal formal. El hilo que une las quince clases es sencillo: antes de opinar sobre una persona, describe qué ocurrió; antes de actuar, aclara qué te toca decidir a ti y qué no.
 
 Viene después de [B26](../B26/README.md), que recorre las transiciones de carrera, entre ellas el paso a un nivel con más alcance; aquí se trabaja lo que ese nivel pide hacer. Continúa en [B28](../B28/README.md), que abre la etapa de diseñar y conducir la selección: la costumbre de definir criterios antes de juzgar y de observar conductas es el puente entre liderar un equipo y decidir sobre candidaturas.
 
 ## Mapa del bloque
 
-![Ciclo de cuatro momentos en torno a un centro que dice conductas observables y sus efectos. Primero, dirigir el trabajo: C01 liderazgo, C02 delegación, C03 priorización. Segundo, acordar y discrepar: C04 negociación, C05 desacuerdos, C06 mediación, C07 escalamiento. Tercero, corregir y cambiar: C08 feedback y bajo desempeño, C09 cambio organizacional. Cuarto, decidir y responder: C10 decisiones difíciles, C11 responsabilidad. Las flechas vuelven de responder a dirigir.](img/mapa.svg)
+![Ciclo de cuatro momentos en torno a un centro que dice conductas observables y sus efectos. Primero, dirigir el trabajo: C01 liderazgo, C02 delegación, C03 priorización. Segundo, acordar y discrepar: C04 negociación, C05 desacuerdos, C06 mediación, C07 escalamiento. Tercero, corregir y cambiar: C08 feedback y bajo desempeño, C09 cambio organizacional. Cuarto, decidir y responder: C10 decisiones difíciles, C11 responsabilidad. Las flechas vuelven de responder a dirigir. Debajo, una franja reúne cuatro temas que atraviesan el ciclo: C12 participar, moderar y facilitar reuniones; C13 preparar y cerrar reuniones; C14 roles y jerarquía; C15 diplomacia profesional.](img/mapa.svg)
 
-**Cómo leer la figura.** Empieza arriba y gira en el sentido de las flechas. El centro es el criterio común: en cada momento se mira lo que alguien hizo y qué provocó, no el estilo que declara. La flecha que cierra el ciclo indica que dar cuenta de lo decidido corrige la siguiente forma de dirigir. En la vida real saltarás entre momentos según la situación.
+**Cómo leer la figura.** Empieza arriba y gira en el sentido de las flechas. El centro es el criterio común: en cada momento se mira lo que alguien hizo y qué provocó, no el estilo que declara. La flecha que cierra el ciclo indica que dar cuenta de lo decidido corrige la siguiente forma de dirigir. La franja inferior no es un quinto paso: reunirse, leer la jerarquía y cuidar cómo se dicen las cosas aparece en los cuatro. En la vida real saltarás entre momentos según la situación.
 
 ## Qué sabrás hacer al terminar
 
@@ -30,6 +30,9 @@ Viene después de [B26](../B26/README.md), que recorre las transiciones de carre
 - Decidir si un conflicto se media, se resuelve, se investiga o se deriva, y escalar con la información necesaria.
 - Dar retroalimentación basada en observaciones y acordar un plan de mejora.
 - Conducir un cambio acotado, tomar una decisión costosa y responder por ella.
+- Moderar una reunión y dejar acuerdos que otra persona pueda comprobar.
+- Distinguir quién decide de quién influye y tratar a ambos con respeto.
+- Dar una mala noticia con claridad y cuidado, sin afirmar nada falso.
 
 ## Ideas que atraviesan el bloque
 
@@ -68,6 +71,12 @@ De una conducta individual a una forma de trabajar compartida.
 Elecciones con costos y rendición de cuentas; integra todo el bloque.
 
 **Pregunta de control:** ¿Podrías explicar ante los afectados cómo decidiste y qué te tocaba?
+
+### Reunirse, ubicarse y decirlo bien (C12 a C15)
+
+El grupo en la sala, lo que se hace antes y después, el mapa de quién pesa y la forma del mensaje. Se pueden leer en cualquier momento del bloque.
+
+**Pregunta de control:** ¿Quedó claro quién decide, qué se acordó y qué entendió la otra persona?
 
 ## Clase por clase
 
@@ -115,17 +124,33 @@ Retirar a alguien de una función que quiere o cancelar meses de trabajo cuesta 
 
 "Asumo la responsabilidad" puede iniciar una conducta o cerrar una conversación. Aquí separas lo asignado, la rendición de cuentas, la contribución, la culpa, la autoridad, la reparación y la corrección. Aprendes a responder ante un incumplimiento con la parte propia en lo colectivo, a dejar acuerdos que permitan a otros dar cuenta y a no cargar con todo; la investigación citada muestra además que rendir cuentas puede mejorar o empeorar el juicio según cómo se haga. La clase integra el bloque con una rúbrica y un ejemplo sin autoridad formal. Reescribes frases difusas en compromisos revisables, con quién, qué y cuándo.
 
+### [B27-C12 · Participar, moderar y facilitar reuniones](B27-C12.md)
+
+Casi todo lo anterior ocurre alguna vez con varias personas en la misma mesa. Aquí separas participar, moderar, facilitar y decidir, y aprendes a declarar cuál haces. Practicas intervenciones breves que dicen qué clase de aporte son, procedimientos de turnos, preguntas que hacen aparecer lo que solo una persona sabe y formas de cerrar cada punto sin tomar el silencio como acuerdo. Cuida a quien procesa, oye o habla de otra manera. La investigación sobre información compartida y tiempo de habla proviene en buena parte de tareas de laboratorio. Entregas una hoja de moderación de un punto, inventada.
+
+### [B27-C13 · Preparar y cerrar una reunión: propósito, agenda y acuerdos](B27-C13.md)
+
+Toma los dos extremos de la clase anterior: lo que pasa antes de sentarse y después de levantarse. Decides si conviene reunirse o basta un mensaje, escribes un propósito con resultado, armas una agenda de preguntas, convocas diciendo el papel de cada quien y registras decisiones, acciones y pendientes que otra persona pueda comprobar. Incluye accesibilidad de la convocatoria, rotación de quien anota y revisión de las reuniones periódicas. Entregas una convocatoria, una agenda y un registro. Las actas con efectos legales o estatutarios siguen sus propias reglas.
+
+### [B27-C14 · Roles formales e informales, jerarquía y horizontalidad](B27-C14.md)
+
+El organigrama dice quién responde; no a quién consulta el equipo cuando algo no calza. Distingues autoridad, poder, estatus e influencia, describes papeles informales por conductas, preparas una propuesta sabiendo quién decide y quién puede frenarla, y ajustas el canal sin cambiar el respeto. Examina qué hace una jerarquía, con evidencia que no autoriza a decir que lo plano siempre rinde más, y qué preguntar a una organización que se declara horizontal. Entregas un mapa de dos capas con su hoja de decisión.
+
+### [B27-C15 · Diplomacia profesional](B27-C15.md)
+
+Algunos mensajes se suavizan hasta desaparecer y otros se lanzan sin cuidado. La clase compara cuatro estilos según claridad y cuidado, muestra por qué la cortesía puede ocultar la gravedad y propone una estructura para dar una mala noticia, decir que no o corregir a quien tiene más cargo sin afirmar nada falso. Distingue reservar de engañar y pide comprobar que el mensaje llegó, sin leerlo en gestos. Entregas tres versiones de un mismo mensaje y una nota sobre canal y momento.
+
 ## Cómo estudiarlo
 
-Haz C01 primero, porque fija el formato de episodio que usarás después. Si no tienes equipo a cargo, léelo desde tu propio lugar: C03, C05, C07, C08 y C11 se aplican sin cargo. Ante una urgencia puedes saltar a la clase que la describe, pero revisa el filtro de C06 y C07 antes de intentar mediar algo que pueda ser acoso o violencia.
+Haz C01 primero, porque fija el formato de episodio que usarás después. Si no tienes equipo a cargo, léelo desde tu propio lugar: C03, C05, C07, C08, C11, C12, C14 y C15 se aplican sin cargo. Para las reuniones, haz C12 y luego C13; si llevas poco en tu puesto, empieza por [Tus primeras reuniones](../B25/B25-C15.md). Ante una urgencia puedes saltar a la clase que la describe, pero revisa el filtro de C06 y C07 antes de intentar mediar algo que pueda ser acoso o violencia.
 
 Como entregable integrador, toma un solo caso ficticio (una herramienta nueva que genera atrasos y roces, por ejemplo) y síguelo por los cuatro momentos; cierra con la rúbrica de C11. Practica en voz alta los diálogos: leerlos no equivale a sostenerlos. Los casos reales, anonimizados, se guardan en privado.
 
 ## Límites
 
-No es una teoría completa del liderazgo ni un instrumento de selección: fichas, escalas, anclas y rúbricas son propias y no validadas. Los estudios muestran asociaciones promedio o efectos en tareas acotadas. No interpreta la responsabilidad civil, penal, administrativa o laboral, ni los procedimientos de investigación de denuncias, despidos o reestructuraciones. Los protocolos de emergencia o salud mandan sobre cualquier método. Las normas de franqueza y silencio varían entre culturas y organizaciones.
+No es una teoría completa del liderazgo, un método certificado de facilitación ni un instrumento de selección: fichas, escalas, anclas y rúbricas son propias y no validadas. Los estudios muestran asociaciones promedio o efectos en tareas acotadas. No interpreta la responsabilidad civil, penal, administrativa o laboral, ni los procedimientos de investigación de denuncias, despidos o reestructuraciones. Los protocolos de emergencia o salud mandan sobre cualquier método. Las normas de franqueza y silencio varían entre culturas y organizaciones.
 
-<!-- fuentes: b20a_yukl2002, edmondson1999, b20a_leana1986, b20a_thompson2010, jehn1995, dewit2012, morrison2014, kluger1996, b20c_oreg2011, b20c_schlenker1994 -->
+<!-- fuentes: b20a_yukl2002, edmondson1999, b20a_leana1986, b20a_thompson2010, jehn1995, dewit2012, morrison2014, kluger1996, b20c_oreg2011, b20c_schlenker1994, pw5_kauffeld2012, esc4_leach2009, pw5_greer2018, pw5_bonnefon2011 -->
 
 <!-- guía: fin -->
 
@@ -144,6 +169,10 @@ No es una teoría completa del liderazgo ni un instrumento de selección: fichas
 | [B27-C09](B27-C09.md) | Cambio organizacional |
 | [B27-C10](B27-C10.md) | Decisiones difíciles |
 | [B27-C11](B27-C11.md) | Responsabilidad |
+| [B27-C12](B27-C12.md) | Participar, moderar y facilitar reuniones |
+| [B27-C13](B27-C13.md) | Preparar y cerrar una reunión: propósito, agenda y acuerdos |
+| [B27-C14](B27-C14.md) | Roles formales e informales, jerarquía y horizontalidad |
+| [B27-C15](B27-C15.md) | Diplomacia profesional |
 
 ## Fuentes del bloque
 
@@ -157,6 +186,10 @@ No es una teoría completa del liderazgo ni un instrumento de selección: fichas
 - Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. <https://doi.org/10.1037/0033-2909.119.2.254>
 - Oreg, S., Vakola, M., & Armenakis, A. (2011). Change recipients' reactions to organizational change. The Journal of Applied Behavioral Science, 47(4), 461–524. <https://doi.org/10.1177/0021886310396550>
 - Schlenker, B. R., Britt, T. W., Pennington, J., Murphy, R., & Doherty, K. (1994). The triangle model of responsibility. Psychological Review, 101(4), 632–652. <https://doi.org/10.1037/0033-295X.101.4.632>
+- Kauffeld, S., & Lehmann-Willenbrock, N. (2012). Meetings matter: Effects of team meetings on team and organizational success. Small Group Research, 43(2), 130–158. <https://doi.org/10.1177/1046496411429599>
+- Leach, D. J., Rogelberg, S. G., Warr, P. B., & Burnfield, J. L. (2009). Perceived meeting effectiveness: The role of design characteristics. Journal of Business and Psychology, 24(1), 65–76. <https://doi.org/10.1007/s10869-009-9092-6>
+- Greer, L. L., de Jong, B. A., Schouten, M. E., & Dannals, J. E. (2018). Why and when hierarchy impacts team effectiveness: A meta-analytic integration. Journal of Applied Psychology, 103(6), 591–613. <https://doi.org/10.1037/apl0000291>
+- Bonnefon, J.-F., Feeney, A., & De Neys, W. (2011). The risk of polite misunderstandings. Current Directions in Psychological Science, 20(5), 321–324. <https://doi.org/10.1177/0963721411418472>
 
 Cada clase tiene además su propia sección de fuentes.
 

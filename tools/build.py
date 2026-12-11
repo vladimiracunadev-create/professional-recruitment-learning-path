@@ -291,6 +291,8 @@ def outputs():
     readme = readme.replace("| Bloque | Tema | Desarrolladas | Foco |", "| Bloque | Tema | Clases | Foco |")
     head, rest = readme.split(ROUTE_MARKS[0], 1)
     readme = head + ROUTE_MARKS[0] + chr(10) + route_summary(routes) + chr(10) * 2 + ROUTE_MARKS[1] + rest.split(ROUTE_MARKS[1], 1)[1]
+    import atlas
+    out.update(atlas.outputs(sources))
     out[ROOT / "README.md"] = re.sub(r"> \*\*(Completo\.|\d+ clases ·)[^\n]*", note, readme)
     return out
 

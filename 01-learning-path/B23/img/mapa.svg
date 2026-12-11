@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>Mapa del bloque B23: inclusión y trayectorias diversas</title>
-<desc>Diagrama radial: el proceso de selección al centro y las clases C01 a C04 alrededor.</desc>
+<desc>Diagrama radial: el proceso de selección al centro y las clases C01 a C05 alrededor.</desc>
 <defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37474f"/></marker></defs>
 <rect width="900" height="570" fill="#f4f9f8"/>
-<text x="450" y="32" font-size="20" text-anchor="middle" fill="#1c2730" font-weight="bold">Un mismo proceso, cuatro situaciones distintas</text>
+<text x="450" y="32" font-size="20" text-anchor="middle" fill="#1c2730" font-weight="bold">Un mismo proceso, cinco situaciones distintas</text>
 <path d="M370 232 L292 176" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
 <path d="M530 232 L608 176" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
 <path d="M370 358 L292 424" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
@@ -22,4 +22,10 @@
 <text x="730" y="214" font-size="15" text-anchor="middle" fill="#455a64">desmontar supuestos</text>
 <text x="170" y="402" font-size="15" text-anchor="middle" fill="#455a64">cuidar la información</text>
 <text x="730" y="402" font-size="15" text-anchor="middle" fill="#455a64">proteger a la persona</text>
+<path d="M450 408 L450 434" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#f)"/>
+<rect x="334" y="438" width="232" height="106" rx="30" fill="#e8e4f7" stroke="#37474f" stroke-width="1.5"/>
+<text x="450" y="468" font-size="16" text-anchor="middle" fill="#1c2730" font-weight="bold">C05 · Al reunirse</text>
+<text x="450" y="490" font-size="15" text-anchor="middle" fill="#1c2730">Neurodiversidad y</text>
+<text x="450" y="510" font-size="15" text-anchor="middle" fill="#1c2730">cultura: varias formas</text>
+<text x="450" y="530" font-size="15" text-anchor="middle" fill="#1c2730">de participar</text>
 </svg>

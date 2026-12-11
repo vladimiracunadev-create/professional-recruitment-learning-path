@@ -11,3 +11,4 @@ Qué incorporó cada versión. El detalle está en el [registro de cambios](CHAN
 | 0.3 | 391 clases en 32 bloques y 8 etapas, guías de bloque, glosario, rutas por rol y PDF |
 | 0.4 | 395 clases y dosier privado por etapa para preparar una oferta |
 | 0.5 | 413 clases: vocabulario y marcos de habilidades, fichas de pruebas, evaluaciones técnicas actuales y casos cronometrados |
+| 0.6 | 449 clases: protocolo, comportamiento y espacios; 121 escenarios con diagrama, motor de salas, simulador web y atlas |

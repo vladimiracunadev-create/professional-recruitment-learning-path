@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Matriz de combinaciones de sala, comisión y contingencia</title>
+<rect width="900" height="510" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="700">Elige pocas celdas y cambia un eje a la vez</text>
+<text x="540" y="58" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Comisión</text>
+<text x="95" y="84" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Sala</text>
+<rect x="200" y="68" width="164" height="30" rx="4" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="282" y="88" font-size="13" fill="#1f2933" text-anchor="middle">K1 · dos personas</text>
+<rect x="370" y="68" width="164" height="30" rx="4" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="452" y="88" font-size="13" fill="#1f2933" text-anchor="middle">K2 · una calla</text>
+<rect x="540" y="68" width="164" height="30" rx="4" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="622" y="88" font-size="13" fill="#1f2933" text-anchor="middle">K3 · técnica y no</text>
+<rect x="710" y="68" width="164" height="30" rx="4" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="792" y="88" font-size="13" fill="#1f2933" text-anchor="middle">K4 · jerarquía</text>
+<rect x="20" y="106" width="174" height="56" rx="4" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="107" y="139" font-size="13" fill="#1f2933" text-anchor="middle">S1 · mesa enfrente</text>
+<rect x="200" y="106" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="370" y="106" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="540" y="106" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="710" y="106" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="168" width="174" height="56" rx="4" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="107" y="201" font-size="13" fill="#1f2933" text-anchor="middle">S2 · en esquina</text>
+<rect x="200" y="168" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="370" y="168" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="540" y="168" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="710" y="168" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="230" width="174" height="56" rx="4" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="107" y="263" font-size="13" fill="#1f2933" text-anchor="middle">S4 · mixta con pantalla</text>
+<rect x="200" y="230" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="370" y="230" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="540" y="230" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="710" y="230" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="292" width="174" height="56" rx="4" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="107" y="325" font-size="13" fill="#1f2933" text-anchor="middle">S5 · toda remota</text>
+<rect x="200" y="292" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="370" y="292" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="540" y="292" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="710" y="292" width="164" height="56" rx="4" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="200" y="106" width="164" height="56" rx="4" fill="#c6e7d1" stroke="#2f855a"/>
+<text x="282" y="130" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Ronda 1</text>
+<text x="282" y="150" font-size="12" fill="#1f2933" text-anchor="middle">C0 · sin imprevisto</text>
+<rect x="370" y="106" width="164" height="56" rx="4" fill="#c6e7d1" stroke="#2f855a"/>
+<text x="452" y="130" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Ronda 2</text>
+<text x="452" y="150" font-size="12" fill="#1f2933" text-anchor="middle">C0 · sin imprevisto</text>
+<rect x="370" y="230" width="164" height="56" rx="4" fill="#c6e7d1" stroke="#2f855a"/>
+<text x="452" y="254" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Ronda 3</text>
+<text x="452" y="274" font-size="12" fill="#1f2933" text-anchor="middle">C0 · cambia la sala</text>
+<line x1="362" y1="134" x2="372" y2="134" stroke="#2f855a" stroke-width="4"/>
+<path d="M452 168 L 452 228" stroke="#2f855a" stroke-width="2" fill="none"/>
+<rect x="370" y="368" width="164" height="56" rx="4" fill="#f8d0d0" stroke="#c53030"/>
+<text x="452" y="392" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Ronda 4</text>
+<text x="452" y="412" font-size="12" fill="#1f2933" text-anchor="middle">misma celda + C5</text>
+<path d="M452 286 L 452 366" stroke="#c53030" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<text x="20" y="456" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Contingencias pactadas:</text>
+<rect x="20" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="88" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C0 ninguna</text>
+<rect x="164" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="232" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C1 interrupción</text>
+<rect x="308" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="376" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C2 dos minutos</text>
+<rect x="452" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="520" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C4 falla</text>
+<rect x="596" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="664" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C5 simultáneas</text>
+<rect x="740" y="466" width="136" height="30" rx="15" fill="#f5f7fa" stroke="#52606d"/>
+<text x="808" y="486" font-size="13" fill="#1f2933" text-anchor="middle">C6 no sé</text>
+</svg>

@@ -6,6 +6,8 @@
 | Documento | Responde |
 |---|---|
 | [Rutas por situación y rol](RUTAS.md) | ¿por dónde empiezo? |
+| [Manual y guías de salas y protocolo](guias/README.md) | ¿cómo me conduzco antes, durante y después? |
+| [Atlas de espacios y escenarios](atlas/README.md) | ¿qué haría en esta sala? |
 | [Glosario](GLOSARIO.md) | ¿qué significa este término? |
 | [PDF](pdf/) | ¿cómo leo sin conexión? |
 | [Cómo se navega](NAVIGATION.md) | ¿dónde está cada cosa? |

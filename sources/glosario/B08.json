@@ -133,5 +133,85 @@
   "termino": "Entrevista situacional",
   "definicion": "Entrevista que plantea escenarios hipotéticos del puesto y pide explicar qué se haría.",
   "clase": "B08-C05"
+ },
+ {
+  "termino": "Disposición de la sala",
+  "definicion": "Posición relativa de personas, mesa y accesos en el espacio donde se conversa.",
+  "clase": "B08-C12"
+ },
+ {
+  "termino": "Línea de visión",
+  "definicion": "Trayecto sin obstáculos desde tu asiento hasta una cara, una pantalla o un documento.",
+  "clase": "B08-C12"
+ },
+ {
+  "termino": "Ajuste de ubicación",
+  "definicion": "Cambio de silla, mesa o sala que remueve una barrera para participar sin alterar lo que se evalúa.",
+  "clase": "B08-C12"
+ },
+ {
+  "termino": "Proxémica",
+  "definicion": "Estudio del uso del espacio y la distancia entre personas; Edward T. Hall es su antecedente histórico.",
+  "clase": "B08-C12"
+ },
+ {
+  "termino": "Contingencia de llegada",
+  "definicion": "Suceso posible antes de la entrevista para el que conviene tener decidida una respuesta.",
+  "clase": "B08-C13"
+ },
+ {
+  "termino": "Hora límite de espera",
+  "definicion": "Momento fijado de antemano para dejar de esperar el transporte y cambiar de ruta o avisar.",
+  "clase": "B08-C13"
+ },
+ {
+  "termino": "Ansiedad de entrevista",
+  "definicion": "Nerviosismo ligado a la entrevista, que puede referirse a la comunicación, la apariencia, el trato social, el desempeño o la conducta.",
+  "clase": "B08-C13"
+ },
+ {
+  "termino": "Convención de vestimenta",
+  "definicion": "Expectativa compartida sobre cómo presentarse en un grupo, que cambia con el lugar y el tiempo y admite variación.",
+  "clase": "B08-C14"
+ },
+ {
+  "termino": "Sesgo de apariencia",
+  "definicion": "Influencia de rasgos visibles irrelevantes para el trabajo sobre la evaluación de una persona.",
+  "clase": "B08-C14"
+ },
+ {
+  "termino": "Requisito de presentación",
+  "definicion": "Exigencia de ropa, calzado o higiene ligada a un riesgo o a una norma informada, aplicada por igual.",
+  "clase": "B08-C14"
+ },
+ {
+  "termino": "Lugar no convencional",
+  "definicion": "Espacio compartido, transitorio o pensado para otra actividad que se usa para una conversación de selección.",
+  "clase": "B08-C15"
+ },
+ {
+  "termino": "Encuentro sin puntuación",
+  "definicion": "Reunión cuyo propósito declarado es informarse y que no se usa para decidir sobre la candidatura.",
+  "clase": "B08-C15"
+ },
+ {
+  "termino": "Regulación de límites",
+  "definicion": "Forma en que una persona controla quién accede a ella y a su información; idea central del enfoque de Altman sobre privacidad.",
+  "clase": "B08-C15"
+ },
+ {
+  "termino": "Compromiso de seguimiento",
+  "definicion": "Acción que una parte dijo que haría, con responsable y, de preferencia, fecha.",
+  "clase": "B08-C16"
+ },
+ {
+  "termino": "Registro propio",
+  "definicion": "Notas fechadas del encuentro que separan hechos, condiciones e interpretaciones.",
+  "clase": "B08-C16"
+ },
+ {
+  "termino": "Revisión posterior",
+  "definicion": "Examen de lo que se quería, lo que ocurrió, lo que funcionó y lo que se cambiará, cerrado con una práctica.",
+  "clase": "B08-C16"
  }
 ]

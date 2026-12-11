@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Balanza con los platos claridad y cuidado, y debajo cuatro estilos de mensaje según cuánto lleve de cada uno</title>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Un buen mensaje carga los dos platos</text>
+<path d="M450 78L420 190H480Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="82" x2="700" y2="82" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+<circle cx="450" cy="82" r="9" fill="#334155"/>
+<path d="M200 82L130 150M200 82L270 150M700 82L630 150M700 82L770 150" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M120 150H280Q200 196 120 150Z" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+<path d="M620 150H780Q700 196 620 150Z" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="200" y="205" font-size="16" text-anchor="middle" fill="#1e40af" font-weight="bold">Claridad</text>
+<text x="200" y="226" font-size="13" text-anchor="middle" fill="#0f172a">qué pasa y qué se pide</text>
+<text x="700" y="205" font-size="16" text-anchor="middle" fill="#166534" font-weight="bold">Cuidado</text>
+<text x="700" y="226" font-size="13" text-anchor="middle" fill="#0f172a">dignidad y margen de respuesta</text>
+<rect x="30" y="252" width="410" height="118" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="3"/>
+<text x="235" y="278" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Claridad y cuidado</text>
+<text x="235" y="305" font-size="13" text-anchor="middle" fill="#0f172a">«No saldrá el jueves; habrá un tercio.</text>
+<text x="235" y="326" font-size="13" text-anchor="middle" fill="#0f172a">¿Qué necesita usted primero?»</text>
+<text x="235" y="355" font-size="13" text-anchor="middle" fill="#0f172a">La persona puede actuar</text>
+<rect x="460" y="252" width="410" height="118" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+<text x="665" y="278" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Claridad sin cuidado</text>
+<text x="665" y="305" font-size="13" text-anchor="middle" fill="#0f172a">«No va a salir. Debieron pedirlo antes.»</text>
+<text x="665" y="355" font-size="13" text-anchor="middle" fill="#0f172a">Se informa, pero cuesta seguir</text>
+<rect x="30" y="386" width="410" height="118" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="1.5"/>
+<text x="235" y="412" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuidado sin claridad</text>
+<text x="235" y="439" font-size="13" text-anchor="middle" fill="#0f172a">«Hay un detallito, haremos lo posible.»</text>
+<text x="235" y="489" font-size="13" text-anchor="middle" fill="#0f172a">Se va tranquila y sin plan</text>
+<rect x="460" y="386" width="410" height="118" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="665" y="412" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Ni claridad ni cuidado</text>
+<text x="665" y="439" font-size="13" text-anchor="middle" fill="#0f172a">«Qué optimistas con sus plazos...»</text>
+<text x="665" y="489" font-size="13" text-anchor="middle" fill="#0f172a">Confunde y además hiere</text>
+</svg>

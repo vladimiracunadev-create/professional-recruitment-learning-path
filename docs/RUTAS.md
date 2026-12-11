@@ -1,6 +1,6 @@
 # Rutas según tu situación o tu rol
 
-29 recorridos que reutilizan las mismas clases: no son cursos separados. Elige el más cercano, haz sus tres fases en orden y vuelve a los fundamentos cuando algo no se entienda. Puedes combinar dos rutas.
+30 recorridos que reutilizan las mismas clases: no son cursos separados. Elige el más cercano, haz sus tres fases en orden y vuelve a los fundamentos cuando algo no se entienda. Puedes combinar dos rutas.
 
 ![Cómo elegir una ruta](img/rutas.svg)
 
@@ -297,6 +297,24 @@
 **Señal de que avanzaste:** Sabes qué pedir, a quién y qué hacer si te lo niegan.
 
 **Para profundizar, bloques completos:** [B12](../01-learning-path/B12/README.md) · [B13](../01-learning-path/B13/README.md) · [B18](../01-learning-path/B18/README.md) · [B22](../01-learning-path/B22/README.md) · [B23](../01-learning-path/B23/README.md) · [B25](../01-learning-path/B25/README.md) · [B26](../01-learning-path/B26/README.md)
+
+### 🪑 Protocolo, salas y reuniones
+
+**Para quién:** Quieres saber cómo conducirte antes, durante y después de un encuentro profesional, presencial, virtual o híbrido.
+
+**Error que conviene evitar:** Memorizar una etiqueta como si fuera universal en vez de observar, preguntar y adaptarte.
+
+| Fase | Clases, en orden |
+|---|---|
+| 1. Entender las reglas | [B11-C15 Protocolo, etiqueta, urbanidad y buenas costumbres](../01-learning-path/B11/B11-C15.md) · [B11-C16 Inteligencia social, emocional, cultural y de contexto](../01-learning-path/B11/B11-C16.md) · [B10-C15 Proxémica: distancias y espacio interpersonal](../01-learning-path/B10/B10-C15.md) · [B10-C18 Saludos, presentaciones y tratamiento](../01-learning-path/B10/B10-C18.md) · [B08-C14 Presentación personal, vestimenta e higiene sin prejuicios](../01-learning-path/B08/B08-C14.md) |
+| 2. Entrar y participar | [B08-C13 Antes y al llegar: traslado, recepción y sala de espera](../01-learning-path/B08/B08-C13.md) · [B08-C12 Salas, mesas y asientos: dónde ubicarse en una entrevista](../01-learning-path/B08/B08-C12.md) · [B10-C19 Conversar con varias personas: turnos, miradas y preguntas dirigidas](../01-learning-path/B10/B10-C19.md) · [B11-C17 Interrupciones, silencios y desacuerdos en la mesa](../01-learning-path/B11/B11-C17.md) · [B12-C15 Etiqueta en videollamadas con varias personas](../01-learning-path/B12/B12-C15.md) · [B27-C12 Participar, moderar y facilitar reuniones](../01-learning-path/B27/B27-C12.md) |
+| 3. Integrar y simular | [B11-C18 Consentimiento, contacto físico y seguridad psicológica](../01-learning-path/B11/B11-C18.md) · [B12-C17 Espacios accesibles: recorrido, sala, apoyos e intérpretes](../01-learning-path/B12/B12-C17.md) · [B08-C16 Después del encuentro: despedida, seguimiento y registro propio](../01-learning-path/B08/B08-C16.md) · [B32-C14 Simulación integral de una reunión: antes, durante y después](../01-learning-path/B32/B32-C14.md) · [B32-C15 Simulación ante comisión con sala configurable](../01-learning-path/B32/B32-C15.md) |
+
+**Entregable:** Una reunión ensayada de principio a fin, con alternativas razonadas y un plan de mejora.
+
+**Señal de que avanzaste:** Puedes ubicarte, preguntar, discrepar y cerrar en una sala que no conocías.
+
+**Para profundizar, bloques completos:** [B08](../01-learning-path/B08/README.md) · [B10](../01-learning-path/B10/README.md) · [B11](../01-learning-path/B11/README.md) · [B12](../01-learning-path/B12/README.md) · [B27](../01-learning-path/B27/README.md) · [B32](../01-learning-path/B32/README.md)
 
 ## Según la prueba que te toca
 

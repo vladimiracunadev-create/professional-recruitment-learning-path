@@ -16,3 +16,7 @@
 | 10 | Sostener un caso de 90, 120 o 240 minutos | [B17-C14](../01-learning-path/B17/B17-C14.md) |
 
 No se reproducen instrumentos psicométricos protegidos ni se simulan diagnósticos.
+
+## Salas, protocolo y reuniones
+
+[Ejercicios por niveles](ESPACIOS.md): del reconocimiento de espacios a simulaciones completas, sobre los escenarios del [atlas](../docs/atlas/README.md).

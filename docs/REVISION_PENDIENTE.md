@@ -160,6 +160,15 @@ Diagramas propios, 11 ampliaciones y tres errores corregidos en B17. Las ampliac
 
 Diagramas propios y 10 ampliaciones. Las normas no se volvieron a leer. B30-C04 suma una prepublicación leída solo en resumen; B30-C09 atribuye el diseño inverso a Wiggins y McTighe sin fuente registrada; el cálculo de intervalos de B29-C11 y C13 es aproximado y las reglas de cuánto medir son recomendación del curso.
 
+## Salas, protocolo y escenarios (versión 0.6)
+
+| Contenido | Estado | Quién conviene que lo revise |
+|---|---|---|
+| 121 escenarios y sus valoraciones «recomendable, aceptable, desaconsejable» | redactados con asistencia de IA como juicio pedagógico; sin validación empírica ni experta | Psicología organizacional, protocolo y personas de distintas culturas |
+| Accesibilidad y neurodiversidad | recomendaciones generales; no probadas con personas usuarias ni con lectores de pantalla | Especialista en accesibilidad y personas con discapacidad |
+| Protocolo institucional y comisiones (B18-C17, B18-C18) | sin revisión jurídica ni de ceremonial | Especialista en ceremonial y derecho administrativo |
+| Motor de salas | reglas geométricas pedagógicas; no son medidas normativas | Arquitectura o prevención de riesgos si se usara para espacios reales |
+
 ## Notas · habilidades y evaluaciones (versión 0.5)
 
 Redactadas y contrastadas por asistentes de IA el 09-12-2026, sin revisión experta.

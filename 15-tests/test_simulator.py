@@ -16,7 +16,7 @@ class CurriculumTest(unittest.TestCase):
         import sys; sys.path.insert(0,str(root/"tools"))
         import build; self.build=build
     def test_totals(self):
-        rows,_=self.build.curriculum(); self.assertEqual(len(rows),413)
+        rows,_=self.build.curriculum(); self.assertEqual(len(rows),449)
     def test_stages_cover_all_blocks(self):
         rows,_=self.build.curriculum()
         staged=[b for _,blocks in self.build.STAGES for b in blocks]

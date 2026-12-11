@@ -1,6 +1,6 @@
 # B08 — Formatos de entrevista
 
-**Etapa 3 · Responder y comunicar** · 11 clases, de lo básico a lo avanzado.
+**Etapa 3 · Responder y comunicar** · 16 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -10,7 +10,7 @@ Dos personas pueden decir "tuve una entrevista" y haber vivido cosas que casi no
 
 Sirve a quien selecciona, porque obliga a decidir de antemano qué se fija, qué se adapta y quién puntúa. Sirve a quien postula, porque permite reconocer el formato que tiene delante y responder a lo que de verdad le piden, sin leer la sobriedad como rechazo ni la calidez como aprobación.
 
-El recorrido tiene cuatro capas. Primero, cuánta estructura tiene la entrevista, de la guía completa a la charla libre. Segundo, qué tipo de pregunta se hace: sobre algo que ocurrió, sobre algo que podría ocurrir o sobre un caso que se resuelve en voz alta. Tercero, el escenario: varias personas al mismo tiempo, o una visita a las instalaciones. Cuarto, las destrezas que operan dentro de cualquier formato: escuchar, repreguntar y cerrar.
+El recorrido tiene cinco capas. Primero, cuánta estructura tiene la entrevista, de la guía completa a la charla libre. Segundo, qué tipo de pregunta se hace: sobre algo que ocurrió, sobre algo que podría ocurrir o sobre un caso que se resuelve en voz alta. Tercero, el escenario: varias personas al mismo tiempo, una visita a las instalaciones, la sala con sus mesas y asientos, o un café y una feria. Cuarto, las destrezas que operan dentro de cualquier formato: escuchar, repreguntar y cerrar. Quinto, lo que rodea al encuentro: llegar y esperar, presentarse sin cargar prejuicios y dar seguimiento después.
 
 Al terminar dejarás de preguntar si una entrevista "estuvo buena" y empezarás a preguntar qué evidencia produjo, si todas las personas tuvieron la misma oportunidad de entregarla y qué quedó sin saber.
 
@@ -18,9 +18,9 @@ El [bloque B07](../B07/README.md) cerró la etapa anterior con la estrategia de 
 
 ## Mapa del bloque
 
-![Mapa en cuatro capas. Capa 1, grado de estructura, como una escala de más a menos: C01 estructurada, C02 semiestructurada y C03 no estructurada. Capa 2, tipo de pregunta: C04 conductual, sobre lo que se hizo, C05 situacional, sobre lo que se haría, y C10 de caso, que se resuelve en voz alta. Capa 3, escenario: C06 panel y C07 visita presencial. Capa 4, dentro de cualquier conversación, en secuencia: C08 escuchar, C09 repreguntar y C11 cerrar.](img/mapa.svg)
+![Mapa en cinco capas. Capa 1, grado de estructura, como una escala de más a menos: C01 estructurada, C02 semiestructurada y C03 no estructurada. Capa 2, tipo de pregunta: C04 conductual, sobre lo que se hizo, C05 situacional, sobre lo que se haría, y C10 de caso, que se resuelve en voz alta. Capa 3, escenario: C06 panel, C07 visita presencial, C12 sala y asientos y C15 lugares no convencionales. Capa 4, dentro de cualquier conversación, en secuencia: C08 escuchar, C09 repreguntar y C11 cerrar. Capa 5, alrededor del encuentro, en secuencia: C13 antes y al llegar, C14 presentación personal y C16 después.](img/mapa.svg)
 
-**Cómo leer la figura.** Las tres primeras franjas son elecciones independientes que se combinan: una entrevista puede ser estructurada, con preguntas conductuales y ante un panel. La franja inferior no se elige: escuchar, repreguntar y cerrar ocurren en todas, y las flechas marcan su orden natural.
+**Cómo leer la figura.** Las tres primeras franjas son decisiones que se combinan: una entrevista puede ser estructurada, con preguntas conductuales y ante un panel. La cuarta no se elige: escuchar, repreguntar y cerrar ocurren en todas, y las flechas marcan su orden natural. La quinta rodea a las demás en el tiempo: empieza el día anterior y termina cuando se cumple lo prometido.
 
 ## Qué sabrás hacer al terminar
 
@@ -32,6 +32,11 @@ El [bloque B07](../B07/README.md) cerró la etapa anterior con la estrategia de 
 - Resolver y conducir una entrevista de caso con ayudas registradas y una rúbrica por competencia.
 - Planificar una visita presencial con accesibilidad, seguridad y observaciones separadas de las inferencias.
 - Parafrasear, repreguntar sin dar pistas y cerrar con próximos pasos que tengan responsable y fecha.
+- Elegir o pedir un asiento según visión, audición, apoyo y salida, y disponer una sala equivalente para todas las candidaturas.
+- Anticipar contingencias de llegada con planes concretos y cuidar la privacidad en recepción y espera.
+- Distinguir requisitos de seguridad, normas, convenciones y preferencias ajenas sobre la apariencia.
+- Conservar foco, privacidad y límites en un café, una feria o un recorrido.
+- Seguir cada compromiso según lo prometido y registrar el encuentro separando hechos de interpretaciones.
 - Como postulante, preparar episodios honestos, razonar un dilema en voz alta y preguntar sobre el proceso.
 
 ## Ideas que atraviesan el bloque
@@ -45,6 +50,8 @@ El [bloque B07](../B07/README.md) cerró la etapa anterior con la estrategia de 
 **Coincidir tampoco es acertar.** Dos o tres evaluadores pueden puntuar igual y estar mirando algo ajeno al cargo. El acuerdo informa que la nota no depende tanto de quién la puso; no demuestra que mida lo que importa.
 
 **Ayudar a entender sin ayudar a acertar.** Aclarar un término es justo; sugerir la respuesta cambia la prueba. La misma frontera reaparece en los sondeos, en la escucha y en las preguntas de quien postula.
+
+**El entorno y la apariencia no son evidencia del cargo.** La silla elegida, la ropa, la puntualidad alterada por el transporte o el silencio en la sala de espera no informan sobre rasgos de nadie. Lo que quien selecciona quiera observar fuera de las preguntas se anuncia, se liga al trabajo y se aplica por igual.
 
 **La entrevista informa en dos direcciones.** Quien postula también decide: por eso importan la visita, la vista previa realista del trabajo y un cierre que no insinúe resultados.
 
@@ -62,9 +69,9 @@ Pasado concreto frente a escenario hipotético y, como extensión, un caso con d
 
 *Pregunta de control:* ante una respuesta, ¿puedes decir si estás oyendo un episodio, un hábito declarado, una opinión o una intención?
 
-### Tramo 3 · Dónde y con quiénes (C06 y C07)
+### Tramo 3 · Dónde y con quiénes (C06, C07, C12 y C15)
 
-El formato cambia cuando hay varias personas evaluando o cuando la candidatura entra a las instalaciones.
+El formato cambia cuando hay varias personas evaluando o cuando la candidatura entra a las instalaciones. Dentro de la sala, C12 mira mesas y asientos; fuera de ella, C15 trata cafés, ferias y recorridos.
 
 *Pregunta de control:* ¿qué se decidió por escrito antes de que la primera persona llegara?
 
@@ -73,6 +80,12 @@ El formato cambia cuando hay varias personas evaluando o cuando la candidatura e
 Comprender, completar y terminar bien.
 
 *Pregunta de control:* al salir, ¿podrías separar lo que la persona dijo de lo que tú supusiste, y sabe ella qué viene ahora?
+
+### Tramo 5 · Alrededor del encuentro (C13, C14 y C16)
+
+Llegar, esperar, presentarse, salir y dar seguimiento. Conviene estudiarlo después de C07, y C16 después de C11.
+
+*Pregunta de control:* ¿qué decidiste antes de que ocurriera y qué dejaste a la improvisación?
 
 ## Clase por clase
 
@@ -120,11 +133,31 @@ Un problema con datos, resuelto en voz alta, observa algo que una pregunta breve
 
 Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que hemos visto" y el "cualquier cosa te avisamos". El cierre se planifica dentro del guion: última comprobación, preguntas de quien postula, descripción del trabajo con lo favorable y lo difícil, y cuatro datos sobre lo que viene (qué paso sigue, quién escribe y por dónde, cuándo y qué ocurre si cambia). Después, quien entrevistó registra y puntúa de inmediato. El agradecimiento, el rechazo y la retroalimentación posteriores ya se tratan en [B01-C11](../B01/B01-C11.md). Redactas tu guion de cierre y, como postulante, preguntas que de verdad te ayuden a decidir.
 
+### [B08-C12 · Salas, mesas y asientos: dónde ubicarse en una entrevista](B08-C12.md)
+
+"Siéntese donde quiera" no esconde una respuesta correcta. La clase compara frente a frente, en esquina, lado a lado y mesa redonda por lo que permiten ver, oír, apoyar y alcanzar, y por cómo se sale. Practicas frases breves para pedir otro lugar sin explicar de más y, si conduces, dejas una disposición base con alternativas. Sitúa a Hall como antecedente, contrasta con la comparación de 42 países de Sorokowska y colegas (2017) y rechaza cualquier lectura de carácter a partir de la silla. Entregas una ficha de sala.
+
+### [B08-C13 · Antes y al llegar: traslado, recepción y sala de espera](B08-C13.md)
+
+Completa lo que C07 no desarrolla: qué dejar listo el día anterior, cómo escribir planes "si ocurre esto, hago aquello" con un punto de decisión, qué decir en recepción o ante un guardia y cómo cuidar tus datos y los ajenos en la espera. Trata la ansiedad sin convertirla en defecto y obliga a la organización a decidir de antemano que un comentario de pasillo no puntúa. El producto es una hoja de llegada.
+
+### [B08-C14 · Presentación personal, vestimenta e higiene sin prejuicios](B08-C14.md)
+
+Cuatro categorías ordenan los consejos: seguridad, uniforme o norma, convención y preferencia ajena. La clase repasa estudios sobre sesgos de atractivo, peso y peinado, con sus límites, considera creencias, género, discapacidad y costo, y remite al Código del Trabajo y a la Ley 20.609 para lo legal. Quien selecciona aprende a redactar indicaciones verificables y a sacar la apariencia de la pauta. Entregas una matriz por contexto.
+
+### [B08-C15 · Entrevistas en cafeterías, ferias y lugares no convencionales](B08-C15.md)
+
+Antes de aceptar un café conviene saber si puntúa, cuánto dura y quién estará. La clase mira ruido, privacidad, control y salida en cafetería, stand, vestíbulo y conversación caminando, enseña a retomar tras una interrupción y a poner límites, y advierte sobre traslados y habitaciones privadas. A la organización le propone un núcleo fijo o declarar que la charla no decide. Sales con una ficha de encuentro.
+
+### [B08-C16 · Después del encuentro: despedida, seguimiento y registro propio](B08-C16.md)
+
+Entre el último minuto de C11 y los mensajes de [B01-C11](../B01/B01-C11.md) quedan la salida del recinto, los compromisos y la memoria. Construyes un calendario con una rama por cada promesa, un registro que separa hechos, condiciones e interpretaciones y una revisión de cinco líneas que termina en una práctica. Quien conduce recoge la sala, asigna responsables y cumple o avisa.
+
 ## Cómo estudiarlo
 
-- Empieza por C01 aunque solo vayas a postular: criterios, anclas y sondeos se usan en las diez clases restantes. Si ya dominas B01-C09 y B01-C10, ve directo a la guía completa y la calibración.
-- Con una entrevista cercana, lee primero su formato (C02, C04, C05 o C06) y luego C08, C09 y C11. Si habrá un caso, suma C10 después de C05 y C09.
-- Usa un mismo cargo ficticio en todo el bloque. Así el entregable integrador sale solo: guía con criterios y anclas, ramas de sondeo, versión conductual y situacional de un criterio, un caso breve cuando el cargo lo justifique, plan de panel o visita y guion de cierre.
+- Empieza por C01 aunque solo vayas a postular: criterios, anclas y sondeos reaparecen en las demás clases del bloque. Si ya dominas B01-C09 y B01-C10, ve directo a la guía completa y la calibración.
+- Con una entrevista cercana, lee primero su formato (C02, C04, C05 o C06) y luego C08, C09 y C11. Si habrá un caso, suma C10 después de C05 y C09. Si es presencial, agrega C07, C12, C13 y C14 antes de ir y C16 al volver; si te citan a un café o feria, C15.
+- Usa un mismo cargo ficticio en todo el bloque. Así el entregable integrador sale solo: guía con criterios y anclas, ramas de sondeo, versión conductual y situacional de un criterio, un caso breve cuando el cargo lo justifique, plan de panel o visita, ficha de sala, hoja de llegada, guion de cierre y calendario de seguimiento.
 - Practica en parejas los ejercicios de escucha y repregunta; leerlos no basta. No grabes sin consentimiento.
 
 ## Límites
@@ -132,9 +165,10 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 - No enseña a estructurar tus respuestas (B09) ni cubre en detalle pruebas, muestras de trabajo o simulaciones, que pueden informar cosas que ningún relato entrega.
 - Las cifras de validez y fiabilidad son promedios de estudios con cargos y diseños distintos; no predicen lo que ocurrirá en un equipo particular. Sackett y colegas (2022), citados en el bloque, son parte de una discusión que sigue abierta sobre cuánto predicen los métodos de selección.
 - Varias herramientas (clasificación de vacíos, plano de seis puntos, fichas y tiempos) son propuestas del curso que no están validadas por los estudios citados.
+- Las orientaciones sobre asiento, llegada, apariencia y lugares informales dependen de costumbres que varían; la investigación citada sobre ellas proviene en buena parte de experimentos o de contextos distintos de la selección actual.
 - Los concursos públicos y sectores regulados tienen reglas propias, y nada aquí es asesoría legal: confirma las normas en su texto oficial vigente.
 
-<!-- fuentes: campion1997, huffcutt1994, huffcutt2013, levashina2013, dana2013, taylorsmall2002, huffcutt2004, latham1980, sackett2022, weger2014, b05e_bcg_case, b05e_bain_case -->
+<!-- fuentes: campion1997, huffcutt1994, huffcutt2013, levashina2013, dana2013, taylorsmall2002, huffcutt2004, latham1980, sackett2022, weger2014, b05e_bcg_case, b05e_bain_case, pw1_sorokowska2017, pw1_hosoda2003, pw1_gilliland1993, ley20422 -->
 
 <!-- guía: fin -->
 
@@ -153,6 +187,11 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 | [B08-C09](B08-C09.md) | Repreguntas: cómo formularlas |
 | [B08-C10](B08-C10.md) | Entrevista de caso |
 | [B08-C11](B08-C11.md) | Cierre |
+| [B08-C12](B08-C12.md) | Salas, mesas y asientos: dónde ubicarse en una entrevista |
+| [B08-C13](B08-C13.md) | Antes y al llegar: traslado, recepción y sala de espera |
+| [B08-C14](B08-C14.md) | Presentación personal, vestimenta e higiene sin prejuicios |
+| [B08-C15](B08-C15.md) | Entrevistas en cafeterías, ferias y lugares no convencionales |
+| [B08-C16](B08-C16.md) | Después del encuentro: despedida, seguimiento y registro propio |
 
 ## Fuentes del bloque
 
@@ -168,6 +207,10 @@ Los últimos minutos se improvisan, y ahí aparecen el "eres lejos lo mejor que 
 - Weger, H., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. International Journal of Listening, 28(1), 13–31. <https://doi.org/10.1080/10904018.2013.813234>
 - Boston Consulting Group. Case interview preparation (página oficial de carreras). Consultada el 09-12-2026. <https://careers.bcg.com/global/en/case-interview-preparation>
 - Bain & Company. Interviewing (página oficial de carreras). Consultada el 09-12-2026. <https://www.bain.com/careers/hiring-process/interviewing/>
+- Sorokowska, A., Sorokowski, P., Hilpert, P., et al. (2017). Preferred interpersonal distances: A global comparison. Journal of Cross-Cultural Psychology, 48(4), 577–592. <https://doi.org/10.1177/0022022117698039>
+- Hosoda, M., Stone-Romero, E. F., & Coats, G. (2003). The effects of physical attractiveness on job-related outcomes: A meta-analysis of experimental studies. Personnel Psychology, 56(2), 431–462. <https://doi.org/10.1111/j.1744-6570.2003.tb00157.x>
+- Gilliland, S. W. (1993). The perceived fairness of selection systems: An organizational justice perspective. Academy of Management Review, 18(4), 694–734. <https://doi.org/10.2307/258595>
+- Chile. Ley 20.422, igualdad de oportunidades e inclusión social de personas con discapacidad. BCN LeyChile. <https://www.bcn.cl/leychile/navegar?idLey=20422>
 
 Cada clase tiene además su propia sección de fuentes.
 

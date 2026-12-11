@@ -1,0 +1,715 @@
+[
+  {
+    "id": "virtual-01",
+    "titulo": "El micrófono falla en tu primera entrevista",
+    "categoria": "virtual",
+    "nivel": "inicial",
+    "perfil": "primer empleo",
+    "sector": "privado",
+    "contexto": "Postulas a un cargo de asistente administrativo en una distribuidora ficticia. Es una videollamada de 30 minutos con una persona de selección y la jefatura del área; te conectas desde tu dormitorio con el computador familiar.",
+    "objetivo": "Resolver una falla de audio sin perder la calma y acordar cómo seguir la conversación.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 3
+    },
+    "participantes": [
+      {
+        "rol": "evaluador",
+        "asientos": [
+          1
+        ],
+        "nota": "selección"
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          3
+        ]
+      }
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 3,
+        "motivo": "Si compartes la vivienda, usa el lugar con mejor señal aunque el fondo sea menos ordenado, y avisa que puede oírse ruido."
+      }
+    ],
+    "situacion": "A los cinco minutos te avisan que tu voz llega entrecortada y luego deja de oírse. Tú sí las escuchas. Tienes el teléfono a mano y la citación incluye un número para entrar a la reunión por llamada.",
+    "decisiones": [
+      {
+        "texto": "Escribir en el chat que falló tu audio y proponer entrar por teléfono manteniendo la cámara en el computador.",
+        "valoracion": "recomendable",
+        "explicacion": "Informa de inmediato, ofrece una salida concreta y no deja a las otras personas adivinando. Si el sonido se acopla, basta silenciar los altavoces del computador."
+      },
+      {
+        "texto": "Salir y volver a entrar, avisando antes por chat que lo harás.",
+        "valoracion": "aceptable",
+        "explicacion": "Suele resolver fallas de la aplicación y toma poco tiempo. Sin el aviso previo parecería que la llamada se cortó, y si falla otra vez habrás consumido más minutos."
+      },
+      {
+        "texto": "Seguir respondiendo más fuerte y esperar que el sonido se arregle solo.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Te agotas, las respuestas se pierden y quienes evalúan pueden dar por entendidas cosas que no oyeron. Subir la voz no repara una conexión inestable."
+      },
+      {
+        "texto": "Pedir reagendar si ninguna alternativa funciona en un par de minutos.",
+        "valoracion": "aceptable",
+        "explicacion": "Reprogramar es razonable cuando no hay forma de oírte bien; conviene proponer horarios. Es preferible a una entrevista incompleta, aunque depende de la disponibilidad del equipo."
+      }
+    ],
+    "expresiones": [
+      "Les escribo porque mi micrófono dejó de funcionar; me conecto por teléfono en un minuto.",
+      "¿Me confirman si ahora se escucha bien antes de retomar la respuesta?",
+      "Si la señal sigue mal, ¿podemos reprogramar? Tengo libre mañana por la mañana."
+    ],
+    "recomendable": [
+      "Probar el audio con otra persona antes y tener el teléfono cargado.",
+      "Retomar la respuesta desde la última idea que se alcanzó a oír."
+    ],
+    "desaconsejable": [
+      "Cerrar la llamada sin explicar nada.",
+      "Disculparte durante varios minutos en vez de retomar el contenido."
+    ],
+    "variaciones": "En algunas organizaciones la citación trae un contacto de soporte o un enlace alternativo; en procesos con bases formales, la reprogramación puede requerir dejar constancia por el canal oficial.",
+    "accesibilidad": "Quien tenga dificultades de audición o habla puede acordar de antemano subtítulos, chat escrito o una pausa extra; la falla técnica no debe leerse como falta de preparación.",
+    "reflexion": [
+      "¿Qué alternativa de conexión tendrías si hoy se corta tu internet?",
+      "¿Qué parte de la preparación depende de ti y cuál no controlas?"
+    ],
+    "rubrica": [
+      "preparacion",
+      "claridad",
+      "contexto",
+      "aclaraciones"
+    ],
+    "fuentes": [
+      "b12n_gonzales2016",
+      "chapman2003"
+    ],
+    "clases": [
+      "B12-C01",
+      "B12-C02",
+      "B12-C09"
+    ]
+  },
+  {
+    "id": "virtual-02",
+    "titulo": "Siete cámaras y dos voces que se pisan",
+    "categoria": "virtual",
+    "nivel": "intermedio",
+    "perfil": "administración",
+    "sector": "mixto",
+    "contexto": "Reunión semanal de coordinación de una corporación ficticia de apoyo comunitario: siete personas de tres oficinas revisan las entregas de un programa de talleres. Asumes la moderación por primera vez.",
+    "objetivo": "Ordenar turnos en una videollamada sin dejar fuera a quienes hablan menos.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 7
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          6
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          7
+        ],
+        "nota": "conexión móvil"
+      }
+    ],
+    "situacion": "Dos colegas empiezan a hablar al mismo tiempo, se interrumpen, callan y vuelven a pisarse. La persona conectada desde el teléfono intentó intervenir tres veces y terminó apagando el micrófono.",
+    "decisiones": [
+      {
+        "texto": "Detener el cruce, anunciar el orden de las dos voces y reservar el turno siguiente a quien está en el teléfono.",
+        "valoracion": "recomendable",
+        "explicacion": "El retardo de la videollamada hace difícil autorregularse; nombrar el orden quita presión y protege a quien tiene la conexión más débil. Funciona mejor si se dice sin culpar a nadie."
+      },
+      {
+        "texto": "Proponer que desde ahora se pida la palabra con la mano virtual o escribiendo en el chat.",
+        "valoracion": "aceptable",
+        "explicacion": "Es una regla clara y deja rastro del orden. Requiere que alguien mire la lista y puede dejar fuera a quien no encuentra el botón desde el teléfono."
+      },
+      {
+        "texto": "Hacer una ronda breve en que cada persona diga su avance y su bloqueo.",
+        "valoracion": "aceptable",
+        "explicacion": "Asegura que todos intervengan y es previsible. Consume tiempo y puede sentirse rígida si solo dos personas tienen temas que resolver."
+      },
+      {
+        "texto": "Esperar a que se ordenen solos y seguir con la agenda.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Quienes tienen mejor conexión o hablan más rápido terminan decidiendo, y el bloqueo de la persona en el teléfono queda sin conocerse."
+      }
+    ],
+    "expresiones": [
+      "Primero Rocío, después Damián, y luego quiero escuchar a quien está en el teléfono.",
+      "Si quieres sumar algo y no encuentras cómo, escribe una sola palabra en el chat.",
+      "Cerremos este punto: ¿quién hace qué y para cuándo?"
+    ],
+    "recomendable": [
+      "Acordar la forma de pedir turno al comenzar, no a mitad de un cruce.",
+      "Resumir el acuerdo en voz alta y dejarlo escrito en el chat."
+    ],
+    "desaconsejable": [
+      "Silenciar a distancia a alguien sin avisar.",
+      "Reprender a quien interrumpió delante del grupo."
+    ],
+    "variaciones": "En equipos muy jerárquicos puede que nadie hable antes que la jefatura; conviene que esta pida expresamente opiniones o hable al final.",
+    "accesibilidad": "Decir el nombre antes de intervenir ayuda a quien usa intérprete, lector de pantalla o subtítulos; no exijas cámara encendida a quien tiene poca señal o razones para apagarla.",
+    "reflexion": [
+      "¿Quién suele quedar fuera en tus reuniones y por qué medio podría entrar?",
+      "¿Qué regla de turnos aguantaría una conexión inestable?"
+    ],
+    "rubrica": [
+      "turnos",
+      "inclusion",
+      "escucha",
+      "claridad"
+    ],
+    "fuentes": [
+      "boland2022",
+      "bailenson2021",
+      "esc4_karl2022"
+    ],
+    "clases": [
+      "B12-C15",
+      "B27-C12",
+      "B11-C17"
+    ]
+  },
+  {
+    "id": "virtual-03",
+    "titulo": "La entrevista grabada sin nadie al otro lado",
+    "categoria": "virtual",
+    "nivel": "inicial",
+    "perfil": "comercio",
+    "sector": "privado",
+    "contexto": "Una cadena ficticia de ferreterías te envía un enlace de video asíncrono para un puesto de ventas: tres preguntas, treinta segundos para pensar y noventa para responder. No hay entrevistador conectado.",
+    "objetivo": "Preparar y responder una grabación entendiendo las reglas antes de iniciar.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 1
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ],
+        "nota": "grabación sin interlocutor"
+      }
+    ],
+    "situacion": "Antes de empezar notas que las instrucciones no dicen si puedes repetir una respuesta ni quién verá los videos. El enlace vence mañana y ahora tienes una hora de silencio en tu casa.",
+    "decisiones": [
+      {
+        "texto": "Escribir al contacto del proceso para preguntar por reintentos y uso de las grabaciones, y grabar dentro del plazo.",
+        "valoracion": "recomendable",
+        "explicacion": "Conocer las reglas evita perder un único intento y te informa sobre tus datos. Si la respuesta no llega, no dejes vencer el enlace."
+      },
+      {
+        "texto": "Usar la pregunta de práctica, si existe, y grabar ahora que tienes silencio.",
+        "valoracion": "aceptable",
+        "explicacion": "Aprovechas buenas condiciones y ensayas el formato. Quedan dudas sobre el uso del video, que igual puedes consultar después por escrito."
+      },
+      {
+        "texto": "Leer palabra por palabra un guion pegado detrás de la cámara.",
+        "valoracion": "desaconsejable",
+        "explicacion": "La lectura suele sonar plana y se desarma si la pregunta cambia un detalle. Tres palabras clave por ejemplo cumplen mejor la función."
+      },
+      {
+        "texto": "Pedir a un familiar que te sople respuestas fuera de cuadro.",
+        "valoracion": "desaconsejable",
+        "explicacion": "La grabación deja de representar lo que tú puedes hacer, y las instrucciones pueden prohibirlo. El problema reaparece en la etapa siguiente o en el puesto."
+      }
+    ],
+    "expresiones": [
+      "Antes de grabar, ¿podrían indicarme si hay reintentos y por cuánto tiempo se guardan los videos?",
+      "Les doy un ejemplo de un turno de fin de semana en que tuve que ordenar una fila.",
+      "En resumen, atendería primero lo urgente y avisaría al resto cuánto tardaré."
+    ],
+    "recomendable": [
+      "Ensayar noventa segundos con reloj y escuchar tu propia grabación una vez.",
+      "Revisar encuadre, luz de frente y notificaciones antes de abrir el enlace."
+    ],
+    "desaconsejable": [
+      "Aceptar las condiciones sin leer qué se hará con las imágenes.",
+      "Abrir el enlace desde un teléfono sin batería ni espacio."
+    ],
+    "variaciones": "Algunas plataformas permiten pausar entre preguntas y otras encadenan todo; en el sector público las bases dirán si este formato se usa y con qué reglas.",
+    "accesibilidad": "Puedes pedir más tiempo de preparación, respuesta escrita u otro formato equivalente si el video asíncrono te pone una barrera; hazlo antes de iniciar y por escrito.",
+    "reflexion": [
+      "¿Qué necesitas saber antes de entregar una grabación tuya?",
+      "¿Cómo cambia tu respuesta cuando nadie asiente ni repregunta?"
+    ],
+    "rubrica": [
+      "preparacion",
+      "claridad",
+      "integridad",
+      "contexto"
+    ],
+    "fuentes": [
+      "lukacik2022",
+      "basch2021",
+      "roulin2023",
+      "ley19628"
+    ],
+    "clases": [
+      "B12-C06",
+      "B12-C10"
+    ]
+  },
+  {
+    "id": "virtual-04",
+    "titulo": "Pantalla compartida con un aviso privado",
+    "categoria": "virtual",
+    "nivel": "avanzado",
+    "perfil": "arquitectura de software",
+    "sector": "privado",
+    "contexto": "Segunda etapa para un cargo de arquitectura en una empresa ficticia de logística. Debes mostrar el diagrama de una solución de ejemplo mientras tres personas preguntan por disponibilidad y costos.",
+    "objetivo": "Compartir solo lo necesario y manejar con serenidad una exposición accidental de información.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 4
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          3
+        ],
+        "nota": "infraestructura"
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          4
+        ],
+        "nota": "producto"
+      }
+    ],
+    "situacion": "Al compartir la pantalla completa aparece una notificación con el nombre de un cliente de tu empleo actual y parte de un mensaje. Las tres personas alcanzaron a verla.",
+    "decisiones": [
+      {
+        "texto": "Detener la presentación, activar no molestar, compartir solo la ventana del diagrama y reconocerlo en una frase.",
+        "valoracion": "recomendable",
+        "explicacion": "Corta la exposición, muestra criterio con información ajena y permite seguir. No repitas el contenido al disculparte. Después valora si corresponde avisar en tu empleo."
+      },
+      {
+        "texto": "Pedir un minuto, cerrar las aplicaciones y retomar sin comentar lo ocurrido.",
+        "valoracion": "aceptable",
+        "explicacion": "Protege la información desde ese momento y evita atraer atención sobre ella. Algunas personas preferirán que lo reconozcas, porque saben que ya lo vieron."
+      },
+      {
+        "texto": "Explicar quién es el cliente para aclarar que el mensaje no era delicado.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Amplía justo lo que debías resguardar y da a entender que comentarías asuntos internos de esta empresa si trabajaras en ella."
+      },
+      {
+        "texto": "Seguir como si nada, confiando en que nadie leyó.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Pueden entrar más avisos, y dejarlo pasar parece descuido con datos de terceros. Resolverlo toma menos que seguir distraído pensando en ello."
+      }
+    ],
+    "expresiones": [
+      "Disculpen, voy a dejar de compartir un momento para cerrar las notificaciones.",
+      "Ahora comparto solo la ventana del diagrama; ¿la ven completa y legible?",
+      "El ejemplo que muestro es ficticio; no usaré datos de ningún empleo."
+    ],
+    "recomendable": [
+      "Preparar una ventana limpia y probar qué ve la otra parte.",
+      "Anunciar cuándo empiezas y terminas de compartir."
+    ],
+    "desaconsejable": [
+      "Mostrar documentos reales del empleo actual como portafolio.",
+      "Compartir el escritorio completo con pestañas personales."
+    ],
+    "variaciones": "Algunas empresas no permiten que la candidatura comparta archivos propios y ofrecen una pizarra en línea; pregunta antes qué herramienta usarán.",
+    "accesibilidad": "Describe en voz alta el diagrama y usa letra grande: alguien puede verlo desde un teléfono, con ampliador o con baja visión.",
+    "reflexion": [
+      "¿Qué información de tu pantalla pertenece a otras personas?",
+      "¿Cuánto reconocimiento necesita un error antes de volver al trabajo?"
+    ],
+    "rubrica": [
+      "integridad",
+      "preparacion",
+      "claridad",
+      "contexto"
+    ],
+    "fuentes": [
+      "ley19628",
+      "w3c_presentaciones"
+    ],
+    "clases": [
+      "B12-C08",
+      "B11-C21",
+      "B15-C22"
+    ]
+  },
+  {
+    "id": "virtual-05",
+    "titulo": "Comisión en línea: te preguntan quién escucha",
+    "categoria": "virtual",
+    "nivel": "profesional",
+    "perfil": "función pública",
+    "sector": "publico",
+    "contexto": "Entrevista de apreciación global en línea para un cargo en el Servicio Regional de Archivos, institución ficticia. Sus bases ficticias contemplan una comisión de tres integrantes y admiten la modalidad remota.",
+    "objetivo": "Responder con transparencia sobre las condiciones de la sesión y respetar lo que establecen las bases.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 4
+    },
+    "participantes": [
+      {
+        "rol": "presidencia",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "secretaria",
+        "asientos": [
+          3
+        ],
+        "nota": "actas"
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          4
+        ],
+        "nota": "eres tú"
+      }
+    ],
+    "situacion": "Una integrante oye una voz en tu casa y pregunta si hay alguien más escuchando. Es un familiar que entró a la pieza contigua y no sabía que la sesión había comenzado.",
+    "decisiones": [
+      {
+        "texto": "Negar que haya alguien para que no sospechen ayuda externa.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Si la voz se vuelve a oír, el problema deja de ser el ruido y pasa a ser la veracidad de lo que declaraste ante una comisión."
+      },
+      {
+        "texto": "Explicar que hay una persona en otra pieza, pedir un momento para cerrar la puerta y avisarle.",
+        "valoracion": "recomendable",
+        "explicacion": "Es veraz, se resuelve en segundos y despeja la duda. La comisión puede dejar constancia, que es parte normal de su función."
+      },
+      {
+        "texto": "Explicarlo y ofrecer mostrar el espacio o repetir la última respuesta si la comisión lo considera necesario.",
+        "valoracion": "recomendable",
+        "explicacion": "Deja la decisión en quienes conducen el proceso según sus bases, sin que impongas una verificación. Es útil si la interrupción coincidió con tu respuesta."
+      }
+    ],
+    "expresiones": [
+      "Hay un familiar en la pieza de al lado; con su permiso cierro la puerta y le aviso que estamos en sesión.",
+      "Si les parece necesario, puedo mostrar el lugar o repetir mi respuesta desde el inicio.",
+      "¿Quieren que continúe donde quedé o que retome la pregunta?"
+    ],
+    "recomendable": [
+      "Avisar antes en tu casa y cerrar la puerta.",
+      "Tener a mano las bases y el canal oficial para observaciones."
+    ],
+    "desaconsejable": [
+      "Improvisar una explicación falsa.",
+      "Contactar después por redes personales a un integrante para aclarar."
+    ],
+    "variaciones": "Cada convocatoria define quiénes integran la comisión, si se graba y qué se permite tener a la vista; no supongas las reglas de un concurso a partir de otro.",
+    "accesibilidad": "Si necesitas una persona de apoyo o intérprete presente, decláralo antes por el canal que indiquen las bases, para que su presencia conste y no genere dudas.",
+    "reflexion": [
+      "¿Qué condiciones de la sesión conviene confirmar el día anterior?",
+      "¿Cómo distinguirías un apoyo autorizado de una ayuda indebida?"
+    ],
+    "rubrica": [
+      "integridad",
+      "claridad",
+      "contexto",
+      "aclaraciones"
+    ],
+    "fuentes": [
+      "ley20422",
+      "b29n_santuzzi2014",
+      "chapman2003"
+    ],
+    "clases": [
+      "B12-C07",
+      "B12-C04",
+      "B18-C08"
+    ]
+  },
+  {
+    "id": "virtual-06",
+    "titulo": "Clase en línea: el chat repite la misma duda",
+    "categoria": "virtual",
+    "nivel": "intermedio",
+    "perfil": "relatoría",
+    "sector": "mixto",
+    "contexto": "Haces una demostración de clase de quince minutos para un cargo de relatoría en una entidad capacitadora ficticia. Dos personas evalúan, seis hacen de participantes y una modera.",
+    "objetivo": "Atender dudas repetidas sin abandonar el objetivo de la clase demostrativa.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 10
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ],
+        "nota": "tú expones"
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          2,
+          3
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "rol": "moderador",
+        "asientos": [
+          10
+        ],
+        "nota": "cuida el tiempo"
+      }
+    ],
+    "situacion": "Al minuto seis aparecen en el chat tres mensajes preguntando dónde está el archivo del ejercicio. Ya lo dijiste al inicio y quedan nueve minutos.",
+    "decisiones": [
+      {
+        "texto": "Pegar el enlace en el chat, decir en voz alta dónde está y dar treinta segundos para abrirlo.",
+        "valoracion": "recomendable",
+        "explicacion": "Quien entró tarde puede no ver los mensajes anteriores. Cuesta medio minuto y evita que parte del grupo quede fuera del ejercicio."
+      },
+      {
+        "texto": "Pedir a la moderación que responda por chat mientras continúas explicando.",
+        "valoracion": "aceptable",
+        "explicacion": "Mantiene el ritmo si acordaste ese apoyo antes. En una demostración breve la comisión podría querer ver cómo lo manejas tú."
+      },
+      {
+        "texto": "Responder que ya se explicó al comienzo y seguir.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Desalienta nuevas preguntas y no resuelve el acceso al material. Que tres personas pregunten sugiere que la indicación no quedó visible."
+      },
+      {
+        "texto": "Cambiar el ejercicio individual por uno oral con un ejemplo común.",
+        "valoracion": "aceptable",
+        "explicacion": "Salva el objetivo cuando el archivo no abre. Se pierde la práctica individual, así que conviene decir que el material queda disponible después."
+      }
+    ],
+    "expresiones": [
+      "Veo la misma pregunta varias veces: el archivo está ahora en el chat, al final.",
+      "Les doy treinta segundos; quien no pueda abrirlo puede seguirlo en mi pantalla.",
+      "Anoto las otras consultas y las respondemos al cierre."
+    ],
+    "recomendable": [
+      "Preparar el enlace para pegarlo de nuevo.",
+      "Dejar un tramo explícito para las preguntas del chat."
+    ],
+    "desaconsejable": [
+      "Avergonzar a quien llegó tarde.",
+      "Leer cada mensaje apenas llega y perder la secuencia."
+    ],
+    "variaciones": "Hay instituciones que desactivan el chat o piden levantar la mano; confirma la herramienta y quién la administra antes de la demostración.",
+    "accesibilidad": "Lee en voz alta las preguntas del chat antes de responder y no entregues instrucciones solo por color o por posición en pantalla.",
+    "reflexion": [
+      "¿Qué indica una pregunta repetida sobre la forma en que diste la instrucción?",
+      "¿Qué delegarías en una persona de apoyo y qué no?"
+    ],
+    "rubrica": [
+      "claridad",
+      "turnos",
+      "inclusion",
+      "preparacion"
+    ],
+    "fuentes": [
+      "w3c_presentaciones",
+      "b10n_garner2013",
+      "arthur2003train"
+    ],
+    "clases": [
+      "B13-C17",
+      "B12-C15",
+      "B10-C10"
+    ]
+  },
+  {
+    "id": "virtual-07",
+    "titulo": "Dieciséis cámaras y una decisión pendiente",
+    "categoria": "virtual",
+    "nivel": "integrador",
+    "perfil": "jefatura",
+    "sector": "privado",
+    "contexto": "Como jefatura de operaciones de una empresa ficticia de alimentos convocaste una videollamada de dieciséis personas para decidir si cambia el horario de despacho. Participan bodega, ventas, transporte y atención a clientes.",
+    "objetivo": "Rediseñar sobre la marcha una videollamada grande para que termine en una decisión o en un camino claro.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4,
+      "disposicion": "virtual",
+      "asientos": 16
+    },
+    "participantes": [
+      {
+        "rol": "jefatura",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "moderador",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "secretaria",
+        "asientos": [
+          3
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          14,
+          15,
+          16
+        ],
+        "nota": "turno de noche"
+      }
+    ],
+    "situacion": "Quedan quince minutos. Han hablado cuatro personas, la mayoría mantiene cámara y micrófono apagados y no está claro si se vino a opinar o a decidir.",
+    "decisiones": [
+      {
+        "texto": "Decir quién decide, pedir a cada área un riesgo concreto por chat y comprometer la respuesta con fecha.",
+        "valoracion": "recomendable",
+        "explicacion": "Aclara el propósito, recoge información de quienes callan y no fuerza un acuerdo aparente. Exige cumplir la fecha anunciada."
+      },
+      {
+        "texto": "Dividir en salas pequeñas por área durante cinco minutos y pedir un riesgo y una propuesta.",
+        "valoracion": "recomendable",
+        "explicacion": "En grupos chicos es más fácil participar. Necesita que la herramienta lo permita, que alguien reporte y que quede tiempo para integrar."
+      },
+      {
+        "texto": "Preguntar si alguien se opone y aprobar el cambio ante el silencio.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El silencio en una llamada grande puede ser falta de turno, de señal o de confianza. Los problemas aparecerán al aplicar el horario."
+      },
+      {
+        "texto": "Cerrar a la hora y agendar una segunda reunión solo con una persona por área.",
+        "valoracion": "aceptable",
+        "explicacion": "Respeta el tiempo y reduce el tamaño. Alarga el plazo y quienes queden fuera necesitan saber cómo hacer llegar sus observaciones."
+      }
+    ],
+    "expresiones": [
+      "La decisión la tomo yo el viernes; hoy necesito conocer qué puede fallar.",
+      "Cada área escriba un riesgo y, si puede, una forma de reducirlo.",
+      "No voy a tomar el silencio como acuerdo; pueden responder por escrito hasta mañana."
+    ],
+    "recomendable": [
+      "Enviar antes el propósito, la propuesta y quién decide.",
+      "Terminar con responsables, plazo y forma de comunicar el resultado."
+    ],
+    "desaconsejable": [
+      "Extender la reunión sin preguntar a quienes tienen turno.",
+      "Pedir que todos enciendan la cámara como prueba de interés."
+    ],
+    "variaciones": "En organizaciones con sindicato, comité paritario o acuerdos formales, un cambio de horario puede tener instancias propias; revisa los canales antes de presentarlo como decidido.",
+    "accesibilidad": "Ofrece respuesta asíncrona, subtítulos y un resumen legible; a quien se conecta fuera de turno permítele aportar sin presencia en vivo.",
+    "reflexion": [
+      "¿Necesitaba esta decisión dieciséis personas en vivo?",
+      "¿Cómo comprobarás que el silencio no escondía un problema?"
+    ],
+    "rubrica": [
+      "turnos",
+      "inclusion",
+      "claridad",
+      "desacuerdos"
+    ],
+    "fuentes": [
+      "esc4_leach2009",
+      "esc4_mroz2018",
+      "esc4_karl2022"
+    ],
+    "clases": [
+      "B27-C13",
+      "B27-C12",
+      "B12-C15"
+    ]
+  }
+]

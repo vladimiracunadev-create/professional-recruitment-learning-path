@@ -1,0 +1,899 @@
+[
+  {
+    "id": "accesible-01",
+    "titulo": "Llegas en silla de ruedas y no hay espacio",
+    "categoria": "accesible",
+    "nivel": "inicial",
+    "perfil": "administración",
+    "sector": "privado",
+    "contexto": "Entrevista para un puesto administrativo en una clínica veterinaria ficticia. Usas silla de ruedas y la sala de reuniones tiene una mesa rectangular con sillas alrededor.",
+    "objetivo": "Pedir un cambio simple de la sala con naturalidad y dejar el resto de la entrevista igual.",
+    "espacio": {
+      "ancho": 5,
+      "largo": 4.5,
+      "disposicion": "rectangular",
+      "asientos": 4,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          2
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          3
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          4
+        ]
+      }
+    ],
+    "silla_de_ruedas": [
+      2
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 4,
+        "motivo": "Si el lugar 2 queda con poco margen para girar, el lugar 4, al otro lado de la mesa, puede servir si el paso hasta allí está despejado."
+      }
+    ],
+    "situacion": "Al entrar ves una silla en cada lugar y poco margen en el que te indican. La persona anfitriona empieza a explicar la dinámica sin advertirlo.",
+    "decisiones": [
+      {
+        "texto": "Pedir que retiren la silla del lugar que te acomoda y que dejen libre el de al lado.",
+        "valoracion": "recomendable",
+        "explicacion": "Es una solicitud concreta que se resuelve en segundos. Elegir tú el sitio evita que muevan cosas sin saber qué necesitas."
+      },
+      {
+        "texto": "Aceptar la ayuda que ofrezcan, indicando cómo hacerlo y sin que empujen tu silla.",
+        "valoracion": "aceptable",
+        "explicacion": "La colaboración puede ser útil si la diriges. La silla es parte de tu espacio personal y conviene decir qué sí y qué no."
+      },
+      {
+        "texto": "Quedarte atravesado junto a la puerta para no molestar.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Participarás con peor audición y sin apoyar tus documentos, y la salida queda obstruida. Pedir el cambio no resta méritos."
+      }
+    ],
+    "expresiones": [
+      "¿Podemos sacar esta silla? Así entro bien a la mesa.",
+      "Gracias, prefiero moverme yo; si quiere ayudar, abra un poco más la puerta.",
+      "Ahora sí, quedo bien; sigamos."
+    ],
+    "recomendable": [
+      "Avisar por escrito tus necesidades cuando confirmen la cita.",
+      "Ubicarte donde puedas mirar a ambas personas sin girar."
+    ],
+    "desaconsejable": [
+      "Dar explicaciones médicas que nadie necesita.",
+      "Que la anfitriona decida por ti dónde quedas."
+    ],
+    "variaciones": "Algunas organizaciones preguntan los ajustes al citar; si no lo hacen, escríbelo tú. El diagrama no verifica accesos, baños ni medidas del lugar.",
+    "accesibilidad": "El ancho de puerta, la altura de la mesa y el recorrido desde la calle se confirman en terreno; la persona usuaria es quien indica si le sirven.",
+    "reflexion": [
+      "¿Qué información del lugar pedirías antes de ir?",
+      "¿Cómo preguntarías como anfitrión sin suponer qué necesita la persona?"
+    ],
+    "rubrica": [
+      "espacio",
+      "claridad",
+      "inclusion",
+      "preparacion"
+    ],
+    "fuentes": [
+      "ley20422",
+      "oit_discapacidad2002",
+      "w3c_presentaciones"
+    ],
+    "clases": [
+      "B12-C17",
+      "B12-C10",
+      "B08-C12"
+    ]
+  },
+  {
+    "id": "accesible-02",
+    "titulo": "Que te hablen a ti y no a la intérprete",
+    "categoria": "accesible",
+    "nivel": "intermedio",
+    "perfil": "profesional TI",
+    "sector": "privado",
+    "contexto": "Postulas a soporte informático en una empresa ficticia. Eres una persona sorda, usuaria de lengua de señas chilena, y la empresa contrató una intérprete. Participan una jefatura y una persona de selección.",
+    "objetivo": "Acordar con la sala cómo conversar para que la entrevista sea contigo y no con la intérprete.",
+    "espacio": {
+      "ancho": 5,
+      "largo": 4.5,
+      "disposicion": "redonda",
+      "asientos": 4,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "ventanas": [
+        "derecha"
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          3
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          4
+        ],
+        "nota": "selección"
+      },
+      {
+        "rol": "interprete",
+        "asientos": [
+          2
+        ]
+      }
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 4,
+        "motivo": "Si desde el lugar 2 el ángulo dificulta ver las señas, la intérprete puede cambiar con quien ocupa el lugar 4, cerrando antes la cortina."
+      }
+    ],
+    "situacion": "La jefatura gira hacia la intérprete y le dice: pregúntele si sabe instalar impresoras. Además, ambas personas evaluadoras hablan seguido y casi sin pausa.",
+    "decisiones": [
+      {
+        "texto": "Señar que te hablen directamente y de a una persona, y responder la pregunta.",
+        "valoracion": "recomendable",
+        "explicacion": "Corrige la dinámica desde el comienzo y muestra cómo trabajar contigo. La intérprete lo interpreta como todo lo que dices."
+      },
+      {
+        "texto": "Responder ahora y plantear el acuerdo en la primera pausa.",
+        "valoracion": "aceptable",
+        "explicacion": "No corta el inicio y permite contestar. El hábito puede afianzarse si la pausa tarda en llegar."
+      },
+      {
+        "texto": "Haber pedido antes unos minutos para presentar a la intérprete y explicar turnos y mirada.",
+        "valoracion": "recomendable",
+        "explicacion": "Previene el problema y le permite pedir contexto técnico. Depende de que la empresa conceda ese espacio y de que lo solicites con tiempo."
+      },
+      {
+        "texto": "Dejar que la intérprete explique tu experiencia con sus palabras.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Su función es interpretar, no responder por ti ni completar tu trayectoria. Quedaría evaluado un relato que no es tuyo."
+      }
+    ],
+    "expresiones": [
+      "Pueden hablarme a mí; la intérprete traduce todo lo que se diga.",
+      "De a una persona, por favor, y esperen un momento antes de la siguiente pregunta.",
+      "Sí, he instalado impresoras en red; les cuento un caso."
+    ],
+    "recomendable": [
+      "Enviar antes siglas y nombres técnicos a quien interpreta.",
+      "Ubicar a la intérprete donde la veas junto a quien habla, sin contraluz."
+    ],
+    "desaconsejable": [
+      "Pedir a un familiar que interprete en la evaluación.",
+      "Descontar del tiempo los segundos de interpretación."
+    ],
+    "variaciones": "Las lenguas de señas varían entre países; para sesiones largas puede requerirse un equipo de dos intérpretes. Confirma lengua y disponibilidad con anticipación.",
+    "accesibilidad": "La intérprete se ubica junto a quienes preguntan, donde la veas sin quedar tú de frente a la luz de la ventana ni ella a contraluz; tú dices si el lugar te sirve.",
+    "reflexion": [
+      "¿Qué cambia en una sala cuando hay un desfase de interpretación?",
+      "¿Cómo distinguir una dificultad de comunicación de una falta de conocimiento?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "turnos",
+      "claridad",
+      "espacio"
+    ],
+    "fuentes": [
+      "b12n_ada_comunicacion",
+      "b12n_ndc_interpretacion",
+      "b12n_cokely1986",
+      "b13n_ley20422"
+    ],
+    "clases": [
+      "B12-C11",
+      "B12-C17"
+    ]
+  },
+  {
+    "id": "accesible-03",
+    "titulo": "Postulante con baja visión y prueba en papel",
+    "categoria": "accesible",
+    "nivel": "intermedio",
+    "perfil": "administración",
+    "sector": "publico",
+    "contexto": "Concurso para un cargo administrativo en un instituto público ficticio. Declaraste baja visión al postular y pediste el material en formato digital. La evaluación es individual, frente a un escritorio.",
+    "objetivo": "Solicitar el ajuste comprometido sin renunciar a rendir en condiciones equivalentes.",
+    "espacio": {
+      "ancho": 4,
+      "largo": 4,
+      "disposicion": "escritorio",
+      "asientos": 2,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "ventanas": [
+        "derecha"
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "evaluador",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          2
+        ],
+        "nota": "eres tú"
+      }
+    ],
+    "situacion": "La persona evaluadora te entrega una hoja impresa en letra pequeña y dice que no le avisaron del ajuste. Quedan otras personas citadas después de ti.",
+    "decisiones": [
+      {
+        "texto": "Explicar el ajuste pedido, mostrar la constancia y solicitar el archivo antes de empezar el cronómetro.",
+        "valoracion": "recomendable",
+        "explicacion": "Pide exactamente lo acordado y protege tu tiempo. Un archivo se puede ampliar o leer con tu herramienta si el equipo lo permite."
+      },
+      {
+        "texto": "Aceptar una impresión ampliada con tiempo adicional, si te permite leer bien.",
+        "valoracion": "aceptable",
+        "explicacion": "Es una solución rápida y equivalente para muchas personas. Solo tú puedes decir si ese tamaño te sirve de verdad."
+      },
+      {
+        "texto": "Intentar con la hoja pequeña para no atrasar a los demás.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El resultado mediría tu esfuerzo por leer y no lo que el cargo requiere. Después es difícil reclamar sobre una prueba que aceptaste rendir."
+      },
+      {
+        "texto": "Pedir reprogramar y dejarlo registrado por el canal oficial.",
+        "valoracion": "aceptable",
+        "explicacion": "Corresponde si no hay forma de implementar el ajuste ese día. Implica esperar y conviene obtener confirmación escrita."
+      }
+    ],
+    "expresiones": [
+      "En mi postulación pedí formato digital; aquí tengo la confirmación.",
+      "Antes de comenzar a contar el tiempo, ¿pueden enviarme el archivo?",
+      "Si no es posible hoy, solicito dejar constancia y fijar otra fecha."
+    ],
+    "recomendable": [
+      "Llevar la constancia y tu ayuda técnica probada.",
+      "Probar que el archivo abre antes de iniciar."
+    ],
+    "desaconsejable": [
+      "Prometer que no habrá problema sin saber si podrás leer.",
+      "Reclamar en redes antes de usar el canal del concurso."
+    ],
+    "variaciones": "Los procedimientos para pedir y registrar ajustes se fijan en las bases de cada concurso; revisa plazos y medio de solicitud.",
+    "accesibilidad": "La ventana puede producir reflejos; pide girar la silla o cerrar la cortina, y que las instrucciones también se digan en voz alta.",
+    "reflexion": [
+      "¿Cómo comprobarías que un ajuste es equivalente y no solo cómodo para quien organiza?",
+      "¿Qué dejarías por escrito antes de la fecha?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "preparacion",
+      "claridad",
+      "integridad"
+    ],
+    "fuentes": [
+      "b13n_ley20422",
+      "b18n_ds65",
+      "wcag22"
+    ],
+    "clases": [
+      "B18-C11",
+      "B12-C10",
+      "B29-C09"
+    ]
+  },
+  {
+    "id": "accesible-04",
+    "titulo": "Pides pausas y preguntas de a una",
+    "categoria": "accesible",
+    "nivel": "avanzado",
+    "perfil": "gestión de datos",
+    "sector": "privado",
+    "contexto": "Segunda entrevista para un cargo de análisis en una empresa ficticia de energía. Al confirmar pediste preguntas de a una y por escrito, como ajuste para procesar la información.",
+    "objetivo": "Recordar un ajuste acordado cuando la conversación lo deja de aplicar.",
+    "espacio": {
+      "ancho": 5,
+      "largo": 4,
+      "disposicion": "contiguas",
+      "asientos": 2,
+      "puerta": {
+        "lado": "izquierda",
+        "pos": 0.1
+      }
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          2
+        ]
+      }
+    ],
+    "situacion": "La jefatura empieza bien, pero luego encadena tres preguntas en una sola intervención y deja de escribirlas. Recuerdas solo la última.",
+    "decisiones": [
+      {
+        "texto": "Recordar el acuerdo y pedir que escriban la primera pregunta.",
+        "valoracion": "recomendable",
+        "explicacion": "Restituye el ajuste sin exigir explicaciones y te permite responder lo que de verdad se pregunta."
+      },
+      {
+        "texto": "Anotar lo que recuerdas, confirmar la lista y responder una por una.",
+        "valoracion": "aceptable",
+        "explicacion": "Funciona si puedes retenerlas y escribir a la vez. Te deja la carga que el ajuste buscaba evitar."
+      },
+      {
+        "texto": "Responder solo la última y esperar que no lo noten.",
+        "valoracion": "desaconsejable",
+        "explicacion": "La jefatura puede concluir que evitas las otras dos, y la evaluación pierde información sobre ti."
+      },
+      {
+        "texto": "Pedir una pausa breve para releer tus notas antes de seguir.",
+        "valoracion": "aceptable",
+        "explicacion": "Ayuda a ordenar y es razonable. No sustituye volver a las preguntas de a una si el patrón continúa."
+      }
+    ],
+    "expresiones": [
+      "¿Podemos volver a una pregunta por vez, como acordamos? La primera, por escrito, me ayuda.",
+      "Tengo anotadas dos; ¿cuál era la tercera?",
+      "Dame unos segundos para ordenar la respuesta."
+    ],
+    "recomendable": [
+      "Pedir el ajuste describiendo la condición de trabajo, no tu diagnóstico.",
+      "Agradecer y seguir con la respuesta."
+    ],
+    "desaconsejable": [
+      "Disculparte repetidamente por pedirlo.",
+      "Fingir que entendiste."
+    ],
+    "variaciones": "No toda persona neurodivergente necesita lo mismo ni quiere identificarse así; el ajuste se define con quien lo pide.",
+    "accesibilidad": "Sentarse en lugares contiguos permite mirar una misma hoja; quien prefiera no tener contacto visual sostenido puede acordar otra ubicación.",
+    "reflexion": [
+      "¿Qué formato de pregunta te permite mostrar mejor lo que sabes?",
+      "Como entrevistador, ¿cómo recordarías el ajuste sin señalar a nadie?"
+    ],
+    "rubrica": [
+      "aclaraciones",
+      "inclusion",
+      "claridad",
+      "escucha"
+    ],
+    "fuentes": [
+      "maras2021",
+      "b29n_eeoc2002",
+      "ley20422"
+    ],
+    "clases": [
+      "B23-C05",
+      "B12-C10",
+      "B08-C09"
+    ]
+  },
+  {
+    "id": "accesible-05",
+    "titulo": "Reunión con subtítulos automáticos que fallan",
+    "categoria": "accesible",
+    "nivel": "profesional",
+    "perfil": "arquitectura de software",
+    "sector": "privado",
+    "contexto": "Trabajas en una empresa ficticia de seguros y tienes pérdida auditiva. En la revisión de arquitectura, cinco personas se sientan a una mesa ovalada y usas subtítulos automáticos en tu computador.",
+    "objetivo": "Mantener tu participación cuando el apoyo tecnológico no alcanza y proponer una mejora estable.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "ovalada",
+      "asientos": 5,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "izquierda"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          5
+        ],
+        "nota": "eres tú"
+      }
+    ],
+    "situacion": "Los subtítulos confunden nombres de servicios y se pierden cuando dos colegas hablan a la vez. Van a votar una opción y no entendiste el argumento principal.",
+    "decisiones": [
+      {
+        "texto": "Detener la votación, decir qué no quedó legible y pedir que repitan de a uno cerca del micrófono.",
+        "valoracion": "recomendable",
+        "explicacion": "Evita que decidas a ciegas. Es una necesidad concreta que la moderación puede atender en el momento."
+      },
+      {
+        "texto": "Pedir que cada postura se escriba en tres líneas antes de votar.",
+        "valoracion": "aceptable",
+        "explicacion": "Deja registro claro para todo el equipo. Toma algo más de tiempo y puede perder matices de la discusión."
+      },
+      {
+        "texto": "Votar lo que apoye la mayoría.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Tu criterio técnico no entra en la decisión y el equipo creerá que seguiste el argumento."
+      },
+      {
+        "texto": "Proponer después un acuerdo fijo: micrófono de mesa, turnos y apoyo de subtitulado cuando la reunión lo requiera.",
+        "valoracion": "recomendable",
+        "explicacion": "Resuelve la causa y no te obliga a pedir lo mismo cada semana. Complementa lo que hagas en la reunión, no lo reemplaza."
+      }
+    ],
+    "expresiones": [
+      "Antes de votar: no alcancé a entender el argumento sobre la cola; ¿lo repiten de a uno?",
+      "Los subtítulos fallan cuando se cruzan las voces; digamos el nombre antes de hablar.",
+      "Para las próximas, ¿probamos un micrófono de mesa?"
+    ],
+    "recomendable": [
+      "Compartir un glosario de nombres antes de la reunión.",
+      "Revisar el acuerdo tras dos o tres reuniones."
+    ],
+    "desaconsejable": [
+      "Confiar en el subtítulo automático como registro oficial.",
+      "Bromear sobre los errores atribuyéndolos a tu audición."
+    ],
+    "variaciones": "Los subtítulos en vivo hechos por una persona y los automáticos ofrecen calidades distintas; qué se requiere depende del contenido y de quien lo usa.",
+    "accesibilidad": "Ver las caras ayuda a algunas personas: la mesa ovalada facilita mirar a quien habla si nadie queda a contraluz ni se tapa la boca.",
+    "reflexion": [
+      "¿De quién es la responsabilidad de que la reunión sea entendible?",
+      "¿Qué harías si la decisión ya se hubiera tomado?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "turnos",
+      "aclaraciones",
+      "espacio"
+    ],
+    "fuentes": [
+      "esc4_wai_captions",
+      "w3c_raur",
+      "b12n_eeoc_audicion"
+    ],
+    "clases": [
+      "B12-C17",
+      "B15-C22",
+      "B12-C10"
+    ]
+  },
+  {
+    "id": "accesible-06",
+    "titulo": "Recibes y no sabes si ofrecer ayuda",
+    "categoria": "accesible",
+    "nivel": "inicial",
+    "perfil": "primer empleo",
+    "sector": "mixto",
+    "contexto": "Es tu primer mes en la recepción de una fundación ficticia. Llega una persona ciega, acompañada de su perro guía, a una entrevista. Debes llevarla hasta la sala y presentarle a quien la espera.",
+    "objetivo": "Ofrecer apoyo preguntando antes y entregar información útil sobre el espacio.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "separadas",
+      "asientos": 4,
+      "mesas": 1,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "anfitrion",
+        "de_pie": [
+          [
+            1.2,
+            3.8
+          ]
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          2
+        ]
+      },
+      {
+        "rol": "asistente",
+        "asientos": [
+          3
+        ],
+        "nota": "toma notas"
+      }
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 4,
+        "motivo": "El lugar libre del costado puede servir si deja más espacio para que el perro guía se acomode junto a ella."
+      }
+    ],
+    "situacion": "En el pasillo no sabes si tomarla del brazo, hablarle al perro o avisar de una silla que quedó atravesada junto a la puerta de la sala.",
+    "decisiones": [
+      {
+        "texto": "Saludar diciendo tu nombre, preguntar si quiere apoyo y cómo, y avisar del obstáculo con precisión.",
+        "valoracion": "recomendable",
+        "explicacion": "La persona decide el tipo de guía y recibe información que le sirve para moverse. El perro está trabajando y no se le distrae."
+      },
+      {
+        "texto": "Retirar la silla antes de que llegue y describir el recorrido mientras caminan.",
+        "valoracion": "aceptable",
+        "explicacion": "Elimina el riesgo y orienta. Aun así, pregunta qué ayuda prefiere en vez de asumir que la descripción basta."
+      },
+      {
+        "texto": "Tomarla del brazo y conducirla sin decir nada para no incomodarla.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El contacto sin permiso puede desorientar y resultar invasivo, además de interferir con el trabajo del perro."
+      },
+      {
+        "texto": "Ofrecer tu codo si pide guía y decirle dónde está la silla al llegar.",
+        "valoracion": "aceptable",
+        "explicacion": "Es una forma habitual de guiar cuando la persona la acepta. No todas la usan; sigue sus indicaciones."
+      }
+    ],
+    "expresiones": [
+      "Hola, trabajo en recepción y la acompaño. ¿Quiere que la guíe? ¿Cómo le acomoda?",
+      "A un paso, a su derecha, hay una silla; la voy a retirar.",
+      "En la mesa están, frente a usted, la jefatura y, a un costado, quien toma notas."
+    ],
+    "recomendable": [
+      "Presentar a cada persona presente por nombre y ubicación.",
+      "Avisar cuando te retiras de la sala."
+    ],
+    "desaconsejable": [
+      "Acariciar o llamar al perro guía.",
+      "Hablar con el acompañante o contigo en vez de hacerlo con ella."
+    ],
+    "variaciones": "Hay personas que usan bastón, perro, un acompañante o ningún apoyo; no supongas el procedimiento a partir de un caso anterior.",
+    "accesibilidad": "Los documentos que deba leer o firmar necesitan formato accesible acordado antes; mantener los pasos despejados es tarea de quien recibe.",
+    "reflexion": [
+      "¿Qué información visual das por obvia en tu lugar de trabajo?",
+      "¿Cómo preguntas por apoyo sin tratar a la persona como incapaz?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "claridad",
+      "espacio",
+      "contexto"
+    ],
+    "fuentes": [
+      "ley20422",
+      "oit_discapacidad2002",
+      "b12n_ada_comunicacion"
+    ],
+    "clases": [
+      "B12-C17",
+      "B11-C18",
+      "B08-C13"
+    ]
+  },
+  {
+    "id": "accesible-07",
+    "titulo": "Dinámica grupal que exige ponerse de pie",
+    "categoria": "accesible",
+    "nivel": "integrador",
+    "perfil": "comercio",
+    "sector": "privado",
+    "contexto": "Proceso masivo de una tienda ficticia. Diez postulantes forman un círculo y la consigna es construir en diez minutos una torre de papel de pie en el centro. Tienes una lesión que limita estar parado.",
+    "objetivo": "Pedir participación equivalente y hacer visible tu aporte sin cumplir el formato físico.",
+    "espacio": {
+      "ancho": 8,
+      "largo": 7,
+      "disposicion": "circulo",
+      "asientos": 11,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "postulante",
+        "asientos": [
+          7
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "rol": "observador",
+        "de_pie": [
+          [
+            7.3,
+            0.7
+          ]
+        ]
+      }
+    ],
+    "situacion": "Todos se levantan y se agrupan en el centro, de espaldas a ti. Si te quedas en la silla no ves la torre; si te paras diez minutos, te dolerá y quizá debas retirarte.",
+    "decisiones": [
+      {
+        "texto": "Avisar a quien modera que participarás sentado y pedir que el grupo trabaje sobre una mesa cercana.",
+        "valoracion": "recomendable",
+        "explicacion": "Cambia la forma sin cambiar lo que se observa, que es cómo coordinas y aportas. Todo el grupo conserva la misma tarea."
+      },
+      {
+        "texto": "Quedarte sentado y asumir el tiempo, los materiales o el registro de ideas.",
+        "valoracion": "aceptable",
+        "explicacion": "Permite aportar de inmediato. Puede reducir tus oportunidades de mostrar otras capacidades si el rol te deja al margen."
+      },
+      {
+        "texto": "Ponerte de pie y aguantar para no parecer distinto.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Arriesgas tu salud y tu desempeño reflejará el dolor. La actividad no necesita esa exigencia para evaluar colaboración."
+      },
+      {
+        "texto": "Pedir un ejercicio alternativo individual.",
+        "valoracion": "aceptable",
+        "explicacion": "Evita la barrera física, pero deja fuera la observación en grupo y puede no ser comparable. Conviene si el formato no admite cambios."
+      }
+    ],
+    "expresiones": [
+      "No puedo estar de pie mucho rato; ¿trabajamos sobre esta mesa?",
+      "Yo llevo el tiempo y propongo la base; muéstrenme cómo va.",
+      "¿Qué quieren observar con la actividad? Así propongo cómo participar."
+    ],
+    "recomendable": [
+      "Avisar el ajuste al inicio y no a mitad del ejercicio.",
+      "Intervenir con propuestas desde tu lugar."
+    ],
+    "desaconsejable": [
+      "Explicar tu historial médico al grupo.",
+      "Quien modera: puntuar como falta de iniciativa el no levantarse."
+    ],
+    "variaciones": "Muchas dinámicas se pueden rediseñar sentadas para todos; pedir al citar una descripción de las actividades permite preparar el ajuste antes.",
+    "accesibilidad": "El requisito de estar de pie solo se justifica si el cargo lo exige y aun entonces caben apoyos; no lo decide el juego de torres.",
+    "reflexion": [
+      "¿Qué mide de verdad esta actividad?",
+      "¿Cómo la diseñarías para que nadie tenga que pedir un cambio?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "contexto",
+      "turnos",
+      "espacio"
+    ],
+    "fuentes": [
+      "b29n_eeoc2002",
+      "ley20422",
+      "b29n_santuzzi2014"
+    ],
+    "clases": [
+      "B29-C09",
+      "B13-C15",
+      "B12-C10"
+    ]
+  },
+  {
+    "id": "accesible-08",
+    "titulo": "Capacitación con silla de ruedas e intérprete",
+    "categoria": "accesible",
+    "nivel": "integrador",
+    "perfil": "relatoría",
+    "sector": "publico",
+    "contexto": "Preparas como relatora o relator una jornada en un municipio ficticio. Asisten once funcionarios; una persona usa silla de ruedas y otra es sorda y trabaja con intérprete. La sala venía armada en filas.",
+    "objetivo": "Rediseñar sala y dinámica para que ambas personas participen en el mismo espacio que el resto.",
+    "espacio": {
+      "ancho": 9,
+      "largo": 7.5,
+      "disposicion": "semicirculo",
+      "asientos": 12,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "arriba"
+        },
+        {
+          "tipo": "pizarra",
+          "lado": "izquierda"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "interprete",
+        "de_pie": [
+          [
+            6.2,
+            1.2
+          ]
+        ],
+        "nota": "de pie junto a la pantalla"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          12
+        ],
+        "nota": "usa silla de ruedas"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          8
+        ],
+        "nota": "persona sorda"
+      },
+      {
+        "rol": "moderador",
+        "de_pie": [
+          [
+            4.5,
+            1.0
+          ]
+        ],
+        "nota": "eres tú"
+      }
+    ],
+    "silla_de_ruedas": [
+      12
+    ],
+    "alternativas_de_ubicacion": [
+      {
+        "asiento": 1,
+        "motivo": "El extremo opuesto del semicírculo sirve si la persona usuaria de silla de ruedas necesita otro lado de acceso."
+      }
+    ],
+    "restricciones": [
+      "La intérprete debe quedar visible para la persona sorda junto a la pantalla, sin tapar la proyección."
+    ],
+    "situacion": "Llegas temprano y encuentras filas estrechas. Tu actividad pide rotar de pie entre estaciones mientras explicas hablando de espaldas, escribiendo en la pizarra.",
+    "decisiones": [
+      {
+        "texto": "Armar un semicírculo, mover las estaciones en vez de las personas y hablar de frente después de escribir.",
+        "valoracion": "recomendable",
+        "explicacion": "Todos ven pantalla, intérprete y compañeros, y la actividad se mantiene común. Necesita tiempo de montaje y confirmar con las dos personas."
+      },
+      {
+        "texto": "Preguntar en privado a ambas qué ubicación y apoyos prefieren antes de decidir el montaje.",
+        "valoracion": "recomendable",
+        "explicacion": "Evita suposiciones y descubre detalles como lado, distancia o pausas. Hazlo con margen; el día mismo reduce las opciones."
+      },
+      {
+        "texto": "Mantener la rotación y crear una estación fija para quien no pueda desplazarse.",
+        "valoracion": "aceptable",
+        "explicacion": "Es rápido, pero la persona queda en un solo equipo y con menos intercambio. Solo conviene si ella lo prefiere."
+      },
+      {
+        "texto": "Entregar a la persona sorda las diapositivas y no cambiar nada más.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El material no incluye las explicaciones, preguntas ni conversaciones de la sala, que es donde ocurre buena parte del aprendizaje."
+      }
+    ],
+    "expresiones": [
+      "¿Dónde les acomoda ubicarse y qué les ayudaría durante las actividades?",
+      "Escribo, me doy vuelta y recién ahí explico.",
+      "Hoy se mueven las tarjetas entre grupos y nadie tiene que cambiar de sala."
+    ],
+    "recomendable": [
+      "Enviar material y glosario a la intérprete con anticipación.",
+      "Programar pausas y un turno de habla a la vez."
+    ],
+    "desaconsejable": [
+      "Anunciar ante el grupo las condiciones de cada persona.",
+      "Pedir a un colega que traduzca o empuje la silla sin acuerdo."
+    ],
+    "variaciones": "Municipios y empresas tienen distintos plazos para contratar interpretación y reservar salas; solicítalo apenas conozcas la nómina.",
+    "accesibilidad": "El esquema no comprueba rampas, baños, evacuación ni acústica; verifica el recorrido real y acuerda con las personas cómo salir ante una emergencia.",
+    "reflexion": [
+      "¿Qué actividad de tu repertorio excluye a alguien sin que lo hayas notado?",
+      "¿Qué decidirías distinto si te enteraras de los apoyos el mismo día?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "espacio",
+      "preparacion",
+      "claridad"
+    ],
+    "fuentes": [
+      "b12n_ndc_interpretacion",
+      "w3c_presentaciones",
+      "ley20422",
+      "b13n_ley20422"
+    ],
+    "clases": [
+      "B12-C17",
+      "B12-C11",
+      "B10-C20"
+    ]
+  }
+]

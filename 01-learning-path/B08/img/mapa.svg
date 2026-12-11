@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI, Arial, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" font-family="Segoe UI, Arial, sans-serif" role="img">
 <title>Mapa del bloque B08: formatos de entrevista</title>
-<desc>Cuatro capas. Grado de estructura: C01 estructurada, C02 semiestructurada, C03 no estructurada. Tipo de pregunta: C04 conductual, C05 situacional y C10 de caso. Escenario: C06 panel y C07 visita presencial. Dentro de cualquier conversación: C08 escuchar, C09 repreguntar, C11 cerrar.</desc>
-<rect width="900" height="540" fill="#fbfaf7"/>
+<desc>Cinco capas. Grado de estructura: C01 estructurada, C02 semiestructurada, C03 no estructurada. Tipo de pregunta: C04 conductual, C05 situacional y C10 de caso. Escenario: C06 panel, C07 visita presencial, C12 sala y asientos, C15 lugares no convencionales. Dentro de cualquier conversación: C08 escuchar, C09 repreguntar, C11 cerrar. Antes y después del encuentro: C13 llegada, C14 presentación personal, C16 seguimiento y registro.</desc>
+<rect width="900" height="790" fill="#fbfaf7"/>
 <g fill="#1f2a37">
-<text x="30" y="38" font-size="20" font-weight="700">Tres elecciones que se combinan y tres destrezas que siempre ocurren</text>
+<text x="30" y="38" font-size="20" font-weight="700">Elecciones que se combinan, destrezas de siempre y lo que rodea al encuentro</text>
 <text x="30" y="82" font-size="15" font-weight="700">1. Cuánta estructura</text>
 <text x="30" y="190" font-size="15" font-weight="700">2. Qué se pregunta</text>
 <text x="30" y="290" font-size="15" font-weight="700">3. En qué escenario</text>
@@ -24,11 +24,13 @@
 <text x="745" y="224">C10 Caso</text><text x="745" y="244">Resuélvelo en voz alta</text>
 </g>
 <g fill="#e8f3e6" stroke="#3d7a37" stroke-width="2">
-<rect x="30" y="302" width="405" height="64" rx="32"/><rect x="465" y="302" width="405" height="64" rx="32"/>
+<rect x="30" y="302" width="201" height="64" rx="32"/><rect x="243" y="302" width="201" height="64" rx="32"/><rect x="456" y="302" width="201" height="64" rx="32"/><rect x="669" y="302" width="201" height="64" rx="32"/>
 </g>
 <g fill="#1f2a37" font-size="15" text-anchor="middle">
-<text x="232" y="329">C06 Panel</text><text x="232" y="350">Varias personas, puntaje por separado</text>
-<text x="667" y="329">C07 Presencial y visita</text><text x="667" y="350">Recorrido, accesibilidad, seguridad</text>
+<text x="130" y="329">C06 Panel</text><text x="130" y="350" font-size="14">Puntaje por separado</text>
+<text x="343" y="329">C07 Visita</text><text x="343" y="350" font-size="14">Recorrido y seguridad</text>
+<text x="556" y="329">C12 Sala y asientos</text><text x="556" y="350" font-size="14">Pedir y ofrecer lugar</text>
+<text x="769" y="329">C15 Fuera de sala</text><text x="769" y="350" font-size="14">Foco y privacidad</text>
 </g>
 <rect x="18" y="396" width="864" height="126" rx="10" fill="#eeeaf6"/>
 <text x="30" y="418" font-size="15" font-weight="700" fill="#1f2a37">4. Dentro de toda conversación</text>
@@ -41,5 +43,22 @@
 <text x="155" y="463">C08 Escuchar</text><text x="155" y="485">comprender y comprobar</text>
 <text x="450" y="463">C09 Repreguntar</text><text x="450" y="485">completar sin inducir</text>
 <text x="745" y="463">C11 Cerrar</text><text x="745" y="485">próximos pasos y registro</text>
+</g>
+<rect x="18" y="538" width="864" height="232" rx="10" fill="#e6f0fb"/>
+<text x="30" y="562" font-size="15" font-weight="700" fill="#1f2a37">5. Alrededor del encuentro</text>
+<g fill="#ffffff" stroke="#2f6f8f" stroke-width="2">
+<rect x="40" y="580" width="230" height="74" rx="6"/><rect x="335" y="580" width="230" height="74" rx="6"/><rect x="630" y="580" width="230" height="74" rx="6"/>
+</g>
+<g stroke="#2f6f8f" stroke-width="3" fill="none"><path d="M272 617H327"/><path d="M567 617H622"/></g>
+<g fill="#2f6f8f"><polygon points="333,617 321,610 321,624"/><polygon points="628,617 616,610 616,624"/></g>
+<g fill="#1f2a37" font-size="15" text-anchor="middle">
+<text x="155" y="611">C13 Antes y al llegar</text><text x="155" y="635" font-size="14">traslado, recepción, espera</text>
+<text x="450" y="611">C14 Presentación</text><text x="450" y="635" font-size="14">vestimenta sin prejuicios</text>
+<text x="745" y="611">C16 Después</text><text x="745" y="635" font-size="14">salida, seguimiento, registro</text>
+</g>
+<g fill="#1f2a37" font-size="14" text-anchor="middle">
+<text x="450" y="692">La entrevista y sus capas 1 a 4 ocurren entre C13 y C16.</text>
+<text x="450" y="718">Ninguna señal de llegada, ropa o asiento puntúa por sí sola.</text>
+<text x="450" y="744">Lo que cuente debe ligarse al cargo, anunciarse y aplicarse por igual.</text>
 </g>
 </svg>

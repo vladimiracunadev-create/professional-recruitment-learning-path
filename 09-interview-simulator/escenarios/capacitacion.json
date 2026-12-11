@@ -1,0 +1,580 @@
+[
+  {
+    "id": "capacitacion-01",
+    "titulo": "No entiendes el ejercicio y ya empezaron",
+    "categoria": "capacitacion",
+    "nivel": "inicial",
+    "perfil": "comercio",
+    "sector": "privado",
+    "contexto": "Capacitación de ingreso para cajeras y reponedores en un supermercado ficticio. Doce personas practican el cierre de caja en filas de mesas mientras la relatora recorre la sala.",
+    "objetivo": "Pedir ayuda a tiempo en una actividad grupal sin quedarte fingiendo que avanzas.",
+    "espacio": {
+      "ancho": 8,
+      "largo": 7,
+      "disposicion": "aula",
+      "asientos": 13,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.95
+      },
+      "elementos": [
+        {
+          "tipo": "pizarra",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ],
+        "nota": "relatora"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          7
+        ],
+        "nota": "tú, de ingreso reciente"
+      }
+    ],
+    "situacion": "Pasaron cinco minutos, tu compañera de mesa ya va en el tercer paso y tú no entiendes cómo se registra una devolución. La relatora está al otro lado de la sala.",
+    "decisiones": [
+      {
+        "texto": "Levantar la mano y decir en qué paso exacto quedaste.",
+        "valoracion": "recomendable",
+        "explicacion": "Una pregunta precisa se responde rápido y la relatora detecta si la instrucción falló para más personas. Aprender es el propósito de la sesión."
+      },
+      {
+        "texto": "Preguntar en voz baja a tu compañera y comprobar después con la relatora.",
+        "valoracion": "aceptable",
+        "explicacion": "Aprovecha el apoyo entre pares sin detener la sala. Si ella tiene una idea equivocada, la copiarás; por eso conviene confirmar."
+      },
+      {
+        "texto": "Copiar sus cifras para entregar a tiempo.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Terminas el ejercicio sin saber hacerlo y la primera devolución real ocurrirá con una persona esperando en la fila."
+      },
+      {
+        "texto": "Anotar la duda y seguir con los pasos que sí dominas.",
+        "valoracion": "aceptable",
+        "explicacion": "Mantienes el avance y llegas a la ronda de preguntas con algo concreto. Sirve si la devolución no es requisito para lo que sigue."
+      }
+    ],
+    "expresiones": [
+      "Me quedé en el registro de la devolución; ¿me muestra ese paso?",
+      "¿Me explicas cómo lo hiciste tú? Después lo confirmo con la relatora.",
+      "¿Puedo repetir el ejercicio una vez sin ayuda?"
+    ],
+    "recomendable": [
+      "Decir qué intentaste antes de pedir ayuda.",
+      "Repetir el paso con tus propias manos."
+    ],
+    "desaconsejable": [
+      "Disimular que terminaste.",
+      "Criticar en voz alta la forma de explicar."
+    ],
+    "variaciones": "En algunos equipos hay una persona tutora asignada para estas dudas; en otros se espera la pausa. Pregunta al inicio cómo prefieren recibir consultas.",
+    "accesibilidad": "Pide material en letra grande, instrucciones escritas paso a paso o más tiempo de práctica si te sirve; no tienes que explicar un diagnóstico para pedir una hoja.",
+    "reflexion": [
+      "¿Qué te frena al levantar la mano en una sala con gente nueva?",
+      "¿Cómo ayudas a un compañero sin hacerle el ejercicio?"
+    ],
+    "rubrica": [
+      "aclaraciones",
+      "escucha",
+      "integridad",
+      "contexto"
+    ],
+    "fuentes": [
+      "arthur2003train",
+      "keith2008",
+      "edmondson1999"
+    ],
+    "clases": [
+      "B25-C06",
+      "B25-C05",
+      "B25-C15"
+    ]
+  },
+  {
+    "id": "capacitacion-02",
+    "titulo": "Un participante discute cada diapositiva",
+    "categoria": "capacitacion",
+    "nivel": "avanzado",
+    "perfil": "relatoría",
+    "sector": "mixto",
+    "contexto": "Dictas un taller sobre atención de reclamos para dieciséis trabajadores de una empresa de transporte ficticia y de la oficina municipal ficticia que la fiscaliza, en mesas separadas.",
+    "objetivo": "Reconocer un desacuerdo legítimo y recuperar el tiempo del grupo sin humillar a nadie.",
+    "espacio": {
+      "ancho": 9,
+      "largo": 7,
+      "disposicion": "separadas",
+      "asientos": 16,
+      "mesas": 4,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.5
+      },
+      "elementos": [
+        {
+          "tipo": "proyector",
+          "lado": "arriba"
+        },
+        {
+          "tipo": "pizarra",
+          "lado": "izquierda"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "de_pie": [
+          [
+            3.0,
+            0.6
+          ]
+        ],
+        "nota": "tú, relatando"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "situacion": "Un conductor interrumpe por cuarta vez para decir que lo que explicas no funciona en la calle. Algunos asienten y otros miran el reloj; aún falta la actividad práctica.",
+    "decisiones": [
+      {
+        "texto": "Pedirle un caso concreto, anotarlo en la pizarra y usarlo en la actividad práctica.",
+        "valoracion": "recomendable",
+        "explicacion": "Convierte la objeción en material de trabajo y puede aportar información que no tienes. Acota el momento en que se tratará."
+      },
+      {
+        "texto": "Reconocer el punto, proponer conversarlo en la pausa y seguir con la agenda.",
+        "valoracion": "recomendable",
+        "explicacion": "Protege el tiempo del grupo sin negar el problema. Hay que cumplir la conversación; si no, se lee como una forma de callarlo."
+      },
+      {
+        "texto": "Preguntarle delante de todos si quiere dictar él el taller.",
+        "valoracion": "desaconsejable",
+        "explicacion": "La ironía lo deja en evidencia, divide la sala y desplaza el tema hacia quién tiene la autoridad."
+      },
+      {
+        "texto": "Consultar al grupo cuánto tiempo quiere dedicar a esa discusión.",
+        "valoracion": "aceptable",
+        "explicacion": "Hace compartida la decisión y revela si es una preocupación común. Puede presionar al participante si la mayoría muestra impaciencia."
+      }
+    ],
+    "expresiones": [
+      "Eso que plantea importa; ¿me da una situación concreta de la semana pasada?",
+      "Lo anoto aquí y lo probamos en el ejercicio de las once.",
+      "No tengo la respuesta ahora; la averiguo y se la envío por escrito."
+    ],
+    "recomendable": [
+      "Reservar un espacio visible para temas pendientes.",
+      "Admitir lo que no sabes y dónde lo consultarás."
+    ],
+    "desaconsejable": [
+      "Ignorar sus intervenciones hasta que se canse.",
+      "Prometer que la empresa cambiará un procedimiento que no puedes decidir."
+    ],
+    "variaciones": "Hay culturas de equipo donde discutir al relator es señal de interés y otras donde sorprende; acuerda al comienzo cómo se plantean las objeciones.",
+    "accesibilidad": "Repite la objeción antes de responder para que la sala completa la oiga, y deja por escrito los temas pendientes.",
+    "reflexion": [
+      "¿Cuándo una interrupción repetida es información sobre tu diseño del taller?",
+      "¿Qué límite pondrías y cómo lo dirías?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "turnos",
+      "escucha",
+      "pertinencia"
+    ],
+    "fuentes": [
+      "esc4_salas2012",
+      "blume2010",
+      "dedreu2003"
+    ],
+    "clases": [
+      "B11-C17",
+      "B27-C05",
+      "B27-C12"
+    ]
+  },
+  {
+    "id": "capacitacion-03",
+    "titulo": "Retroalimentar a un par en juego de roles",
+    "categoria": "capacitacion",
+    "nivel": "intermedio",
+    "perfil": "salud",
+    "sector": "publico",
+    "contexto": "Taller de trato al usuario en un centro de salud ficticio. En ronda de grupo, dos personas actúan una atención en el mesón y las demás observan con una pauta de cuatro conductas.",
+    "objetivo": "Entregar una observación útil sobre la conducta, sin juzgar a la persona.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 6,
+      "disposicion": "circulo",
+      "asientos": 10,
+      "puerta": {
+        "lado": "derecha",
+        "pos": 0.85
+      }
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          2,
+          3
+        ]
+      },
+      {
+        "rol": "observador",
+        "asientos": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          10
+        ],
+        "nota": "tú, observas y comentas primero"
+      }
+    ],
+    "situacion": "Tu colega interrumpió dos veces a la persona que hacía de paciente. Te toca comentar primero y sabes que ella estaba nerviosa porque su jefatura observa la sesión.",
+    "decisiones": [
+      {
+        "texto": "Describir un momento que viste, su efecto en la conversación y una alternativa para probar.",
+        "valoracion": "recomendable",
+        "explicacion": "Se apoya en la pauta y en hechos observables, así que se puede discutir y practicar. No exige adivinar por qué lo hizo."
+      },
+      {
+        "texto": "Preguntarle primero cómo se sintió y qué cambiaría, y luego sumar tu observación.",
+        "valoracion": "aceptable",
+        "explicacion": "Le da el control inicial y a veces nombra ella misma la interrupción. Si no la menciona, tendrás que decirla igual."
+      },
+      {
+        "texto": "Decir que estuvo muy bien para no complicarla frente a la jefatura.",
+        "valoracion": "desaconsejable",
+        "explicacion": "No recibe nada con qué mejorar y el ejercicio pierde sentido. Puedes cuidar el contexto sin omitir lo observado."
+      },
+      {
+        "texto": "Comentar que es impaciente y que se le nota con el público.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Es un juicio sobre su carácter a partir de una escena actuada, que ella no puede practicar ni verificar."
+      }
+    ],
+    "expresiones": [
+      "Cuando la paciente contaba lo del examen, entraste dos veces; la segunda vez ella dejó la idea a medias.",
+      "Podrías probar esperar a que termine y resumir antes de explicar.",
+      "¿Quieres repetir ese minuto?"
+    ],
+    "recomendable": [
+      "Partir por algo concreto que sí funcionó.",
+      "Ofrecer repetir la escena para practicar."
+    ],
+    "desaconsejable": [
+      "Hacer una lista de diez defectos.",
+      "Usar la escena como evaluación de desempeño sin haberlo acordado."
+    ],
+    "variaciones": "Acuerden antes si lo observado en un ensayo puede o no usarse en evaluaciones formales; en algunos servicios la jefatura no asiste a los juegos de roles.",
+    "accesibilidad": "Entrega la pauta impresa o legible y permite participar como observador o por escrito a quien no quiera actuar.",
+    "reflexion": [
+      "¿Qué diferencia hay entre describir una interrupción y calificar a alguien?",
+      "¿Cambiaría tu comentario si la jefatura no estuviera?"
+    ],
+    "rubrica": [
+      "evidencias",
+      "claridad",
+      "escucha",
+      "inclusion"
+    ],
+    "fuentes": [
+      "kluger1996",
+      "hattie2007",
+      "edmondson1999"
+    ],
+    "clases": [
+      "B10-C14",
+      "B27-C08",
+      "B13-C17"
+    ]
+  },
+  {
+    "id": "capacitacion-04",
+    "titulo": "Preguntan algo que no sabes en tu taller",
+    "categoria": "capacitacion",
+    "nivel": "profesional",
+    "perfil": "consultoría",
+    "sector": "privado",
+    "contexto": "Facilitas una jornada sobre protección de datos en selección para jefaturas de una empresa ficticia, sentadas en herradura. Eres consultora o consultor en gestión de personas, no abogado.",
+    "objetivo": "Responder dentro de lo que sabes y dejar un compromiso verificable para lo demás.",
+    "espacio": {
+      "ancho": 8,
+      "largo": 7,
+      "disposicion": "herradura",
+      "asientos": 12,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.5
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "de_pie": [
+          [
+            4.0,
+            1.0
+          ]
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "rol": "anfitrion",
+        "asientos": [
+          12
+        ],
+        "nota": "encargada de la jornada"
+      }
+    ],
+    "situacion": "Una jefatura pregunta cuánto tiempo puede guardar los currículos de un proceso de hace dos años y si puede reutilizarlos. Quiere una respuesta ahora porque mañana abre una vacante.",
+    "decisiones": [
+      {
+        "texto": "Distinguir lo que puedes explicar de lo que requiere revisión legal y comprometer una respuesta con fecha.",
+        "valoracion": "recomendable",
+        "explicacion": "Entrega el criterio general sin inventar un plazo. Indica además que no actúe sobre esos datos hasta confirmar la base para hacerlo."
+      },
+      {
+        "texto": "Revisar la fuente oficial en vivo y leer la parte pertinente, aclarando que no es asesoría legal.",
+        "valoracion": "aceptable",
+        "explicacion": "Muestra cómo verificar. Una lectura apurada puede pasar por alto cambios de vigencia o excepciones, y consume tiempo del grupo."
+      },
+      {
+        "texto": "Dar un plazo aproximado con seguridad para no perder credibilidad.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Doce personas pueden aplicar mañana un dato falso a información de terceros. El error pesa más que admitir una duda."
+      }
+    ],
+    "expresiones": [
+      "Puedo explicar el principio; el plazo y la reutilización prefiero confirmarlos antes de afirmarlos.",
+      "El jueves les envío la referencia y qué parte debe revisar su área legal.",
+      "Mientras tanto, no reutilizaría esa base sin revisar con qué autorización se recogió."
+    ],
+    "recomendable": [
+      "Anotar la pregunta a la vista de todos.",
+      "Citar la fuente y su fecha cuando respondas."
+    ],
+    "desaconsejable": [
+      "Improvisar un número de meses.",
+      "Presentar tu opinión como lo que exige la ley."
+    ],
+    "variaciones": "La normativa chilena de datos personales está en transición, con una vigencia postergada para la ley nueva; revisa el texto vigente el día del taller.",
+    "accesibilidad": "Envía la respuesta escrita en un documento legible y accesible a todo el grupo, no solo a quien preguntó.",
+    "reflexion": [
+      "¿Qué te hace sentir que debes tener todas las respuestas?",
+      "¿Cómo organizas el seguimiento de lo que quedó pendiente?"
+    ],
+    "rubrica": [
+      "integridad",
+      "claridad",
+      "pertinencia",
+      "preparacion"
+    ],
+    "fuentes": [
+      "ley19628",
+      "ley21719",
+      "ley21855"
+    ],
+    "clases": [
+      "B22-C02",
+      "B27-C11",
+      "B10-C02"
+    ]
+  },
+  {
+    "id": "capacitacion-05",
+    "titulo": "Nadie quiere hablar y la jefatura está ahí",
+    "categoria": "capacitacion",
+    "nivel": "integrador",
+    "perfil": "docencia",
+    "sector": "mixto",
+    "contexto": "Diseñas una sesión de mejora para un equipo de bodega de una institución ficticia: ocho trabajadores en semicírculo y su jefatura, que pidió asistir. El tema son los errores de despacho.",
+    "objetivo": "Crear condiciones para que aparezcan problemas reales sin exponer a nadie.",
+    "espacio": {
+      "ancho": 8,
+      "largo": 7,
+      "disposicion": "semicirculo",
+      "asientos": 9,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pizarra",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "de_pie": [
+          [
+            4.0,
+            1.1
+          ]
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          5
+        ]
+      }
+    ],
+    "situacion": "Preguntas qué suele salir mal y pasan veinte segundos de silencio. Alguien mira a la jefatura, que dice que según ella no hay mayores problemas.",
+    "decisiones": [
+      {
+        "texto": "Pedir que escriban sin nombre un tropiezo del sistema, mezclar las tarjetas y trabajar sobre ellas.",
+        "valoracion": "recomendable",
+        "explicacion": "Reduce el costo de ser quien habla y centra la conversación en el proceso. El anonimato es limitado en un grupo chico, así que conviene decirlo."
+      },
+      {
+        "texto": "Dar un ejemplo propio de un error y lo que aprendiste, y volver a preguntar.",
+        "valoracion": "aceptable",
+        "explicacion": "Modela que equivocarse se puede contar. Por sí solo quizá no baste si hay temor a consecuencias."
+      },
+      {
+        "texto": "Conversar antes del cierre con la jefatura para que salga un rato o hable al final.",
+        "valoracion": "recomendable",
+        "explicacion": "Cambia las condiciones de la sala. Debe acordarse con respeto y explicando para qué; la jefatura igual necesita comprometer respuesta."
+      },
+      {
+        "texto": "Nombrar a la persona más antigua para que parta.",
+        "valoracion": "desaconsejable",
+        "explicacion": "La expone ante su jefatura sin haberlo acordado y los demás aprenden que callar no protege."
+      }
+    ],
+    "expresiones": [
+      "Escriban un paso que suele fallar, sin nombres de personas.",
+      "Lo que se diga aquí se usará para cambiar el proceso, y esto es lo que no puedo garantizar.",
+      "¿Le parece escuchar primero y responder al final?"
+    ],
+    "recomendable": [
+      "Acordar antes qué pasará con lo que se diga.",
+      "Cerrar con al menos una acción y su responsable."
+    ],
+    "desaconsejable": [
+      "Prometer confidencialidad total que no controlas.",
+      "Interpretar el silencio como que todo funciona."
+    ],
+    "variaciones": "En equipos muy horizontales la presencia de la jefatura puede no frenar a nadie; en otros, el cargo pesa aunque la persona sea cercana.",
+    "accesibilidad": "Ofrece responder por escrito, dibujo o conversación posterior, y lee las tarjetas en voz alta para quien tenga dificultad de visión o lectura.",
+    "reflexion": [
+      "¿Qué tendría que ver el equipo para creer que hablar no le costará?",
+      "¿Cuándo una sesión de mejora no debería incluir a la jefatura?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "turnos",
+      "contexto",
+      "preparacion"
+    ],
+    "fuentes": [
+      "edmondson1999",
+      "cannon2005",
+      "frese2015"
+    ],
+    "clases": [
+      "B27-C12",
+      "B27-C14",
+      "B27-C11"
+    ]
+  }
+]

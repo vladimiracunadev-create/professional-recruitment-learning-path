@@ -103,5 +103,12 @@
     "termino": "Reserva de derechos",
     "definicion": "Indicación en el finiquito de que se conserva el derecho a reclamar.",
     "clase": "B25-C14"
-  }
+  },
+  {"termino": "Curva de participación", "definicion": "Guía del curso sobre cómo cambia lo que aporta una persona nueva a medida que gana base.", "clase": "B25-C15"},
+  {"termino": "Pregunta de aclaración", "definicion": "Pregunta que pide lo necesario para seguir un punto o hacer una tarea, sin cuestionar la decisión.", "clase": "B25-C15"},
+  {"termino": "Búsqueda de información", "definicion": "Conductas con que quien ingresa averigua cómo funciona el trabajo, desde preguntar hasta observar.", "clase": "B25-C15"},
+  {"termino": "Oficina abierta", "definicion": "Espacio de trabajo sin paredes completas entre puestos, que comparten sonido y vista.", "clase": "B25-C16"},
+  {"termino": "Coworking", "definicion": "Espacio de trabajo compartido por personas u organizaciones distintas, con reglas de quien lo opera.", "clase": "B25-C16"},
+  {"termino": "Señal de disponibilidad", "definicion": "Indicador acordado de si se puede interrumpir a alguien, para no adivinarlo.", "clase": "B25-C16"},
+  {"termino": "Residuo de atención", "definicion": "Parte de la atención que sigue en la tarea anterior al pasar a otra.", "clase": "B25-C16"}
 ]

@@ -103,5 +103,35 @@
     "termino": "Trazabilidad",
     "definicion": "Posibilidad de seguir cada afirmación del expediente hasta su origen.",
     "clase": "B32-C13"
-  }
+  },
+ {
+  "termino": "Simulación integral",
+  "definicion": "Ensayo que une la preparación, la participación y el seguimiento de una situación con un mismo caso.",
+  "clase": "B32-C14"
+ },
+ {
+  "termino": "Día simulado",
+  "definicion": "Tarjeta o paso de un ensayo que obliga a cumplir o avisar un compromiso después de la reunión.",
+  "clase": "B32-C14"
+ },
+ {
+  "termino": "Revisión guiada",
+  "definicion": "Conversación posterior estructurada que parte de hechos observados y termina en un cambio comprobable.",
+  "clase": "B32-C14"
+ },
+ {
+  "termino": "Configuración de ensayo",
+  "definicion": "Combinación concreta de sala, comisión y contingencia que se practica en una ronda.",
+  "clase": "B32-C15"
+ },
+ {
+  "termino": "Contingencia pactada",
+  "definicion": "Imprevisto aprobado de antemano por quien practica, con posibilidad de detener el ejercicio.",
+  "clase": "B32-C15"
+ },
+ {
+  "termino": "Barrera de configuración",
+  "definicion": "Rasgo del entorno o del procedimiento ensayado que impide participar y no depende de la preparación.",
+  "clase": "B32-C15"
+ }
 ]

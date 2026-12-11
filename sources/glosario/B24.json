@@ -108,5 +108,25 @@
     "termino": "Registro de concesiones",
     "definicion": "Lista de lo cedido, lo recibido a cambio y el momento, durante una negociación.",
     "clase": "B24-C16"
-  }
+  },
+ {
+  "termino": "Disposición en ángulo",
+  "definicion": "Ubicación en dos lados contiguos de una mesa, que permite alternar mirada y documento.",
+  "clase": "B24-C17"
+ },
+ {
+  "termino": "Receso de negociación",
+  "definicion": "Interrupción acordada, con motivo y duración, para pensar o consultar antes de responder.",
+  "clase": "B24-C17"
+ },
+ {
+  "termino": "Resumen de control",
+  "definicion": "Repetición de lo acordado y lo pendiente para verificarlo, sin que equivalga a aceptar.",
+  "clase": "B24-C17"
+ },
+ {
+  "termino": "Silencio anunciado",
+  "definicion": "Pausa que se declara antes, para que se entienda como tiempo para pensar y no como presión o rechazo.",
+  "clase": "B24-C17"
+ }
 ]

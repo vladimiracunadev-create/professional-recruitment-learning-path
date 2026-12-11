@@ -103,5 +103,60 @@
     "termino": "Falso positivo",
     "definicion": "Alerta que aparece sin que haya habido conducta indebida.",
     "clase": "B12-C14"
+  },
+  {
+    "termino": "Canal paralelo",
+    "definicion": "Vía de participación simultánea a la voz, como el chat, las reacciones o la mano levantada.",
+    "clase": "B12-C15"
+  },
+  {
+    "termino": "Latencia de videollamada",
+    "definicion": "Demora de transmisión que desplaza lo que cada extremo oye y dificulta tomar el turno.",
+    "clase": "B12-C15"
+  },
+  {
+    "termino": "Nombre visible",
+    "definicion": "Texto con que la plataforma identifica a cada participante ante los demás.",
+    "clase": "B12-C15"
+  },
+  {
+    "termino": "Facilitación de reunión",
+    "definicion": "Función de ordenar turnos y tiempos y cuidar que todos puedan participar.",
+    "clase": "B12-C15"
+  },
+  {
+    "termino": "Brecha de información",
+    "definicion": "Diferencia entre lo que ven, oyen o consultan quienes están en sala y a distancia.",
+    "clase": "B12-C16"
+  },
+  {
+    "termino": "Brecha de turno",
+    "definicion": "Desigualdad de oportunidades para tomar la palabra según la ubicación.",
+    "clase": "B12-C16"
+  },
+  {
+    "termino": "Brecha de vínculo",
+    "definicion": "Diferencia de acceso a conversaciones informales, confianza y pertenencia según la ubicación.",
+    "clase": "B12-C16"
+  },
+  {
+    "termino": "Subgrupo por sede",
+    "definicion": "Dos o más miembros de un grupo disperso que comparten ubicación.",
+    "clase": "B12-C16"
+  },
+  {
+    "termino": "Ruta accesible",
+    "definicion": "Recorrido continuo y sin obstáculos entre el espacio público, el acceso y los recintos que se usan.",
+    "clase": "B12-C17"
+  },
+  {
+    "termino": "Línea visual del intérprete",
+    "definicion": "Campo despejado y bien iluminado que permite ver a quien interpreta en lengua de señas y a quien habla.",
+    "clase": "B12-C17"
+  },
+  {
+    "termino": "Sala de respaldo",
+    "definicion": "Recinto accesible preparado de antemano por si falla el recorrido previsto.",
+    "clase": "B12-C17"
   }
 ]

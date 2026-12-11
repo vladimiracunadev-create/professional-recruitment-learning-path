@@ -1,6 +1,6 @@
 # B32 — Simulación y mejora
 
-**Etapa 8 · Integrar y mejorar** · 13 clases, de lo básico a lo avanzado.
+**Etapa 8 · Integrar y mejorar** · 15 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -10,13 +10,13 @@ Saber cómo se responde una pregunta conductual no es lo mismo que responderla c
 
 Está pensado para hacerse con otras personas, aunque varias actividades tienen versión en solitario. Y está escrito para las dos sillas: quien postula ensaya a mostrar lo que sabe hacer; quien selecciona o acompaña ensaya a preguntar sin sugerir, a registrar hechos y a puntuar lo que vio, no lo que le agradó. Pasar por ambos lugares es una de las formas más directas de entender un proceso.
 
-El problema que resuelve es la ilusión de avance. Releer apuntes o repetir la misma respuesta hasta que suene bien produce una sensación agradable y poca evidencia. Por eso se empieza con un diagnóstico sin ayuda, se practica en formatos cada vez más exigentes, se aprende a autoevaluarse contra descriptores y se cierra con un plan pequeño y un proyecto que integra el programa completo. Al terminar deberías poder decir qué haces bien, qué no, con qué evidencia lo sabes y qué probarás a continuación.
+El problema que resuelve es la ilusión de avance. Releer apuntes o repetir la misma respuesta hasta que suene bien produce una sensación agradable y poca evidencia. Por eso se empieza con un diagnóstico sin ayuda, se practica en formatos cada vez más exigentes, se aprende a autoevaluarse contra descriptores y se arma un plan pequeño y un proyecto que integra el programa completo. Dos clases finales unen las fases de una reunión y varían la sala, la comisión y los imprevistos. Al terminar deberías poder decir qué haces bien, qué no, con qué evidencia lo sabes y qué probarás a continuación.
 
 Recoge en particular las entrevistas, las pruebas, el trabajo remoto y los concursos de bloques anteriores, y sigue al [B31](../B31/README.md), que cerraba el ciclo de la contratación. No hay bloque siguiente: lo que viene es tu práctica real, y el proyecto final está diseñado para dejarte un expediente con el que empezarla.
 
 ## Mapa del bloque
 
-![Diagrama en espiral que crece desde el centro. En el centro está C01, el diagnóstico. La espiral pasa por las simulaciones en orden: C02 breve, C03 conductual, C04 repreguntas, C05 técnica, C06 pública, C07 panel, C08 grupal y bandeja, C09 atención y oficio, y C10 remota. Luego sigue a C11 autoevaluación y C12 plan de mejora, y termina en C13 proyecto final. Una línea punteada indica que el plan de C12 vuelve a una nueva ronda de ensayo.](img/mapa.svg)
+![Diagrama en espiral que crece desde el centro. En el centro está C01, el diagnóstico. La espiral pasa por las simulaciones en orden: C02 breve, C03 conductual, C04 repreguntas, C05 técnica, C06 pública, C07 panel, C08 grupal y bandeja, C09 atención y oficio, y C10 remota. Luego sigue a C11 autoevaluación y C12 plan de mejora, y llega a C13 proyecto final. Desde allí se extiende a C14, simulación integral de una reunión, y C15, simulación ante comisión con sala configurable. Una línea punteada indica que el plan de C12 vuelve a una nueva ronda de ensayo.](img/mapa.svg)
 
 **Cómo leer la figura.** Parte en el centro y sigue la curva hacia fuera: cada vuelta amplía lo que se exige. No es necesario recorrer todas las estaciones; tu diagnóstico indica cuáles importan para el cargo que te interesa. La línea punteada es el hábito que el bloque quiere instalar: del plan se vuelve a ensayar, con material nuevo, para ver si el cambio aguanta.
 
@@ -30,6 +30,8 @@ Recoge en particular las entrevistas, las pruebas, el trabajo remoto y los concu
 - Puntuar a solas, comparar con otra mirada y deliberar con evidencia.
 - Autoevaluarte contra descriptores y convertir un hallazgo en un plan con regla de decisión.
 - Reunir un expediente coherente y trazable de una postulación completa y defenderlo.
+- Encadenar preparación, participación y seguimiento de una reunión, y observar el recorrido entero.
+- Configurar ensayos con distintas salas, comisiones e imprevistos pactados, y distinguir una barrera del entorno de una dificultad propia.
 
 ## Ideas que atraviesan el bloque
 
@@ -54,6 +56,8 @@ Recoge en particular las entrevistas, las pruebas, el trabajo remoto y los concu
 **Tramo 3 · Formatos con más actores o reglas (C06-C10).** *Pregunta de control: ¿se podría reconstruir el resultado a partir de las hojas y el acta?*
 
 **Tramo 4 · Cerrar el ciclo (C11-C13).** *Pregunta de control: ¿qué decidiste hacer distinto y cómo sabrás en dos semanas si ocurrió?*
+
+**Tramo 5 · Unir y variar (C14-C15).** *Pregunta de control: ¿la conducta que practicaste aparece cuando cambian la sala, las personas y el momento de la reunión?*
 
 ## Clase por clase
 
@@ -109,15 +113,23 @@ Cada simulación deja material que no enseña nada hasta que alguien lo examina.
 
 Todo ocurre junto en un proceso real, y este proyecto lo imita. Sobre un cargo elegido produces nueve entregables: ficha del proceso, matriz de competencias y evidencia, documentos de postulación, banco de preguntas, caso práctico, registro de simulaciones, autoevaluación con plan, revisión de derechos, privacidad e IA, e informe de cierre con defensa. Se evalúan trazabilidad y coherencia, e incluye oferta, incorporación y carrera. También hay una ruta para quien selecciona. Rotula lo ficticio y no incluyas datos de terceros. La defensa no consiste en recitar la carpeta, sino en explicar decisiones, admitir límites y responder preguntas que no habías previsto.
 
+### [B32-C14 · Simulación integral de una reunión: antes, durante y después](B32-C14.md)
+
+Una buena respuesta no salva una reunión mal preparada, ni una buena reunión un acuerdo que nadie sigue. Con un caso inventado, una convocatoria deliberadamente vaga y datos repartidos, ensayas aclarar el propósito, introducir tu información, cerrar con responsables y escribir el seguimiento. Una persona observa las tres fases con una rúbrica que no se promedia, y la revisión termina en un solo cambio. El segundo ejemplo muestra que a veces la falla está en quien conduce y no en quien participa.
+
+### [B32-C15 · Simulación ante comisión con sala configurable](B32-C15.md)
+
+¿Qué pasa si hay una persona por video, una que casi no habla o dos preguntas a la vez? Construyes una matriz de sala, comisión y contingencia, eliges pocas celdas desde una hipótesis y cambias un eje por comparación. Se practican con consentimiento, lista pactada y palabra de pausa, y los puntajes se anotan junto a las condiciones. Sirve a quien postula para saber qué pedir el día real y a quien organiza para descubrir barreras de su propio proceso. Puede apoyarse en el [simulador](../../09-interview-simulator/README.md), pero funciona con papel y sillas.
+
 ## Cómo estudiarlo
 
-Haz C01 antes que nada y no repitas el intento «para que salga mejor»: la línea base es la que fue. Luego alterna: una simulación breve, la que se parezca a tu proceso (C05 o C09 para tareas, C06 para el sector público, C10 si es remoto) y C11 después de cada una. Busca al menos un compañero estable; para C07 y C08 necesitas un grupo. Cierra con C12 y deja C13 como proyecto de varias semanas, que es el entregable integrador. Conserva grabaciones solo con consentimiento y bórralas según lo acordado.
+Haz C01 antes que nada y no repitas el intento «para que salga mejor»: la línea base es la que fue. Luego alterna: una simulación breve, la que se parezca a tu proceso (C05 o C09 para tareas, C06 para el sector público, C10 si es remoto) y C11 después de cada una. Busca al menos un compañero estable; para C07 y C08 necesitas un grupo. Cierra con C12 y deja C13 como proyecto de varias semanas, que es el entregable integrador. Si tu proceso incluye reuniones o comisiones, continúa con [C14](B32-C14.md) y [C15](B32-C15.md) usando la misma regla de un cambio por vez. Conserva grabaciones solo con consentimiento y bórralas según lo acordado.
 
 ## Límites
 
 Guiones, rúbricas, tiempos y escalas son propuestas pedagógicas sin validación psicométrica: no predicen contratación ni desempeño y no sirven para decidir sobre personas reales. Un ensayo entre conocidos no reproduce la presión ni los criterios de una organización. El bloque no certifica competencias ni entrega pruebas o claves de procesos reales. Si practicar produce un malestar intenso o persistente, busca apoyo; y hay barreras, como requisitos formales o discriminación, que no se resuelven ensayando.
 
-<!-- fuentes: campion1997, tannenbaum2013, ericsson1993, b21c_soderstrom2015, mabe1982, kluger1996, jonsson2007, blume2010, roth2005 -->
+<!-- fuentes: campion1997, tannenbaum2013, ericsson1993, b21c_soderstrom2015, mabe1982, kluger1996, jonsson2007, blume2010, roth2005, pw6_eppich2015, pw6_rudolph2006 -->
 
 <!-- guía: fin -->
 
@@ -138,6 +150,8 @@ Guiones, rúbricas, tiempos y escalas son propuestas pedagógicas sin validació
 | [B32-C11](B32-C11.md) | Autoevaluación |
 | [B32-C12](B32-C12.md) | Plan de mejora |
 | [B32-C13](B32-C13.md) | Proyecto final |
+| [B32-C14](B32-C14.md) | Simulación integral de una reunión: antes, durante y después |
+| [B32-C15](B32-C15.md) | Simulación ante comisión con sala configurable |
 
 ## Fuentes del bloque
 
@@ -150,6 +164,8 @@ Guiones, rúbricas, tiempos y escalas son propuestas pedagógicas sin validació
 - Jonsson, A., & Svingby, G. (2007). The use of scoring rubrics: Reliability, validity and educational consequences. Educational Research Review, 2(2), 130–144. <https://doi.org/10.1016/j.edurev.2007.05.002>
 - Blume, B. D., Ford, J. K., Baldwin, T. T., & Huang, J. L. (2010). Transfer of training: A meta-analytic review. Journal of Management, 36(4), 1065–1105. <https://doi.org/10.1177/0149206309352880>
 - Roth, P. L., Bobko, P., & McFarland, L. A. (2005). A meta-analysis of work sample test validity: Updating and integrating some classic literature. Personnel Psychology, 58(4), 1009–1037. <https://doi.org/10.1111/j.1744-6570.2005.00714.x>
+- Eppich, W., & Cheng, A. (2015). Promoting excellence and reflective learning in simulation (PEARLS). Simulation in Healthcare, 10(2), 106–115. <https://doi.org/10.1097/SIH.0000000000000072>
+- Rudolph, J. W., Simon, R., Dufresne, R. L., & Raemer, D. B. (2006). There's no such thing as "nonjudgmental" debriefing: A theory and method for debriefing with good judgment. Simulation in Healthcare, 1(1), 49–55. <https://doi.org/10.1097/01266021-200600110-00006>
 
 Cada clase tiene además su propia sección de fuentes.
 

@@ -100,6 +100,11 @@ B08-C08,Formatos de entrevista,Escucha activa
 B08-C09,Formatos de entrevista,Repreguntas: cómo formularlas
 B08-C10,Formatos de entrevista,Entrevista de caso
 B08-C11,Formatos de entrevista,Cierre
+B08-C12,Formatos de entrevista,"Salas, mesas y asientos: dónde ubicarse en una entrevista"
+B08-C13,Formatos de entrevista,"Antes y al llegar: traslado, recepción y sala de espera"
+B08-C14,Formatos de entrevista,"Presentación personal, vestimenta e higiene sin prejuicios"
+B08-C15,Formatos de entrevista,"Entrevistas en cafeterías, ferias y lugares no convencionales"
+B08-C16,Formatos de entrevista,"Después del encuentro: despedida, seguimiento y registro propio"
 B09-C01,Métodos de respuesta,STAR
 B09-C02,Métodos de respuesta,STAR-L
 B09-C03,Métodos de respuesta,CAR
@@ -126,6 +131,12 @@ B10-C11,Comunicación,"Explicar a usuarios, pacientes, apoderados o clientes"
 B10-C12,Comunicación,Traspaso de turno e información operativa
 B10-C13,Comunicación,Escucha de repreguntas
 B10-C14,Comunicación,Retroalimentación
+B10-C15,Comunicación,Proxémica: distancias y espacio interpersonal
+B10-C16,Comunicación,"Postura, movimiento, pertenencias y objetos en la mesa"
+B10-C17,Comunicación,"Voz y paralenguaje: tono, volumen, ritmo y entonación"
+B10-C18,Comunicación,"Saludos, presentaciones y tratamiento"
+B10-C19,Comunicación,"Conversar con varias personas: turnos, miradas y preguntas dirigidas"
+B10-C20,Comunicación,"Presentar con pizarra, pantalla y documentos en la sala"
 B11-C01,Habilidades sociales y autorregulación,Autocontrol
 B11-C02,Habilidades sociales y autorregulación,Empatía
 B11-C03,Habilidades sociales y autorregulación,Ansiedad ante la evaluación
@@ -140,6 +151,13 @@ B11-C11,Habilidades sociales y autorregulación,Personas alteradas y reclamos de
 B11-C12,Habilidades sociales y autorregulación,Integridad cotidiana bajo presión social
 B11-C13,Habilidades sociales y autorregulación,"Trabajar con diferencias culturales, generacionales y de idioma"
 B11-C14,Habilidades sociales y autorregulación,Reflexión
+B11-C15,Habilidades sociales y autorregulación,"Protocolo, etiqueta, urbanidad y buenas costumbres"
+B11-C16,Habilidades sociales y autorregulación,"Inteligencia social, emocional, cultural y de contexto"
+B11-C17,Habilidades sociales y autorregulación,"Interrupciones, silencios y desacuerdos en la mesa"
+B11-C18,Habilidades sociales y autorregulación,"Consentimiento, contacto físico y seguridad psicológica"
+B11-C19,Habilidades sociales y autorregulación,"Comidas profesionales: mesa, conversación y cuenta"
+B11-C20,Habilidades sociales y autorregulación,"Networking, actos y recepciones"
+B11-C21,Habilidades sociales y autorregulación,"Imprevistos: errores, accidentes y situaciones incómodas"
 B12-C01,Entrevistas remotas y accesibles,Preparación técnica
 B12-C02,Entrevistas remotas y accesibles,Interrupciones y fallas
 B12-C03,Entrevistas remotas y accesibles,Presencia en cámara
@@ -154,6 +172,9 @@ B12-C11,Entrevistas remotas y accesibles,Entrevista con intérprete de señas o 
 B12-C12,Entrevistas remotas y accesibles,Entrevista en otro idioma
 B12-C13,Entrevistas remotas y accesibles,Entrevista híbrida
 B12-C14,Entrevistas remotas y accesibles,Evaluaciones en línea supervisadas
+B12-C15,Entrevistas remotas y accesibles,Etiqueta en videollamadas con varias personas
+B12-C16,Entrevistas remotas y accesibles,Reuniones híbridas: igualar sala y pantalla
+B12-C17,Entrevistas remotas y accesibles,"Espacios accesibles: recorrido, sala, apoyos e intérpretes"
 B13-C01,Evaluaciones psicolaborales,Finalidad de la evaluación psicolaboral
 B13-C02,Evaluaciones psicolaborales,Psicometría: qué hay detrás de un puntaje
 B13-C03,Evaluaciones psicolaborales,Fiabilidad de instrumentos
@@ -214,6 +235,7 @@ B15-C18,Entrevistas TI,Gobernanza de datos y reportería en la entrevista
 B15-C19,Entrevistas TI,Programación en vivo
 B15-C20,Entrevistas TI,Revisión de código y defensa de decisiones técnicas
 B15-C21,Entrevistas TI,Gestión de proyectos en la entrevista técnica
+B15-C22,Entrevistas TI,"Reuniones técnicas: pizarra, arquitectura y revisión entre varios"
 B16-C01,Evaluaciones por familia ocupacional,Salud y cuidado
 B16-C02,Evaluaciones por familia ocupacional,Educación y trabajo con niñas y niños
 B16-C03,Evaluaciones por familia ocupacional,Comercio y centros de contacto
@@ -253,6 +275,8 @@ B18-C13,Empleo público en Chile: el concurso,"Prácticas, honorarios, reemplazo
 B18-C14,Empleo público en Chile: el concurso,Dosier de una oferta: investigar la institución y preparar cada etapa
 B18-C15,Empleo público en Chile: el concurso,"Renta pública: estamento, grado y asignación de modernización"
 B18-C16,Empleo público en Chile: el concurso,Contraparte técnica de consultorías y compras públicas
+B18-C17,Empleo público en Chile: el concurso,Protocolo institucional y precedencia en el Estado
+B18-C18,Empleo público en Chile: el concurso,"Ante autoridades y comisiones: trato, documentos y probidad"
 B19-C01,Empleo público: regímenes especiales,Municipalidades
 B19-C02,Empleo público: regímenes especiales,Atención primaria de salud municipal
 B19-C03,Empleo público: regímenes especiales,Profesionales de los Servicios de Salud
@@ -273,6 +297,7 @@ B20-C10,Sector privado y tipos de organización,Selección masiva y de temporada
 B20-C11,Sector privado y tipos de organización,Oferta en el sector privado
 B20-C12,Sector privado y tipos de organización,Negociación salarial en el sector privado
 B20-C13,Sector privado y tipos de organización,Onboarding
+B20-C14,Sector privado y tipos de organización,Reuniones con directorio y alta dirección
 B21-C01,Contratos y trabajo no estándar,Tipos de contrato y jornada antes de firmar
 B21-C02,Contratos y trabajo no estándar,Servicios transitorios y subcontratación
 B21-C03,Contratos y trabajo no estándar,Trabajo en plataformas digitales (Ley 21.431)
@@ -295,6 +320,7 @@ B23-C01,Inclusión y trayectorias diversas,Inclusión laboral por cuota: Ley 21.
 B23-C02,Inclusión y trayectorias diversas,"Edad en la selección, de jóvenes a mayores"
 B23-C03,Inclusión y trayectorias diversas,"Identidad de género, orientación sexual y pueblos originarios"
 B23-C04,Inclusión y trayectorias diversas,Adolescentes y primer ingreso protegido
+B23-C05,Inclusión y trayectorias diversas,Neurodiversidad y diferencias culturales al reunirse
 B24-C01,Remuneración y negociación,Componentes de la compensación
 B24-C02,Remuneración y negociación,Bruto y líquido
 B24-C03,Remuneración y negociación,"Comisiones, turnos, faena y propinas"
@@ -311,6 +337,7 @@ B24-C13,Remuneración y negociación,Declinar
 B24-C14,Remuneración y negociación,Pedir revisión salarial en el empleo actual
 B24-C15,Remuneración y negociación,Fijar tarifa como independiente
 B24-C16,Remuneración y negociación,Simulación de negociación
+B24-C17,Remuneración y negociación,"La mesa de negociación: lugar, turnos y silencios"
 B25-C01,Incorporación y primeros 90 días,Antes del primer día
 B25-C02,Incorporación y primeros 90 días,Expectativas con la jefatura
 B25-C03,Incorporación y primeros 90 días,Inducción de seguridad y derecho a saber
@@ -325,6 +352,8 @@ B25-C11,Incorporación y primeros 90 días,"Ingresar a turnos, terreno o puesto 
 B25-C12,Incorporación y primeros 90 días,Señales de desajuste
 B25-C13,Incorporación y primeros 90 días,Revisión de 90 días
 B25-C14,Incorporación y primeros 90 días,"Salir bien: renuncia, entrega y finiquito"
+B25-C15,Incorporación y primeros 90 días,Tus primeras reuniones en el puesto
+B25-C16,Incorporación y primeros 90 días,"Convivencia en oficina abierta, coworking y espacios comunes"
 B26-C01,Transiciones de carrera,Primer empleo
 B26-C02,Transiciones de carrera,Práctica profesional y de liceo técnico
 B26-C03,Transiciones de carrera,Estudiar y trabajar
@@ -354,6 +383,10 @@ B27-C08,Liderazgo y conflictos,Feedback y bajo desempeño
 B27-C09,Liderazgo y conflictos,Cambio organizacional
 B27-C10,Liderazgo y conflictos,Decisiones difíciles
 B27-C11,Liderazgo y conflictos,Responsabilidad
+B27-C12,Liderazgo y conflictos,"Participar, moderar y facilitar reuniones"
+B27-C13,Liderazgo y conflictos,"Preparar y cerrar una reunión: propósito, agenda y acuerdos"
+B27-C14,Liderazgo y conflictos,"Roles formales e informales, jerarquía y horizontalidad"
+B27-C15,Liderazgo y conflictos,Diplomacia profesional
 B28-C01,Atracción y gestión del reclutamiento,Solicitud de contratación y acuerdo con la jefatura
 B28-C02,Atracción y gestión del reclutamiento,El aviso y la propuesta de empleo
 B28-C03,Atracción y gestión del reclutamiento,Búsqueda activa de candidaturas
@@ -378,6 +411,7 @@ B29-C13,Diseño de selección,Equidad: el impacto adverso se trabaja en el dise�
 B29-C14,Diseño de selección,Registro de decisiones
 B29-C15,Diseño de selección,Validar con pocos casos
 B29-C16,Diseño de selección,Auditoría del proceso de selección
+B29-C17,Diseño de selección,"Diseñar la sala de entrevista: espacio, comisión y equidad"
 B30-C01,IA y selección,IA como apoyo
 B30-C02,IA y selección,Prompts
 B30-C03,IA y selección,Verificación
@@ -412,3 +446,5 @@ B32-C10,Simulación y mejora,Simulación remota
 B32-C11,Simulación y mejora,Autoevaluación
 B32-C12,Simulación y mejora,Plan de mejora
 B32-C13,Simulación y mejora,Proyecto final
+B32-C14,Simulación y mejora,"Simulación integral de una reunión: antes, durante y después"
+B32-C15,Simulación y mejora,Simulación ante comisión con sala configurable

@@ -1,6 +1,6 @@
 # B24 — Remuneración y negociación
 
-**Etapa 6 · Decidir, ingresar y evolucionar** · 16 clases, de lo básico a lo avanzado.
+**Etapa 6 · Decidir, ingresar y evolucionar** · 17 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -14,7 +14,7 @@ El bloque abre la etapa "Decidir, ingresar y evolucionar". Recoge la comparació
 
 ## Mapa del bloque
 
-![Diagrama en cuatro pisos que se recorren de arriba abajo. Primero, entender la cifra: C01 componentes, C02 bruto y líquido, C03 ingreso variable y C04 beneficios y vigencia. Segundo, buscar la referencia: C05 rangos, C06 historial salarial y C07 bandas y brecha. Tercero, negociar: C08 piso y alternativa, C09 preguntar y anclar, C10 concesiones y C11 oferta escrita, con C12 contraofertas y C13 declinar como salidas. Cuarto, otros escenarios y práctica: C14 revisión en el empleo actual, C15 tarifa independiente y C16 simulación que junta todo](img/mapa.svg)
+![Diagrama en cuatro pisos que se recorren de arriba abajo. Primero, entender la cifra: C01 componentes, C02 bruto y líquido, C03 ingreso variable y C04 beneficios y vigencia. Segundo, buscar la referencia: C05 rangos, C06 historial salarial y C07 bandas y brecha. Tercero, negociar: C08 piso y alternativa, C09 preguntar y anclar, C10 concesiones y C11 oferta escrita, con C12 contraofertas y C13 declinar como salidas. Cuarto, otros escenarios y práctica: C14 revisión en el empleo actual, C15 tarifa independiente C16 simulación que junta todo y C17 la mesa de negociación presencial](img/mapa.svg)
 
 **Cómo leer la figura.** Cada piso entrega insumos al de abajo: sin componentes y líquido no hay rangos homologables, y sin rangos el piso y el objetivo son intuiciones. Las flechas del tercer piso muestran la secuencia de una negociación; C12 y C13 son caminos que pueden abrirse al final. El último piso reutiliza el método en otros contextos y lo pone a prueba.
 
@@ -28,6 +28,7 @@ El bloque abre la etapa "Decidir, ingresar y evolucionar". Recoge la comparació
 - Llevar la cuenta de concesiones y auditar la oferta escrita contra lo conversado.
 - Evaluar una contraoferta, declinar con claridad y preparar una petición de revisión.
 - Calcular una tarifa mínima como independiente.
+- Conducir en persona una conversación de condiciones: elegir dónde sentarte, ordenar turnos, usar las pausas y cerrar con un resumen.
 
 ## Ideas que atraviesan el bloque
 
@@ -51,7 +52,7 @@ El bloque abre la etapa "Decidir, ingresar y evolucionar". Recoge la comparació
 
 **Tramo 3. Negociar y cerrar (C08 a C13).** Pregunta de control: ¿qué harás si no hay acuerdo, y coincide el texto con lo hablado?
 
-**Tramo 4. Otros contextos y ensayo (C14 a C16).** Pregunta de control: ¿puedes mostrar lo que hiciste en una conversación, no solo lo que planeaste?
+**Tramo 4. Otros contextos, ensayo y mesa (C14 a C17).** Pregunta de control: ¿puedes mostrar lo que hiciste en una conversación, no solo lo que planeaste?
 
 ## Clase por clase
 
@@ -119,15 +120,19 @@ Dividir el antiguo sueldo por las horas del mes casi siempre da de menos. La tar
 
 Ahora todo junto y con una contraparte que no controlas. Con fichas privadas para el caso Faro, idealmente entre tres personas, preparas la hoja, conduces apertura, exploración, intercambio y cierre, anotas cada concesión y puntúas conductas observables con una rúbrica. En la ronda de ejemplo, Iris supera su piso pero queda con una fecha de inicio que no le servía porque nunca la mencionó: revisar la otra ficha lo revela. Hay rondas con complicaciones, roles invertidos y contraste con el resumen escrito. Terminas con una mejora concreta y la compruebas repitiendo.
 
+### [B24-C17 · La mesa de negociación: lugar, turnos y silencios](B24-C17.md)
+
+Ensayaste los números y ahora hay una sala. ¿Dónde te sientas, quién habla primero y qué haces cuando la otra persona calla? La clase compara disposiciones enfrentada, en ángulo y contigua según la tarea, sin prometer que una silla gane nada. Ofrece frases para encuadrar, pedir tiempo, resumir lo pendiente y salir sin firmar lo que no leíste, y separa lo que muestran los estudios sobre silencios y turnos de lo que es consejo práctico. Quien ofrece el empleo revisa cómo su sala, sus plazos y su documento facilitan o estorban una decisión informada.
+
 ## Cómo estudiarlo
 
-Haz C01 y C02 antes que nada. Si ya dominas la liquidación, resuelve el ejercicio básico de C02 y sigue. Con una oferta encima, la ruta corta es C01, C02, C08, C09 y C11, y luego vuelves al resto. Si tu ingreso es variable agrega C03; si trabajas por encargo, ve a C15 sin aplicarle las reglas de C02. Quien define sueldos debería leer C05, C06 y C07 seguidos. El entregable integrador es una carpeta de un caso ficticio: ficha de compensación, líquido, rango, hoja de límites, registro de concesiones, matriz del texto y la revisión de dos rondas de C16. Tus cifras reales guárdalas fuera del repositorio.
+Haz C01 y C02 antes que nada. Si ya dominas la liquidación, resuelve el ejercicio básico de C02 y sigue. Con una oferta encima, la ruta corta es C01, C02, C08, C09 y C11, y luego vuelves al resto. Si tu ingreso es variable agrega C03; si trabajas por encargo, ve a C15 sin aplicarle las reglas de C02. Quien define sueldos debería leer C05, C06 y C07 seguidos. Si la conversación será presencial, cierra con [C17](B24-C17.md) después de la simulación. El entregable integrador es una carpeta de un caso ficticio: ficha de compensación, líquido, rango, hoja de límites, registro de concesiones, matriz del texto y la revisión de dos rondas de C16. Tus cifras reales guárdalas fuera del repositorio.
 
 ## Límites
 
 No indica cuánto pedir en un cargo real ni representa niveles de mercado. El cálculo del líquido es una estimación para una persona dependiente en situación general, con tabla de diciembre de 2026, UF ilustrativa y comisión ficticia. No cubre empleo público, negociación colectiva, regímenes especiales, inversiones, IVA ni sociedades. Varios artículos legales se leyeron mediante resúmenes de herramienta y la publicación de la sala cuna universal no pudo verificarse. Los estudios de negociación son en buena parte experimentales y no predicen tu caso; fórmulas, matrices y rúbricas son recomendaciones del curso sin validación.
 
-<!-- fuentes: b24a_dt_remuneraciones, b24a_sii_iusc, b24a_ine_esi2025, b01m_ct_art3, b18c_galinsky2001, b24a_pinkley1994, b24b_codtrab_dt, b20a_curhan2006, b21n_sii_ret -->
+<!-- fuentes: b24a_dt_remuneraciones, b24a_sii_iusc, b24a_ine_esi2025, b01m_ct_art3, b18c_galinsky2001, b24a_pinkley1994, b24b_codtrab_dt, b20a_curhan2006, b21n_sii_ret, pw6_curhan2022, pw6_sommer1965 -->
 
 <!-- guía: fin -->
 
@@ -151,6 +156,7 @@ No indica cuánto pedir en un cargo real ni representa niveles de mercado. El c�
 | [B24-C14](B24-C14.md) | Pedir revisión salarial en el empleo actual |
 | [B24-C15](B24-C15.md) | Fijar tarifa como independiente |
 | [B24-C16](B24-C16.md) | Simulación de negociación |
+| [B24-C17](B24-C17.md) | La mesa de negociación: lugar, turnos y silencios |
 
 ## Fuentes del bloque
 
@@ -163,6 +169,8 @@ No indica cuánto pedir en un cargo real ni representa niveles de mercado. El c�
 - Dirección del Trabajo (Chile). Código del Trabajo, edición actualizada al 1 de diciembre de 2026, arts. 5, 9, 9 bis, 10, 11, 12, 41, 54 y 54 bis. Consultado el 04-12-2026. <https://www.dt.gob.cl/legislacion/1624/articles-95516_recurso_1.pdf>
 - Curhan, J. R., Elfenbein, H. A., Xu, H. (2006). What do people value when they negotiate? Mapping the domain of subjective value in negotiation. Journal of Personality and Social Psychology, 91(3), 493-512. <https://doi.org/10.1037/0022-3514.91.3.493>
 - Servicio de Impuestos Internos (Chile). Boletas de honorarios: retención de 15,25 % en 2026 y calendario de aumento. Consultado el 04-12-2026. <https://www.sii.cl/destacados/boletas_honorarios/>
+- Curhan, J. R., Overbeck, J. R., Cho, Y., Zhang, T., & Yang, Y. (2022). Silence is golden: Extended silence, deliberative mindset, and value creation in negotiation. Journal of Applied Psychology, 107(1), 78–94. <https://doi.org/10.1037/apl0000877>
+- Sommer, R. (1965). Further studies of small group ecology. Sociometry, 28(4), 337–348. <https://doi.org/10.2307/2785987>
 
 Cada clase tiene además su propia sección de fuentes.
 

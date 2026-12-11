@@ -98,5 +98,135 @@
     "termino": "Sesgo retrospectivo",
     "definicion": "Tendencia a ver como previsible lo que antes de ocurrir no se sabía.",
     "clase": "B11-C14"
+  },
+  {
+    "termino": "Protocolo (ceremonial)",
+    "definicion": "Orden de pasos y precedencias, escritos o consuetudinarios, de un acto o trato formal; distinto de un protocolo operativo de seguridad o prevención.",
+    "clase": "B11-C15"
+  },
+  {
+    "termino": "Etiqueta",
+    "definicion": "Convenciones de conducta, vestimenta y trato que un ambiente considera apropiadas.",
+    "clase": "B11-C15"
+  },
+  {
+    "termino": "Urbanidad",
+    "definicion": "Hábitos de consideración que reducen molestias entre personas en la vida compartida.",
+    "clase": "B11-C15"
+  },
+  {
+    "termino": "Norma descriptiva",
+    "definicion": "Percepción de lo que la mayoría hace en una situación.",
+    "clase": "B11-C15"
+  },
+  {
+    "termino": "Norma injuntiva",
+    "definicion": "Percepción de lo que la mayoría aprueba o desaprueba.",
+    "clase": "B11-C15"
+  },
+  {
+    "termino": "Inteligencia social",
+    "definicion": "Capacidad o repertorio para entender situaciones con personas y actuar con acierto en ellas.",
+    "clase": "B11-C16"
+  },
+  {
+    "termino": "Inteligencia cultural",
+    "definicion": "Capacidad de desenvolverse en contextos culturalmente diversos; en la literatura citada, con dimensiones metacognitiva, cognitiva, motivacional y conductual.",
+    "clase": "B11-C16"
+  },
+  {
+    "termino": "Ilusión de transparencia",
+    "definicion": "Tendencia a sobrestimar cuánto perciben otros nuestros estados internos.",
+    "clase": "B11-C16"
+  },
+  {
+    "termino": "Hipótesis sobre una situación",
+    "definicion": "Explicación provisional de una conducta observada que se comprueba o se descarta antes de darla por cierta.",
+    "clase": "B11-C16"
+  },
+  {
+    "termino": "Solapamiento",
+    "definicion": "Dos personas hablando al mismo tiempo; no siempre es una interrupción.",
+    "clase": "B11-C17"
+  },
+  {
+    "termino": "Interrupción",
+    "definicion": "Intervención que corta un contenido incompleto e impide terminar a quien quería seguir.",
+    "clase": "B11-C17"
+  },
+  {
+    "termino": "Silencio entre turnos",
+    "definicion": "Espacio entre que una voz termina y otra empieza; por sí solo no indica acuerdo ni rechazo.",
+    "clase": "B11-C17"
+  },
+  {
+    "termino": "Frase de recuperación",
+    "definicion": "Fórmula breve y preparada para retomar la palabra sin disculparse de más ni atacar.",
+    "clase": "B11-C17"
+  },
+  {
+    "termino": "Consentimiento para el contacto",
+    "definicion": "Acuerdo libre, informado, específico y revocable para una conducta concreta; el silencio no basta.",
+    "clase": "B11-C18"
+  },
+  {
+    "termino": "Asimetría de poder",
+    "definicion": "Situación en que una parte depende de la decisión de la otra, lo que encarece decir que no.",
+    "clase": "B11-C18"
+  },
+  {
+    "termino": "Testigo activo",
+    "definicion": "Persona que, al presenciar una conducta indebida, interrumpe si es seguro, acompaña, avisa o registra.",
+    "clase": "B11-C18"
+  },
+  {
+    "termino": "Comida profesional",
+    "definicion": "Comida convocada o aprovechada por motivos de trabajo, con propósito y condiciones que conviene aclarar.",
+    "clase": "B11-C19"
+  },
+  {
+    "termino": "Propina sugerida",
+    "definicion": "En Chile, monto que el establecimiento con garzones debe sugerir en la cuenta y que el cliente puede aceptar, modificar o rechazar.",
+    "clase": "B11-C19"
+  },
+  {
+    "termino": "Evaluación encubierta",
+    "definicion": "Juzgar en una instancia social criterios que no se anunciaron.",
+    "clase": "B11-C19"
+  },
+  {
+    "termino": "Networking",
+    "definicion": "Creación y cuidado de relaciones con valor profesional, sin reducirlo a pedir trabajo.",
+    "clase": "B11-C20"
+  },
+  {
+    "termino": "Grupo de conversación abierto",
+    "definicion": "Disposición que deja un hueco por donde es razonable pedir sumarse.",
+    "clase": "B11-C20"
+  },
+  {
+    "termino": "Cierre de conversación",
+    "definicion": "Fórmula explícita y respetuosa para terminar un intercambio.",
+    "clase": "B11-C20"
+  },
+  {
+    "termino": "Brecha de agrado",
+    "definicion": "Tendencia, observada tras conversar con desconocidos, a subestimar cuánto le agradamos a la otra persona.",
+    "clase": "B11-C20"
+  },
+  {
+    "termino": "Imprevisto",
+    "definicion": "Hecho no planificado que altera una interacción, con o sin error de por medio.",
+    "clase": "B11-C21"
+  },
+  {
+    "termino": "Disculpa proporcionada",
+    "definicion": "Reconocimiento de un hecho propio y su efecto, de un tamaño acorde al daño y con intención de reparar.",
+    "clase": "B11-C21"
+  },
+  {
+    "termino": "Efecto foco",
+    "definicion": "Tendencia a sobrestimar cuánto notan otros nuestros actos y apariencia.",
+    "clase": "B11-C21"
   }
 ]

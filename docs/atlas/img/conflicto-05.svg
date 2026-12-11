@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 558" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Chiste ofensivo en la mesa de trabajo</title>
+<desc id="d">Espacio de 7 por 5 metros, disposición directorio, 6 lugares. Participante en 1. Colega / equipo en 2, 4, 5. Jefatura en 3. Autoridad en 6. Puerta en el muro de abajo.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="558"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Chiste ofensivo en la mesa de trabajo</text>
+<text class="sub" x="20" y="48" font-size="13">7 × 5 m · directorio · 6 lugares</text>
+<rect class="sala" x="20" y="60" width="620" height="442.9" stroke-width="2"/>
+<rect class="paso" x="20" y="423.1" width="79.7" height="79.7" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="59.9" y="463" font-size="13" text-anchor="middle" dominant-baseline="middle">↑ puerta</text>
+<rect class="mesa" x="263.6" y="228.3" width="132.9" height="106.3" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Participante</title><polygon class="sub" points="296.8,336.2 306.4,347.4 287.2,347.4"/><circle fill="#475569" stroke="#0f172a" cx="296.8" cy="367.3" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="296.8" y="367.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 1</text></g>
+<g><title>Lugar 2: Colega / equipo</title><polygon class="sub" points="363.2,336.2 372.8,347.4 353.6,347.4"/><circle fill="#0f766e" stroke="#0f172a" cx="363.2" cy="367.3" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="363.2" y="367.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">C 2</text></g>
+<g><title>Lugar 3: Jefatura</title><polygon class="sub" points="261.9,281.4 250.7,291.1 250.7,271.8"/><circle fill="#4338ca" stroke="#0f172a" cx="230.8" cy="281.4" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="230.8" y="281.4" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">J 3</text></g>
+<g><title>Lugar 4: Colega / equipo</title><polygon class="sub" points="296.8,226.7 287.2,215.5 306.4,215.5"/><circle fill="#0f766e" stroke="#0f172a" cx="296.8" cy="195.5" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="296.8" y="195.5" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">C 4</text></g>
+<g><title>Lugar 5: Colega / equipo</title><polygon class="sub" points="363.2,226.7 353.6,215.5 372.8,215.5"/><circle fill="#0f766e" stroke="#0f172a" cx="363.2" cy="195.5" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="363.2" y="195.5" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">C 5</text></g>
+<g><title>Lugar 6: Autoridad</title><polygon class="sub" points="398.1,281.4 409.3,271.8 409.3,291.1"/><circle fill="#9f1239" stroke="#0f172a" cx="429.2" cy="281.4" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="429.2" y="281.4" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">AU 6</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#0f766e"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">C</text><text class="txt" x="692" y="91" font-size="13">Colega / equipo</text>
+<circle cx="674" cy="112" r="11" fill="#4338ca"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">J</text><text class="txt" x="692" y="117" font-size="13">Jefatura</text>
+<circle cx="674" cy="138" r="11" fill="#9f1239"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">AU</text><text class="txt" x="692" y="143" font-size="13">Autoridad</text>
+<circle cx="674" cy="164" r="11" fill="#475569"/><text x="674" y="164" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">N</text><text class="txt" x="692" y="169" font-size="13">Participante</text>
+<text class="sub" x="662" y="195" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="213" font-size="12">punta: hacia dónde mira</text>
+<path class="linea" d="M20 520.9h88.6M20 515.9v10M108.6 515.9v10" fill="none" stroke-width="2"/><text class="sub" x="116.6" y="524.9" font-size="12">1 m</text>
+<text class="sub" x="20" y="548" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

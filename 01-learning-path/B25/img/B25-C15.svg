@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Curva de participación en las primeras semanas, de escuchar a proponer, con los avisos de riesgo como línea alta desde el primer día</title>
+<defs><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Crece la base de lo que dices, no una cuota de intervenciones</text>
+<line x1="80" y1="390" x2="866" y2="390" stroke="#334155" stroke-width="2" marker-end="url(#e)"/>
+<line x1="80" y1="390" x2="80" y2="56" stroke="#334155" stroke-width="2" marker-end="url(#e)"/>
+<text x="28" y="225" font-size="13" text-anchor="middle" fill="#0f172a" transform="rotate(-90 28 225)">Alcance de lo que aportas</text>
+<text x="170" y="414" font-size="13" text-anchor="middle" fill="#0f172a">Semana 1</text>
+<text x="360" y="414" font-size="13" text-anchor="middle" fill="#0f172a">Semanas 2 a 3</text>
+<text x="560" y="414" font-size="13" text-anchor="middle" fill="#0f172a">Semanas 4 a 6</text>
+<text x="760" y="414" font-size="13" text-anchor="middle" fill="#0f172a">Más adelante</text>
+<line x1="80" y1="86" x2="850" y2="86" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="470" y="75" font-size="13" text-anchor="middle" fill="#b91c1c" font-weight="bold">Riesgos, datos expuestos o acoso: se avisan desde el primer día</text>
+<path d="M95 360C170 356 230 335 300 315C380 292 420 300 470 262C530 215 590 245 640 210C700 168 770 150 840 132" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="170" cy="352" r="8" fill="#1d4ed8"/>
+<circle cx="360" cy="299" r="8" fill="#1d4ed8"/>
+<circle cx="560" cy="231" r="8" fill="#1d4ed8"/>
+<circle cx="760" cy="157" r="8" fill="#1d4ed8"/>
+<text x="195" y="306" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">Escuchar y aclarar</text>
+<text x="195" y="326" font-size="13" text-anchor="middle" fill="#0f172a">¿eso me toca?</text>
+<text x="335" y="249" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">Informar tu estado</text>
+<text x="335" y="269" font-size="13" text-anchor="middle" fill="#0f172a">voy en esto; me falta</text>
+<text x="500" y="177" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">Aportar con casos</text>
+<text x="500" y="197" font-size="13" text-anchor="middle" fill="#0f172a">pasó en estos tres</text>
+<text x="710" y="117" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">Proponer y probar</text>
+<text x="780" y="198" font-size="13" text-anchor="middle" fill="#0f172a">pequeño y reversible</text>
+<text x="450" y="450" font-size="13" text-anchor="middle" fill="#0f172a">Ficticio y orientativo. Al cambiar de equipo o de tema, la curva vuelve a bajar.</text>
+</svg>

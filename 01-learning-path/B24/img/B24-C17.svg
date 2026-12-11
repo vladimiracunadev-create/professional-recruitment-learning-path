@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 485" width="900" height="485" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Disposiciones enfrentada, angular y contigua frente a la tarea</title>
+<rect width="900" height="485" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="700">La disposición sirve a la tarea, no gana la negociación</text>
+<rect x="230" y="48" width="200" height="160" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+<text x="330" y="72" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Enfrentada</text>
+<rect x="445" y="48" width="200" height="160" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+<text x="545" y="72" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">En ángulo</text>
+<rect x="660" y="48" width="200" height="160" rx="8" fill="#f5f7fa" stroke="#9aa5b1"/>
+<text x="760" y="72" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Contigua</text>
+<rect x="300" y="112" width="60" height="46" rx="3" fill="#d9c3a0" stroke="#8d6e3f"/>
+<circle cx="330" cy="96" r="13" fill="#3b6ea8" stroke="none"/>
+<circle cx="330" cy="178" r="13" fill="#b7791f" stroke="none"/>
+<rect x="515" y="112" width="60" height="46" rx="3" fill="#d9c3a0" stroke="#8d6e3f"/>
+<circle cx="545" cy="96" r="13" fill="#3b6ea8" stroke="none"/>
+<circle cx="594" cy="135" r="13" fill="#b7791f" stroke="none"/>
+<rect x="715" y="110" width="90" height="46" rx="3" fill="#d9c3a0" stroke="#8d6e3f"/>
+<circle cx="738" cy="176" r="13" fill="#3b6ea8" stroke="none"/>
+<circle cx="784" cy="176" r="13" fill="#b7791f" stroke="none"/>
+<circle cx="60" cy="105" r="10" fill="#3b6ea8" stroke="none"/>
+<text x="78" y="110" font-size="13" fill="#1f2933" text-anchor="start">quien ofrece</text>
+<circle cx="60" cy="135" r="10" fill="#b7791f" stroke="none"/>
+<text x="78" y="140" font-size="13" fill="#1f2933" text-anchor="start">quien postula</text>
+<text x="40" y="235" font-size="14" fill="#1f2933" text-anchor="start" font-weight="700">Tarea del momento</text>
+<text x="40" y="276" font-size="14" fill="#1f2933" text-anchor="start">Leer juntos la oferta</text>
+<rect x="230" y="250" width="200" height="40" rx="4" fill="#f8d0d0" stroke="#9aa5b1"/>
+<text x="330" y="275" font-size="14" fill="#1f2933" text-anchor="middle">difícil</text>
+<rect x="445" y="250" width="200" height="40" rx="4" fill="#c6e7d1" stroke="#9aa5b1"/>
+<text x="545" y="275" font-size="14" fill="#1f2933" text-anchor="middle">buena</text>
+<rect x="660" y="250" width="200" height="40" rx="4" fill="#9ed3b0" stroke="#9aa5b1"/>
+<text x="760" y="275" font-size="14" fill="#1f2933" text-anchor="middle">muy buena</text>
+<text x="40" y="324" font-size="14" fill="#1f2933" text-anchor="start">Conversar y responder</text>
+<rect x="230" y="298" width="200" height="40" rx="4" fill="#c6e7d1" stroke="#9aa5b1"/>
+<text x="330" y="323" font-size="14" fill="#1f2933" text-anchor="middle">buena</text>
+<rect x="445" y="298" width="200" height="40" rx="4" fill="#9ed3b0" stroke="#9aa5b1"/>
+<text x="545" y="323" font-size="14" fill="#1f2933" text-anchor="middle">muy buena</text>
+<rect x="660" y="298" width="200" height="40" rx="4" fill="#fdf1c7" stroke="#9aa5b1"/>
+<text x="760" y="323" font-size="14" fill="#1f2933" text-anchor="middle">regular</text>
+<text x="40" y="372" font-size="14" fill="#1f2933" text-anchor="start">Dos o más por lado</text>
+<rect x="230" y="346" width="200" height="40" rx="4" fill="#9ed3b0" stroke="#9aa5b1"/>
+<text x="330" y="371" font-size="14" fill="#1f2933" text-anchor="middle">muy buena</text>
+<rect x="445" y="346" width="200" height="40" rx="4" fill="#fdf1c7" stroke="#9aa5b1"/>
+<text x="545" y="371" font-size="14" fill="#1f2933" text-anchor="middle">regular</text>
+<rect x="660" y="346" width="200" height="40" rx="4" fill="#f8d0d0" stroke="#9aa5b1"/>
+<text x="760" y="371" font-size="14" fill="#1f2933" text-anchor="middle">difícil</text>
+<text x="40" y="420" font-size="14" fill="#1f2933" text-anchor="start">Pensar sin ser observado</text>
+<rect x="230" y="394" width="200" height="40" rx="4" fill="#fdf1c7" stroke="#9aa5b1"/>
+<text x="330" y="419" font-size="14" fill="#1f2933" text-anchor="middle">regular</text>
+<rect x="445" y="394" width="200" height="40" rx="4" fill="#c6e7d1" stroke="#9aa5b1"/>
+<text x="545" y="419" font-size="14" fill="#1f2933" text-anchor="middle">buena</text>
+<rect x="660" y="394" width="200" height="40" rx="4" fill="#c6e7d1" stroke="#9aa5b1"/>
+<text x="760" y="419" font-size="14" fill="#1f2933" text-anchor="middle">buena</text>
+<text x="450" y="466" font-size="13" fill="#52606d" text-anchor="middle">Valoración orientativa del curso sobre ver, oír y compartir un documento; no es un resultado medido.</text>
+</svg>

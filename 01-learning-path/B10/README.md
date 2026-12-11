@@ -1,6 +1,6 @@
 # B10 — Comunicación
 
-**Etapa 3 · Responder y comunicar** · 14 clases, de lo básico a lo avanzado.
+**Etapa 3 · Responder y comunicar** · 20 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -10,7 +10,7 @@ Puedes tener buena experiencia y un método para ordenarla, y aun así no llegar
 
 Sirve en las dos sillas. Quien postula explica su trabajo a personas que no siempre lo conocen y responde en entrevistas, formularios, chats y exposiciones. Quien selecciona redacta preguntas e instrucciones, escucha respuestas y comenta desempeños, y puede aprender a no puntuar desenvoltura, gestos o acento cuando no son parte del trabajo.
 
-El bloque empieza por las bases (síntesis, lenguaje claro, cuerpo y pausas), sigue con tres duraciones de respuesta, pasa a situaciones exigentes (explicar algo técnico, escribir, exponer, orientar a quien depende de ti, traspasar un turno) y termina con el intercambio: entender lo que te repreguntan y manejar la retroalimentación.
+El bloque empieza por las bases (síntesis, lenguaje claro, cuerpo y pausas), sigue con tres duraciones de respuesta, pasa a situaciones exigentes (explicar algo técnico, escribir, exponer, orientar a quien depende de ti, traspasar un turno), baja al encuentro en persona (distancia, puesto y objetos, voz, saludos y tratamiento, conversación entre varias personas y uso de la sala) y termina con el intercambio: entender lo que te repreguntan y manejar la retroalimentación.
 
 Lo que debería cambiar en ti al terminar es la pregunta de la que partes cada vez que vas a hablar o escribir. En lugar de "¿cómo sueno?", "¿qué necesita esta persona para entender, decidir o actuar, y cómo sabré que lo logró?".
 
@@ -18,9 +18,9 @@ Lo que debería cambiar en ti al terminar es la pregunta de la que partes cada v
 
 ## Mapa del bloque
 
-![Recorrido en cinco franjas. Primera, bases: C01 síntesis, C02 lenguaje claro, C03 comunicación no verbal y C04 pausas. Segunda, una regla de tiempo creciente: C05 30 segundos, C06 60 segundos, C07 90 segundos y C10 presentación de varios minutos. Tercera, según el destinatario o soporte: C08 explicación técnica, C09 formularios y chats, C11 personas que dependen de la explicación y C12 traspaso de turno. Cuarta, el intercambio: C13 escuchar la repregunta y C14 retroalimentación. Una flecha vuelve desde C14 a las bases para ajustar y probar de nuevo.](img/mapa.svg)
+![Recorrido en seis franjas. Primera, bases: C01 síntesis, C02 lenguaje claro, C03 comunicación no verbal y C04 pausas. Segunda, una regla de tiempo creciente: C05 30 segundos, C06 60 segundos, C07 90 segundos y C10 presentación de varios minutos. Tercera, según el destinatario o soporte: C08 explicación técnica, C09 formularios y chats, C11 personas que dependen de la explicación y C12 traspaso de turno. Cuarta, el encuentro en persona: C15 proxémica, C16 puesto y objetos, C17 voz, C18 saludos y tratamiento, C19 conversación con varias personas y C20 pizarra y pantalla. Quinta, el intercambio: C13 escuchar la repregunta y C14 retroalimentación. Una flecha vuelve desde C14 a las bases para ajustar y probar de nuevo.](img/mapa.svg)
 
-**Cómo leer la figura.** De arriba abajo vas desde lo que sirve para cualquier mensaje hasta lo que depende de la situación. La regla central ordena las respuestas habladas por duración. La flecha lateral recuerda que lo aprendido al escuchar y recibir comentarios corrige las bases.
+**Cómo leer la figura.** De arriba abajo vas desde lo que sirve para cualquier mensaje hasta lo que depende de la situación. La regla central ordena las respuestas habladas por duración. La franja verde agrupa lo que pasa cuando hay cuerpos, objetos y una sala de por medio; puede estudiarse junto a C03 o antes de una cita presencial. La flecha lateral recuerda que lo aprendido al escuchar y recibir comentarios corrige las bases.
 
 ## Qué sabrás hacer al terminar
 
@@ -32,6 +32,9 @@ Lo que debería cambiar en ti al terminar es la pregunta de la que partes cada v
 - Contestar formularios y chats con mensajes que se entiendan solos y corregir lo ya enviado.
 - Comprobar que otra persona puede actuar con lo que le explicaste o le entregaste.
 - Reconocer qué pide una repregunta y dar, pedir y usar retroalimentación.
+- Pedir y respetar distancia, ordenar tu puesto y tus objetos, y ajustar la voz según una señal de escucha, sin juzgar a nadie por ello.
+- Saludar, presentarte y presentar a otros usando el nombre y el tratamiento que cada persona prefiera.
+- Contestar ante varias personas sin perder a quien preguntó, y exponer en una sala sin tapar el material ni dejar a alguien fuera.
 
 ## Ideas que atraviesan el bloque
 
@@ -63,7 +66,13 @@ Cambian la audiencia, el soporte o la consecuencia de que no se entienda.
 
 *Pregunta de control:* ¿qué tiene que poder hacer quien recibe, y cómo vas a saber que puede?
 
-### Tramo 4 · El intercambio (C13 y C14)
+### Tramo 4 · En persona: espacio, trato y sala (C15 a C20)
+
+Distancia, objetos, voz, saludo, turnos entre varios y uso de pizarra o pantalla. Casi todo es convención o recomendación, así que el tramo insiste en preguntar y ofrecer opciones.
+
+*Pregunta de control:* ¿lo que haces o exiges permite participar, o solo se parece a tu costumbre?
+
+### Tramo 5 · El intercambio (C13 y C14)
 
 *Pregunta de control:* ¿respondiste a lo que te preguntaron o comentaron, o a lo que esperabas oír?
 
@@ -125,12 +134,37 @@ A las tres de la tarde cambia el turno y en una sola cabeza quedan la vitrina qu
 
 Comentar el desempeño de alguien no siempre lo mejora: el metaanálisis de Kluger y DeNisi (1996) encontró un promedio favorable, pero también que en más de un tercio de las comparaciones empeoraba. De ahí que se hable de la tarea y no de la persona. Practicas un comentario con referencia, observación, efecto y siguiente paso, y después devuelves la palabra. Aprendes además a pedir información a quién y cuándo corresponde, filtrar lo vago o contradictorio y convertir un comentario en una prueba acotada. Es el cierre natural: lo que recibas indica qué clase del bloque conviene repetir.
 
+### [B10-C15 · Proxémica: distancias y espacio interpersonal](B10-C15.md)
+
+Las tablas con centímetros para cada relación vienen de Edward T. Hall, y la clase las presenta como lo que son: un antecedente histórico sobre un grupo acotado. Una comparación posterior de preferencias en 42 países muestra variación, sin autorizar rankings ni estereotipos. Practicas cómo pedir cercanía para oír o distancia para estar cómodo, sin dar razones, y cómo respetar sillas de ruedas, bastones y otros apoyos. Quien selecciona dispone la sala para que nadie quede obligado a aceptar una distancia y no puntúa dónde se sentó nadie.
+
+### [B10-C16 · Postura, movimiento, pertenencias y objetos en la mesa](B10-C16.md)
+
+Notas, teléfono, agua, bolso, abrigo y una silla que quizá no te acomoda. Cada objeto pasa por tres preguntas: si lo vas a usar, si puede interrumpir y si puede caerse. La clase revisa con cuidado lo que se afirma sobre posturas expansivas y sobre tener el teléfono cerca, donde las réplicas y revisiones obligan a bajar el tono. Moverse, balancearse o usar un apoyo son opciones válidas. También hay frases para anunciar que tomarás notas o esperas una llamada, y una pauta que no castiga el cuerpo.
+
+### [B10-C17 · Voz y paralenguaje: tono, volumen, ritmo y entonación](B10-C17.md)
+
+Cuatro reguladores que se mueven de a uno y solo cuando una señal lo pide: te piden repetir, se pierde el final, una afirmación suena a pregunta. Distingue acento, inteligibilidad y comprensibilidad, y muestra que la voz influye en las impresiones y también deja entrar sesgos. No hay una voz ideal que imitar: la tartamudez, una voz asistida o un acento de otro lugar son formas de participar. Quien selecciona convierte "buena dicción" en una tarea observable o la elimina.
+
+### [B10-C18 · Saludos, presentaciones y tratamiento](B10-C18.md)
+
+Mano, beso, gesto o solo palabras; tú o usted; un apellido que no sabes pronunciar. Un árbol de tres decisiones da una opción prudente cuando dudas, con frases para declinar un contacto, presentarte, presentar a quien te acompaña y corregir tu nombre. Incluye el uso de nombre social y pronombres, con referencia general a la Ley 21.120 y a dictámenes de la Dirección del Trabajo. El apretón de manos puede influir en una impresión y por eso mismo no debe puntuarse.
+
+### [B10-C19 · Conversar con varias personas: turnos, miradas y preguntas dirigidas](B10-C19.md)
+
+Tres personas, preguntas que se cruzan y una que quedó sin respuesta. Aprendes a empezar por quien preguntó, abrir al resto, proponer un orden cuando dos hablan a la vez y recuperar lo pendiente en una frase, con la mirada o con nombres. Considera video, sala mixta, intérpretes y quienes necesitan más tiempo. Desde la conducción, se anuncian las reglas de turno, se protege a quien habla y se puntúan aportes, no volumen ni rapidez.
+
+### [B10-C20 · Presentar con pizarra, pantalla y documentos en la sala](B10-C20.md)
+
+Continúa lo de C10 en el terreno: dónde pararte para no tapar, cómo planear la pizarra, cuándo entregar una hoja para que no compita con tu voz y qué hacer si se apaga el proyector. La secuencia es hacer, girarse y hablar. Advierte que resolver un problema escribiendo bajo observación puede medir la tolerancia a ser mirado además de la capacidad, y propone cómo preparar la sala, el equipo y los criterios para que la prueba sea pareja.
+
 ## Cómo estudiarlo
 
 - Haz C01 y C02 antes que nada; las demás las dan por sabidas.
 - Graba o transcribe una respuesta antes de empezar y repítela al final. Guarda ambas en privado y pide consentimiento si graban a otras personas.
 - Estudia C05, C06 y C07 juntas, con un mismo episodio.
 - De C08 a C12 puedes priorizar según tu cargo: atención directa (C11), operaciones (C12), roles técnicos (C08 y C10).
+- Antes de un encuentro presencial, repasa C18, C16 y C15; si habrá varias personas o una exposición en sala, agrega C19 y C20. C17 sirve para cualquier formato hablado, incluida la llamada.
 - Entregable integrador: un mismo asunto ficticio contado en 30, 60 y 90 segundos, explicado a dos audiencias, escrito en un chat y entregado como traspaso, con la retroalimentación recibida y un cambio probado.
 
 ## Límites
@@ -138,9 +172,10 @@ Comentar el desempeño de alguien no siempre lo mejora: el metaanálisis de Klug
 - Las duraciones, rangos de palabras, repartos, giros, hojas y pautas son propuestas del curso sin validación propia; no deben usarse para calificar personas.
 - Los estudios citados provienen de salud, aulas, laboratorio, conversación general u otras lenguas, y no demuestran que entrenar estas destrezas mejore resultados de selección.
 - No reemplaza intérpretes, lectura fácil, lengua de señas ni apoyo profesional ante condiciones que afecten el habla o la comunicación.
+- No existe una distancia, un saludo, una postura ni una voz correctos para todas las personas; las costumbres descritas son convenciones que varían.
 - Los protocolos de salud, seguridad y otros rubros, y las reglas formales de cada proceso, prevalecen sobre estas plantillas.
 
-<!-- fuentes: iso24495_1, camerer1989, cowan2001, lapakko1997, depaulo2003, clarkfoxtree2002, b10n_talevski2020, b10n_hse_relevo, clark1991, kluger1996 -->
+<!-- fuentes: iso24495_1, camerer1989, cowan2001, lapakko1997, depaulo2003, clarkfoxtree2002, b10n_talevski2020, b10n_hse_relevo, clark1991, kluger1996, pw1_sorokowska2017, pw2_senadis_guia2022, spence2022, pw2_sacks1974 -->
 
 <!-- guía: fin -->
 
@@ -162,6 +197,12 @@ Comentar el desempeño de alguien no siempre lo mejora: el metaanálisis de Klug
 | [B10-C12](B10-C12.md) | Traspaso de turno e información operativa |
 | [B10-C13](B10-C13.md) | Escucha de repreguntas |
 | [B10-C14](B10-C14.md) | Retroalimentación |
+| [B10-C15](B10-C15.md) | Proxémica: distancias y espacio interpersonal |
+| [B10-C16](B10-C16.md) | Postura, movimiento, pertenencias y objetos en la mesa |
+| [B10-C17](B10-C17.md) | Voz y paralenguaje: tono, volumen, ritmo y entonación |
+| [B10-C18](B10-C18.md) | Saludos, presentaciones y tratamiento |
+| [B10-C19](B10-C19.md) | Conversar con varias personas: turnos, miradas y preguntas dirigidas |
+| [B10-C20](B10-C20.md) | Presentar con pizarra, pantalla y documentos en la sala |
 
 ## Fuentes del bloque
 
@@ -175,6 +216,10 @@ Comentar el desempeño de alguien no siempre lo mejora: el metaanálisis de Klug
 - Health and Safety Executive (Reino Unido). Human factors: Shift handover. Consultado el 04-12-2026. <https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm>
 - Clark, H. H., & Brennan, S. E. (1991). Grounding in communication. En Perspectives on socially shared cognition (pp. 127–149). American Psychological Association. <https://doi.org/10.1037/10096-006>
 - Kluger, A. N., & DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254–284. <https://doi.org/10.1037/0033-2909.119.2.254>
+- Sorokowska, A., Sorokowski, P., Hilpert, P., et al. (2017). Preferred interpersonal distances: A global comparison. Journal of Cross-Cultural Psychology, 48(4), 577–592. <https://doi.org/10.1177/0022022117698039>
+- Servicio Nacional de la Discapacidad (Chile). (2022). Guía de gestión inclusiva para servicios públicos. SENADIS. <https://www.senadis.gob.cl/descarga/i/6783/documento>
+- Spence, J. L., Hornsey, M. J., Stephenson, E. M., & Imuta, K. (2022). Is your accent right for the job? A meta-analysis on accent bias in hiring decisions. Personality and Social Psychology Bulletin, 50(3), 371–386. <https://doi.org/10.1177/01461672221130595>
+- Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). A simplest systematics for the organization of turn-taking for conversation. Language, 50(4), 696–735. <https://doi.org/10.1353/lan.1974.0010>
 
 Cada clase tiene además su propia sección de fuentes.
 

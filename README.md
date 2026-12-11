@@ -2,7 +2,7 @@
 
 # 🎯 Professional Recruitment Learning Path
 
-## **413 clases en 32 bloques · 8 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
+## **449 clases en 32 bloques · 8 etapas · de entender un proceso de selección a decidir, negociar, incorporarte y evolucionar**
 
 **Programa abierto en español para comprender la selección de personas, reunir evidencia propia,
 comunicarla, demostrarla, decidir e ingresar con honestidad.**
@@ -10,8 +10,8 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 [![CI](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/ci.yml)
 [![Pages](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/actions/workflows/pages.yml)
 
-[![Malla](https://img.shields.io/badge/malla-413%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
-[![Clases](https://img.shields.io/badge/clases-413-2e8b57?style=for-the-badge)](STATUS.md)
+[![Malla](https://img.shields.io/badge/malla-449%20clases%20·%2032%20bloques-7c5cff?style=for-the-badge)](01-learning-path/README.md)
+[![Clases](https://img.shields.io/badge/clases-449-2e8b57?style=for-the-badge)](STATUS.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20decisión-2e8b57?style=for-the-badge)](ROADMAP.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/licencia-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -30,7 +30,7 @@ comunicarla, demostrarla, decidir e ingresar con honestidad.**
 ---
 
 > [!IMPORTANT]
-> **413 clases · 1.808.352 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
+> **449 clases · 1.957.057 palabras.** Redactado por completo; [qué se verificó y qué no](docs/REVISION_PENDIENTE.md).
 > Redactado no significa verificado: ninguna clase ha pasado todavía una revisión editorial humana
 > independiente. Es material formativo; no es asesoría legal, psicológica ni financiera, no decide
 > contrataciones y no concede certificación. Los ejemplos son ficticios.
@@ -116,11 +116,11 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B08](01-learning-path/B08/README.md) | Formatos de entrevista | [11 · C01–C11](01-learning-path/B08/README.md#índice-de-clases) | formatos, entrevista de caso, repreguntas y cierre |
+| [B08](01-learning-path/B08/README.md) | Formatos de entrevista | [16 · C01–C16](01-learning-path/B08/README.md#índice-de-clases) | formatos, entrevista de caso, repreguntas y cierre |
 | [B09](01-learning-path/B09/README.md) | Métodos de respuesta | [12 · C01–C12](01-learning-path/B09/README.md#índice-de-clases) | estructuras de respuesta y cuándo usar cada una |
-| [B10](01-learning-path/B10/README.md) | Comunicación | [14 · C01–C14](01-learning-path/B10/README.md#índice-de-clases) | claridad, escucha, voz y presentación |
-| [B11](01-learning-path/B11/README.md) | Habilidades sociales y autorregulación | [14 · C01–C14](01-learning-path/B11/README.md#índice-de-clases) | autocontrol, empatía, asertividad y límites |
-| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | [14 · C01–C14](01-learning-path/B12/README.md#índice-de-clases) | cámara, teléfono, video asíncrono y accesibilidad |
+| [B10](01-learning-path/B10/README.md) | Comunicación | [20 · C01–C20](01-learning-path/B10/README.md#índice-de-clases) | claridad, escucha, voz y presentación |
+| [B11](01-learning-path/B11/README.md) | Habilidades sociales y autorregulación | [21 · C01–C21](01-learning-path/B11/README.md#índice-de-clases) | autocontrol, empatía, asertividad y límites |
+| [B12](01-learning-path/B12/README.md) | Entrevistas remotas y accesibles | [17 · C01–C17](01-learning-path/B12/README.md#índice-de-clases) | cámara, teléfono, video asíncrono y accesibilidad |
 
 ### Etapa 4 · Demostrar en evaluaciones
 
@@ -128,7 +128,7 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 |---:|---|---:|---|
 | [B13](01-learning-path/B13/README.md) | Evaluaciones psicolaborales | [24 · C01–C24](01-learning-path/B13/README.md#índice-de-clases) | psicometría, fichas de pruebas, preparación honesta y derechos |
 | [B14](01-learning-path/B14/README.md) | Evaluaciones técnicas | [15 · C01–C15](01-learning-path/B14/README.md#índice-de-clases) | resolver, probar y defender; pruebas en casa y con o sin IA |
-| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [21 · C01–C21](01-learning-path/B15/README.md#índice-de-clases) | código en vivo y revisión, datos, arquitectura, proyectos, seguridad e IA |
+| [B15](01-learning-path/B15/README.md) | Entrevistas TI | [22 · C01–C22](01-learning-path/B15/README.md#índice-de-clases) | código en vivo y revisión, datos, arquitectura, proyectos, seguridad e IA |
 | [B16](01-learning-path/B16/README.md) | Evaluaciones por familia ocupacional | [8 · C01–C08](01-learning-path/B16/README.md#índice-de-clases) | preparar la evaluación según la familia ocupacional |
 | [B17](01-learning-path/B17/README.md) | Casos prácticos | [15 · C01–C15](01-learning-path/B17/README.md#índice-de-clases) | del problema a la decisión, con casos de 10 a 240 minutos |
 
@@ -136,28 +136,28 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [16 · C01–C16](01-learning-path/B18/README.md#índice-de-clases) | concursos, bases, comisión, probidad, dosier de una oferta, renta y contraparte técnica |
+| [B18](01-learning-path/B18/README.md) | Empleo público en Chile: el concurso | [18 · C01–C18](01-learning-path/B18/README.md#índice-de-clases) | concursos, bases, comisión, probidad, dosier de una oferta, renta y contraparte técnica |
 | [B19](01-learning-path/B19/README.md) | Empleo público: regímenes especiales | [7 · C01–C07](01-learning-path/B19/README.md#índice-de-clases) | particularidades de municipios, salud, educación y empresas públicas |
-| [B20](01-learning-path/B20/README.md) | Sector privado y tipos de organización | [13 · C01–C13](01-learning-path/B20/README.md#índice-de-clases) | empresa, interlocutores, referencias, oferta |
+| [B20](01-learning-path/B20/README.md) | Sector privado y tipos de organización | [14 · C01–C14](01-learning-path/B20/README.md#índice-de-clases) | empresa, interlocutores, referencias, oferta |
 | [B21](01-learning-path/B21/README.md) | Contratos y trabajo no estándar | [4 · C01–C04](01-learning-path/B21/README.md#índice-de-clases) | contextos distintos del empleo dependiente en una empresa |
 | [B22](01-learning-path/B22/README.md) | Derechos, ética e integridad | [14 · C01–C14](01-learning-path/B22/README.md#índice-de-clases) | antidiscriminación, datos, veracidad y reclamos |
-| [B23](01-learning-path/B23/README.md) | Inclusión y trayectorias diversas | [4 · C01–C04](01-learning-path/B23/README.md#índice-de-clases) | derechos de grupos y situaciones con reglas propias |
+| [B23](01-learning-path/B23/README.md) | Inclusión y trayectorias diversas | [5 · C01–C05](01-learning-path/B23/README.md#índice-de-clases) | derechos de grupos y situaciones con reglas propias |
 
 ### Etapa 6 · Decidir, ingresar y evolucionar
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | [16 · C01–C16](01-learning-path/B24/README.md#índice-de-clases) | compensación, rangos, concesiones y oferta escrita |
-| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | [14 · C01–C14](01-learning-path/B25/README.md#índice-de-clases) | expectativas, primeras contribuciones y revisión |
+| [B24](01-learning-path/B24/README.md) | Remuneración y negociación | [17 · C01–C17](01-learning-path/B24/README.md#índice-de-clases) | compensación, rangos, concesiones y oferta escrita |
+| [B25](01-learning-path/B25/README.md) | Incorporación y primeros 90 días | [16 · C01–C16](01-learning-path/B25/README.md#índice-de-clases) | expectativas, primeras contribuciones y revisión |
 | [B26](01-learning-path/B26/README.md) | Transiciones de carrera | [18 · C01–C18](01-learning-path/B26/README.md#índice-de-clases) | primer empleo, cambio de área, pausas y evolución |
-| [B27](01-learning-path/B27/README.md) | Liderazgo y conflictos | [11 · C01–C11](01-learning-path/B27/README.md#índice-de-clases) | delegación, desacuerdos, feedback y responsabilidad |
+| [B27](01-learning-path/B27/README.md) | Liderazgo y conflictos | [15 · C01–C15](01-learning-path/B27/README.md#índice-de-clases) | delegación, desacuerdos, feedback y responsabilidad |
 
 ### Etapa 7 · Diseñar y conducir la selección
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
 | [B28](01-learning-path/B28/README.md) | Atracción y gestión del reclutamiento | [8 · C01–C08](01-learning-path/B28/README.md#índice-de-clases) | decidir qué seleccionar y por qué antes de diseñar |
-| [B29](01-learning-path/B29/README.md) | Diseño de selección | [16 · C01–C16](01-learning-path/B29/README.md#índice-de-clases) | diseñar un proceso consistente, equitativo y auditable |
+| [B29](01-learning-path/B29/README.md) | Diseño de selección | [17 · C01–C17](01-learning-path/B29/README.md#índice-de-clases) | diseñar un proceso consistente, equitativo y auditable |
 | [B30](01-learning-path/B30/README.md) | IA y selección | [14 · C01–C14](01-learning-path/B30/README.md#índice-de-clases) | usar IA con verificación, privacidad y control humano |
 | [B31](01-learning-path/B31/README.md) | Organizaciones pequeñas y ciclo posterior a la contratación | [7 · C01–C07](01-learning-path/B31/README.md#índice-de-clases) | conducir el proceso y responder por él |
 
@@ -165,9 +165,9 @@ La numeración sigue el orden de estudio, sin saltos entre etapas. Cada bloque t
 
 | Bloque | Tema | Clases | Foco |
 |---:|---|---:|---|
-| [B32](01-learning-path/B32/README.md) | Simulación y mejora | [13 · C01–C13](01-learning-path/B32/README.md#índice-de-clases) | guiones de práctica, rúbricas y plan de mejora |
+| [B32](01-learning-path/B32/README.md) | Simulación y mejora | [15 · C01–C15](01-learning-path/B32/README.md#índice-de-clases) | guiones de práctica, rúbricas y plan de mejora |
 
-➡️ [Abrir el índice plano con las 413 clases](CURRICULUM.md).
+➡️ [Abrir el índice plano con las 449 clases](CURRICULUM.md).
 
 ## 🧪 Práctica y material de apoyo
 
@@ -175,13 +175,24 @@ Además de las prácticas de cada clase hay material complementario de apoyo:
 
 | Recurso | Para qué sirve |
 |---|---|
-| [Simulador local](09-interview-simulator/README.md) | practicar preguntas en la terminal, sin enviar datos |
+| [Simulador local](09-interview-simulator/README.md) | practicar preguntas y salas, en la terminal o en el navegador, sin enviar datos |
+| [Atlas de espacios y protocolo](docs/atlas/README.md) | 121 escenarios con diagrama, alternativas razonadas y rúbrica; 27 configuraciones de sala |
+| [Guías de salas y reuniones](docs/guias/README.md) | manual, comisiones, reuniones remotas y ejecutivas, comidas, accesibilidad y cuaderno |
 | [Banco de preguntas](05-question-bank/README.md) | 160 patrones generados desde 40 competencias, sin validación experta |
 | [Competencias](02-competency-framework/README.md) | diccionario con una pregunta de evidencia por competencia |
 | [Métodos de respuesta](03-interview-methodologies/README.md) | STAR y otras estructuras |
 | [Casos propios](04-professional-cases/README.md) | plantilla para documentar episodios en privado |
 | [Rúbrica](13-evaluation/README.md) | siete criterios de entrenamiento de 0 a 5 |
 | [Asistentes optativos](10-ai-agents/) | instrucciones de rol para practicar con una IA bajo tu control |
+
+## 🪑 Salas, protocolo y reuniones
+
+![Antes, llegada, durante y cierre](docs/img/ciclo-reunion.svg)
+
+Cómo conducirse antes, durante y después de un encuentro presencial, remoto o híbrido: 36 clases, un
+[atlas](docs/atlas/README.md) de 121 escenarios ficticios y un
+[simulador visual](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/09-interview-simulator/web/index.html)
+donde cambias sala, mesas y personas. Es práctica: no evalúa personalidad ni certifica espacios.
 
 ## 🌐 Portal y navegación
 
@@ -255,6 +266,7 @@ El detalle de cada ruta (para quién es, error a evitar, tres fases con sus clas
 | 🏢 [**Empresa privada, pyme o fundación**](docs/RUTAS.md#-empresa-privada-pyme-o-fundación) | [B20-C01](01-learning-path/B20/B20-C01.md) | [B20](01-learning-path/B20/README.md) · [B24](01-learning-path/B24/README.md) | Una ficha de investigación por organización y preguntas propias. |
 | 🌎 [**Persona extranjera o trabajo internacional**](docs/RUTAS.md#-persona-extranjera-o-trabajo-internacional) | [B26-C14](01-learning-path/B26/B26-C14.md) | [B05](01-learning-path/B05/README.md) · [B07](01-learning-path/B07/README.md) · [B11](01-learning-path/B11/README.md) · [B12](01-learning-path/B12/README.md) · [B13](01-learning-path/B13/README.md) · [B22](01-learning-path/B22/README.md) · [B26](01-learning-path/B26/README.md) | Una lista de habilitaciones verificadas en fuente oficial. |
 | ♿ [**Discapacidad o neurodivergencia**](docs/RUTAS.md#-discapacidad-o-neurodivergencia) | [B26-C15](01-learning-path/B26/B26-C15.md) | [B12](01-learning-path/B12/README.md) · [B13](01-learning-path/B13/README.md) · [B18](01-learning-path/B18/README.md) · [B22](01-learning-path/B22/README.md) · [B23](01-learning-path/B23/README.md) · [B25](01-learning-path/B25/README.md) · [B26](01-learning-path/B26/README.md) | Una solicitud de ajuste concreta, ligada a la barrera y no al diagnóstico. |
+| 🪑 [**Protocolo, salas y reuniones**](docs/RUTAS.md#-protocolo-salas-y-reuniones) | [B11-C15](01-learning-path/B11/B11-C15.md) | [B08](01-learning-path/B08/README.md) · [B10](01-learning-path/B10/README.md) · [B11](01-learning-path/B11/README.md) · [B12](01-learning-path/B12/README.md) · [B27](01-learning-path/B27/README.md) · [B32](01-learning-path/B32/README.md) | Una reunión ensayada de principio a fin, con alternativas razonadas y un plan de mejora. |
 
 ### Según la prueba que te toca
 
@@ -290,11 +302,12 @@ El detalle de cada ruta (para quién es, error a evitar, tres fases con sus clas
 
 | Contenido | Cantidad | Dónde |
 |---|---:|---|
-| 📚 clases | 413 | [índice completo](CURRICULUM.md) |
+| 📚 clases | 449 | [índice completo](CURRICULUM.md) |
 | 🗂️ guías de bloque con mapa | 32 | [malla](01-learning-path/README.md) |
-| 🧭 rutas por situación y rol | 29 | [rutas](docs/RUTAS.md) |
-| 📖 términos de glosario | 793 | [glosario](docs/GLOSARIO.md) |
-| 📕 archivos PDF | 33 | [docs/pdf](docs/pdf/) |
+| 🧭 rutas por situación y rol | 30 | [rutas](docs/RUTAS.md) |
+| 📖 términos de glosario | 920 | [glosario](docs/GLOSARIO.md) |
+| 📕 archivos PDF | 35 | [docs/pdf](docs/pdf/) |
+| 🪑 escenarios de salas y protocolo | 121 | [atlas](docs/atlas/README.md) y [guías](docs/guias/README.md) |
 | 🧪 preguntas de práctica | 160 | [banco](05-question-bank/README.md) y [simulador](09-interview-simulator/README.md) |
 | 🌐 portal web | 1 | [abrir](https://vladimiracunadev-create.github.io/professional-recruitment-learning-path/) |
 
@@ -306,7 +319,7 @@ Cada push y cada pull request a `main` ejecutan tres comprobaciones:
 
 | Comprobación | Qué exige |
 |---|---|
-| [pruebas](15-tests/) | simulador, banco de preguntas, malla de 413 clases y numeración consecutiva |
+| [pruebas](15-tests/) | simulador, banco de preguntas, malla de 449 clases y numeración consecutiva |
 | `tools/build.py --check` | índices, fuentes y navegación sincronizados |
 | `tools/validate.py` | secciones obligatorias, 3.000 palabras, diagrama, fuentes, enlaces y patrones de datos personales |
 
@@ -337,7 +350,7 @@ La CI comprueba estructura, **no exactitud**.
 13-evaluation/               rúbrica de entrenamiento
 14-documents/                documentos de estudio
 15-tests/                    pruebas
-docs/                        glosario, rutas, PDF, estándar, ética, roles y verificación
+docs/                        atlas, guías, glosario, rutas, PDF, estándar, ética, roles y verificación
 sources/                     registro de fuentes
 tools/                       generación y validación
 ```
@@ -350,7 +363,7 @@ tools/                       generación y validación
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial** de 413 clases en 32 bloques con guías de bloque, glosario y rutas;
+- 📚 un currículo **secuencial** de 449 clases en 32 bloques con guías de bloque, glosario y rutas;
 - 🔄 una mirada desde quien postula y desde quien selecciona;
 - 🧪 prácticas, rúbricas, casos ficticios y un simulador local;
 - 🔗 fuentes registradas y límites declarados;

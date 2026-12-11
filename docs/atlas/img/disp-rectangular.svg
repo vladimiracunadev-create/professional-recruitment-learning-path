@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Mesa rectangular</title>
+<desc id="d">Espacio de 8 por 7 metros, disposición rectangular, 8 lugares. Libres: 1, 2, 3, 4, 5, 6, 7, 8. Puerta en el muro de abajo.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="616"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Mesa rectangular</text>
+<text class="sub" x="20" y="48" font-size="13">8 × 7 m · rectangular · 8 lugares</text>
+<rect class="sala" x="20" y="60" width="571.4" height="500" stroke-width="2"/>
+<rect class="paso" x="527.1" y="495.7" width="64.3" height="64.3" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="559.3" y="527.9" font-size="13" text-anchor="middle" dominant-baseline="middle">↑ puerta</text>
+<rect class="mesa" x="225.4" y="274.3" width="160.7" height="71.4" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Libre</title><polygon class="sub" points="252.1,345.3 259.9,356.1 244.4,356.1"/><circle class="libre" cx="252.1" cy="372.1" r="17.9" stroke-width="1.5"/><text class="txt" x="252.1" y="372.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text></g>
+<g><title>Lugar 2: Libre</title><polygon class="sub" points="305.7,345.3 313.5,356.1 297.9,356.1"/><circle class="libre" cx="305.7" cy="372.1" r="17.9" stroke-width="1.5"/><text class="txt" x="305.7" y="372.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text></g>
+<g><title>Lugar 3: Libre</title><polygon class="sub" points="359.3,345.3 367,356.1 351.5,356.1"/><circle class="libre" cx="359.3" cy="372.1" r="17.9" stroke-width="1.5"/><text class="txt" x="359.3" y="372.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text></g>
+<g><title>Lugar 4: Libre</title><polygon class="sub" points="225.8,310 215,317.8 215,302.2"/><circle class="libre" cx="198.9" cy="310" r="17.9" stroke-width="1.5"/><text class="txt" x="198.9" y="310" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text></g>
+<g><title>Lugar 5: Libre</title><polygon class="sub" points="252.1,274.7 244.4,263.9 259.9,263.9"/><circle class="libre" cx="252.1" cy="247.9" r="17.9" stroke-width="1.5"/><text class="txt" x="252.1" y="247.9" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">5</text></g>
+<g><title>Lugar 6: Libre</title><polygon class="sub" points="305.7,274.7 297.9,263.9 313.5,263.9"/><circle class="libre" cx="305.7" cy="247.9" r="17.9" stroke-width="1.5"/><text class="txt" x="305.7" y="247.9" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">6</text></g>
+<g><title>Lugar 7: Libre</title><polygon class="sub" points="359.3,274.7 351.5,263.9 367,263.9"/><circle class="libre" cx="359.3" cy="247.9" r="17.9" stroke-width="1.5"/><text class="txt" x="359.3" y="247.9" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">7</text></g>
+<g><title>Lugar 8: Libre</title><polygon class="sub" points="385.6,310 396.4,302.2 396.4,317.8"/><circle class="libre" cx="412.5" cy="310" r="17.9" stroke-width="1.5"/><text class="txt" x="412.5" y="310" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">8</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<text class="sub" x="662" y="91" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="109" font-size="12">punta: hacia dónde mira</text>
+<text class="sub" x="662" y="127" font-size="12">círculo vacío: libre</text>
+<path class="linea" d="M20 578h71.4M20 573v10M91.4 573v10" fill="none" stroke-width="2"/><text class="sub" x="99.4" y="582" font-size="12">1 m</text>
+<text class="sub" x="20" y="606" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

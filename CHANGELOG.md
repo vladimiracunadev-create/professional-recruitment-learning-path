@@ -2,6 +2,17 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.6.0
+| Área | Entrega |
+|---|---|
+| Malla | 449 clases: 36 nuevas en B08, B10, B11, B12, B15, B18, B20, B23, B24, B25, B27, B29 y B32, agregadas al final de cada bloque para conservar los identificadores |
+| Clases ampliadas | 17 clases sobre panel, presencia, asertividad, límites, cámara, híbrido, dinámicas grupales, defensa y simulaciones |
+| Escenarios | [atlas](docs/atlas/README.md) con 121 escenarios ficticios en 16 situaciones y 27 configuraciones de sala |
+| Motor y simulador | [motor de salas](09-interview-simulator/README.md) con esquema validable, interfaz web sin conexión y modo de terminal |
+| Evaluación | [laboratorio por niveles](08-assessment-laboratory/ESPACIOS.md) y [rúbrica de doce conductas](09-interview-simulator/rubrica-conductas.json) |
+| Guías | [manual, seis guías y cuaderno](docs/guias/README.md), con PDF |
+| Asistente | [Professional Etiquette and Meeting Coach](10-ai-agents/professional-etiquette-meeting-coach.md) y diez [habilidades](11-skills/) como instrucciones de rol |
+
 ## 0.5.0
 | Área | Entrega |
 |---|---|

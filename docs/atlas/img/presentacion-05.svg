@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Feria: presentar tu portafolio en un minuto</title>
+<desc id="d">Espacio de 9 por 5 metros, disposición feria, 7 lugares. Participante en 1, 2, 3, 6, 7. Postulante en 4. Contraparte / cliente en 5. Puerta en el muro de abajo.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="460"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Feria: presentar tu portafolio en un minuto</text>
+<text class="sub" x="20" y="48" font-size="13">9 × 5 m · feria · 7 lugares</text>
+<rect class="sala" x="20" y="60" width="620" height="344.4" stroke-width="2"/>
+<rect class="paso" x="578" y="342.4" width="62" height="62" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="609" y="373.4" font-size="13" text-anchor="middle" dominant-baseline="middle">↑ puerta</text>
+<rect class="mesa" x="75.1" y="122" width="96.4" height="41.3" rx="4" stroke-width="1.5"/>
+<rect class="mesa" x="281.8" y="122" width="96.4" height="41.3" rx="4" stroke-width="1.5"/>
+<rect class="mesa" x="488.4" y="122" width="96.4" height="41.3" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Participante</title><polygon class="sub" points="123.3,122.7 115.8,112 130.8,112"/><circle fill="#475569" stroke="#0f172a" cx="123.3" cy="96.5" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="123.3" y="96.5" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 1</text></g>
+<g><title>Lugar 2: Participante</title><polygon class="sub" points="97.5,178.4 105,189.2 90,189.2"/><circle fill="#475569" stroke="#0f172a" cx="97.5" cy="204.7" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="97.5" y="204.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 2</text></g>
+<g><title>Lugar 3: Participante</title><polygon class="sub" points="149.2,178.4 156.7,189.2 141.7,189.2"/><circle fill="#475569" stroke="#0f172a" cx="149.2" cy="204.7" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="149.2" y="204.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 3</text></g>
+<g><title>Lugar 4: Postulante</title><polygon class="sub" points="330,122.7 322.5,112 337.5,112"/><circle fill="#2563eb" stroke="#0f172a" cx="330" cy="96.5" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="330" y="96.5" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">P 4</text></g>
+<g><title>Lugar 5: Contraparte / cliente</title><polygon class="sub" points="330,178.4 337.5,189.2 322.5,189.2"/><circle fill="#b45309" stroke="#0f172a" cx="330" cy="204.7" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="330" y="204.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">CL 5</text></g>
+<g><title>Lugar 6: Participante</title><polygon class="sub" points="536.7,122.7 529.2,112 544.2,112"/><circle fill="#475569" stroke="#0f172a" cx="536.7" cy="96.5" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="536.7" y="96.5" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 6</text></g>
+<g><title>Lugar 7: Participante</title><polygon class="sub" points="536.7,178.4 544.2,189.2 529.2,189.2"/><circle fill="#475569" stroke="#0f172a" cx="536.7" cy="204.7" r="17.2" stroke-width="1.5"/><text fill="#ffffff" x="536.7" y="204.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 7</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#2563eb"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">P</text><text class="txt" x="692" y="91" font-size="13">Postulante</text>
+<circle cx="674" cy="112" r="11" fill="#b45309"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">CL</text><text class="txt" x="692" y="117" font-size="13">Contraparte / cliente</text>
+<circle cx="674" cy="138" r="11" fill="#475569"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">N</text><text class="txt" x="692" y="143" font-size="13">Participante</text>
+<text class="sub" x="662" y="169" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="187" font-size="12">punta: hacia dónde mira</text>
+<path class="linea" d="M20 422.4h68.9M20 417.4v10M88.9 417.4v10" fill="none" stroke-width="2"/><text class="sub" x="96.9" y="426.4" font-size="12">1 m</text>
+<text class="sub" x="20" y="450" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

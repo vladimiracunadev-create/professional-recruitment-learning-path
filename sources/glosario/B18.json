@@ -203,5 +203,40 @@
   "termino": "Concurso público",
   "definicion": "Procedimiento reglado de selección para cargos del Estado, con bases y etapas.",
   "clase": "B18-C01"
+ },
+ {
+  "termino": "Ceremonial oficial",
+  "definicion": "Reglas sobre la organización de actos y ceremonias del Estado, como ubicación, orden y tratamientos.",
+  "clase": "B18-C17"
+ },
+ {
+  "termino": "Precedencia",
+  "definicion": "Orden de preeminencia entre autoridades en un acto o ceremonia oficial; no es jerarquía de asientos en una entrevista.",
+  "clase": "B18-C17"
+ },
+ {
+  "termino": "Entrevista de apreciación global",
+  "definicion": "Nombre que algunas bases dan a la entrevista final ante el comité; su pauta y puntaje se leen en las bases.",
+  "clase": "B18-C17"
+ },
+ {
+  "termino": "Trato administrativo",
+  "definicion": "Relación de una persona con la Administración en un procedimiento, con derechos y deberes, sin fórmulas ceremoniales obligatorias.",
+  "clase": "B18-C17"
+ },
+ {
+  "termino": "Contacto lateral",
+  "definicion": "Comunicación sobre un concurso fuera de sus canales previstos, aunque sea cordial.",
+  "clase": "B18-C18"
+ },
+ {
+  "termino": "Sujeto pasivo (lobby)",
+  "definicion": "Autoridad o funcionario que la Ley 20.730 identifica como destinatario de gestiones de lobby o de intereses particulares.",
+  "clase": "B18-C18"
+ },
+ {
+  "termino": "Gestión de interés particular",
+  "definicion": "Según la Ley 20.730, gestión para influir en decisiones de sujetos pasivos en favor de un interés particular.",
+  "clase": "B18-C18"
  }
 ]

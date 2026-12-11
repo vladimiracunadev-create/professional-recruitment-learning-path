@@ -1,6 +1,6 @@
 # B20 — Sector privado y tipos de organización
 
-**Etapa 5 · Contextos y derechos** · 13 clases, de lo básico a lo avanzado.
+**Etapa 5 · Contextos y derechos** · 14 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -8,7 +8,7 @@
 
 En el concurso público hay bases: un documento que dice qué se pide, cómo se evaluará y quién decide. En una empresa privada casi nunca existe algo así. Cada organización decide en buena medida cómo selecciona, qué ofrece y qué cuenta de sí misma, dentro de la ley aplicable. Eso deja márgenes para adaptarse y también zonas sin escribir que cada parte rellena con suposiciones.
 
-El bloque enseña a moverse en ese terreno. Acompaña el recorrido habitual: investigar la empresa, entender cómo gana dinero y cómo trabaja, conversar con quien recluta y con quien dirigirá, hacer una prueba, manejar referencias, y llegar a la oferta, la negociación y la incorporación. Dedica además tres clases a contextos que cambian las preguntas: pymes y empresas familiares; fundaciones, asociaciones y cooperativas; y selección masiva o de temporada. Por eso el título habla de tipos de organización.
+El bloque enseña a moverse en ese terreno. Acompaña el recorrido habitual: investigar la empresa, entender cómo gana dinero y cómo trabaja, conversar con quien recluta y con quien dirigirá, presentar ante la alta dirección cuando toca, hacer una prueba, manejar referencias, y llegar a la oferta, la negociación y la incorporación. Dedica además tres clases a contextos que cambian las preguntas: pymes y empresas familiares; fundaciones, asociaciones y cooperativas; y selección masiva o de temporada. Por eso el título habla de tipos de organización.
 
 Sirve a quien postula y a quien contrata. La primera aprende a distinguir publicidad de hechos y promesas de condiciones. La segunda ve cómo la información confusa, los encargos desproporcionados o las ofertas vagas dañan la decisión que quiere tomar.
 
@@ -18,7 +18,7 @@ Al terminar deberías poder entrar a una conversación con una hipótesis revisa
 
 ## Mapa del bloque
 
-![Diagrama de dos zonas. Arriba, un camino horizontal en cuatro estaciones: investigar, con C01 investigación de empresa, C02 modelo de negocio y C03 cultura desde fuera; conversar, con C04 reclutador y C05 jefatura técnica; comprobar, con C06 prueba de trabajo y C07 referencias; cerrar, con C11 oferta, C12 negociación y C13 onboarding. Una flecha vuelve desde onboarding a investigar, porque lo aprendido al incorporar corrige el aviso y la selección. Abajo, tres lentes que modifican todo el camino: C08 pymes y empresas familiares, C09 fundaciones y cooperativas y C10 selección masiva y de temporada.](img/mapa.svg)
+![Diagrama de dos zonas. Arriba, un camino horizontal en cuatro estaciones: investigar, con C01 investigación de empresa, C02 modelo de negocio y C03 cultura desde fuera; conversar, con C04 reclutador, C05 jefatura técnica y C14 reuniones con directorio y alta dirección; comprobar, con C06 prueba de trabajo y C07 referencias; cerrar, con C11 oferta, C12 negociación y C13 onboarding. Una flecha vuelve desde onboarding a investigar, porque lo aprendido al incorporar corrige el aviso y la selección. Abajo, tres lentes que modifican todo el camino: C08 pymes y empresas familiares, C09 fundaciones y cooperativas y C10 selección masiva y de temporada.](img/mapa.svg)
 
 **Cómo leer la figura.** La franja superior es la secuencia de un proceso privado, de izquierda a derecha. Las tres cajas inferiores no son etapas posteriores a la prueba o a las referencias: son contextos que cambian cómo se recorre cada estación, y puedes estudiarlas cuando te toquen.
 
@@ -28,6 +28,7 @@ Al terminar deberías poder entrar a una conversación con una hipótesis revisa
 - Explicar cómo un cargo se relaciona con ingresos, costos o riesgos, declarando supuestos.
 - Convertir preferencias en condiciones observables y preguntar por episodios concretos.
 - Conducir de forma distinta la conversación con quien recluta y con quien dirigirá.
+- Preparar una intervención breve ante un directorio o una gerencia, con la decisión pedida y espacio para preguntas.
 - Dimensionar un encargo de selección y consultar sobre pago, uso y autoría.
 - Autorizar o diseñar consultas de referencias que protejan el empleo actual.
 - Clasificar las condiciones de una oferta y negociar con paquetes y sin falsedades.
@@ -49,7 +50,7 @@ Al terminar deberías poder entrar a una conversación con una hipótesis revisa
 
 **Tramo 1. Conocer desde fuera (C01 a C03).** Empresa, negocio y forma de trabajar. Pregunta de control: ¿qué sabes con fuente, qué infieres y qué tienes que preguntar?
 
-**Tramo 2. Conversar y demostrar (C04 a C07).** Reclutador, jefatura, prueba y referencias. Pregunta de control: ¿qué decisión informa cada paso y qué te cuesta o arriesga?
+**Tramo 2. Conversar y demostrar (C04 a C07 y C14).** Reclutador, jefatura, prueba, referencias y, cuando aparece, la reunión con quienes deciden. Pregunta de control: ¿qué decisión informa cada paso y qué te cuesta o arriesga?
 
 **Tramo 3. Cambiar de contexto (C08 a C10).** Pyme o empresa familiar, entidad sin fines de lucro o cooperativa, y volumen. Pregunta de control: ¿qué supuesto del proceso "corporativo" deja de valer aquí?
 
@@ -109,15 +110,19 @@ No todo margen está en manos de quien conversa contigo. Se explican bandas sala
 
 La selección rinde cuando la persona puede hacer bien el trabajo. Mirando la incorporación como sistema, separas inducción, entrenamiento, socialización y evaluación; asignas responsables antes del primer día; identificas información obligatoria sobre el trabajo y sus riesgos; acompañas los primeros 90 días con una persona de apoyo y observas señales sin vigilar. Cierras devolviendo lo aprendido al aviso, la evaluación y la oferta, con lo que el circuito del bloque vuelve a su comienzo. Enviar muchos documentos no equivale a que se comprendan: pedir que la persona explique cómo reportaría un incidente permite comprobarlo.
 
+### [B20-C14 · Reuniones con directorio y alta dirección](B20-C14.md)
+
+Tienes diez minutos ante personas que deciden con poco contexto y que preguntan antes de que termines. La clase distingue directorio, comité y gerencia, explica en términos generales por qué en una sociedad anónima el directorio decide como cuerpo, y arma una intervención en cinco piezas: pedido, recomendación, evidencia, riesgo y siguiente paso. Practicas repartir el tiempo, clasificar preguntas, decir "no tengo ese dato" con un plan y cuidar la reserva. Quien convoca una etapa final aprende a hacerla comparable y a no puntuar presencia ni familiaridad con los códigos de la sala.
+
 ## Cómo estudiarlo
 
-Si tienes un proceso en curso, entra por la estación en que estás y luego vuelve a C01. Si no, sigue C01 a C07 usando una misma empresa inventada, de modo que la ficha alimente las preguntas, la prueba y las referencias. Elige C08, C09 o C10 según el tipo de organización que te interese; quien recluta debería leer las tres. Deja C11 y C12 para después de repasar B01-C15, que aporta piso, objetivo y alternativa. Como entregable integrador, arma un cuaderno de proceso: ficha, mapa de decisores, preguntas con sus respuestas, alcance de la prueba, autorización de referencias, tabla de la oferta y plan de ingreso.
+Si tienes un proceso en curso, entra por la estación en que estás y luego vuelve a C01. Si no, sigue C01 a C07 usando una misma empresa inventada, de modo que la ficha alimente las preguntas, la prueba y las referencias. Elige C08, C09 o C10 según el tipo de organización que te interese; quien recluta debería leer las tres. Deja C11 y C12 para después de repasar B01-C15, que aporta piso, objetivo y alternativa. [C14](B20-C14.md) se estudia después de C06, cuando tu proceso incluya una exposición ante la dirección o cuando debas presentar en el puesto. Como entregable integrador, arma un cuaderno de proceso: ficha, mapa de decisores, preguntas con sus respuestas, alcance de la prueba, autorización de referencias, tabla de la oferta y plan de ingreso.
 
 ## Límites
 
 Las prácticas privadas varían mucho; el bloque no describe cómo funciona una empresa concreta ni entrega remuneraciones de mercado. Las fichas, escalas, mapas y cálculos son propuestas del curso sin validación propia, y varios estudios se consultaron solo en sus resúmenes o provienen de otros contextos. No se encontró una fuente específica y verificada sobre cómo postular a pymes chilenas. Las referencias legales chilenas son generales, a diciembre de 2026, y no son asesoría legal, tributaria ni financiera: confirma el texto vigente.
 
-<!-- fuentes: breaugh2013, teece2010, schneider1987, chapman2005, callinan2000, taylor2004, b20n_barber1999, b20n_hansmann1980, little1961, bauer2007 -->
+<!-- fuentes: breaugh2013, teece2010, schneider1987, chapman2005, callinan2000, taylor2004, b20n_barber1999, b20n_hansmann1980, little1961, bauer2007, pw6_forbes1999, pw6_ley18046 -->
 
 <!-- guía: fin -->
 
@@ -138,6 +143,7 @@ Las prácticas privadas varían mucho; el bloque no describe cómo funciona una 
 | [B20-C11](B20-C11.md) | Oferta en el sector privado |
 | [B20-C12](B20-C12.md) | Negociación salarial en el sector privado |
 | [B20-C13](B20-C13.md) | Onboarding |
+| [B20-C14](B20-C14.md) | Reuniones con directorio y alta dirección |
 
 ## Fuentes del bloque
 
@@ -151,6 +157,8 @@ Las prácticas privadas varían mucho; el bloque no describe cómo funciona una 
 - Hansmann, H. B. (1980). The role of nonprofit enterprise. The Yale Law Journal, 89(5), 835. <https://doi.org/10.2307/796089>
 - Little, J. D. C. (1961). A proof for the queuing formula: L = λW. Operations Research, 9(3), 383–387. <https://doi.org/10.1287/opre.9.3.383>
 - Bauer, T. N., Bodner, T., Erdogan, B., Truxillo, D. M., & Tucker, J. S. (2007). Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods. Journal of Applied Psychology, 92(3), 707–721. <https://doi.org/10.1037/0021-9010.92.3.707>
+- Forbes, D. P., & Milliken, F. J. (1999). Cognition and corporate governance: Understanding boards of directors as strategic decision-making groups. Academy of Management Review, 24(3), 489–505. <https://doi.org/10.2307/259138>
+- Chile. Ley 18.046, sobre sociedades anónimas (versión del 01-01-2026), arts. 31, 39, 43, 47 y 48. BCN LeyChile. Consultado el 11-12-2026. <https://www.bcn.cl/leychile/navegar?idNorma=29473>
 
 Cada clase tiene además su propia sección de fuentes.
 

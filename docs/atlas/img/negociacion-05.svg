@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 558" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tu colega cede algo que no podían ceder</title>
+<desc id="d">Espacio de 7 por 5 metros, disposición enfrentadas, 6 lugares. Colega / equipo en 1, 3. Jefatura en 2. Contraparte / cliente en 4, 5, 6. Puerta en el muro de abajo.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="558"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Tu colega cede algo que no podían ceder</text>
+<text class="sub" x="20" y="48" font-size="13">7 × 5 m · enfrentadas · 6 lugares</text>
+<rect class="sala" x="20" y="60" width="620" height="442.9" stroke-width="2"/>
+<rect class="paso" x="20" y="423.1" width="79.7" height="79.7" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="59.9" y="463" font-size="13" text-anchor="middle" dominant-baseline="middle">↑ puerta</text>
+<line x1="175" y1="60" x2="485" y2="60" stroke="#38bdf8" stroke-width="7"><title>Ventana</title></line>
+<rect class="mesa" x="230.4" y="241.6" width="199.3" height="79.7" rx="4" stroke-width="1.5"/>
+<g><title>Lugar 1: Colega / equipo</title><polygon class="sub" points="263.6,322.9 273.2,334.1 253.9,334.1"/><circle fill="#0f766e" stroke="#0f172a" cx="263.6" cy="354.1" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="263.6" y="354.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">C 1</text></g>
+<g><title>Lugar 2: Jefatura</title><polygon class="sub" points="330,322.9 339.6,334.1 320.4,334.1"/><circle fill="#4338ca" stroke="#0f172a" cx="330" cy="354.1" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="330" y="354.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">J 2</text></g>
+<g><title>Lugar 3: Colega / equipo</title><polygon class="sub" points="396.4,322.9 406.1,334.1 386.8,334.1"/><circle fill="#0f766e" stroke="#0f172a" cx="396.4" cy="354.1" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="396.4" y="354.1" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">C 3</text></g>
+<g><title>Lugar 4: Contraparte / cliente</title><polygon class="sub" points="263.6,239.9 253.9,228.7 273.2,228.7"/><circle fill="#b45309" stroke="#0f172a" cx="263.6" cy="208.8" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="263.6" y="208.8" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">CL 4</text></g>
+<g><title>Lugar 5: Contraparte / cliente</title><polygon class="sub" points="330,239.9 320.4,228.7 339.6,228.7"/><circle fill="#b45309" stroke="#0f172a" cx="330" cy="208.8" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="330" y="208.8" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">CL 5</text></g>
+<g><title>Lugar 6: Contraparte / cliente</title><polygon class="sub" points="396.4,239.9 386.8,228.7 406.1,228.7"/><circle fill="#b45309" stroke="#0f172a" cx="396.4" cy="208.8" r="22.1" stroke-width="1.5"/><text fill="#ffffff" x="396.4" y="208.8" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">CL 6</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#0f766e"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">C</text><text class="txt" x="692" y="91" font-size="13">Colega / equipo</text>
+<circle cx="674" cy="112" r="11" fill="#4338ca"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">J</text><text class="txt" x="692" y="117" font-size="13">Jefatura</text>
+<circle cx="674" cy="138" r="11" fill="#b45309"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">CL</text><text class="txt" x="692" y="143" font-size="13">Contraparte / cliente</text>
+<text class="sub" x="662" y="169" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="187" font-size="12">punta: hacia dónde mira</text>
+<path class="linea" d="M20 520.9h88.6M20 515.9v10M108.6 515.9v10" fill="none" stroke-width="2"/><text class="sub" x="116.6" y="524.9" font-size="12">1 m</text>
+<text class="sub" x="20" y="548" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

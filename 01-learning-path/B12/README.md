@@ -1,6 +1,6 @@
 # B12 — Entrevistas remotas y accesibles
 
-**Etapa 3 · Responder y comunicar** · 14 clases, de lo básico a lo avanzado.
+**Etapa 3 · Responder y comunicar** · 17 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -10,6 +10,8 @@ Una entrevista por pantalla o teléfono parece la misma conversación en otro lu
 
 Este bloque resuelve ese problema desde las dos sillas. Quien postula aprende a preparar su equipo, recuperarse de una falla, responder sin imagen o sin interlocutor, mostrar trabajo sin exponer datos ajenos y pedir a tiempo una alternativa o un apoyo. Quien selecciona aprende a elegir el medio con criterio, a no convertir problemas técnicos en puntajes, a ofrecer vías accesibles y a decidir con honestidad qué evidencia quedó dañada.
 
+Se suman tres clases sobre lo que rodea a la entrevista: la etiqueta cuando hay muchas personas conectadas, las reuniones híbridas más allá de la selección y el espacio físico que hay que recorrer y preparar.
+
 La idea que lo ordena todo es separar el **medio** (el canal y la herramienta) del **método** (qué se pregunta y cómo se evalúa). Una entrevista puede ser remota y rigurosa, o presencial e improvisada. A eso se suma otra: un ajuste quita una barrera ajena a lo evaluado, no rebaja la exigencia.
 
 Al terminar deberías mirar cualquier convocatoria remota y saber qué preguntar, qué preparar, qué pedir y qué anotar si algo sale mal.
@@ -18,9 +20,9 @@ Viene después de [B11](../B11/README.md), que entrenó cómo actuar bajo presi�
 
 ## Mapa del bloque
 
-![Diagrama en abanico. A la izquierda, la preparación con preparación técnica C01, fallas C02 y cámara C03. En el centro, la decisión de diseño C04 sobre qué medio usar. De ella salen seis formatos: teléfono C05, video asíncrono C06, panel en línea C07, pantalla compartida C08, híbrida C13 y evaluación supervisada C14. Una franja inferior, condiciones de acceso, sostiene todos los formatos: poca conectividad C09, ajustes de accesibilidad C10, intérprete C11 y otro idioma C12.](img/mapa.svg)
+![Diagrama en abanico. A la izquierda, la preparación con preparación técnica C01, fallas C02 y cámara C03. En el centro, la decisión de diseño C04 sobre qué medio usar. De ella salen seis formatos: teléfono C05, video asíncrono C06, panel en línea C07, pantalla compartida C08, híbrida C13 y evaluación supervisada C14. Una franja intermedia, reuniones con muchas personas, agrupa etiqueta en videollamadas C15 y sala frente a pantalla C16. Una franja inferior, condiciones de acceso, sostiene todos los formatos: poca conectividad C09, ajustes de accesibilidad C10, intérprete C11, otro idioma C12 y espacios accesibles C17.](img/mapa.svg)
 
-**Cómo leer la figura.** La columna izquierda es lo que se hace en cualquier caso. El nodo central pregunta qué medio y en qué condiciones, y según la respuesta tomas una de las ramas de la derecha. La franja inferior no es una rama más: son condiciones que pueden afectar a cualquiera de los formatos y que conviene revisar antes de fijar la fecha.
+**Cómo leer la figura.** La columna izquierda es lo que se hace en cualquier caso. El nodo central pregunta qué medio y en qué condiciones, y según la respuesta tomas una de las ramas de la derecha. La franja de reuniones extiende el panel y la híbrida a las conversaciones que ocurren antes, alrededor y después de la entrevista. La franja inferior no es una rama más: son condiciones que pueden afectar a cualquiera de los formatos y que conviene revisar antes de fijar la fecha.
 
 ## Qué sabrás hacer al terminar
 
@@ -31,6 +33,9 @@ Viene después de [B11](../B11/README.md), que entrenó cómo actuar bajo presi�
 - Compartir pantalla sin mostrar datos de terceros y contener una exposición accidental.
 - Pedir, responder y probar un ajuste, incluida la interpretación, protegiendo la información entregada.
 - Pedir aclaraciones precisas en otro idioma y separar en la pauta el requisito lingüístico del resto.
+- Participar y facilitar en videollamadas numerosas con turnos, chat y cámara acordados.
+- Detectar brechas de información, turno y vínculo en una reunión híbrida y corregirlas.
+- Recorrer y preparar un espacio accesible, incluido el lugar de un intérprete de señas.
 - Leer las condiciones de una prueba supervisada, preguntar antes de aceptar y documentar un incidente.
 
 ## Ideas que atraviesan el bloque
@@ -53,6 +58,8 @@ Viene después de [B11](../B11/README.md), que entrenó cómo actuar bajo presi�
 | Decidir y responder según el formato | C04 a C08 | ¿Qué se puede observar en este medio y qué no? |
 | Condiciones de acceso | C09 a C12 | ¿Qué exige el formato que el cargo no exige? |
 | Configuraciones de mayor riesgo | C13 y C14 | ¿Quién recibe menos información y quién captura de más? |
+| Reuniones numerosas e híbridas | C15 y C16 | ¿Quién quiso intervenir y no pudo? |
+| El lugar | C17 | ¿Se puede llegar, ver, oír y salir sin depender de la suerte? |
 
 ## Clase por clase
 
@@ -112,9 +119,21 @@ Una sala con varias personas y alguien conectado no es mitad y mitad. La sala co
 
 Cámara, micrófono, pantalla y registro de actividad observan mientras corre el reloj. La clase no enseña a rendir la prueba ni a eludir la supervisión. Mapeas el flujo de datos hasta su eliminación, lees las condiciones y preguntas antes de aceptar, preparas un entorno conforme, pides alternativa o ajuste y documentas incidentes con hechos. Una alerta automática es una señal para revisar, no una falta probada. Quien organiza debe justificar necesidad y proporcionalidad, revisar con personas e informar con claridad, y enfrentar que el consentimiento con poco poder es débil. Cierra el bloque en el punto de mayor captura de datos.
 
+### [B12-C15 · Etiqueta en videollamadas con varias personas](B12-C15.md)
+
+Con seis o treinta recuadros, las costumbres de una llamada de dos dejan de servir. Preguntas por las normas que no vienen en la invitación, tomas y cedes la palabra contando con el retardo, usas mano, reacciones y chat sin abrir una segunda reunión, y decides sobre cámara, micrófono y nombre visible con un motivo que puedas explicar. Incluye dinámicas grupales en línea, facilitación, accesibilidad y reparación de errores. Ninguna norma se presenta como universal: son acuerdos que sirven para que más gente participe.
+
+### [B12-C16 · Reuniones híbridas: igualar sala y pantalla](B12-C16.md)
+
+Lo que C13 resolvió para una entrevista reaparece en inducciones, comités y reuniones de equipo, donde nadie cuida a quien está fuera con un protocolo. Diagnosticas tres brechas (información, turno y vínculo), eliges si conviene que sea híbrida, fijas reglas que valgan igual para ambos lados, evitas que las decisiones se cierren en el pasillo y compruebas con un registro simple si la participación está sesgada hacia la sala. El producto es un acuerdo de una página.
+
+### [B12-C17 · Espacios accesibles: recorrido, sala, apoyos e intérpretes](B12-C17.md)
+
+Un ajuste bien acordado puede fallar en la puerta. Recorres el trayecto desde la calle hasta el asiento, preparas la sala según sentidos, movilidad, atención y comunicación, ubicas a un intérprete de lengua de señas sin romper la línea visual y tienes un respaldo para cuando falle el ascensor. Revisas la referencia chilena (Ley 20.422, orientaciones de SENADIS y un extracto de la OGUC) con sus límites. Complementa a C10, que trata la conversación sobre el ajuste.
+
 ## Cómo estudiarlo
 
-Si tienes una entrevista esta semana, haz C01, C02 y la clase del formato que te tocó; deja C04 para después. Si diseñas procesos, empieza por C04, sigue con C09 y C10 y vuelve a las clases de formato según lo que uses. C11 supone C10, y C13 se entiende mejor después de C07.
+Si tienes una entrevista esta semana, haz C01, C02 y la clase del formato que te tocó; deja C04 para después. Si diseñas procesos, empieza por C04, sigue con C09 y C10 y vuelve a las clases de formato según lo que uses. C11 supone C10, y C13 se entiende mejor después de C07. C15 sigue a C07, C16 a C13 y C17 a C10.
 
 Practica con el equipo y el lugar reales. Una grabación o un ensayo con otra persona enseña más que leer consejos; bórralo después y no grabes a terceros sin su acuerdo. Si ya dominas videollamadas, salta a las secciones intermedias y avanzadas, donde están las decisiones sobre equidad y evidencia.
 
@@ -124,7 +143,7 @@ Practica con el equipo y el lugar reales. Una grabación o un ensayo con otra pe
 
 No es un manual de ninguna plataforma: menús y permisos cambian. No certifica accesibilidad ni seguridad informática, no forma intérpretes y no evalúa productos de supervisión o de análisis automatizado. Varios estudios son de otros países, anteriores al uso masivo de la videollamada o sobre contextos distintos de la selección. Las matrices, umbrales y rúbricas son propuestas sin validación. Las referencias legales, principalmente chilenas, requieren confirmar el texto vigente y asesoría competente.
 
-<!-- fuentes: blacksmith2016, chapman2003, lukacik2022, ley20422, w3c_presentaciones, wcag22, silvester2000, b12n_gonzales2016, ley21719, b12n_edps_proctoring -->
+<!-- fuentes: boland2022, blacksmith2016, chapman2003, lukacik2022, ley20422, w3c_presentaciones, wcag22, silvester2000, b12n_gonzales2016, ley21719, b12n_edps_proctoring -->
 
 <!-- guía: fin -->
 
@@ -146,9 +165,13 @@ No es un manual de ninguna plataforma: menús y permisos cambian. No certifica a
 | [B12-C12](B12-C12.md) | Entrevista en otro idioma |
 | [B12-C13](B12-C13.md) | Entrevista híbrida |
 | [B12-C14](B12-C14.md) | Evaluaciones en línea supervisadas |
+| [B12-C15](B12-C15.md) | Etiqueta en videollamadas con varias personas |
+| [B12-C16](B12-C16.md) | Reuniones híbridas: igualar sala y pantalla |
+| [B12-C17](B12-C17.md) | Espacios accesibles: recorrido, sala, apoyos e intérpretes |
 
 ## Fuentes del bloque
 
+- Boland, J. E., Fonseca, P., Mermelstein, I., & Williamson, M. (2022). Zoom disrupts the rhythm of conversation. Journal of Experimental Psychology: General, 151(6), 1272–1282. <https://doi.org/10.1037/xge0001150>
 - Blacksmith, N., Willford, J., & Behrend, T. (2016). Technology in the employment interview: A meta-analysis and future research agenda. Personnel Assessment and Decisions, 2(1). <https://doi.org/10.25035/pad.2016.002>
 - Chapman, D. S., Uggerslev, K. L., & Webster, J. (2003). Applicant reactions to face-to-face and technology-mediated interviews: A field investigation. Journal of Applied Psychology, 88(5), 944–953. <https://doi.org/10.1037/0021-9010.88.5.944>
 - Lukacik, E.-R., Bourdage, J. S., & Roulin, N. (2022). Into the void: A conceptual model and research agenda for the design and use of asynchronous video interviews. Human Resource Management Review, 32(1), 100789. <https://doi.org/10.1016/j.hrmr.2020.100789>

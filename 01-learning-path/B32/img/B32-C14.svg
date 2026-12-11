@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 475" width="900" height="475" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Recorrido de tres fases con observador y rúbrica</title>
+<rect width="900" height="475" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="700">Un solo caso, tres estaciones y un hilo</text>
+<path d="M150 112 C 250 62, 350 162, 450 112 S 650 62, 750 112" fill="none" stroke="#52606d" stroke-width="4"/>
+<circle cx="150" cy="112" r="40" fill="#3b6ea8" stroke="none"/>
+<text x="150" y="118" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Antes</text>
+<line x1="150" y1="152" x2="150" y2="180" stroke="#7b8794" stroke-width="2"/>
+<rect x="40" y="180" width="220" height="46" rx="8" fill="#e9f2fb" stroke="#3b6ea8"/>
+<text x="150" y="208" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Hoja</text>
+<rect x="25" y="246" width="250" height="74" rx="8" fill="#ffffff" stroke="#3b6ea8"/>
+<text x="150" y="267" font-size="12" fill="#52606d" text-anchor="middle">Rúbrica 0 · 1 · 2</text>
+<text x="150" y="288" font-size="14" fill="#1f2933" text-anchor="middle">Aclara propósito</text>
+<text x="150" y="308" font-size="14" fill="#1f2933" text-anchor="middle">Prepara dato y margen</text>
+<line x1="150" y1="320" x2="450" y2="376" stroke="#9aa5b1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="450" cy="112" r="40" fill="#b7791f" stroke="none"/>
+<text x="450" y="118" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Durante</text>
+<line x1="450" y1="152" x2="450" y2="180" stroke="#7b8794" stroke-width="2"/>
+<rect x="340" y="180" width="220" height="46" rx="8" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="450" y="208" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Registro de acuerdos</text>
+<rect x="325" y="246" width="250" height="74" rx="8" fill="#ffffff" stroke="#b7791f"/>
+<text x="450" y="267" font-size="12" fill="#52606d" text-anchor="middle">Rúbrica 0 · 1 · 2</text>
+<text x="450" y="288" font-size="14" fill="#1f2933" text-anchor="middle">Introduce su información</text>
+<text x="450" y="308" font-size="14" fill="#1f2933" text-anchor="middle">Cierra: quién y cuándo</text>
+<line x1="450" y1="320" x2="450" y2="376" stroke="#9aa5b1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="750" cy="112" r="40" fill="#2f855a" stroke="none"/>
+<text x="750" y="118" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Después</text>
+<line x1="750" y1="152" x2="750" y2="180" stroke="#7b8794" stroke-width="2"/>
+<rect x="640" y="180" width="220" height="46" rx="8" fill="#eaf6ee" stroke="#2f855a"/>
+<text x="750" y="208" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Mensaje y cumplimiento</text>
+<rect x="625" y="246" width="250" height="74" rx="8" fill="#ffffff" stroke="#2f855a"/>
+<text x="750" y="267" font-size="12" fill="#52606d" text-anchor="middle">Rúbrica 0 · 1 · 2</text>
+<text x="750" y="288" font-size="14" fill="#1f2933" text-anchor="middle">Resume con responsables</text>
+<text x="750" y="308" font-size="14" fill="#1f2933" text-anchor="middle">Cumple o avisa bloqueo</text>
+<line x1="750" y1="320" x2="450" y2="376" stroke="#9aa5b1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="300" y="376" width="300" height="52" rx="26" fill="#f5f7fa" stroke="#52606d"/>
+<text x="450" y="398" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Observación del recorrido completo</text>
+<text x="450" y="418" font-size="12" fill="#52606d" text-anchor="middle">hechos primero, códigos después</text>
+<text x="450" y="456" font-size="14" fill="#1f2933" text-anchor="middle">Revisión final: un solo cambio, comprobado en un caso distinto</text>
+</svg>

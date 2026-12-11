@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" font-family="system-ui,Segoe UI,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Caso de presupuesto: dos bandos y poco tiempo</title>
+<desc id="d">Espacio de 7 por 6 metros, disposición redonda, 6 lugares. Participante en 1, 3, 4, 5, 6. Postulante en 2. De pie: Observador. Puerta en el muro de derecha.</desc>
+<style>.bg{fill:#ffffff}.sala{fill:#f8fafc;stroke:#334155}.mesa{fill:#e2e8f0;stroke:#64748b}.txt{fill:#0f172a}.sub{fill:#475569}.libre{fill:#ffffff;stroke:#64748b}.linea{stroke:#475569}.paso{fill:#fef3c7;stroke:#b45309}.elem{fill:#cbd5e1;stroke:#334155}@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.sala{fill:#161b22;stroke:#8b949e}.mesa{fill:#30363d;stroke:#8b949e}.txt{fill:#e6edf3}.sub{fill:#9da7b3}.libre{fill:#0d1117;stroke:#8b949e}.linea{stroke:#9da7b3}.paso{fill:#3b2f0b;stroke:#d29922}.elem{fill:#484f58;stroke:#c9d1d9}}</style>
+<rect class="bg" width="900" height="616"/>
+<text class="txt" x="20" y="28" font-size="19" font-weight="700">Caso de presupuesto: dos bandos y poco tiempo</text>
+<text class="sub" x="20" y="48" font-size="13">7 × 6 m · redonda · 6 lugares</text>
+<rect class="sala" x="20" y="60" width="583.3" height="500" stroke-width="2"/>
+<rect class="paso" x="528.3" y="472.5" width="75" height="75" stroke-dasharray="4 3" fill-opacity="0.7"/>
+<text class="txt" x="565.8" y="510" font-size="13" text-anchor="middle" dominant-baseline="middle">← puerta</text>
+<rect class="elem" x="256.7" y="63" width="110" height="18" rx="3"/>
+<text class="txt" x="311.7" y="72" font-size="12" text-anchor="middle" dominant-baseline="middle">Pizarra</text>
+<ellipse class="mesa" cx="311.7" cy="310" rx="45.8" ry="45.8" stroke-width="1.5"/>
+<g><title>Lugar 1: Participante</title><polygon class="sub" points="311.7,356.8 320.7,367.9 302.6,367.9"/><circle fill="#475569" stroke="#0f172a" cx="311.7" cy="386.7" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="311.7" y="386.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 1</text></g>
+<g><title>Lugar 2: Postulante</title><polygon class="sub" points="271.1,333.4 266,346.8 257,331.1"/><circle fill="#2563eb" stroke="#0f172a" cx="245.2" cy="348.3" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="245.2" y="348.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">P 2</text></g>
+<g><title>Lugar 3: Participante</title><polygon class="sub" points="271.1,286.6 257,288.9 266,273.2"/><circle fill="#475569" stroke="#0f172a" cx="245.2" cy="271.7" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="245.2" y="271.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 3</text></g>
+<g><title>Lugar 4: Participante</title><polygon class="sub" points="311.7,263.2 302.6,252.1 320.7,252.1"/><circle fill="#475569" stroke="#0f172a" cx="311.7" cy="233.3" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="311.7" y="233.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 4</text></g>
+<g><title>Lugar 5: Participante</title><polygon class="sub" points="352.2,286.6 357.3,273.2 366.4,288.9"/><circle fill="#475569" stroke="#0f172a" cx="378.1" cy="271.7" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="378.1" y="271.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 5</text></g>
+<g><title>Lugar 6: Participante</title><polygon class="sub" points="352.2,333.4 366.4,331.1 357.3,346.8"/><circle fill="#475569" stroke="#0f172a" cx="378.1" cy="348.3" r="20.8" stroke-width="1.5"/><text fill="#ffffff" x="378.1" y="348.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">N 6</text></g>
+<g><title>Observador</title><rect fill="#64748b" stroke="#0f172a" x="57.5" y="122.5" width="41.7" height="41.7" rx="3"/><text fill="#ffffff" x="78.3" y="143.3" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">O</text></g>
+<g><title>Observador</title><rect fill="#64748b" stroke="#0f172a" x="57.5" y="455.8" width="41.7" height="41.7" rx="3"/><text fill="#ffffff" x="78.3" y="476.7" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">O</text></g>
+<text class="txt" x="662" y="66" font-size="14" font-weight="700">Leyenda</text>
+<circle cx="674" cy="86" r="11" fill="#2563eb"/><text x="674" y="86" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">P</text><text class="txt" x="692" y="91" font-size="13">Postulante</text>
+<circle cx="674" cy="112" r="11" fill="#64748b"/><text x="674" y="112" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">O</text><text class="txt" x="692" y="117" font-size="13">Observador</text>
+<circle cx="674" cy="138" r="11" fill="#475569"/><text x="674" y="138" font-size="10" fill="#ffffff" font-weight="700" text-anchor="middle" dominant-baseline="central">N</text><text class="txt" x="692" y="143" font-size="13">Participante</text>
+<text class="sub" x="662" y="169" font-size="12">número: lugar</text>
+<text class="sub" x="662" y="187" font-size="12">punta: hacia dónde mira</text>
+<text class="sub" x="662" y="205" font-size="12">cuadrado: de pie</text>
+<path class="linea" d="M20 578h83.3M20 573v10M103.3 573v10" fill="none" stroke-width="2"/><text class="sub" x="111.3" y="582" font-size="12">1 m</text>
+<text class="sub" x="20" y="606" font-size="12">Esquema pedagógico: no es un plano ni certifica accesibilidad, evacuación o norma alguna.</text></svg>

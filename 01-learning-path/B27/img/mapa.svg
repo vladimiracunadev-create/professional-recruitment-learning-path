@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" font-family="Segoe UI, Arial, sans-serif">
 <title>Mapa de B27: liderazgo y conflictos</title>
-<desc>Ciclo de cuatro momentos en torno a un centro que dice conductas observables y sus efectos. Primero, dirigir el trabajo: C01 liderazgo, C02 delegación, C03 priorización. Segundo, acordar y discrepar: C04 negociación, C05 desacuerdos, C06 mediación, C07 escalamiento. Tercero, corregir y cambiar: C08 feedback y bajo desempeño, C09 cambio organizacional. Cuarto, decidir y responder: C10 decisiones difíciles, C11 responsabilidad. Las flechas vuelven de responder a dirigir.</desc>
+<desc>Ciclo de cuatro momentos en torno a un centro que dice conductas observables y sus efectos. Primero, dirigir el trabajo: C01 liderazgo, C02 delegación, C03 priorización. Segundo, acordar y discrepar: C04 negociación, C05 desacuerdos, C06 mediación, C07 escalamiento. Tercero, corregir y cambiar: C08 feedback y bajo desempeño, C09 cambio organizacional. Cuarto, decidir y responder: C10 decisiones difíciles, C11 responsabilidad. Las flechas vuelven de responder a dirigir. Debajo, una franja reúne cuatro temas que atraviesan el ciclo: C12 participar, moderar y facilitar reuniones; C13 preparar y cerrar reuniones; C14 roles y jerarquía; C15 diplomacia profesional.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
-<rect width="900" height="500" fill="#f1f5f9"/>
+<rect width="900" height="640" fill="#f1f5f9"/>
 <text x="450" y="32" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">De influir a responder: un ciclo con cuatro momentos</text>
 <rect x="310" y="52" width="280" height="122" rx="16" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
 <text x="450.0" y="80" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Dirigir el trabajo</text>
@@ -32,4 +32,14 @@
 <text x="450" y="276" font-size="15" text-anchor="middle" fill="#ffffff">conductas</text>
 <text x="450" y="298" font-size="15" text-anchor="middle" fill="#ffffff">observables y</text>
 <text x="450" y="320" font-size="15" text-anchor="middle" fill="#ffffff">sus efectos</text>
+<rect x="20" y="502" width="860" height="124" rx="16" fill="#ede9fe" stroke="#334155" stroke-width="1.5"/>
+<text x="450" y="528" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">En los cuatro momentos: reunirse, ubicarse y decirlo bien</text>
+<rect x="36" y="542" width="408" height="34" rx="8" fill="#fff" stroke="#334155"/>
+<text x="240" y="564" font-size="14" text-anchor="middle" fill="#0f172a">C12 Participar, moderar y facilitar</text>
+<rect x="456" y="542" width="408" height="34" rx="8" fill="#fff" stroke="#334155"/>
+<text x="660" y="564" font-size="14" text-anchor="middle" fill="#0f172a">C13 Preparar y cerrar la reunión</text>
+<rect x="36" y="582" width="408" height="34" rx="8" fill="#fff" stroke="#334155"/>
+<text x="240" y="604" font-size="14" text-anchor="middle" fill="#0f172a">C14 Roles, jerarquía y horizontalidad</text>
+<rect x="456" y="582" width="408" height="34" rx="8" fill="#fff" stroke="#334155"/>
+<text x="660" y="604" font-size="14" text-anchor="middle" fill="#0f172a">C15 Diplomacia profesional</text>
 </svg>

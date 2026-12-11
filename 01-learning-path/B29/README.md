@@ -1,6 +1,6 @@
 # B29 — Diseño de selección
 
-**Etapa 7 · Diseñar y conducir la selección** · 16 clases, de lo básico a lo avanzado.
+**Etapa 7 · Diseñar y conducir la selección** · 17 clases, de lo básico a lo avanzado.
 
 <!-- guía: inicio -->
 
@@ -16,7 +16,7 @@ Viene del [B28](../B28/README.md), que dejó una solicitud acordada, un aviso y 
 
 ## Mapa del bloque
 
-![Diagrama en capas del bloque, que se lee de abajo hacia arriba. Capa 1, qué importa: C01 análisis de cargo y C02 matriz de competencias. Capa 2, con qué se observa: C03 preselección, C04 métodos, C05 banco de preguntas, C06 anclajes y C07 prueba de trabajo. Capa 3, cómo se decide: C08 cortes y empates, C10 entrevistadores, C11 acuerdo y C12 comité. Capa 4, cómo se rinde cuentas: C14 registro, C15 validación con pocos casos y C16 auditoría. Dos columnas laterales atraviesan todas las capas: C09 ajustes razonables y C13 equidad. Una flecha lleva los hallazgos de la auditoría de vuelta a la base.](img/mapa.svg)
+![Diagrama en capas del bloque, que se lee de abajo hacia arriba. Capa 1, qué importa: C01 análisis de cargo y C02 matriz de competencias. Capa 2, con qué se observa: C03 preselección, C04 métodos, C05 banco de preguntas, C06 anclajes y C07 prueba de trabajo. Capa 3, cómo se decide: C08 cortes y empates, C10 entrevistadores, C17 la sala, C11 acuerdo y C12 comité. Capa 4, cómo se rinde cuentas: C14 registro, C15 validación con pocos casos y C16 auditoría. Dos columnas laterales atraviesan todas las capas: C09 ajustes razonables y C13 equidad. Una flecha lleva los hallazgos de la auditoría de vuelta a la base.](img/mapa.svg)
 
 **Cómo leer la figura.** Lee de abajo hacia arriba: cada capa se apoya en la anterior, y una grieta en la base no se arregla arriba. Las dos columnas laterales indican que accesibilidad y equidad no son una etapa final, sino preguntas que se hacen en cada piso. La flecha de la izquierda cierra el ciclo: lo que la auditoría encuentra modifica el análisis de la próxima convocatoria.
 
@@ -27,6 +27,7 @@ Viene del [B28](../B28/README.md), que dejó una solicitud acordada, un aviso y 
 - Escribir filtros excluyentes verificables y estimar a cuántas personas que cumplían dejan fuera.
 - Elegir una batería de métodos justificando validez, costo, efecto sobre grupos y reacción de quienes postulan.
 - Producir preguntas, anclas conductuales y una prueba de trabajo piloteada.
+- Disponer la sala y la comisión con condiciones iguales, motivo escrito y piloto.
 - Preparar entrevistadores, calcular su acuerdo y conducir una reunión de integración con regla de conflictos de interés.
 - Mantener un registro de decisiones y auditar si el proceso ocurrió como se diseñó.
 - Declarar qué usos del proceso tienen respaldo y cuáles no.
@@ -51,7 +52,7 @@ Viene del [B28](../B28/README.md), que dejó una solicitud acordada, un aviso y 
 
 **Tramo 2 · Con qué se observa (C03-C07).** Filtros, batería, preguntas, anclas y prueba. *Pregunta de control: ¿qué aporta cada etapa que no aporte otra, y cuánto le cuesta a quien postula?*
 
-**Tramo 3 · Cómo se decide (C08-C12).** Reglas de integración, accesibilidad y personas que evalúan. *Pregunta de control: ¿otra comisión, con la misma evidencia, llegaría a lo mismo?*
+**Tramo 3 · Cómo se decide (C08-C12 y C17).** Reglas de integración, accesibilidad y personas que evalúan. *Pregunta de control: ¿otra comisión, con la misma evidencia, llegaría a lo mismo?*
 
 **Tramo 4 · Cómo se rinde cuentas (C13-C16).** Equidad, registro, validez y auditoría. *Pregunta de control: ¿qué afirmarías hoy sobre tu proceso y qué evidencia lo respalda?*
 
@@ -121,6 +122,10 @@ Un mes después, la memoria arma una historia coherente que quizá no ocurrió. 
 
 La última pregunta es si el proceso existió tal como se diseñó. Se planifica contra criterios escritos, se sigue la cadena de trazabilidad, se muestrea sin dejar que quien opera elija los casos y se calculan indicadores con denominador. Cada hallazgo contrasta lo que debía pasar con lo que pasó, estima causa y consecuencia y recibe responsable, plazo y verificación de eficacia. La conclusión separa conformidad, validez, impacto y legalidad, porque cumplir los pasos no prueba que fueran buenos. Un segundo ejemplo muestra una acción correctiva que no sirvió, por qué un recordatorio genérico rara vez atiende la causa.
 
+### [B29-C17 · Diseñar la sala de entrevista: espacio, comisión y equidad](B29-C17.md)
+
+El lugar es parte del instrumento. La clase revisa ruido, luz, distancia, disposición de la comisión, reloj, espera y salida, y exige una decisión con motivo para cada uno. Se estandariza lo que no se mide y se ajusta donde hay una barrera; se prueba la sala con alguien ajeno y se registra lo que pudo afectar una respuesta, para no descontarlo como falta de competencia. La evidencia sobre ambiente es de otros contextos y no fija una distancia ni una mesa correctas. Se estudia después de C10 y complementa los espacios accesibles de B12-C17.
+
 ## Cómo estudiarlo
 
 No lo recorras de una sentada: haz un tramo por semana y construye un expediente sobre un único cargo ficticio, distinto de Alerce, para no copiar respuestas. Las clases C01, C02, C05 y C06 forman el mínimo para una entrevista estructurada y conviene hacerlas en orden. Si ya entrevistas, empieza por C11 con puntajes inventados y retrocede hacia lo que falle. Para C03, C11 y C14 ten a mano Python con uv. El entregable integrador es el expediente completo, auditado por otra persona con la pauta de C16.
@@ -153,6 +158,7 @@ Es un procedimiento pedagógico de pequeña escala: no reemplaza estudios de val
 | [B29-C14](B29-C14.md) | Registro de decisiones |
 | [B29-C15](B29-C15.md) | Validar con pocos casos |
 | [B29-C16](B29-C16.md) | Auditoría del proceso de selección |
+| [B29-C17](B29-C17.md) | Diseñar la sala de entrevista: espacio, comisión y equidad |
 
 ## Fuentes del bloque
 

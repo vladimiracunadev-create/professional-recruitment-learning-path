@@ -113,5 +113,25 @@
   "termino": "Señal temprana",
   "definicion": "Indicio observable que invita a conversar, sin ser un veredicto sobre la persona.",
   "clase": "B20-C13"
+ },
+ {
+  "termino": "Directorio",
+  "definicion": "Órgano colegiado de gobierno; en una sociedad anónima la administra y ejerce sus funciones como cuerpo.",
+  "clase": "B20-C14"
+ },
+ {
+  "termino": "Decisión pedida",
+  "definicion": "Lo que se solicita resolver al final de una intervención: aprobar, elegir, priorizar o darse por informado.",
+  "clase": "B20-C14"
+ },
+ {
+  "termino": "Alta dirección",
+  "definicion": "Personas que conducen la operación de una organización y responden ante su órgano de gobierno.",
+  "clase": "B20-C14"
+ },
+ {
+  "termino": "Pregunta de verificación",
+  "definicion": "La que busca saber de dónde sale un dato y cuán confiable es.",
+  "clase": "B20-C14"
  }
 ]

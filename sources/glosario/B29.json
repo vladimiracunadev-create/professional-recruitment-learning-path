@@ -113,5 +113,25 @@
     "termino": "Hallazgo de auditoría",
     "definicion": "Diferencia relevante entre el criterio establecido y lo que se encontró, respaldada con evidencia.",
     "clase": "B29-C16"
+  },
+  {
+    "termino": "Condición de aplicación",
+    "definicion": "Circunstancias de tiempo, lugar, medio y trato en que se recoge la evidencia.",
+    "clase": "B29-C17"
+  },
+  {
+    "termino": "Efecto de tribunal",
+    "definicion": "Sensación de estrado que produce una disposición que enfatiza jerarquía y juicio.",
+    "clase": "B29-C17"
+  },
+  {
+    "termino": "Ficha de sala",
+    "definicion": "Plano con las decisiones del lugar, sus motivos, el piloto y las incidencias.",
+    "clase": "B29-C17"
+  },
+  {
+    "termino": "Piloto de sala",
+    "definicion": "Recorrido de prueba hecho por alguien ajeno a la comisión antes de entrevistar.",
+    "clase": "B29-C17"
   }
 ]

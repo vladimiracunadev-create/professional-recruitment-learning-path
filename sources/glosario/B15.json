@@ -193,5 +193,20 @@
   "termino": "Gestión de proyectos",
   "definicion": "Planificar y seguir alcance, plazo, riesgos y comunicación de un trabajo con inicio y término.",
   "clase": "B15-C21"
+ },
+ {
+  "termino": "Franja de pizarra",
+  "definicion": "Zona de la pizarra reservada a problema, esquema, decisiones o pendientes.",
+  "clase": "B15-C22"
+ },
+ {
+  "termino": "Pendientes de reunión",
+  "definicion": "Dudas y riesgos anotados con responsable para resolver fuera del momento.",
+  "clase": "B15-C22"
+ },
+ {
+  "termino": "Vista de arquitectura para la conversación",
+  "definicion": "Dibujo parcial de un sistema hecho para responder la duda de un interlocutor concreto.",
+  "clase": "B15-C22"
  }
 ]

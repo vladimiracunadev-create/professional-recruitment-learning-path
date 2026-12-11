@@ -1,0 +1,814 @@
+[
+ {
+  "id": "autoridades-01",
+  "titulo": "Entrevista final con quien dirige el servicio",
+  "categoria": "autoridades",
+  "nivel": "avanzado",
+  "perfil": "jefatura",
+  "sector": "publico",
+  "contexto": "Llegaste a la etapa final para una subdirección en un servicio público (ficticio). Te recibe en su oficina la persona que dirige el servicio. Sobre el escritorio está tu informe de las etapas anteriores.",
+  "objetivo": "Tratar a una autoridad con respeto y sin solemnidad, conversando sobre el trabajo y no sobre el rango.",
+  "espacio": {
+   "ancho": 4.5,
+   "largo": 4,
+   "disposicion": "escritorio",
+   "asientos": 2,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.85
+   },
+   "ventanas": [
+    "arriba"
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "autoridad",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "postulante",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "La autoridad te dice: «Tutéame, aquí somos informales», y enseguida pregunta qué cambiarías en el servicio durante los primeros meses. Apenas conoces el funcionamiento interno.",
+  "decisiones": [
+   {
+    "texto": "Aceptas el tuteo si te acomoda y respondes qué observarías primero antes de proponer cambios.",
+    "valoracion": "recomendable",
+    "explicacion": "Corresponde a la invitación sin perder cuidado, y evita diagnosticar un servicio que aún no conoces."
+   },
+   {
+    "texto": "Mantienes con amabilidad el «usted» y respondes con una hipótesis que declaras como tal.",
+    "valoracion": "aceptable",
+    "explicacion": "Conservar el trato formal es una elección legítima. Una hipótesis muestra iniciativa si queda claro que debe verificarse."
+   },
+   {
+    "texto": "Critica la gestión anterior con detalle para demostrar que traes ideas.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Se basa en información externa incompleta y puede referirse a personas que siguen en el equipo."
+   },
+   {
+    "texto": "Respondes que harás todo lo que la autoridad indique.",
+    "valoracion": "desaconsejable",
+    "explicacion": "El cargo es de dirección y requiere criterio propio; además hay deberes que están por sobre cualquier instrucción personal."
+   }
+  ],
+  "expresiones": [
+   "Gracias; antes de proponer cambios quisiera entender cómo se atiende hoy.",
+   "Mi hipótesis, a confirmar, es que la demora se concentra en la derivación."
+  ],
+  "recomendable": [
+   "Preparar qué es público sobre la institución y qué preguntas harías.",
+   "Separar lealtad institucional de adhesión personal."
+  ],
+  "desaconsejable": [
+   "Opinar sobre contingencia política o preferencias partidarias.",
+   "Confundir cercanía en el trato con una decisión ya tomada."
+  ],
+  "variaciones": "El trato habitual cambia entre servicios y regiones. En una etapa final de alta dirección pueden existir reglas propias que conviene leer en la convocatoria correspondiente.",
+  "accesibilidad": "Si necesitas una silla distinta o menos contraluz por la ventana para ver el rostro de quien habla, pídelo al sentarte; es una solicitud habitual.",
+  "reflexion": [
+   "¿Qué preguntarías antes de proponer un cambio?",
+   "¿Cómo distingues lealtad institucional de complacencia?"
+  ],
+  "rubrica": [
+   "contexto",
+   "claridad",
+   "integridad",
+   "pertinencia"
+  ],
+  "fuentes": [
+   "cl_ley19882",
+   "chile_e_adp_etapas"
+  ],
+  "clases": [
+   "B18-C17",
+   "B18-C18",
+   "B10-C18"
+  ]
+ },
+ {
+  "id": "autoridades-02",
+  "titulo": "Alcaldía y concejales: a quién saludar primero",
+  "categoria": "autoridades",
+  "nivel": "intermedio",
+  "perfil": "administración",
+  "sector": "publico",
+  "contexto": "Eres parte de un equipo municipal (Municipalidad de Valle Hondo, ficticia) y presentas un avance de proyecto. En la sala, la mesa en T reúne a la alcaldesa en la cabecera, dos concejales y una jefatura.",
+  "objetivo": "Saludar y abrir una presentación ante autoridades sin quedar paralizado por el protocolo.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 6,
+   "disposicion": "t",
+   "asientos": 6,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.9
+   },
+   "elementos": [
+    {
+     "tipo": "proyector",
+     "lado": "abajo"
+    },
+    {
+     "tipo": "pizarra",
+     "lado": "izquierda"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "autoridad",
+    "asientos": [
+     1
+    ],
+    "nota": "Alcaldesa"
+   },
+   {
+    "rol": "autoridad",
+    "asientos": [
+     3,
+     4
+    ],
+    "nota": "Concejales"
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     5
+    ]
+   },
+   {
+    "rol": "secretaria",
+    "asientos": [
+     6
+    ]
+   },
+   {
+    "rol": "colaborador",
+    "de_pie": [
+     [
+      1.2,
+      4.8
+     ]
+    ],
+    "nota": "Presenta contigo"
+   },
+   {
+    "rol": "participante",
+    "de_pie": [
+     [
+      5.4,
+      5.0
+     ]
+    ],
+    "nota": "Eres tú"
+   }
+  ],
+  "situacion": "Debes abrir la exposición y no recuerdas el nombre de uno de los concejales. Además, no sabes si corresponde saludar a cada persona o hacer un saludo general.",
+  "decisiones": [
+   {
+    "texto": "Haces un saludo general que nombra el cargo de quien preside y luego al concejo y al equipo.",
+    "valoracion": "recomendable",
+    "explicacion": "Es breve, respeta a quien preside y no te obliga a improvisar nombres que no recuerdas."
+   },
+   {
+    "texto": "Antes de empezar, pides en voz baja a tu jefatura que te confirme los nombres y las formas de trato.",
+    "valoracion": "recomendable",
+    "explicacion": "Resuelve la duda con quien conoce el uso local. Lo ideal es haberlo preguntado al preparar la reunión."
+   },
+   {
+    "texto": "Intentas adivinar el nombre del concejal para no parecer desinformado.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Equivocar el nombre es más visible que no mencionarlo y puede ofender."
+   },
+   {
+    "texto": "Omites todo saludo y partes con la primera diapositiva para ahorrar tiempo.",
+    "valoracion": "aceptable",
+    "explicacion": "En reuniones de trabajo muy acotadas puede bastar, pero un saludo de pocos segundos ordena el inicio y rara vez sobra."
+   }
+  ],
+  "expresiones": [
+   "Buenos días, señora alcaldesa, concejales y equipo.",
+   "¿Me confirma cómo se presentan habitualmente las intervenciones aquí?"
+  ],
+  "recomendable": [
+   "Llevar anotados nombres y cargos de quienes asistirán.",
+   "Preguntar el uso local antes de la reunión."
+  ],
+  "desaconsejable": [
+   "Usar apodos o diminutivos con autoridades.",
+   "Suponer que la silla de cada persona indica su cargo."
+  ],
+  "variaciones": "El orden de precedencia de un acto solemne no es el mismo que el de una reunión de trabajo. Los usos varían entre municipios; pregunta en vez de copiar un ceremonial.",
+  "accesibilidad": "Si hay personas con baja visión o audición, nombra a quién te diriges y describe lo que muestra cada lámina; no confíes en señalar con el dedo.",
+  "reflexion": [
+   "¿Qué saludo breve usarías en tu contexto?",
+   "¿Qué información de la sala pedirías el día anterior?"
+  ],
+  "rubrica": [
+   "contexto",
+   "claridad",
+   "preparacion",
+   "espacio"
+  ],
+  "fuentes": [
+   "b19n_ley18883",
+   "w3c_presentaciones"
+  ],
+  "clases": [
+   "B18-C17",
+   "B10-C18",
+   "B10-C20"
+  ]
+ },
+ {
+  "id": "autoridades-03",
+  "titulo": "Llega una subsecretaria sin aviso a la reunión",
+  "categoria": "autoridades",
+  "nivel": "inicial",
+  "perfil": "primer empleo",
+  "sector": "publico",
+  "contexto": "Llevas dos semanas en una oficina de un ministerio (ficticio). En la reunión semanal ocupas una silla del lado de la mesa. Se abre la puerta y entra la subsecretaria con una asesora; no estaban anunciadas.",
+  "objetivo": "Reaccionar ante una autoridad que llega de improviso sin generar desorden ni quedarte sin función.",
+  "espacio": {
+   "ancho": 6,
+   "largo": 5,
+   "disposicion": "rectangular",
+   "asientos": 8,
+   "puerta": {
+    "lado": "derecha",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "jefatura",
+    "asientos": [
+     8
+    ]
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     7
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "autoridad",
+    "de_pie": [
+     [
+      4.9,
+      3.6
+     ]
+    ]
+   },
+   {
+    "rol": "asistente",
+    "de_pie": [
+     [
+      5.2,
+      2.8
+     ]
+    ],
+    "nota": "Asesora"
+   }
+  ],
+  "situacion": "Solo queda libre una silla, en la cabecera izquierda. Algunas personas se ponen de pie, otras no. La asesora busca con la mirada otro asiento.",
+  "decisiones": [
+   {
+    "texto": "Esperas la señal de tu jefatura y ofreces tu silla a la asesora si hace falta.",
+    "valoracion": "recomendable",
+    "explicacion": "Quien dirige la reunión organiza la bienvenida. Ofrecer tu lugar resuelve un problema concreto sin protagonismo."
+   },
+   {
+    "texto": "Vas a buscar una silla extra y la ubicas donde no corte el paso.",
+    "valoracion": "recomendable",
+    "explicacion": "Es un apoyo útil y discreto. Cuida no bloquear la puerta ni interrumpir a quien habla."
+   },
+   {
+    "texto": "Sigues sentado atento y dejas que otras personas se encarguen.",
+    "valoracion": "aceptable",
+    "explicacion": "No es una falta en una reunión de trabajo. Si nadie reacciona y alguien queda de pie, conviene ofrecer ayuda."
+   },
+   {
+    "texto": "Te acercas a presentarte y le cuentas tus ideas para el área.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Interrumpe la agenda y salta a tu jefatura. Habrá momentos más adecuados para presentarte."
+   }
+  ],
+  "expresiones": [
+   "¿Le acomoda esta silla? Yo busco otra.",
+   "Si les parece, traigo una silla más."
+  ],
+  "recomendable": [
+   "Fijarte en qué hace la persona que dirige la reunión.",
+   "Presentarte en una frase solo si te lo piden."
+  ],
+  "desaconsejable": [
+   "Fotografiar o publicar la visita sin autorización.",
+   "Abandonar la sala sin avisar para evitar el momento."
+  ],
+  "variaciones": "En algunas oficinas todos se ponen de pie ante una visita y en otras nadie interrumpe. No existe una regla única para reuniones de trabajo.",
+  "accesibilidad": "Si ponerte de pie o ceder la silla no es posible para ti, un saludo desde tu lugar es perfectamente adecuado; nadie debe exigir una explicación.",
+  "reflexion": [
+   "¿Qué harías si tu jefatura tampoco sabe cómo reaccionar?",
+   "¿Qué costumbres observaste en tu primer mes y cuáles supusiste?"
+  ],
+  "rubrica": [
+   "contexto",
+   "espacio",
+   "turnos"
+  ],
+  "fuentes": [
+   "cl_dfl29_2004",
+   "b19n_ley18883"
+  ],
+  "clases": [
+   "B25-C15",
+   "B18-C17",
+   "B11-C15"
+  ]
+ },
+ {
+  "id": "autoridades-04",
+  "titulo": "Una autoridad pide un plazo en el acto",
+  "categoria": "autoridades",
+  "nivel": "profesional",
+  "perfil": "gestión de datos",
+  "sector": "publico",
+  "contexto": "Presentas un tablero de datos a la jefatura superior de un servicio (ficticio) y a tu jefatura directa, en una oficina: tu jefatura a tu lado y la autoridad en el costado contiguo de la mesa. La información tiene errores de calidad que todavía revisas.",
+  "objetivo": "Decir con claridad qué puedes y qué no puedes comprometer ante una autoridad que quiere una fecha.",
+  "espacio": {
+   "ancho": 4.5,
+   "largo": 4,
+   "disposicion": "angular",
+   "asientos": 3,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.1
+   },
+   "elementos": [
+    {
+     "tipo": "pantalla",
+     "lado": "arriba"
+    }
+   ]
+  },
+  "participantes": [
+   {
+    "rol": "postulante",
+    "asientos": [
+     1
+    ],
+    "nota": "Profesional que presenta"
+   },
+   {
+    "rol": "autoridad",
+    "asientos": [
+     3
+    ]
+   },
+   {
+    "rol": "jefatura",
+    "asientos": [
+     2
+    ]
+   }
+  ],
+  "situacion": "La autoridad dice: «Quiero este tablero publicado el viernes, ¿cuento contigo?». Tu jefatura guarda silencio. Sabes que con los errores actuales las cifras podrían inducir a decisiones equivocadas.",
+  "decisiones": [
+   {
+    "texto": "Explicas el riesgo en una frase y ofreces para el viernes una versión acotada a lo validado, sujeta a tu jefatura.",
+    "valoracion": "recomendable",
+    "explicacion": "Responde a la urgencia sin publicar cifras erróneas y respeta que la prioridad se decide con tu jefatura."
+   },
+   {
+    "texto": "Pides confirmar con tu jefatura y entregar una fecha fundada al final del día.",
+    "valoracion": "recomendable",
+    "explicacion": "Evita un compromiso improvisado y fija cuándo habrá respuesta. Es adecuado si no sabes qué alcance es viable."
+   },
+   {
+    "texto": "Dices que sí y piensas resolver los errores después de publicar.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Una publicación oficial con errores es difícil de corregir y compromete a la institución."
+   },
+   {
+    "texto": "Respondes que es imposible y no das más información.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede ser verdad, pero sin motivo ni alternativa la autoridad no tiene cómo decidir. Agrega el riesgo y lo que sí se puede."
+   }
+  ],
+  "expresiones": [
+   "Para el viernes puedo asegurar los indicadores ya validados, no el total.",
+   "Prefiero confirmarle hoy a las cinco, después de revisar con mi jefatura."
+  ],
+  "recomendable": [
+   "Describir el riesgo en términos de decisiones, no de jerga.",
+   "Dejar por escrito el acuerdo y sus condiciones."
+  ],
+  "desaconsejable": [
+   "Ocultar los errores porque quien pregunta tiene alto cargo.",
+   "Contradecir a tu jefatura frente a la autoridad sin necesidad."
+  ],
+  "variaciones": "El margen para negociar plazos depende de la cultura del servicio y de si existe una obligación legal de publicar en una fecha; en ese caso hay que escalar de inmediato.",
+  "accesibilidad": "Si piensas mejor por escrito, pide un momento y muestra una tabla breve de lo validado y lo pendiente; ayuda además a quien escucha.",
+  "reflexion": [
+   "¿Qué alternativa intermedia puedes ofrecer en tu trabajo?",
+   "¿Cuándo debes escalar aunque tu jefatura calle?"
+  ],
+  "rubrica": [
+   "integridad",
+   "claridad",
+   "desacuerdos",
+   "evidencias"
+  ],
+  "fuentes": [
+   "ESC2_ley20880",
+   "b20a_detertedmondson2011"
+  ],
+  "clases": [
+   "B27-C07",
+   "B15-C18",
+   "B11-C07"
+  ]
+ },
+ {
+  "id": "autoridades-05",
+  "titulo": "Una invitación de un proveedor en la reunión",
+  "categoria": "autoridades",
+  "nivel": "avanzado",
+  "perfil": "consultoría",
+  "sector": "publico",
+  "contexto": "Participas como contraparte técnica en una reunión formal entre una autoridad regional (ficticia) y una empresa que ofrece un sistema. La reunión fue solicitada y registrada por la institución.",
+  "objetivo": "Resguardar la probidad cuando una gestión de interés particular incluye una cortesía.",
+  "espacio": {
+   "ancho": 6,
+   "largo": 5,
+   "disposicion": "enfrentadas",
+   "asientos": 5,
+   "puerta": {
+    "lado": "izquierda",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "autoridad",
+    "asientos": [
+     1
+    ]
+   },
+   {
+    "rol": "secretaria",
+    "asientos": [
+     2
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "cliente",
+    "asientos": [
+     4,
+     5
+    ],
+    "nota": "Representantes de la empresa"
+   }
+  ],
+  "situacion": "Al cerrar, la representante de la empresa invita al equipo a una jornada en otra ciudad con pasajes y alojamiento pagados, y deja sobre la mesa dos obsequios con su logotipo.",
+  "decisiones": [
+   {
+    "texto": "Agradeces y declinas por tu parte; sugieres que cualquier demostración se solicite por la vía formal.",
+    "valoracion": "recomendable",
+    "explicacion": "Evita que una cortesía condicione tu opinión técnica y deja abierta la posibilidad de conocer el producto de forma transparente."
+   },
+   {
+    "texto": "No respondes en la mesa y consultas después a tu jefatura y a quien lleva probidad o registro, antes de aceptar nada.",
+    "valoracion": "recomendable",
+    "explicacion": "Es prudente si no conoces la regla interna. No aceptas ni te llevas los obsequios mientras se resuelve."
+   },
+   {
+    "texto": "Aceptas los obsequios porque son de poco valor y rechazas solo el viaje.",
+    "valoracion": "desaconsejable",
+    "explicacion": "No supongas que lo pequeño está permitido: depende de la regla aplicable, y el contexto de una oferta en curso lo hace delicado."
+   },
+   {
+    "texto": "Aceptas todo, total la reunión ya quedó registrada.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Registrar una reunión no autoriza recibir beneficios. Además podrías quedar impedido de participar en la compra."
+   }
+  ],
+  "expresiones": [
+   "Muchas gracias, en mi caso no puedo aceptarlo.",
+   "Para evaluar el sistema sería mejor una demostración solicitada formalmente."
+  ],
+  "recomendable": [
+   "Saber antes quién registra la reunión y quién responde dudas de probidad.",
+   "Dejar constancia de lo ofrecido."
+  ],
+  "desaconsejable": [
+   "Acordar en el pasillo condiciones de una compra futura.",
+   "Dar a entender que la empresa tiene ventaja."
+  ],
+  "variaciones": "Las reglas sobre lobby, obsequios y viáticos dependen del cargo y de la institución. Hay cortesías protocolares admitidas en algunos contextos; verifica antes de actuar.",
+  "accesibilidad": "Si la jornada fuera a realizarse con registro y financiamiento institucional, habría que asegurar traslado y sede accesibles para quien asista.",
+  "reflexion": [
+   "¿Qué harías si tu jefatura acepta y tú tienes dudas?",
+   "¿Cómo declinar sin acusar a quien ofrece?"
+  ],
+  "rubrica": [
+   "integridad",
+   "contexto",
+   "claridad"
+  ],
+  "fuentes": [
+   "ESC2_ley20730",
+   "ESC2_ley20880"
+  ],
+  "clases": [
+   "B18-C16",
+   "B18-C18",
+   "B18-C09"
+  ]
+ },
+ {
+  "id": "autoridades-06",
+  "titulo": "La dirección del SLEP visita tu escuela",
+  "categoria": "autoridades",
+  "nivel": "intermedio",
+  "perfil": "docencia",
+  "sector": "publico",
+  "contexto": "Eres docente en una escuela de un Servicio Local de Educación Pública (ficticio). La dirección del Servicio visita el establecimiento y conversa en círculo con la dirección de la escuela, docentes, asistentes y una apoderada.",
+  "objetivo": "Plantear un problema real ante autoridades con hechos, sin exponer a personas ni desbordar el espacio.",
+  "espacio": {
+   "ancho": 7,
+   "largo": 7,
+   "disposicion": "circulo",
+   "asientos": 10,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.9
+   }
+  },
+  "participantes": [
+   {
+    "rol": "autoridad",
+    "asientos": [
+     6
+    ],
+    "nota": "Dirección del Servicio"
+   },
+   {
+    "rol": "anfitrion",
+    "asientos": [
+     5
+    ],
+    "nota": "Dirección de la escuela"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     1
+    ],
+    "nota": "Eres tú"
+   },
+   {
+    "rol": "colaborador",
+    "asientos": [
+     2,
+     3,
+     8,
+     9
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     4
+    ],
+    "nota": "Apoderada"
+   },
+   {
+    "rol": "secretaria",
+    "asientos": [
+     7
+    ]
+   },
+   {
+    "rol": "asistente",
+    "asientos": [
+     10
+    ]
+   }
+  ],
+  "situacion": "La autoridad pregunta qué necesita la escuela. Hay goteras en dos salas desde el invierno y tu dirección prefiere hablar solo de logros. Alguien más empieza a quejarse con nombres propios.",
+  "decisiones": [
+   {
+    "texto": "Pides la palabra y expones las goteras con fechas, salas afectadas, efecto en las clases y lo ya gestionado.",
+    "valoracion": "recomendable",
+    "explicacion": "Entrega información accionable y respeta a la dirección al reconocer los trámites hechos."
+   },
+   {
+    "texto": "Avisas antes a tu dirección que plantearás el tema y acuerdan quién lo expone.",
+    "valoracion": "recomendable",
+    "explicacion": "Reduce la sorpresa y puede sumar respaldo. No debe usarse para silenciar un riesgo para estudiantes."
+   },
+   {
+    "texto": "Callas y lo comentas después en el pasillo con quien acompaña a la autoridad.",
+    "valoracion": "aceptable",
+    "explicacion": "Puede servir para ampliar antecedentes, pero un pedido informal suele perderse si no entra por un canal registrado."
+   },
+   {
+    "texto": "Aprovechas para responsabilizar con nombre a quien no ha reparado.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Convierte un problema de infraestructura en acusación sin posibilidad de réplica y distrae de la solución."
+   }
+  ],
+  "expresiones": [
+   "Quisiera plantear un tema concreto: dos salas con goteras desde junio.",
+   "Ya se informó dos veces; pedimos saber el plazo y quién responde."
+  ],
+  "recomendable": [
+   "Llevar los datos escritos y entregarlos por el canal formal.",
+   "Dejar espacio para que otros hablen."
+  ],
+  "desaconsejable": [
+   "Mencionar situaciones de estudiantes identificables.",
+   "Monopolizar la reunión con una lista larga de reclamos."
+  ],
+  "variaciones": "En algunos equipos se acuerda un vocero y en otros cada persona habla. La urgencia de un riesgo físico cambia las cosas: no puede esperar a la visita.",
+  "accesibilidad": "En un círculo grande conviene hablar de a una persona y presentarse al intervenir; quien usa audífonos puede pedir un lugar desde donde vea los rostros.",
+  "reflexion": [
+   "¿Qué dato haría que tu planteamiento sea accionable?",
+   "¿Cómo cuidas la relación con tu dirección sin callar lo importante?"
+  ],
+  "rubrica": [
+   "turnos",
+   "claridad",
+   "evidencias",
+   "integridad"
+  ],
+  "fuentes": [
+   "ESC2_ley21040",
+   "b19n_ley19070"
+  ],
+  "clases": [
+   "B19-C04",
+   "B27-C12",
+   "B27-C15"
+  ]
+ },
+ {
+  "id": "autoridades-07",
+  "titulo": "Ceremonia con asientos reservados",
+  "categoria": "autoridades",
+  "nivel": "inicial",
+  "perfil": "administración",
+  "sector": "mixto",
+  "contexto": "Te encargaron apoyar la recepción de una ceremonia de cierre de un programa conjunto entre un municipio y una fundación (ambos ficticios). Hay primera fila reservada y público general detrás.",
+  "objetivo": "Distinguir la precedencia de un acto de la ubicación en una reunión y resolver un imprevisto sin avergonzar a nadie.",
+  "espacio": {
+   "ancho": 10,
+   "largo": 9,
+   "disposicion": "auditorio",
+   "asientos": 21,
+   "puerta": {
+    "lado": "abajo",
+    "pos": 0.1
+   }
+  },
+  "participantes": [
+   {
+    "rol": "moderador",
+    "asientos": [
+     1
+    ],
+    "nota": "Conduce el acto"
+   },
+   {
+    "rol": "autoridad",
+    "asientos": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     3
+    ],
+    "nota": "Persona sentada en un lugar reservado"
+   },
+   {
+    "rol": "participante",
+    "asientos": [
+     12,
+     13,
+     15,
+     16,
+     18,
+     19,
+     21
+    ]
+   },
+   {
+    "rol": "asistente",
+    "de_pie": [
+     [
+      8.8,
+      7.6
+     ]
+    ],
+    "nota": "Eres tú"
+   }
+  ],
+  "reservados": [
+   2,
+   3,
+   9,
+   10,
+   11
+  ],
+  "situacion": "Una persona mayor se sienta en la primera fila, en el lugar reservado para una autoridad que está por llegar. No la reconoces y la lista no indica quién es.",
+  "decisiones": [
+   {
+    "texto": "Te acercas, preguntas con amabilidad si le asignaron ese lugar y ofreces otro cómodo y visible si no.",
+    "valoracion": "recomendable",
+    "explicacion": "Preguntar evita expulsar a una invitada que no figura en tu lista y resuelve en privado."
+   },
+   {
+    "texto": "Consultas primero a quien organiza el protocolo antes de acercarte.",
+    "valoracion": "recomendable",
+    "explicacion": "Es lo indicado si hay tiempo y alguien con la información. Evita decidir sobre precedencia sin saber."
+   },
+   {
+    "texto": "Anuncias por micrófono que la primera fila está reservada.",
+    "valoracion": "desaconsejable",
+    "explicacion": "Expone públicamente a una persona que quizá actuó de buena fe."
+   },
+   {
+    "texto": "No haces nada y dejas que la autoridad resuelva al llegar.",
+    "valoracion": "aceptable",
+    "explicacion": "A veces la autoridad se acomoda sin problema, pero dejas el conflicto para el peor momento."
+   }
+  ],
+  "expresiones": [
+   "Disculpe, ¿le indicaron este asiento? Si no, le acompaño a uno muy cómodo.",
+   "Voy a confirmar la ubicación y vuelvo enseguida."
+  ],
+  "recomendable": [
+   "Pedir antes la lista de reservas y a quién consultar.",
+   "Prever asientos para personas mayores o con movilidad reducida."
+  ],
+  "desaconsejable": [
+   "Pedir que se levante sin ofrecer otro lugar.",
+   "Aplicar el orden ceremonial para decidir sillas en una entrevista o reunión de trabajo."
+  ],
+  "variaciones": "La precedencia en actos oficiales puede estar normada o seguir usos de la institución organizadora. Fuera del ceremonial, la ubicación suele ser flexible.",
+  "accesibilidad": "Reserva lugares con acceso sin escalones y buena vista para quien lo requiera, sin pedir que se justifiquen. El dibujo no certifica pasillos ni salidas.",
+  "reflexion": [
+   "¿Quién tiene autoridad para cambiar una reserva en tus actos?",
+   "¿Cómo ofrecerías otro asiento sin que parezca un castigo?"
+  ],
+  "rubrica": [
+   "contexto",
+   "inclusion",
+   "espacio",
+   "aclaraciones"
+  ],
+  "fuentes": [
+   "b19n_ley18883",
+   "ley20422"
+  ],
+  "clases": [
+   "B18-C17",
+   "B11-C20",
+   "B11-C21"
+  ]
+ }
+]

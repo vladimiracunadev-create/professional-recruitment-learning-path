@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Mesa de directorio con tiempos de exposición y tipos de pregunta</title>
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#1f2933" text-anchor="middle" font-weight="700">Diez minutos ante quienes deciden</text>
+<ellipse cx="450" cy="215" rx="190" ry="80" fill="#eef2f7" stroke="#52606d" stroke-width="2"/>
+<text x="450" y="205" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="700">Decisión pedida</text>
+<text x="450" y="228" font-size="13" fill="#52606d" text-anchor="middle">una, dicha al comienzo</text>
+<circle cx="290" cy="130" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="450" cy="112" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="610" cy="130" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="664" cy="215" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="610" cy="300" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="290" cy="300" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="236" cy="215" r="15" fill="#3b6ea8" stroke="none"/>
+<circle cx="450" cy="322" r="17" fill="#b7791f" stroke="none"/>
+<text x="450" y="358" font-size="12" fill="#52606d" text-anchor="middle">quien presenta</text>
+<rect x="60" y="60" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="145.0" y="79" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Verificación</text>
+<text x="145.0" y="97" font-size="13" fill="#1f2933" text-anchor="middle">¿De dónde sale?</text>
+<rect x="360" y="48" width="170" height="44" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="445.0" y="67" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Aclaración</text>
+<text x="445.0" y="85" font-size="13" fill="#1f2933" text-anchor="middle">¿Qué significa?</text>
+<rect x="660" y="60" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="745.0" y="79" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Riesgo</text>
+<text x="745.0" y="97" font-size="13" fill="#1f2933" text-anchor="middle">¿Y si falla?</text>
+<rect x="700" y="192" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="785.0" y="211" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Alternativa</text>
+<text x="785.0" y="229" font-size="13" fill="#1f2933" text-anchor="middle">¿Por qué no otra?</text>
+<rect x="660" y="305" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="745.0" y="324" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Recursos</text>
+<text x="745.0" y="342" font-size="13" fill="#1f2933" text-anchor="middle">¿Quién paga?</text>
+<rect x="60" y="305" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="145.0" y="324" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Objeción</text>
+<text x="145.0" y="342" font-size="13" fill="#1f2933" text-anchor="middle">No es un problema</text>
+<rect x="30" y="192" width="170" height="46" rx="8" fill="#fff8e1" stroke="#b7791f"/>
+<text x="115.0" y="211" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="700">Fuera de tema</text>
+<text x="115.0" y="229" font-size="13" fill="#1f2933" text-anchor="middle">¿Y el sistema?</text>
+<text x="450" y="400" font-size="13" fill="#52606d" text-anchor="middle">Reparto propuesto (ajustable)</text>
+<rect x="90" y="412" width="288" height="40" rx="0" fill="#cfe0f3" stroke="#3b6ea8"/>
+<text x="234" y="437" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Exponer · 4 min</text>
+<rect x="378" y="412" width="360" height="40" rx="0" fill="#c6e7d1" stroke="#2f855a"/>
+<text x="558" y="437" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="700">Preguntas protegidas · 5 min</text>
+<rect x="738" y="412" width="72" height="40" rx="0" fill="#fdf1e3" stroke="#b7791f"/>
+<text x="774" y="437" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="700">Cierre 1</text>
+</svg>

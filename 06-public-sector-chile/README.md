@@ -17,3 +17,5 @@ Lee las bases exactas de cada convocatoria: dos concursos nunca se asumen iguale
 **Ejercicio:** elabora una matriz requisito / evidencia / fuente para una convocatoria.
 
 Fuentes oficiales: <https://www.empleospublicos.cl/> y <https://www.serviciocivil.cl/>. Verifica la vigencia antes de aplicar una norma.
+
+Salas y trato: [guía ante comisiones](../docs/guias/ante-comisiones.md), [escenarios](../docs/atlas/escenarios/comision.md) y [protocolo institucional](../01-learning-path/B18/B18-C17.md).

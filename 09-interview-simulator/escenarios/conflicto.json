@@ -1,0 +1,876 @@
+[
+  {
+    "id": "conflicto-01",
+    "titulo": "Tu idea presentada como si fuera de otro",
+    "categoria": "conflicto",
+    "nivel": "inicial",
+    "perfil": "primer empleo",
+    "sector": "privado",
+    "contexto": "Haces tu práctica en una imprenta ficticia. En la reunión corta de los lunes, un colega con más años cuenta una mejora para ordenar pedidos que tú le propusiste el viernes.",
+    "objetivo": "Hacer visible tu aporte sin convertir la reunión en una acusación.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 4.5,
+      "disposicion": "rectangular",
+      "asientos": 6,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "participante",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          5
+        ]
+      }
+    ],
+    "situacion": "El colega dice que se le ocurrió una forma de ordenar los pedidos y la jefatura lo felicita. No te menciona y la reunión pasa al punto siguiente.",
+    "decisiones": [
+      {
+        "texto": "Sumarte con un dato: que lo conversaron el viernes y que tienes el esquema para probarlo.",
+        "valoracion": "recomendable",
+        "explicacion": "Recupera tu participación con hechos, sin atribuir intención, y ofrece seguir aportando. Pudo omitirte por descuido."
+      },
+      {
+        "texto": "Hablar a solas con el colega después y pedirle que lo aclare al equipo.",
+        "valoracion": "recomendable",
+        "explicacion": "Le permite corregir sin quedar expuesto. Si no lo hace, queda la opción de contarlo tú a la jefatura."
+      },
+      {
+        "texto": "Decir en la reunión que te robó la idea.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Fija una acusación sobre una intención que no conoces y obliga a todos a tomar partido en tu primera impresión del equipo."
+      },
+      {
+        "texto": "Dejarlo pasar esta vez y desde ahora enviar tus propuestas por escrito.",
+        "valoracion": "aceptable",
+        "explicacion": "Puede ser prudente si la mejora es menor y tu posición es frágil. Protege lo futuro, aunque este aporte queda sin reconocer."
+      }
+    ],
+    "expresiones": [
+      "Qué bueno que avance; es lo que conversamos el viernes y tengo el esquema, si sirve.",
+      "Oye, me habría gustado que mencionaras que lo vimos juntos; ¿lo puedes comentar?",
+      "¿Les envío la propuesta por escrito para probarla esta semana?"
+    ],
+    "recomendable": [
+      "Anotar fecha y contenido de lo que propones.",
+      "Reconocer también lo que el colega haya agregado."
+    ],
+    "desaconsejable": [
+      "Comentar el asunto por el chat de pasillo con el resto.",
+      "Sabotear la prueba de la mejora."
+    ],
+    "variaciones": "En algunos equipos las ideas se tratan como del grupo y nombrar autoría se ve raro; observa cómo se reconocen otros aportes antes de reclamar.",
+    "accesibilidad": "Si te cuesta intervenir en el momento, un mensaje escrito el mismo día es una vía igual de válida.",
+    "reflexion": [
+      "¿Cómo sabrías si fue olvido o apropiación?",
+      "¿Cómo reconoces tú las ideas ajenas?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "claridad",
+      "contexto",
+      "integridad"
+    ],
+    "fuentes": [
+      "jehn1995",
+      "speed2018"
+    ],
+    "clases": [
+      "B11-C07",
+      "B11-C17",
+      "B25-C15"
+    ]
+  },
+  {
+    "id": "conflicto-02",
+    "titulo": "Dos turnos discuten por la bodega sin ordenar",
+    "categoria": "conflicto",
+    "nivel": "intermedio",
+    "perfil": "oficios",
+    "sector": "privado",
+    "contexto": "Taller mecánico ficticio. Eres quien coordina y reúnes en una mesa pequeña de la oficina a una persona de cada turno porque las herramientas amanecen desordenadas y se perdió un torquímetro.",
+    "objetivo": "Mediar entre dos colegas pasando de las culpas a un acuerdo comprobable.",
+    "espacio": {
+      "ancho": 4.5,
+      "largo": 4,
+      "disposicion": "angular",
+      "asientos": 3,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "moderador",
+        "asientos": [
+          3
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1,
+          2
+        ]
+      }
+    ],
+    "situacion": "Uno dice que el turno de noche nunca ordena. La otra responde que le dejan los trabajos a medias y levanta la voz. Ambos esperan que tú les des la razón.",
+    "decisiones": [
+      {
+        "texto": "Pedir que cada uno describa qué encontró y qué necesita al recibir el turno, sin interrumpirse.",
+        "valoracion": "recomendable",
+        "explicacion": "Separa hechos de juicios y descubre necesidades compatibles. Requiere que cuides el tiempo de ambos por igual."
+      },
+      {
+        "texto": "Conversar con cada uno por separado antes de volver a juntarlos.",
+        "valoracion": "aceptable",
+        "explicacion": "Baja la tensión y permite que cuenten cosas que callarían. Retrasa el acuerdo y puede generar sospecha si no explicas para qué."
+      },
+      {
+        "texto": "Zanjar a favor de quien tiene más antigüedad.",
+        "valoracion": "desaconsejable",
+        "explicacion": "No aclara qué pasa en el cambio de turno y la otra persona tendrá motivos para no cumplir lo decidido."
+      },
+      {
+        "texto": "Fijar tú una lista de entrega obligatoria y cerrar la discusión.",
+        "valoracion": "aceptable",
+        "explicacion": "Resuelve pronto lo operativo, y a veces urge. Sin sus aportes la lista puede omitir pasos y el roce de fondo sigue."
+      }
+    ],
+    "expresiones": [
+      "Primero quiero oír qué encontró cada uno, sin interpretar la intención del otro.",
+      "¿Qué tendría que estar hecho para que puedas partir tu turno?",
+      "Probemos esto dos semanas y lo revisamos el viernes subsiguiente."
+    ],
+    "recomendable": [
+      "Detener los ataques personales y volver al hecho.",
+      "Dejar por escrito el acuerdo y su fecha de revisión."
+    ],
+    "desaconsejable": [
+      "Acusar a alguien por la herramienta perdida sin antecedentes.",
+      "Hacerlos pedirse disculpas a la fuerza."
+    ],
+    "variaciones": "Si existen reglamento interno, comité paritario o una denuncia de maltrato, la vía es otra; una mediación informal no los reemplaza.",
+    "accesibilidad": "Usa frases cortas y confirma que se entendieron; si uno habla otra lengua con más soltura, busca apoyo de interpretación neutral y no a la contraparte.",
+    "reflexion": [
+      "¿Qué parte del problema es del sistema de entrega y cuál de la relación?",
+      "¿Cuándo dejarías de mediar y escalarías?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "escucha",
+      "turnos",
+      "evidencias"
+    ],
+    "fuentes": [
+      "b27n_wall2012",
+      "b27n_acas_process",
+      "dewit2012"
+    ],
+    "clases": [
+      "B27-C06",
+      "B27-C07",
+      "B27-C15"
+    ]
+  },
+  {
+    "id": "conflicto-03",
+    "titulo": "Un reclamo a gritos en el mesón de atención",
+    "categoria": "conflicto",
+    "nivel": "intermedio",
+    "perfil": "función pública",
+    "sector": "publico",
+    "contexto": "Atiendes en la oficina de partes de un servicio ficticio, tras el mostrador. Hay varias personas esperando junto a los muros y el sistema de ingreso de documentos está caído desde temprano.",
+    "objetivo": "Contener un reclamo, informar con verdad y activar apoyo si aparece riesgo.",
+    "espacio": {
+      "ancho": 7,
+      "largo": 6,
+      "disposicion": "recepcion",
+      "asientos": 7,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.5
+      },
+      "elementos": [
+        {
+          "tipo": "mostrador",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "asistente",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "cliente",
+        "de_pie": [
+          [
+            3.5,
+            2.15
+          ]
+        ],
+        "nota": "persona que reclama ante el mesón"
+      },
+      {
+        "rol": "cliente",
+        "asientos": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "rol": "jefatura",
+        "de_pie": [
+          [
+            5.9,
+            0.7
+          ]
+        ],
+        "nota": "en la oficina contigua"
+      }
+    ],
+    "situacion": "Una persona que perdió la mañana golpea el mostrador, grita que su plazo vence hoy y exige que le recibas los papeles ahora. Las demás personas empiezan a quejarse.",
+    "decisiones": [
+      {
+        "texto": "Reconocer la urgencia, explicar la caída y ofrecer la vía de contingencia que el servicio tenga autorizada.",
+        "valoracion": "recomendable",
+        "explicacion": "Da información y una acción concreta sobre lo que la persona teme perder. Si no sabes si hay contingencia, consúltalo en vez de inventarla."
+      },
+      {
+        "texto": "Pedir apoyo a la jefatura apenas hay golpes, manteniendo distancia y tono calmado.",
+        "valoracion": "recomendable",
+        "explicacion": "No tienes que resolverlo a solas. La jefatura puede decidir sobre el plazo y la presencia de otra persona reduce el riesgo."
+      },
+      {
+        "texto": "Contestar en el mismo volumen que con gritos no atiendes a nadie.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Escala la confrontación y deja sin respuesta el problema del plazo, que no desaparece porque la forma haya sido mala."
+      },
+      {
+        "texto": "Recibir los papeles y asegurar que quedarán ingresados con la hora de ahora.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Puede ser algo que no estás autorizado a garantizar y afecta la equidad con quienes esperan. El perjuicio posterior sería mayor."
+      }
+    ],
+    "expresiones": [
+      "Entiendo que el plazo vence hoy y es grave; voy a ver cómo queda registro de que vino.",
+      "El sistema está caído desde la mañana; esto es lo que sí puedo hacer ahora.",
+      "Para seguir necesito que no golpee el mesón. Voy a pedir apoyo."
+    ],
+    "recomendable": [
+      "Dar información también a quienes esperan.",
+      "Registrar el incidente por el canal interno."
+    ],
+    "desaconsejable": [
+      "Prometer excepciones.",
+      "Salir de detrás del mostrador para encarar a la persona."
+    ],
+    "variaciones": "Cada servicio define su protocolo ante agresiones y contingencias del sistema; conócelo antes y no asumas que los plazos se suspenden solos.",
+    "accesibilidad": "Alguien puede alzar la voz por pérdida auditiva o expresarse distinto; ofrece escribir y no deduzcas intención solo del volumen. Los golpes sí justifican pedir apoyo.",
+    "reflexion": [
+      "¿Qué puedes prometer y qué no?",
+      "¿Qué apoyo necesitas tú después de un episodio así?"
+    ],
+    "rubrica": [
+      "claridad",
+      "contexto",
+      "integridad",
+      "escucha"
+    ],
+    "fuentes": [
+      "b11n_price2015",
+      "b11n_grandey2004",
+      "ley21643"
+    ],
+    "clases": [
+      "B11-C11",
+      "B11-C08",
+      "B10-C11"
+    ]
+  },
+  {
+    "id": "conflicto-04",
+    "titulo": "El equipo ya decidió y tú ves un riesgo",
+    "categoria": "conflicto",
+    "nivel": "avanzado",
+    "perfil": "profesional TI",
+    "sector": "privado",
+    "contexto": "Reunión de planificación en una empresa ficticia de pagos de colegiaturas. Cinco personas acuerdan lanzar el viernes. Probaste la migración y viste que una fecha límite se calcula mal en algunos casos.",
+    "objetivo": "Plantear un desacuerdo técnico con evidencia después de que parece haber consenso.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "redonda",
+      "asientos": 5,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      },
+      "elementos": [
+        {
+          "tipo": "pizarra",
+          "lado": "arriba"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "jefatura",
+        "asientos": [
+          1
+        ]
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          5
+        ],
+        "nota": "eres tú"
+      }
+    ],
+    "situacion": "La jefatura dice que entonces queda acordado y todos cierran los computadores. Tu hallazgo es de esta mañana, no lo alcanzaste a documentar y hay presión comercial por la fecha.",
+    "decisiones": [
+      {
+        "texto": "Pedir dos minutos, mostrar el caso que falla y su efecto, y proponer una opción acotada.",
+        "valoracion": "recomendable",
+        "explicacion": "Llega a tiempo para cambiar algo y permite discutir hechos. Incluir una alternativa evita que parezca solo un freno."
+      },
+      {
+        "texto": "Avisar a la jefatura apenas termine, con el caso reproducible por escrito hoy mismo.",
+        "valoracion": "aceptable",
+        "explicacion": "Da calma para ordenar la evidencia. Exige que sea de inmediato; si esperas al viernes, el resto habrá trabajado sobre un supuesto errado."
+      },
+      {
+        "texto": "No decir nada porque ya se acordó y podrías parecer conflictivo.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El acuerdo se tomó sin una información que tú tienes. El costo lo pagarían las familias afectadas y el propio equipo."
+      },
+      {
+        "texto": "Anunciar que no participarás en el lanzamiento y salir.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Convierte un problema verificable en un pulso personal y deja al equipo sin el detalle del error."
+      }
+    ],
+    "expresiones": [
+      "Antes de cerrar: encontré un caso en que la fecha límite sale corrida. ¿Lo vemos dos minutos?",
+      "Puedo estar equivocándome; este es el dato y así se reproduce.",
+      "Podríamos lanzar sin ese módulo o mover solo esa parte; ¿qué prefieren?"
+    ],
+    "recomendable": [
+      "Separar lo que comprobaste de lo que sospechas.",
+      "Dejar registrada la decisión y quién la asumió."
+    ],
+    "desaconsejable": [
+      "Exagerar el impacto para ganar la discusión.",
+      "Cambiar el código sin avisar para tener razón después."
+    ],
+    "variaciones": "Donde disentir frente a la jefatura es poco usual, una conversación breve y directa antes de salir puede funcionar mejor que objetar en pleno.",
+    "accesibilidad": "Mostrar el caso en pantalla y describirlo en voz alta permite seguirlo a quienes tienen baja visión o están conectados desde un teléfono.",
+    "reflexion": [
+      "¿Qué evidencia mínima necesitas para reabrir una decisión?",
+      "¿Qué harías si te escuchan y deciden lanzar igual?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "evidencias",
+      "claridad",
+      "integridad"
+    ],
+    "fuentes": [
+      "dedreu2003",
+      "edmondson1999",
+      "dewit2012"
+    ],
+    "clases": [
+      "B27-C05",
+      "B15-C16",
+      "B11-C17"
+    ]
+  },
+  {
+    "id": "conflicto-05",
+    "titulo": "Chiste ofensivo en la mesa de trabajo",
+    "categoria": "conflicto",
+    "nivel": "profesional",
+    "perfil": "administración",
+    "sector": "privado",
+    "contexto": "Reunión de presupuesto en una empresa ficticia de turismo, con seis personas alrededor de una mesa de directorio. Un gerente invitado hace una broma sobre el acento de una analista que es extranjera.",
+    "objetivo": "Intervenir ante una incivilidad cuidando a la persona afectada y los canales formales.",
+    "espacio": {
+      "ancho": 7,
+      "largo": 5,
+      "disposicion": "directorio",
+      "asientos": 6,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "jefatura",
+        "asientos": [
+          3
+        ],
+        "nota": "tu jefatura, preside"
+      },
+      {
+        "rol": "autoridad",
+        "asientos": [
+          6
+        ],
+        "nota": "gerente invitado"
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          1
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          2
+        ],
+        "nota": "analista aludida"
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          4,
+          5
+        ]
+      }
+    ],
+    "situacion": "Dos personas se ríen, la analista sigue mirando su planilla y quien preside continúa como si nada. Después te toca a ti exponer.",
+    "decisiones": [
+      {
+        "texto": "Decir con calma que prefieres que se hable de las cifras y no del acento, y pedir que ella termine su punto.",
+        "valoracion": "recomendable",
+        "explicacion": "Marca el límite sin convertirla en centro de la discusión y le devuelve la palabra. Es posible que tengas menos poder que el gerente; valora tu riesgo."
+      },
+      {
+        "texto": "Preguntarle después en privado cómo está y qué quiere que ocurra, y registrar lo que oíste.",
+        "valoracion": "recomendable",
+        "explicacion": "Respeta su decisión sobre una denuncia y conserva información. Se puede combinar con una intervención en la sala."
+      },
+      {
+        "texto": "Avisar a tu jefatura después y pedirle que lo trate.",
+        "valoracion": "aceptable",
+        "explicacion": "Usa a quien tiene responsabilidad y atribuciones. Conviene que la analista lo sepa y que no quede en un comentario sin seguimiento."
+      },
+      {
+        "texto": "Reírte un poco para no tensar la reunión.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Suma respaldo a la broma y la analista puede concluir que nadie la acompañará si vuelve a ocurrir."
+      }
+    ],
+    "expresiones": [
+      "Prefiero que sigamos con las cifras; el acento no es el tema.",
+      "¿Cómo quedaste? Puedo acompañarte o ser testigo, tú decides.",
+      "En la reunión se dijo esto, textual; creo que corresponde revisarlo."
+    ],
+    "recomendable": [
+      "Anotar hechos, fecha y presentes sin adornos.",
+      "Conocer el protocolo de acoso y violencia de tu organización."
+    ],
+    "desaconsejable": [
+      "Hablar por ella sobre lo que siente.",
+      "Difundir el episodio en chats del trabajo."
+    ],
+    "variaciones": "En Chile los empleadores deben contar con protocolo de prevención y vías de denuncia; que un hecho aislado configure una infracción lo determina el procedimiento, no la reunión.",
+    "accesibilidad": "La persona afectada puede necesitar tiempo o apoyo en su idioma; no le exijas reaccionar en el momento para tomar en serio lo ocurrido.",
+    "reflexion": [
+      "¿Qué riesgo asume cada persona de la mesa al intervenir?",
+      "¿Qué diferencia hay entre defender a alguien y decidir por esa persona?"
+    ],
+    "rubrica": [
+      "inclusion",
+      "contexto",
+      "integridad",
+      "desacuerdos"
+    ],
+    "fuentes": [
+      "ley21643",
+      "b27n_dt_362",
+      "esc4_cortina2001"
+    ],
+    "clases": [
+      "B22-C12",
+      "B11-C18",
+      "B11-C13"
+    ]
+  },
+  {
+    "id": "conflicto-06",
+    "titulo": "Tu jefatura te corrige delante del cliente",
+    "categoria": "conflicto",
+    "nivel": "avanzado",
+    "perfil": "arquitectura de software",
+    "sector": "privado",
+    "contexto": "Reunión con una cooperativa ficticia que contrata un sistema de inventario. Expones la arquitectura frente a tres personas de la cooperativa, junto a tu jefatura.",
+    "objetivo": "Manejar una contradicción pública sin discutir frente al cliente ni sostener un dato dudoso.",
+    "espacio": {
+      "ancho": 7,
+      "largo": 5,
+      "disposicion": "enfrentadas",
+      "asientos": 5,
+      "puerta": {
+        "lado": "izquierda",
+        "pos": 0.1
+      },
+      "elementos": [
+        {
+          "tipo": "pantalla",
+          "lado": "derecha"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "colaborador",
+        "asientos": [
+          4
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "jefatura",
+        "asientos": [
+          5
+        ]
+      },
+      {
+        "rol": "cliente",
+        "asientos": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "situacion": "Tu jefatura te interrumpe y afirma que la réplica de datos es inmediata. Según tus pruebas puede tardar varios minutos, y el cliente pregunta si puede confiar en eso para vender.",
+    "decisiones": [
+      {
+        "texto": "Decir que conviene precisar ese punto, explicar que hay un desfase posible y ofrecer el dato medido por escrito.",
+        "valoracion": "recomendable",
+        "explicacion": "El cliente va a decidir ventas con esa información. Se corrige el hecho sin señalar quién se equivocó."
+      },
+      {
+        "texto": "Proponer confirmar el comportamiento antes de que tomen decisiones, y hablarlo con tu jefatura al salir.",
+        "valoracion": "recomendable",
+        "explicacion": "Evita el choque en la sala y detiene el riesgo. Obliga a enviar la confirmación pronto y con claridad."
+      },
+      {
+        "texto": "Asentir y corregir la documentación más adelante.",
+        "valoracion": "desaconsejable",
+        "explicacion": "El cliente actúa creyendo algo que tienes motivos para considerar falso, y el costo aparece cuando venda sin existencias."
+      },
+      {
+        "texto": "Replicar que lo que dijo está mal y que tú hiciste las pruebas.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Puede ser cierto, pero traslada la atención a una disputa interna y daña la confianza que necesitan para escuchar el dato."
+      }
+    ],
+    "expresiones": [
+      "Quisiera precisar: en las pruebas vimos un desfase; les envío la cifra mañana.",
+      "Antes de que lo usen para vender, déjennos confirmarlo por escrito.",
+      "Al salir: creo que dijimos algo que no puedo sostener; ¿vemos juntos la corrección?"
+    ],
+    "recomendable": [
+      "Llevar los resultados de las pruebas.",
+      "Cerrar el punto pendiente con responsable y plazo."
+    ],
+    "desaconsejable": [
+      "Hacer gestos de burla o impaciencia.",
+      "Enviar la corrección al cliente a espaldas de tu jefatura."
+    ],
+    "variaciones": "En algunas organizaciones solo una persona habla en nombre del proveedor; acordar antes quién corrige qué evita estos momentos.",
+    "accesibilidad": "Presentar la corrección por escrito además de oralmente ayuda a quien no alcanzó a seguir el intercambio.",
+    "reflexion": [
+      "¿Qué dato no puede quedar sin corregir aunque incomode?",
+      "¿Cómo prepararías el reparto de preguntas con tu jefatura?"
+    ],
+    "rubrica": [
+      "integridad",
+      "desacuerdos",
+      "claridad",
+      "contexto"
+    ],
+    "fuentes": [
+      "b27n_munduate2022",
+      "edmondson1999"
+    ],
+    "clases": [
+      "B27-C15",
+      "B27-C05",
+      "B15-C16"
+    ]
+  },
+  {
+    "id": "conflicto-07",
+    "titulo": "La comisión se contradice y te mira a ti",
+    "categoria": "conflicto",
+    "nivel": "profesional",
+    "perfil": "función pública",
+    "sector": "publico",
+    "contexto": "Entrevista final para una jefatura de unidad en una corporación pública ficticia. Frente a ti hay una comisión de tres integrantes y una persona toma notas.",
+    "objetivo": "Responder con criterio propio cuando dos evaluadores discrepan abiertamente.",
+    "espacio": {
+      "ancho": 6,
+      "largo": 5,
+      "disposicion": "rectangular",
+      "asientos": 7,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.05
+      }
+    },
+    "participantes": [
+      {
+        "rol": "postulante",
+        "asientos": [
+          2
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          4
+        ]
+      },
+      {
+        "rol": "presidencia",
+        "asientos": [
+          5
+        ]
+      },
+      {
+        "rol": "evaluador",
+        "asientos": [
+          6
+        ]
+      },
+      {
+        "rol": "secretaria",
+        "asientos": [
+          7
+        ],
+        "nota": "actas"
+      }
+    ],
+    "situacion": "Un integrante dice que una jefatura debe controlar cada tarea. Otra replica que eso paraliza a los equipos. Discuten entre sí y luego el primero te pregunta quién tiene razón.",
+    "decisiones": [
+      {
+        "texto": "Explicar de qué depende el nivel de control y dar un ejemplo propio con riesgo alto y otro con riesgo bajo.",
+        "valoracion": "recomendable",
+        "explicacion": "Responde la pregunta de fondo con tu criterio, sin arbitrar entre ellos. El ejemplo aporta evidencia evaluable."
+      },
+      {
+        "texto": "Dar tu posición con claridad, reconociendo lo atendible de la otra.",
+        "valoracion": "aceptable",
+        "explicacion": "Muestra que puedes discrepar con respeto. Conviene fundarla en un caso; una opinión sola aporta poco."
+      },
+      {
+        "texto": "Dar la razón a quien preside para quedar bien.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Supones una preferencia y tu respuesta cambia según quién mira. Una repregunta puede mostrar que no sostienes esa posición."
+      },
+      {
+        "texto": "Decir que la discusión no corresponde en una entrevista.",
+        "valoracion": "desaconsejable",
+        "explicacion": "No te toca conducir la comisión. La pregunta se puede responder sin juzgar cómo trabajan entre ellos."
+      }
+    ],
+    "expresiones": [
+      "Depende del riesgo de la tarea y de la experiencia del equipo; le doy dos ejemplos.",
+      "Veo un punto válido en ambas miradas; en mi caso partiría así.",
+      "¿La pregunta apunta a un equipo nuevo o a uno consolidado?"
+    ],
+    "recomendable": [
+      "Mirar a quien preguntó y luego incluir al resto.",
+      "Mantener la respuesta en un minuto y medio."
+    ],
+    "desaconsejable": [
+      "Burlarte de una de las posturas.",
+      "Cambiar de opinión a mitad de frase según los gestos."
+    ],
+    "variaciones": "La discrepancia puede ser espontánea o preparada para observar cómo respondes; no necesitas adivinarlo, responde igual con honestidad.",
+    "accesibilidad": "Si hablan a la vez y no distingues la pregunta, pide que la repita una sola persona; es una aclaración legítima.",
+    "reflexion": [
+      "¿En qué condiciones controlarías más de cerca?",
+      "¿Cómo se nota en una respuesta que buscas agradar?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "aclaraciones",
+      "evidencias",
+      "turnos"
+    ],
+    "fuentes": [
+      "levashina2013",
+      "campion1997"
+    ],
+    "clases": [
+      "B18-C08",
+      "B10-C19",
+      "B27-C01"
+    ]
+  },
+  {
+    "id": "conflicto-08",
+    "titulo": "Una reunión de equipo que se rompe",
+    "categoria": "conflicto",
+    "nivel": "integrador",
+    "perfil": "gestión de datos",
+    "sector": "mixto",
+    "contexto": "Eres jefatura de un equipo ficticio de reportes en una fundación. Ocho personas, en dos mesas de coworking, discuten por qué un informe público salió con cifras erradas.",
+    "objetivo": "Detener los ataques, proteger a las personas y decidir qué se corrige y quién investiga.",
+    "espacio": {
+      "ancho": 9,
+      "largo": 6,
+      "disposicion": "coworking",
+      "asientos": 8,
+      "mesas": 2,
+      "puerta": {
+        "lado": "abajo",
+        "pos": 0.5
+      },
+      "elementos": [
+        {
+          "tipo": "pizarra",
+          "lado": "izquierda"
+        }
+      ]
+    },
+    "participantes": [
+      {
+        "rol": "jefatura",
+        "de_pie": [
+          [
+            4.5,
+            0.8
+          ]
+        ],
+        "nota": "eres tú"
+      },
+      {
+        "rol": "colaborador",
+        "asientos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "rol": "participante",
+        "asientos": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "nota": "equipo de captura"
+      }
+    ],
+    "situacion": "Alguien dice que todo es culpa de la persona nueva que cargó los datos. Ella tiene los ojos llorosos, otros defienden su mesa y el informe sigue publicado con el error.",
+    "decisiones": [
+      {
+        "texto": "Detener las atribuciones, repartir ya la corrección pública y citar una revisión del proceso sin culpas.",
+        "valoracion": "recomendable",
+        "explicacion": "Atiende primero el daño en curso y mueve la causa a un espacio con evidencia. La persona señalada necesita saber que no está siendo juzgada ahí."
+      },
+      {
+        "texto": "Hacer una pausa de diez minutos y hablar con la persona señalada antes de seguir.",
+        "valoracion": "aceptable",
+        "explicacion": "Cuida a quien quedó expuesta y enfría la discusión. Asigna a alguien la corrección durante la pausa para que no espere."
+      },
+      {
+        "texto": "Pedir que ella explique ahora, delante de todos, cómo se equivocó.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Confirma la acusación antes de revisar qué controles fallaron y desalienta que otros reporten errores."
+      },
+      {
+        "texto": "Decir que nadie tiene la culpa y que se olvide el asunto.",
+        "valoracion": "desaconsejable",
+        "explicacion": "Baja el tono por un rato, pero no explica la causa ni evita que el informe vuelva a salir mal."
+      }
+    ],
+    "expresiones": [
+      "Paremos: aquí no vamos a decidir culpables; primero corregimos lo publicado.",
+      "El dato pasó por varias manos; vamos a ver qué control faltó en cada paso.",
+      "¿Quieres salir un momento? Después conversamos tú y yo."
+    ],
+    "recomendable": [
+      "Anunciar quién corrige, quién informa y para cuándo.",
+      "Buscar a la persona señalada el mismo día."
+    ],
+    "desaconsejable": [
+      "Anticipar sanciones en la reunión.",
+      "Permitir que el tema siga como rumor."
+    ],
+    "variaciones": "Si hubo una falta grave o una denuncia, existen procedimientos con derecho a ser oído; una revisión de aprendizaje no los sustituye ni los anticipa.",
+    "accesibilidad": "Ofrece aportar por escrito a quien no puede hablar en un ambiente tenso y comparte el resumen en formato legible.",
+    "reflexion": [
+      "¿Qué haces primero cuando el daño sigue ocurriendo?",
+      "¿Cómo distinguirías un error del sistema de una falta personal?"
+    ],
+    "rubrica": [
+      "desacuerdos",
+      "turnos",
+      "contexto",
+      "inclusion"
+    ],
+    "fuentes": [
+      "sre_postmortem",
+      "jehn1995",
+      "cannon2005"
+    ],
+    "clases": [
+      "B27-C06",
+      "B27-C11",
+      "B15-C12"
+    ]
+  }
+]

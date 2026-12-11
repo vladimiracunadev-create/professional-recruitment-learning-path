@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Funciones de moderación sobre el curso de una reunión: un cauce que se abre al explorar y se angosta al decidir</title>
+<rect width="900" height="460" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">El cauce de un punto: se ensancha para explorar y se angosta para decidir</text>
+<path d="M40 210C170 210 200 130 380 130C540 130 590 205 720 212H860V248H720C590 255 540 330 380 330C200 330 170 250 40 250Z" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<line x1="210" y1="120" x2="210" y2="340" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="540" y1="120" x2="540" y2="340" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="720" y1="150" x2="720" y2="320" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="118" y="235" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Abrir</text>
+<text x="375" y="222" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Explorar</text>
+<text x="375" y="246" font-size="13" text-anchor="middle" fill="#0f172a">datos, ideas, objeciones</text>
+<text x="630" y="235" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Decidir</text>
+<text x="790" y="235" font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">Cerrar</text>
+<rect x="30" y="52" width="170" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="115" y="76" font-size="13" text-anchor="middle" fill="#0f172a">Decir fin, tiempo</text>
+<text x="115" y="97" font-size="13" text-anchor="middle" fill="#0f172a">y quién decide</text>
+<rect x="225" y="52" width="140" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="295" y="76" font-size="13" text-anchor="middle" fill="#0f172a">Repartir turnos</text>
+<text x="295" y="97" font-size="13" text-anchor="middle" fill="#0f172a">(voz y escrito)</text>
+<rect x="380" y="52" width="150" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="455" y="76" font-size="13" text-anchor="middle" fill="#0f172a">Reformular y</text>
+<text x="455" y="97" font-size="13" text-anchor="middle" fill="#0f172a">estacionar lo ajeno</text>
+<rect x="550" y="52" width="150" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="625" y="76" font-size="13" text-anchor="middle" fill="#0f172a">Fijar criterios y</text>
+<text x="625" y="97" font-size="13" text-anchor="middle" fill="#0f172a">contrastar riesgos</text>
+<rect x="720" y="52" width="150" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="795" y="76" font-size="13" text-anchor="middle" fill="#0f172a">Decir qué, quién</text>
+<text x="795" y="97" font-size="13" text-anchor="middle" fill="#0f172a">y cuándo</text>
+<path d="M115 112V205M295 112V143M455 112V135M625 112V180M795 112V208" stroke="#334155" stroke-width="1.5" fill="none"/>
+<rect x="30" y="360" width="840" height="82" rx="10" fill="#fef9c3" stroke="#854d0e"/>
+<text x="450" y="386" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien participa aporta según el tramo</text>
+<text x="115" y="418" font-size="13" text-anchor="middle" fill="#0f172a">Aclarar el fin</text>
+<text x="375" y="418" font-size="13" text-anchor="middle" fill="#0f172a">Datos que solo tú tienes</text>
+<text x="630" y="418" font-size="13" text-anchor="middle" fill="#0f172a">Objeción o preferencia</text>
+<text x="795" y="418" font-size="13" text-anchor="middle" fill="#0f172a">Tu compromiso</text>
+</svg>

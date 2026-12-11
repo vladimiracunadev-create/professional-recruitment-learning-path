@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" font-family="Segoe UI, Arial, sans-serif">
+<title>Línea de tiempo desde el día anterior hasta que te llaman, con contingencias</title>
+<desc>Seis momentos: día anterior, salida, trayecto, recepción, espera y llamado, cada uno con una contingencia y su respuesta.</desc>
+<rect width="900" height="440" fill="#ffffff"/>
+<text x="450" y="30" font-size="19" fill="#1f2933" text-anchor="middle" font-weight="700">Desde el día anterior hasta que te llaman</text>
+<text x="450" y="52" font-size="13" fill="#52606d" text-anchor="middle">Arriba, lo que haces. Abajo, la contingencia y su respuesta ya decidida.</text>
+<path d="M30 210H862" fill="none" stroke="#1f2933" stroke-width="4"/>
+<path d="M880 210l-20-11v22z" fill="#1f2933"/>
+<rect x="20" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="90" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Día anterior</text>
+<text x="90" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Reviso invitación,</text>
+<text x="90" y="131" font-size="12" fill="#1f2933" text-anchor="middle">batería y ruta;</text>
+<text x="90" y="148" font-size="12" fill="#1f2933" text-anchor="middle">anoto el contacto</text>
+<path d="M90 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="90" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="90" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">1</text>
+<path d="M90 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="20" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="90" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="90" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">Teléfono sin carga</text>
+<path d="M34 302H146" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="90" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Llevo el número</text>
+<text x="90" y="339" font-size="12" fill="#1f2933" text-anchor="middle">en un papel</text>
+<rect x="164" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="234" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Salida</text>
+<text x="234" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Salgo a la hora</text>
+<text x="234" y="131" font-size="12" fill="#1f2933" text-anchor="middle">calculada hacia</text>
+<text x="234" y="148" font-size="12" fill="#1f2933" text-anchor="middle">atrás</text>
+<path d="M234 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="234" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="234" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">2</text>
+<path d="M234 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="164" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="234" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="234" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">Falla quien cuida</text>
+<path d="M178 302H290" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="234" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Llamo a la</text>
+<text x="234" y="339" font-size="12" fill="#1f2933" text-anchor="middle">alternativa avisada</text>
+<rect x="308" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="378" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Trayecto</text>
+<text x="378" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Miro la hora en</text>
+<text x="378" y="131" font-size="12" fill="#1f2933" text-anchor="middle">mi punto de</text>
+<text x="378" y="148" font-size="12" fill="#1f2933" text-anchor="middle">decisión</text>
+<path d="M378 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="378" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="378" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">3</text>
+<path d="M378 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="308" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="378" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="378" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">No pasa el bus</text>
+<path d="M322 302H434" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="378" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Cambio de ruta; si</text>
+<text x="378" y="339" font-size="12" fill="#1f2933" text-anchor="middle">no llego, aviso</text>
+<rect x="452" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="522" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Recepción</text>
+<text x="522" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Nombre, motivo,</text>
+<text x="522" y="131" font-size="12" fill="#1f2933" text-anchor="middle">hora y a quién</text>
+<text x="522" y="148" font-size="12" fill="#1f2933" text-anchor="middle">visito</text>
+<path d="M522 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="522" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="522" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">4</text>
+<path d="M522 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="452" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="522" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="522" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">No figuro</text>
+<path d="M466 302H578" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="522" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Muestro invitación</text>
+<text x="522" y="339" font-size="12" fill="#1f2933" text-anchor="middle">y pido que llamen</text>
+<rect x="596" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="666" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Espera</text>
+<text x="666" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Silencio el móvil,</text>
+<text x="666" y="131" font-size="12" fill="#1f2933" text-anchor="middle">releo tres</text>
+<text x="666" y="148" font-size="12" fill="#1f2933" text-anchor="middle">ejemplos</text>
+<path d="M666 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="666" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="666" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">5</text>
+<path d="M666 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="596" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="666" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="666" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">Se alarga</text>
+<path d="M610 302H722" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="666" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Pregunto y digo mi</text>
+<text x="666" y="339" font-size="12" fill="#1f2933" text-anchor="middle">límite real</text>
+<rect x="740" y="72" width="140" height="98" rx="8" fill="#f1f8f2" stroke="#2f6f45" stroke-width="1.5"/>
+<text x="810" y="92" font-size="14" fill="#2f6f45" text-anchor="middle" font-weight="700">Te llaman</text>
+<text x="810" y="114" font-size="12" fill="#1f2933" text-anchor="middle">Saludo y escucho</text>
+<text x="810" y="131" font-size="12" fill="#1f2933" text-anchor="middle">la primera</text>
+<text x="810" y="148" font-size="12" fill="#1f2933" text-anchor="middle">pregunta</text>
+<path d="M810 170V198" fill="none" stroke="#52606d" stroke-width="2"/>
+<circle cx="810" cy="210" r="11" fill="#fff" stroke="#1f2933" stroke-width="3"/>
+<text x="810" y="214.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">6</text>
+<path d="M810 222V250" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="740" y="252" width="140" height="106" rx="8" fill="#fff4d6" stroke="#8a6100" stroke-width="1.5"/>
+<text x="810" y="272" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700">Si…</text>
+<text x="810" y="290" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="700">Vengo alterado</text>
+<path d="M754 302H866" fill="none" stroke="#8a6100" stroke-width="1"/>
+<text x="810" y="322" font-size="12" fill="#1f2933" text-anchor="middle">Una frase; no</text>
+<text x="810" y="339" font-size="12" fill="#1f2933" text-anchor="middle">relato el viaje</text>
+<rect x="20" y="378" width="860" height="44" rx="8" fill="#eef5ff" stroke="#2f6f8f" stroke-width="1.5"/>
+<text x="450" y="405" font-size="14" fill="#1f2933" text-anchor="middle">Un plan útil: una condición que se reconoce sin interpretar y una sola acción.</text>
+</svg>

@@ -98,5 +98,105 @@
   "termino": "Prueba de cambio",
   "definicion": "Intento acotado para comprobar si un ajuste sugerido por un comentario realmente ayuda.",
   "clase": "B10-C14"
+ },
+ {
+  "termino": "Espacio personal",
+  "definicion": "Área alrededor de una persona cuya invasión suele incomodar y que cambia según quién, dónde y cuándo.",
+  "clase": "B10-C15"
+ },
+ {
+  "termino": "Zonas de Hall",
+  "definicion": "Clasificación histórica de distancias (íntima, personal, social y pública) descrita sobre un grupo acotado; no es una norma universal.",
+  "clase": "B10-C15"
+ },
+ {
+  "termino": "Distancia interpersonal",
+  "definicion": "Separación física entre dos personas en un momento de interacción, distinta de la cercanía afectiva.",
+  "clase": "B10-C15"
+ },
+ {
+  "termino": "Puesto en la mesa",
+  "definicion": "Asiento, superficie y objetos que usas en una conversación y cuyo arreglo facilita o estorba oír, escribir y moverse.",
+  "clase": "B10-C16"
+ },
+ {
+  "termino": "Movimiento autorregulador",
+  "definicion": "Gesto o cambio de posición que ayuda a concentrarse o aliviar tensión y que no informa por sí solo un estado interno.",
+  "clase": "B10-C16"
+ },
+ {
+  "termino": "Aviso previo",
+  "definicion": "Frase breve que anticipa una conducta, como anotar o esperar una llamada, para evitar que se interprete mal.",
+  "clase": "B10-C16"
+ },
+ {
+  "termino": "Entonación",
+  "definicion": "Movimiento del tono de la voz a lo largo de un enunciado, que ayuda a distinguir preguntas, afirmaciones y énfasis.",
+  "clase": "B10-C17"
+ },
+ {
+  "termino": "Comprensibilidad",
+  "definicion": "Facilidad con que quien escucha siente que entiende, distinta de la inteligibilidad y del acento.",
+  "clase": "B10-C17"
+ },
+ {
+  "termino": "Efecto Lombard",
+  "definicion": "Tendencia a subir la voz cuando hay más ruido o cuando cuesta oírse.",
+  "clase": "B10-C17"
+ },
+ {
+  "termino": "Tratamiento",
+  "definicion": "Forma de dirigirse a una persona mediante pronombres, formas verbales, nombre o título.",
+  "clase": "B10-C18"
+ },
+ {
+  "termino": "Nombre preferido",
+  "definicion": "Nombre con que una persona pide ser llamada, aunque difiera del que figura en sus documentos.",
+  "clase": "B10-C18"
+ },
+ {
+  "termino": "Turno de habla",
+  "definicion": "Periodo en que una persona tiene la palabra reconocida por las demás; su inicio y fin se negocian al conversar.",
+  "clase": "B10-C19"
+ },
+ {
+  "termino": "Pregunta pendiente",
+  "definicion": "Pregunta que quedó sin respuesta y que conviene retomar de forma explícita.",
+  "clase": "B10-C19"
+ },
+ {
+  "termino": "Zona de exposición",
+  "definicion": "Lugar desde donde se presenta sin tapar el material y con acceso a la pizarra y a la audiencia.",
+  "clase": "B10-C20"
+ },
+ {
+  "termino": "Plan de pizarra",
+  "definicion": "Reparto previo del espacio para problema, desarrollo, supuestos y conclusión.",
+  "clase": "B10-C20"
+ },
+ {
+  "termino": "Proxémica",
+  "definicion": "Estudio del uso del espacio y la distancia entre personas; Edward T. Hall es su antecedente histórico.",
+  "clase": "B10-C15"
+ },
+ {
+  "termino": "Inteligibilidad",
+  "definicion": "Que un mensaje pueda entenderse, sin necesidad de sonar como hablante nativo.",
+  "clase": "B10-C17"
+ },
+ {
+  "termino": "Nombre social",
+  "definicion": "Nombre que la persona usa y pide que se use.",
+  "clase": "B10-C18"
+ },
+ {
+  "termino": "Solapamiento",
+  "definicion": "Dos personas hablando al mismo tiempo; no siempre es una interrupción.",
+  "clase": "B10-C19"
+ },
+ {
+  "termino": "Documento de sala",
+  "definicion": "Hoja o muestra que se entrega durante una exposición, preparada para leerse sola y en un momento elegido.",
+  "clase": "B10-C20"
  }
 ]
