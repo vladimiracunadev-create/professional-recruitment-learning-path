@@ -2,6 +2,9 @@
 
 **Etapa 8 · Integrar y mejorar** · 15 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B32-C01](B32-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -171,4 +174,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B31](../B31/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · Último bloque
+[← B31](../B31/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B32-C01](B32-C01.md) · [🏁 Fin del programa →](../../docs/RUTAS.md)

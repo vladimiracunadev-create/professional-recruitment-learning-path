@@ -9,3 +9,8 @@
 | [glosario/](glosario/) | términos por bloque |
 
 El [catálogo](../SOURCES.md) se genera desde aquí. Una clave identifica una sola obra.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md)

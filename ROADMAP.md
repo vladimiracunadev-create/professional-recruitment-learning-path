@@ -12,3 +12,8 @@ Qué incorporó cada versión. El detalle está en el [registro de cambios](CHAN
 | 0.4 | 395 clases y dosier privado por etapa para preparar una oferta |
 | 0.5 | 413 clases: vocabulario y marcos de habilidades, fichas de pruebas, evaluaciones técnicas actuales y casos cronometrados |
 | 0.6 | 449 clases: protocolo, comportamiento y espacios; 121 escenarios con diagrama, motor de salas, simulador web y atlas |
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

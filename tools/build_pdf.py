@@ -61,6 +61,9 @@ def wait_pdf(path, seconds=300):
 def section(source):
     """Una página Markdown lista para imprimir: imágenes absolutas y respuestas desplegadas."""
     body = convert(source)
+    # Las barras de navegación no tienen uso en papel.
+    body = re.sub(r"<!-- navegación -->\s*<p>.*?</p>", "", body, flags=re.S)
+    body = re.sub(r"<!-- navegación: pie -->.*$", "", body, flags=re.S)
     body = re.sub(r"<details", "<details open", body)
     body = re.sub(r'src="(?!https?:)([^"]+)"',
                   lambda m: f'src="{(source.parent / m.group(1)).resolve().as_uri()}"', body)

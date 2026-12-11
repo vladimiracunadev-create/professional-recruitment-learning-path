@@ -23,3 +23,8 @@
 - Engañar filtros automáticos o suplantar a alguien en una evaluación.
 - Publicar información confidencial o datos de terceros.
 - Discriminar ni usar "ajuste cultural" como preferencia personal.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

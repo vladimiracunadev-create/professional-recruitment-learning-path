@@ -14,3 +14,8 @@
 - Datos por confirmar:
 - Respuesta de 30 / 60 / 90 segundos:
 - Repreguntas:
+
+<!-- navegación: pie -->
+---
+
+[📂 Inventario de casos](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md)

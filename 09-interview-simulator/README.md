@@ -55,3 +55,8 @@ uv run python tools/espacios.py 09-interview-simulator/escenarios/comision.json 
 ```
 
 Los planos son esquemas pedagógicos: no certifican arquitectura, evacuación ni accesibilidad.
+
+<!-- navegación: pie -->
+---
+
+[← Laboratorio de evaluación](../08-assessment-laboratory/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📐 Atlas](../docs/atlas/README.md) · [🏠 Portada](../README.md) · [Asistentes optativos →](../10-ai-agents/README.md)

@@ -28,3 +28,8 @@ Habilidades que usa: [analizar sala](../11-skills/analizar-sala/SKILL.md) ·
 [desacuerdos](../11-skills/desacuerdos-respetuosos/SKILL.md) ·
 [accesibilidad y equidad](../11-skills/revisar-accesibilidad/SKILL.md) ·
 [informe de aprendizaje](../11-skills/informe-de-aprendizaje/SKILL.md).
+
+<!-- navegación: pie -->
+---
+
+[← learning-planner](learning-planner.md) · [📂 Asistentes optativos](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [public-sector-specialist →](public-sector-specialist.md)

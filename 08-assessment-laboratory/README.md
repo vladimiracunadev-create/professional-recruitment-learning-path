@@ -20,3 +20,8 @@ No se reproducen instrumentos psicométricos protegidos ni se simulan diagnósti
 ## Salas, protocolo y reuniones
 
 [Ejercicios por niveles](ESPACIOS.md): del reconocimiento de espacios a simulaciones completas, sobre los escenarios del [atlas](../docs/atlas/README.md).
+
+<!-- navegación: pie -->
+---
+
+[← Sector privado](../07-private-sector/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📐 Atlas](../docs/atlas/README.md) · [🏠 Portada](../README.md) · [Simulador local →](../09-interview-simulator/README.md)

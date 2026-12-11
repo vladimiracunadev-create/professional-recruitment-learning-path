@@ -25,6 +25,7 @@ y las reglas del proceso.
 Practica en [espacios accesibles](../atlas/escenarios/accesible.md) y [reuniones híbridas](../atlas/escenarios/hibrida.md). Profundiza en
 [ajustes](../../01-learning-path/B12/B12-C10.md), [espacios accesibles](../../01-learning-path/B12/B12-C17.md) y [neurodiversidad y culturas](../../01-learning-path/B23/B23-C05.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía de etiqueta en comidas profesionales](comidas-profesionales.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Cuaderno de ejercicios y autoevaluación →](cuaderno-de-ejercicios.md)

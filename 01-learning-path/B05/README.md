@@ -2,6 +2,9 @@
 
 **Etapa 2 · Conocerse y ordenar evidencia** · 13 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B05-C01](B05-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -163,4 +166,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B04](../B04/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B06 →](../B06/README.md)
+[← B04](../B04/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B05-C01](B05-C01.md) · [B06 →](../B06/README.md)

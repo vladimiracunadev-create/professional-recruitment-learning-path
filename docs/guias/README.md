@@ -15,6 +15,7 @@
 
 Material formativo, sin revisión experta. Las costumbres cambian: ante la duda, pregunta.
 
+<!-- navegación: pie -->
 ---
 
-[← Portada](../../README.md) · [Atlas](../atlas/README.md)
+[📂 Documentación](../README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md)

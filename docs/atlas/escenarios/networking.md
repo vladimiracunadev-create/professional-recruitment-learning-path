@@ -359,4 +359,4 @@
 
 ---
 
-[← Comidas profesionales](comida.md) · [Atlas](../README.md) · [Capacitaciones →](capacitacion.md)
+[← Comidas profesionales](comida.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Capacitaciones →](capacitacion.md)

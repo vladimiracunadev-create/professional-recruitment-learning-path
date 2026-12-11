@@ -590,4 +590,4 @@
 
 ---
 
-[Atlas](../README.md) · [Entrevistas ante comisiones →](comision.md)
+[📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Entrevistas ante comisiones →](comision.md)

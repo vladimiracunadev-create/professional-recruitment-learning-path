@@ -431,4 +431,4 @@
 
 ---
 
-[← Negociaciones](negociacion.md) · [Atlas](../README.md) · [Reuniones virtuales →](virtual.md)
+[← Negociaciones](negociacion.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Reuniones virtuales →](virtual.md)

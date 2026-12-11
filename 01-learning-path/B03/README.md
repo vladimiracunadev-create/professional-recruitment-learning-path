@@ -2,6 +2,9 @@
 
 **Etapa 1 · Comprender el sistema** · 16 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B03-C01](B03-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -204,4 +207,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B02](../B02/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B04 →](../B04/README.md)
+[← B02](../B02/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B03-C01](B03-C01.md) · [B04 →](../B04/README.md)

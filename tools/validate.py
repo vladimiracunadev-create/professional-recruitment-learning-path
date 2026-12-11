@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from build import GUIDE, MARK, ROOT, bibliography, glossary, works
+from build import GUIDE, MARK, ROOT, bibliography, glossary, strip_nav, works
 
 SECTIONS = ["Propósito", "Resultados de aprendizaje", "Antes de empezar", "Conceptos centrales",
             "Modelo mental", "Desarrollo", "Ejemplo trabajado", "Práctica y entregable",
@@ -14,7 +14,7 @@ MIN_WORDS = 3000
 def check_class(path, sources):
     text = path.read_text(encoding="utf-8")
     errors = [f"falta sección '{s}'" for s in SECTIONS if f"\n## {s}" not in text]
-    words = len(text.split(MARK)[0].split())
+    words = len(strip_nav(text.split(MARK)[0]).split())
     if words < MIN_WORDS:
         errors.append(f"{words} palabras (mínimo {MIN_WORDS})")
     found = re.search(r"<!-- fuentes: (.+?) -->", text)

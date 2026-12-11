@@ -359,4 +359,4 @@
 
 ---
 
-[← Reuniones híbridas](hibrida.md) · [Atlas](../README.md) · [Networking y actos →](networking.md)
+[← Reuniones híbridas](hibrida.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Networking y actos →](networking.md)

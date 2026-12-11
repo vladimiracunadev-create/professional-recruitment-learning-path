@@ -44,6 +44,7 @@ micrófono abierto. Grabar requiere avisar y cumplir las reglas aplicables: no g
 [etiqueta en videollamadas](../../01-learning-path/B12/B12-C15.md) · [reuniones híbridas](../../01-learning-path/B12/B12-C16.md) ·
 [panel en línea](../../01-learning-path/B12/B12-C07.md) · [interrupciones y fallas](../../01-learning-path/B12/B12-C02.md) · [video asíncrono](../../01-learning-path/B12/B12-C06.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía para entrevistas ante comisiones](ante-comisiones.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía de reuniones ejecutivas →](reuniones-ejecutivas.md)

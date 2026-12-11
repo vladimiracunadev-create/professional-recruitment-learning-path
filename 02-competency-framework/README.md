@@ -223,3 +223,8 @@ Pregunta: ¿Qué experiencia concreta demuestra gestión de riesgos? ¿Qué hizo
 
 ## Niveles pedagógicos
 0: sin evidencia; 1: conocimiento; 2: aplicación con apoyo; 3: aplicación autónoma; 4: aplicación en situaciones complejas con evidencia. No es escala oficial.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Métodos →](../03-interview-methodologies/README.md)

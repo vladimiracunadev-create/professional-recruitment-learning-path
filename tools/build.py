@@ -5,6 +5,7 @@ Uso: uv run python tools/build.py [--check]
 """
 import argparse
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -13,6 +14,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PATH = ROOT / "01-learning-path"
 MARK = "<!-- generado: fuentes y navegación -->"
+TOP_NAV = "<!-- navegación -->"
+FOOT_NAV = "<!-- navegación: pie -->"
+# Páginas que no reciben pie: la portada es la entrada, los otros son textos legales o reglas para agentes.
+NO_NAV = {"README.md", "AGENTS.md", "LICENSE-CONTENT.md"}
 def load_json(name):
     return json.loads((ROOT / name).read_text(encoding="utf-8"))
 
@@ -52,20 +57,46 @@ def title_of(path):
     return path.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
 
 
+def strip_nav(body):
+    """Quita las barras de navegación generadas, para no contarlas como texto de la clase."""
+    return re.sub(rf"(?m)^{TOP_NAV}\n[^\n]*\n\n?", "", body)
+
+
+def class_nav(path, previous, following):
+    """Anterior, bloque, malla, portada y siguiente. En los bordes salta al bloque vecino."""
+    block = path.parent.name
+
+    def link(other, arrow_left):
+        name = other.stem
+        target = other.name if other.parent == path.parent else f"../{other.parent.name}/{other.name}"
+        scope = "" if other.parent == path.parent else "bloque "
+        if arrow_left:
+            return f"[← {'Anterior' if not scope else 'Bloque anterior'}: {name}]({target})"
+        return f"[{'Siguiente' if not scope else 'Siguiente bloque'}: {name} →]({target})"
+
+    return " · ".join([
+        link(previous, True) if previous else "[← Cómo se navega](../../docs/NAVIGATION.md)",
+        f"[📂 Bloque {block}](README.md)",
+        "[🗺️ Malla](../README.md)",
+        "[🧭 Rutas](../../docs/RUTAS.md)",
+        "[🏠 Portada](../../README.md)",
+        link(following, False) if following else "[🏁 Fin del programa: elige una ruta →](../../docs/RUTAS.md)"])
+
+
 def render_class(path, previous, following, sources):
-    body = path.read_text(encoding="utf-8").split(MARK)[0].rstrip()
+    body = strip_nav(path.read_text(encoding="utf-8").split(MARK)[0]).rstrip()
     keys = [k.strip() for k in re.search(r"<!-- fuentes: (.+?) -->", body).group(1).split(",")]
     image = f"img/{path.stem}.svg"
     if (path.parent / image).exists() and image not in body:
         figure = f"![Diagrama de {title_of(path)}]({image})"
         body = body.replace("## Modelo mental" + chr(10), chr(10).join(["## Modelo mental", figure, "", ""]), 1)
+    nav = class_nav(path, previous, following)
+    found = re.search(r"<!-- fuentes: .+? -->\n", body)
+    body = body[:found.end()] + f"\n{TOP_NAV}\n{nav}\n" + body[found.end():]
     lines = [body, "", MARK, "## Fuentes",
              f"Registro verificado el {sources['verificado']}. Lee la fuente antes de citar una cifra.", ""]
     lines += [f"- {sources['fuentes'][k]['cita']} <{sources['fuentes'][k]['url']}>" for k in keys]
-    nav = [f"[← Anterior]({previous.name})" if previous else "Inicio del bloque",
-           "[Índice](README.md)",
-           f"[Siguiente →]({following.name})" if following else "Fin del bloque"]
-    return "\n".join(lines + ["", "---", "", " · ".join(nav), ""])
+    return "\n".join(lines + ["", "---", "", nav, ""])
 
 
 GUIDE = ("<!-- guía: inicio -->", "<!-- guía: fin -->")
@@ -114,6 +145,8 @@ def render_block(block, rows, written, names, stage, sources):
     at = order.index(block)
     lines = [f"# {block} — {names[block]}", "",
              f"**Etapa {stage}** · {len(ids)} clases, de lo básico a lo avanzado.", "",
+             TOP_NAV, f"[▶️ Empezar: {ids[0]}]({ids[0]}.md) · [📋 Índice de clases](#índice-de-clases) · "
+             "[🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)", "",
              GUIDE[0], "", guide, "", GUIDE[1], "",
              "## Índice de clases", "", "| Clase | Tema |", "|---|---|"]
     for cid in ids:
@@ -125,9 +158,11 @@ def render_block(block, rows, written, names, stage, sources):
         lines += [f"- {sources['fuentes'][k]['cita']} <{sources['fuentes'][k]['url']}>"
                   for k in (k.strip() for k in found.group(1).split(","))]
         lines += ["", "Cada clase tiene además su propia sección de fuentes."]
-    nav = [f"[← {order[at - 1]}](../{order[at - 1]}/README.md)" if at else "Primer bloque",
-           "[Malla](../README.md)", "[Glosario](../../docs/GLOSARIO.md)",
-           f"[{order[at + 1]} →](../{order[at + 1]}/README.md)" if at + 1 < len(order) else "Último bloque"]
+    nav = [f"[← {order[at - 1]}](../{order[at - 1]}/README.md)" if at else "[← Cómo se navega](../../docs/NAVIGATION.md)",
+           "[🗺️ Malla](../README.md)", "[🧭 Rutas](../../docs/RUTAS.md)", "[📖 Glosario](../../docs/GLOSARIO.md)",
+           "[🏠 Portada](../../README.md)", f"[▶️ Empezar: {ids[0]}]({ids[0]}.md)",
+           f"[{order[at + 1]} →](../{order[at + 1]}/README.md)" if at + 1 < len(order)
+           else "[🏁 Fin del programa →](../../docs/RUTAS.md)"]
     return chr(10).join(lines + ["", "---", "", " · ".join(nav), ""])
 
 
@@ -206,11 +241,12 @@ def outputs():
     sources = bibliography()
     out = {}
     developed = sorted(PATH.glob("B*/B*-C*.md"))
-    for block_dir in sorted({p.parent for p in developed}):
-        files = sorted(block_dir.glob("B*-C*.md"))
-        for i, f in enumerate(files):
-            out[f] = render_class(f, files[i - 1] if i else None,
-                                  files[i + 1] if i + 1 < len(files) else None, sources)
+    # Una sola secuencia en el orden de la malla: la última clase de un bloque sigue en el bloque siguiente.
+    by_id = {p.stem: p for p in developed}
+    sequence = [by_id[cid] for cid in rows if cid in by_id]
+    for i, f in enumerate(sequence):
+        out[f] = render_class(f, sequence[i - 1] if i else None,
+                              sequence[i + 1] if i + 1 < len(sequence) else None, sources)
     written = {p.stem: p for p in developed}
     done = {block for block in names if all(cid in written for cid in rows if cid.startswith(block + "-"))}
     stage_of = {block: stage for stage, blocks in STAGES for block in blocks}
@@ -231,7 +267,7 @@ def outputs():
         index.append("")
     out[PATH / "README.md"] = "\n".join(index)
 
-    words = sum(len(out[p].split()) for p in developed)
+    words = sum(len(strip_nav(out[p]).split()) for p in developed)
     out[ROOT / "STATUS.md"] = "\n".join([
         "# Estado verificable", "", "Generado por `tools/build.py`. No editar a mano.", "",
         "![De dónde sale cada página](docs/img/generacion.svg)", "",
@@ -294,7 +330,83 @@ def outputs():
     import atlas
     out.update(atlas.outputs(sources))
     out[ROOT / "README.md"] = re.sub(r"> \*\*(Completo\.|\d+ clases ·)[^\n]*", note, readme)
+    add_footers(out)
     return out
+
+
+# Carpetas cuyas páginas forman una secuencia: reciben anterior y siguiente.
+SERIES = ["02-competency-framework", "03-interview-methodologies", "04-professional-cases", "05-question-bank",
+          "06-public-sector-chile", "07-private-sector", "08-assessment-laboratory", "09-interview-simulator",
+          "10-ai-agents", "11-skills", "12-knowledge-base", "13-evaluation", "14-documents"]
+GUIDE_ORDER = ["MANUAL", "antes-de-una-entrevista", "ante-comisiones", "reuniones-remotas",
+               "reuniones-ejecutivas", "comidas-profesionales", "accesibilidad-e-inclusion",
+               "cuaderno-de-ejercicios"]
+
+
+def pages_with_footer():
+    """Todo Markdown público que no es clase, bloque ni parte del atlas (esos traen su propia barra)."""
+    found = set(ROOT.glob("*.md"))
+    for folder in (*SERIES, "docs", "sources", "tools", "15-tests"):
+        found |= set((ROOT / folder).rglob("*.md"))
+    atlas = ROOT / "docs" / "atlas"
+    return sorted(p for p in found if not p.is_relative_to(atlas)
+                  and not (p.parent == ROOT and p.name in NO_NAV))
+
+
+def footer(path):
+    """Barra de salida de una página: vecinas de su serie, su sección y la portada."""
+    def to(target):
+        return os.path.relpath(target, path.parent).replace(os.sep, "/")
+
+    previous = following = None
+    section = path.parent
+    while section != ROOT and (section == path.parent and path.name == "README.md" or not (section / "README.md").exists()):
+        section = section.parent
+    top = path.relative_to(ROOT).parts[0]
+    if path.parent == ROOT / "docs" / "guias" and path.stem in GUIDE_ORDER:
+        order = [path.parent / f"{n}.md" for n in GUIDE_ORDER]
+    elif path.parent == ROOT / "docs" / "revision" and path.name != "README.md":
+        order = sorted(p for p in path.parent.glob("B*.md"))
+    elif top in ("10-ai-agents", "11-skills") and path.name != "README.md":
+        order = sorted(p for p in (ROOT / top).rglob("*.md") if p.name != "README.md")
+    elif top in SERIES and path == ROOT / top / "README.md":
+        order = [ROOT / f / "README.md" for f in SERIES if (ROOT / f / "README.md").exists()]
+    else:
+        order = []
+    if path in order:
+        at = order.index(path)
+        previous = order[at - 1] if at else None
+        following = order[at + 1] if at + 1 < len(order) else None
+
+    def label(page):
+        """El título de la página; los de las habilidades salen de su carpeta."""
+        found = re.search(r"(?m)^# (.+)$", page.read_text(encoding="utf-8-sig"))
+        if page.name == "SKILL.md" or not found:
+            return page.parent.name if page.name in ("README.md", "SKILL.md") else page.stem
+        return found.group(1).strip().replace("[", "").replace("]", "")
+
+    nav = [f"[← {label(previous)}]({to(previous)})"] if previous else []
+    if section != ROOT:
+        nav.append(f"[📂 {label(section / 'README.md')}]({to(section / 'README.md')})")
+    shortcuts = [("🗺️ Malla", PATH / "README.md"), ("🧭 Rutas", ROOT / "docs" / "RUTAS.md"),
+                 ("📖 Glosario", ROOT / "docs" / "GLOSARIO.md")]
+    if top in ("08-assessment-laboratory", "09-interview-simulator") or path.parent == ROOT / "docs" / "guias":
+        shortcuts.append(("📐 Atlas", ROOT / "docs" / "atlas" / "README.md"))
+    nav += [f"[{name}]({to(page)})" for name, page in shortcuts if page != path]
+    nav.append(f"[🏠 Portada]({to(ROOT / 'README.md')})")
+    if following:
+        nav.append(f"[{label(following)} →]({to(following)})")
+    return " · ".join(nav)
+
+
+def add_footers(out):
+    """Agrega o renueva el pie de navegación, reemplazando barras escritas a mano."""
+    for path in pages_with_footer():
+        body = out.get(path) or path.read_text(encoding="utf-8")
+        body = body.split(FOOT_NAV)[0].rstrip()
+        # Una barra final anterior (línea de enlaces tras un separador) queda sustituida por la nueva.
+        body = re.sub(r"\n+---\n+(?:\[[^\n]*\]\([^\n)]*\)(?: · )?)+$", "", body)
+        out[path] = f"{body}\n\n{FOOT_NAV}\n---\n\n{footer(path)}\n"
 
 
 def main():

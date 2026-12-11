@@ -15,5 +15,12 @@
 | Revisar fuentes | [Fuentes](../SOURCES.md) |
 | Entender límites | [Alcance y ética](ETHICS_AND_LIMITATIONS.md) |
 
-Cada clase termina con enlaces a la anterior, al índice del bloque y a la siguiente; cada guía de bloque, al bloque
-anterior, al glosario y al siguiente.
+Cada clase tiene la misma barra arriba y abajo: anterior, bloque, malla, rutas, portada y siguiente. Al llegar al
+borde de un bloque, «anterior» y «siguiente» cruzan al bloque vecino, de modo que las clases se pueden recorrer de
+principio a fin sin volver atrás. Cada guía de bloque enlaza a su primera clase y a los bloques vecinos, y el resto
+de las páginas termina con enlaces a su sección, la malla, las rutas y la portada.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

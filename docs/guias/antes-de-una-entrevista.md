@@ -37,6 +37,7 @@ Saluda como te saluden; si prefieres no dar la mano, di «mucho gusto» con una 
 Practica en [llegada y salas de espera](../atlas/escenarios/espera.md) y [entrevistas individuales](../atlas/escenarios/individual.md). Profundiza en
 [B08-C13](../../01-learning-path/B08/B08-C13.md) y [B08-C12](../../01-learning-path/B08/B08-C12.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Manual integral de espacios, protocolo y comportamiento profesional](MANUAL.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía para entrevistas ante comisiones →](ante-comisiones.md)

@@ -220,4 +220,4 @@
 
 ---
 
-[← Atlas](README.md)
+[📐 Atlas](README.md) · [📚 Guías](../guias/README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🏠 Portada](../../README.md)

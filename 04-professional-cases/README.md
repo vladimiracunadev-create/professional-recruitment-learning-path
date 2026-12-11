@@ -12,3 +12,8 @@ Una ficha por experiencia, para llegar a la entrevista con hechos ordenados. Las
 | [B09 · Métodos de respuesta](../01-learning-path/B09/README.md) | cómo contarlos |
 
 Ejemplo ficticio: la automatización de un reporte, desarrollada en [métodos](../03-interview-methodologies/README.md).
+
+<!-- navegación: pie -->
+---
+
+[← Métodos](../03-interview-methodologies/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Banco de preguntas →](../05-question-bank/README.md)

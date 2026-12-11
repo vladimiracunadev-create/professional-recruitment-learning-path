@@ -22,3 +22,8 @@
 | [Roles y profesionales](ROLES_Y_PROFESIONALES.md) | ¿quién responde por qué? |
 | [Alcance y ética](ETHICS_AND_LIMITATIONS.md) | ¿para qué sirve y para qué no? |
 | [Uso comercial](COMMERCIAL_USE.md) | ¿qué requiere autorización? |
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

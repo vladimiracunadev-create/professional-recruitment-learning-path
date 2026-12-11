@@ -29,3 +29,8 @@ Diseño inverso (Wiggins y McTighe, *Understanding by Design*), ejemplos antes d
 
 ## Qué verifica la máquina
 `tools/validate.py` revisa secciones, extensión mínima (3.000 palabras), fuentes registradas, enlaces relativos y patrones de correo o RUT. No juzga la calidad ni la exactitud.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

@@ -47,3 +47,8 @@ Instrucción de rol para un asistente que puede leer páginas y escribir archivo
 
 - [Dosier de una oferta](../01-learning-path/B18/B18-C14.md)
 - [Área privada y uso responsable](../docs/ETHICS_AND_LIMITATIONS.md)
+
+<!-- navegación: pie -->
+---
+
+[📂 Asistentes optativos](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [career-memory →](career-memory.md)

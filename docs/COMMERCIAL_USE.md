@@ -20,3 +20,8 @@ Vender cursos, talleres o certificaciones basados en el currículo; incorporarlo
 
 ## Cómo pedirla
 Abre un issue titulado `Solicitud de licencia comercial`, sin información confidencial. La falta de respuesta no constituye autorización.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

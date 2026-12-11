@@ -26,3 +26,8 @@ Un rol es una **responsabilidad**; en una organización pequeña una persona pue
 | Concurso público | Bases del concurso y organismo convocante |
 
 La participación concreta depende del caso y de la norma vigente.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

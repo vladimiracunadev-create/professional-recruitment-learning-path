@@ -495,4 +495,4 @@
 
 ---
 
-[← Conflictos y situaciones difíciles](conflicto.md) · [Atlas](../README.md)
+[← Conflictos y situaciones difíciles](conflicto.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md)

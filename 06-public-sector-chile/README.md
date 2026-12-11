@@ -19,3 +19,8 @@ Lee las bases exactas de cada convocatoria: dos concursos nunca se asumen iguale
 Fuentes oficiales: <https://www.empleospublicos.cl/> y <https://www.serviciocivil.cl/>. Verifica la vigencia antes de aplicar una norma.
 
 Salas y trato: [guía ante comisiones](../docs/guias/ante-comisiones.md), [escenarios](../docs/atlas/escenarios/comision.md) y [protocolo institucional](../01-learning-path/B18/B18-C17.md).
+
+<!-- navegación: pie -->
+---
+
+[← Banco de preguntas](../05-question-bank/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Sector privado →](../07-private-sector/README.md)

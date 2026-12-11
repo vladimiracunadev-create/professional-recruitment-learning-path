@@ -1300,3 +1300,8 @@ Registro verificado el 2026-12-04. Los DOI identifican artículos que pueden req
 | Zott, C., Amit, R., & Massa, L. (2011). The business model: Recent developments and future research. Journal of Management, 37(4), 1019–1042. | [abrir](https://doi.org/10.1177/0149206311406265) | `zott2011` |
 | Zweigenhaft, R. L. (1976). Personal space in the faculty office: Desk placement and the student-faculty interaction. Journal of Applied Psychology, 61(4), 529–532. | [abrir](https://doi.org/10.1037/0021-9010.61.4.529) | `pw1_zweigenhaft1976` |
 | Åslund, O., & Skans, O. N. (2012). Do anonymous job application procedures level the playing field? ILR Review, 65(1), 82–107. | [abrir](https://doi.org/10.1177/001979391206500105) | `aslund2012` |
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

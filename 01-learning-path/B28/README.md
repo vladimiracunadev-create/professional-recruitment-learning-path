@@ -2,6 +2,9 @@
 
 **Etapa 7 · Diseñar y conducir la selección** · 8 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B28-C01](B28-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -130,4 +133,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B27](../B27/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B29 →](../B29/README.md)
+[← B27](../B27/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B28-C01](B28-C01.md) · [B29 →](../B29/README.md)

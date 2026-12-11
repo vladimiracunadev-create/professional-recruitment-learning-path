@@ -556,6 +556,7 @@
 
 **Para profundizar, bloques completos:** [B01](../01-learning-path/B01/README.md) · [B03](../01-learning-path/B03/README.md) · [B07](../01-learning-path/B07/README.md) · [B10](../01-learning-path/B10/README.md) · [B11](../01-learning-path/B11/README.md) · [B22](../01-learning-path/B22/README.md) · [B30](../01-learning-path/B30/README.md) · [B32](../01-learning-path/B32/README.md)
 
+<!-- navegación: pie -->
 ---
 
-[← Portada](../README.md) · [Glosario](GLOSARIO.md) · [Malla](../01-learning-path/README.md)
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

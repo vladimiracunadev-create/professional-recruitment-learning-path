@@ -10,3 +10,8 @@ propiedad intelectual.
 | Empresa, interlocutores, referencias y oferta | [B20](../01-learning-path/B20/README.md) |
 | Tipos de contrato, subcontratación y plataformas | [B21](../01-learning-path/B21/README.md) |
 | Remuneración y negociación | [B24](../01-learning-path/B24/README.md) |
+
+<!-- navegación: pie -->
+---
+
+[← Sector público chileno](../06-public-sector-chile/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Laboratorio de evaluación →](../08-assessment-laboratory/README.md)

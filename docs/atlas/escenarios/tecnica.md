@@ -551,4 +551,4 @@
 
 ---
 
-[← Reuniones con autoridades](autoridades.md) · [Atlas](../README.md) · [Negociaciones →](negociacion.md)
+[← Reuniones con autoridades](autoridades.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Negociaciones →](negociacion.md)

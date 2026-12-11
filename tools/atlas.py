@@ -133,7 +133,8 @@ def outputs(sources):
     used = [c for c in CATEGORIES if by_category[c]]
     for category in used:
         index = used.index(category)
-        nav = ["[Atlas](../README.md)"]
+        nav = ["[📐 Atlas](../README.md)", "[🗺️ Malla](../../../01-learning-path/README.md)",
+               "[🏠 Portada](../../../README.md)"]
         if index:
             nav.insert(0, f"[← {CATEGORIES[used[index - 1]]}]({used[index - 1]}.md)")
         if index + 1 < len(used):
@@ -154,7 +155,8 @@ def outputs(sources):
         out[ATLAS / "img" / f"disp-{layout}.svg"] = espacios.render(sample(layout))
         catalog += [f"## {name}", "", f"![{name}](img/disp-{layout}.svg)", "",
                     f"**Dónde aparece:** {where}", "", f"**Qué cuidar:** {care}", ""]
-    out[ATLAS / "configuraciones.md"] = "\n".join(catalog + ["---", "", "[← Atlas](README.md)", ""])
+    out[ATLAS / "configuraciones.md"] = "\n".join(catalog + ["---", "", "[📐 Atlas](README.md) · [📚 Guías](../guias/README.md) · "
+        "[🗺️ Malla](../../01-learning-path/README.md) · [🏠 Portada](../../README.md)", ""])
 
     levels = {level: sum(s["nivel"] == level for s in all_scenes) for level in LEVELS}
     home = ["# Atlas de espacios, protocolo y comportamiento profesional", "",
@@ -172,7 +174,8 @@ def outputs(sources):
         home += [f"| [{s['id']} · {s['titulo']}](escenarios/{category}.md#{anchor(s)}) | {s['nivel']} | {s.get('perfil', 'general')} |"
                  for s in by_category[category]]
         home.append("")
-    out[ATLAS / "README.md"] = "\n".join(home + ["---", "", "[← Portada](../../README.md)", ""])
+    out[ATLAS / "README.md"] = "\n".join(home + ["---", "", "[📚 Guías](../guias/README.md) · [🗺️ Malla](../../01-learning-path/README.md) · "
+        "[🧭 Rutas](../RUTAS.md) · [🏠 Portada](../../README.md)", ""])
 
     lab = ["# Laboratorio de salas, protocolo y reuniones", "",
            f"{len(all_scenes)} ejercicios de dificultad progresiva sobre los escenarios del [atlas](../docs/atlas/README.md).", "",

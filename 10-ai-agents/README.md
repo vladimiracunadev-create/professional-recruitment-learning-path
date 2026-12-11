@@ -20,3 +20,8 @@ Instrucciones de rol para practicar con una IA bajo tu control. Se copian en el 
 | [career-memory](career-memory.md) | organiza tu historial |
 | [public-sector-specialist](public-sector-specialist.md) | orienta en sector público |
 | [professional-etiquette-meeting-coach](professional-etiquette-meeting-coach.md) | entrena salas, protocolo y reuniones |
+
+<!-- navegación: pie -->
+---
+
+[← Simulador local](../09-interview-simulator/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Base de conocimiento →](../12-knowledge-base/README.md)

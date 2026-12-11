@@ -8,7 +8,12 @@ Generado por `tools/build.py`. No editar a mano.
 |---|---|
 | Bloques en la malla | 32 |
 | Clases en la malla | 449 |
-| Palabras en las clases | 1957057 |
+| Palabras en las clases | 1962935 |
 | Términos en el glosario | 920 |
 | Rutas por situación o rol | 30 |
 | Obras registradas como fuente | 1290 |
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

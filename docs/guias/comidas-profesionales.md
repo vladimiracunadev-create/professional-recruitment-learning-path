@@ -19,6 +19,7 @@ regla de tu institución antes de aceptar.
 Practica en [comidas profesionales](../atlas/escenarios/comida.md) y [actos y networking](../atlas/escenarios/networking.md). Profundiza en
 [B11-C19](../../01-learning-path/B11/B11-C19.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía de reuniones ejecutivas](reuniones-ejecutivas.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía de accesibilidad e inclusión en reuniones →](accesibilidad-e-inclusion.md)

@@ -357,4 +357,4 @@
 
 ---
 
-[← Entrevistas y dinámicas grupales](grupal.md) · [Atlas](../README.md) · [Reuniones ejecutivas →](ejecutiva.md)
+[← Entrevistas y dinámicas grupales](grupal.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Reuniones ejecutivas →](ejecutiva.md)

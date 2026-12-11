@@ -52,3 +52,8 @@ Situación: el reporte semanal requería copiar datos manualmente. Tarea: reduci
 
 ## Repreguntas
 ¿Qué hizo usted? ¿Quién participó? ¿Cómo verificó el resultado? ¿Qué salió mal? Si reformulan una pregunta, aporte evidencia concreta en vez de repetir una definición.
+
+<!-- navegación: pie -->
+---
+
+[← Diccionario de 40 competencias](../02-competency-framework/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Inventario de casos →](../04-professional-cases/README.md)

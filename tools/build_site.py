@@ -26,9 +26,9 @@ CSS = """
 @media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--card:#161b22;--line:#30363d;--accent:#a371f7}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,sans-serif}
 header{border-bottom:3px solid var(--accent);background:var(--card);padding:14px 20px}
-header a{margin-right:18px;font-weight:600;text-decoration:none}
+header{display:flex;flex-wrap:wrap;gap:4px 18px} header a{font-weight:600;text-decoration:none}
 main{max-width:860px;margin:auto;padding:24px 20px 60px}
-a{color:var(--accent)} h1,h2{line-height:1.25} h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:2em}
+a{color:var(--accent)} p,li{overflow-wrap:anywhere} h1,h2{line-height:1.25} h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:2em}
 table{border-collapse:collapse;display:block;overflow-x:auto} th,td{border:1px solid var(--line);padding:7px 11px;text-align:left}
 th,pre,details{background:var(--card)} pre{padding:14px;overflow:auto;border-radius:8px}
 details{padding:10px 14px;border-radius:8px} img{max-width:100%}
@@ -39,8 +39,17 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <link rel="stylesheet" href="{base}style.css"></head><body>
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
 <a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/atlas/index.html">Atlas</a>
+<a href="{base}docs/guias/index.html">Guías</a>
 <a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
 </body></html>"""
+
+
+# El simulador es una página suelta: en el portal recibe la misma salida que las demás.
+SIMULATOR_NAV = ('<nav aria-label="Navegación del portal"><a href="../../index.html">🏠 Portada</a> · '
+                 '<a href="../../01-learning-path/index.html">🗺️ Malla</a> · '
+                 '<a href="../../docs/RUTAS.html">🧭 Rutas</a> · <a href="../../docs/atlas/index.html">📐 Atlas</a> · '
+                 '<a href="../../docs/guias/index.html">📚 Guías</a> · '
+                 '<a href="../index.html">📂 Acerca del simulador</a></nav>')
 
 
 def page_name(path):
@@ -91,6 +100,9 @@ def main():
         base = "../" * (len(target.relative_to(SITE).parts) - 1)
         target.write_text(PAGE.format(title=title, base=base, repo=REPO, body=convert(source)), encoding="utf-8")
     shutil.copytree(ROOT / "09-interview-simulator" / "web", SITE / "09-interview-simulator" / "web")
+    simulator = SITE / "09-interview-simulator" / "web" / "index.html"
+    page = simulator.read_text(encoding="utf-8").replace("<header>", "<header>\n  " + SIMULATOR_NAV, 1)
+    simulator.write_text(page.replace("</main>", "</main>\n<footer>" + SIMULATOR_NAV + "</footer>", 1), encoding="utf-8")
     for image in [*ROOT.glob("01-learning-path/*/img/*.svg"), *ROOT.glob("docs/img/*.svg"), *ROOT.glob("docs/atlas/img/*.svg")]:
         target = SITE / image.relative_to(ROOT)
         target.parent.mkdir(parents=True, exist_ok=True)

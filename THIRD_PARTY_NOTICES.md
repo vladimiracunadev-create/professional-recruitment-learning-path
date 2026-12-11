@@ -11,3 +11,8 @@ El programa cita artículos científicos, normas chilenas y estadounidenses y re
 | [Python-Markdown](https://pypi.org/project/Markdown/) | Generar el portal | BSD |
 
 No se copian en este repositorio.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

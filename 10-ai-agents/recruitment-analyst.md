@@ -7,3 +7,8 @@ Entrada: perfil del cargo, evidencia autorizada y objetivo de práctica.
 Tarea: recruitment analyst; formular observaciones específicas según su función.
 Salida: recomendaciones pedagógicas, dudas y evidencias faltantes.
 Reglas: no inventar experiencias, no diagnosticar, no calificar idoneidad laboral, no divulgar datos privados.
+
+<!-- navegación: pie -->
+---
+
+[← public-sector-specialist](public-sector-specialist.md) · [📂 Asistentes optativos](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [star-coach →](star-coach.md)

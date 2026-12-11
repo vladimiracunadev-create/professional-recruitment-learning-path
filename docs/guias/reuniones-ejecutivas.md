@@ -26,6 +26,7 @@ Repite el acuerdo, el responsable y la fecha, y envíalos por escrito.
 Practica en [reuniones ejecutivas](../atlas/escenarios/ejecutiva.md) y [negociaciones](../atlas/escenarios/negociacion.md). Profundiza en
 [directorio y alta dirección](../../01-learning-path/B20/B20-C14.md), [preparar y cerrar](../../01-learning-path/B27/B27-C13.md) y [diplomacia](../../01-learning-path/B27/B27-C15.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía de reuniones y entrevistas remotas](reuniones-remotas.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía de etiqueta en comidas profesionales →](comidas-profesionales.md)

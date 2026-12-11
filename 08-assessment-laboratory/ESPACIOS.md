@@ -162,6 +162,7 @@ Del antes al después: preparación, conducta en la reunión y seguimiento.
 | [accesible-07 · Dinámica grupal que exige ponerse de pie](../docs/atlas/escenarios/accesible.md#accesible-07--dinámica-grupal-que-exige-ponerse-de-pie) | 12 | comercio |
 | [accesible-08 · Capacitación con silla de ruedas e intérprete](../docs/atlas/escenarios/accesible.md#accesible-08--capacitación-con-silla-de-ruedas-e-intérprete) | 13 | relatoría |
 
+<!-- navegación: pie -->
 ---
 
-[← Laboratorio](README.md)
+[📂 Laboratorio de evaluación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [📐 Atlas](../docs/atlas/README.md) · [🏠 Portada](../README.md)

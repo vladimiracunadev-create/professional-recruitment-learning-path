@@ -2,6 +2,9 @@
 
 **Etapa 6 · Decidir, ingresar y evolucionar** · 15 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B27-C01](B27-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -195,4 +198,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B26](../B26/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B28 →](../B28/README.md)
+[← B26](../B26/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B27-C01](B27-C01.md) · [B28 →](../B28/README.md)

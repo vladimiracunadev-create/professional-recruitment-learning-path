@@ -32,3 +32,8 @@ No escribas la sección Fuentes, la navegación ni la imagen: se generan. Mínim
 Cada clase lleva un SVG escrito a mano en `01-learning-path/BNN/img/BNN-CNN.svg`.
 Dibuja lo que describe el campo `diagrama` de [la malla](../tools/malla.json): la forma sale del contenido, no de una plantilla.
 Requisitos: `viewBox` de 900 de ancho, `<title>` descriptivo, fondo blanco, texto de 12 px o más (14 px en los mapas de bloque) que no se salga de su caja ni se superponga.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

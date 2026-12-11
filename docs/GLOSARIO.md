@@ -1897,3 +1897,8 @@
 **Zonas de Hall** — Clasificación histórica de distancias (íntima, personal, social y pública) descrita sobre un grupo acotado; no es una norma universal. _Ver [B10-C15](../01-learning-path/B10/B10-C15.md)._
 
 **Zulliger** — Técnica proyectiva breve de manchas derivada de la tradición de Rorschach. _Ver [B13-C08](../01-learning-path/B13/B13-C08.md)._
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [🏠 Portada](../README.md)

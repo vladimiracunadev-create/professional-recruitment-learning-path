@@ -14,3 +14,8 @@
 ```bash
 uv run python -m unittest discover -s 15-tests
 ```
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md)

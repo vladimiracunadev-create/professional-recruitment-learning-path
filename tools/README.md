@@ -11,3 +11,8 @@
 | [dosier.py](dosier.py) | crea el dosier privado de una oferta y exporta sus informes a PDF, con copia en blanco y negro para imprimir |
 | [malla.json](malla.json) | etapas, bloques y clases |
 | [rutas.json](rutas.json) | recorridos por situación y rol |
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md)

@@ -48,6 +48,7 @@ observadora.
 
 La escala es de entrenamiento: no mide personalidad ni decide contrataciones.
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía de accesibilidad e inclusión en reuniones](accesibilidad-e-inclusion.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md)

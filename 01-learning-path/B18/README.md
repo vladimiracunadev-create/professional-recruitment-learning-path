@@ -2,6 +2,9 @@
 
 **Etapa 5 · Contextos y derechos** · 18 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B18-C01](B18-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -197,4 +200,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B17](../B17/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B19 →](../B19/README.md)
+[← B17](../B17/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B18-C01](B18-C01.md) · [B19 →](../B19/README.md)

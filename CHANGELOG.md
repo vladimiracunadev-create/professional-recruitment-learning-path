@@ -2,6 +2,14 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.6.1
+| Área | Cambio |
+|---|---|
+| Clases | La misma barra arriba y abajo: anterior, bloque, malla, rutas, portada y siguiente; en el borde de un bloque salta al vecino |
+| Otras páginas | Pie con su sección, la malla, las rutas, el glosario y la portada; las guías y habilidades enlazan además a la anterior y la siguiente |
+| Portal y simulador | El simulador vuelve al portal, el menú incluye las guías y en teléfono ya no desborda |
+| Textos | Corregidas las frases que anunciaban el final de un bloque que continúa |
+
 ## 0.6.0
 | Área | Entrega |
 |---|---|
@@ -49,3 +57,8 @@ Clases de 3.000+ palabras con diagramas, registro de fuentes, estándar pedagóg
 
 ## 0.1.0
 Estructura inicial y simulador de práctica local.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

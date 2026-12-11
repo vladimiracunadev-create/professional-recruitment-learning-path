@@ -738,4 +738,4 @@
 
 ---
 
-[← Entrevistas individuales](individual.md) · [Atlas](../README.md) · [Entrevistas y dinámicas grupales →](grupal.md)
+[← Entrevistas individuales](individual.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Entrevistas y dinámicas grupales →](grupal.md)

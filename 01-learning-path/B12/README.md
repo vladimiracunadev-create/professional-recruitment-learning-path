@@ -2,6 +2,9 @@
 
 **Etapa 3 · Responder y comunicar** · 17 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B12-C01](B12-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -187,4 +190,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B11](../B11/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B13 →](../B13/README.md)
+[← B11](../B11/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B12-C01](B12-C01.md) · [B13 →](../B13/README.md)

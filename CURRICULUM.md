@@ -564,3 +564,8 @@
 - [B32-C13 · Proyecto final](01-learning-path/B32/B32-C13.md)
 - [B32-C14 · Simulación integral de una reunión: antes, durante y después](01-learning-path/B32/B32-C14.md)
 - [B32-C15 · Simulación ante comisión con sala configurable](01-learning-path/B32/B32-C15.md)
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

@@ -23,3 +23,8 @@ Máximo 35. Es una herramienta de práctica: no es escala oficial ni diagnóstic
 ## Conductas en salas y reuniones
 
 La [rúbrica de conductas](../09-interview-simulator/rubrica-conductas.json) usa la misma escala de 0 a 5 con doce criterios observables: preparación, claridad, escucha, turnos, pertinencia, contexto, espacio, aclaraciones, desacuerdos, integridad, accesibilidad y evidencias. No infiere rasgos ni penaliza discapacidad, neurodivergencia, edad, cultura o acento.
+
+<!-- navegación: pie -->
+---
+
+[← Base de conocimiento](../12-knowledge-base/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Documentos →](../14-documents/README.md)

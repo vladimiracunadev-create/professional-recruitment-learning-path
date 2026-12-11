@@ -12,3 +12,8 @@ Nombres, correos, RUT o currículos reales; información de terceros o confidenc
 
 ## Reportar
 No abras un issue público: usa **Security → Report a vulnerability** en GitHub.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

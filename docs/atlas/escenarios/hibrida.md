@@ -359,4 +359,4 @@
 
 ---
 
-[← Reuniones virtuales](virtual.md) · [Atlas](../README.md) · [Comidas profesionales →](comida.md)
+[← Reuniones virtuales](virtual.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Comidas profesionales →](comida.md)

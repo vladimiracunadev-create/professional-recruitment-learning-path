@@ -481,4 +481,4 @@
 
 ---
 
-[← Capacitaciones](capacitacion.md) · [Atlas](../README.md) · [Espacios y reuniones accesibles →](accesible.md)
+[← Capacitaciones](capacitacion.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Espacios y reuniones accesibles →](accesible.md)

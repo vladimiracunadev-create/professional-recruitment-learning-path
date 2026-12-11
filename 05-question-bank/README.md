@@ -12,3 +12,8 @@ Cada competencia se pregunta desde cuatro ángulos: experiencia, dificultad, par
 resultado. Son patrones de práctica, sin validación de especialistas. Archivo: [questions.json](questions.json).
 
 Se usan con el [simulador local](../09-interview-simulator/README.md).
+
+<!-- navegación: pie -->
+---
+
+[← Inventario de casos](../04-professional-cases/README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](../docs/RUTAS.md) · [📖 Glosario](../docs/GLOSARIO.md) · [🏠 Portada](../README.md) · [Sector público chileno →](../06-public-sector-chile/README.md)

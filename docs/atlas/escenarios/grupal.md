@@ -529,4 +529,4 @@
 
 ---
 
-[← Entrevistas ante comisiones](comision.md) · [Atlas](../README.md) · [Llegada y salas de espera →](espera.md)
+[← Entrevistas ante comisiones](comision.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Llegada y salas de espera →](espera.md)

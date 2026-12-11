@@ -367,4 +367,4 @@
 
 ---
 
-[← Reuniones técnicas](tecnica.md) · [Atlas](../README.md) · [Presentaciones →](presentacion.md)
+[← Reuniones técnicas](tecnica.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Presentaciones →](presentacion.md)

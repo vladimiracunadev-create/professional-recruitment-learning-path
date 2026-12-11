@@ -412,4 +412,4 @@
 
 ---
 
-[← Reuniones ejecutivas](ejecutiva.md) · [Atlas](../README.md) · [Reuniones técnicas →](tecnica.md)
+[← Reuniones ejecutivas](ejecutiva.md) · [📐 Atlas](../README.md) · [🗺️ Malla](../../../01-learning-path/README.md) · [🏠 Portada](../../../README.md) · [Reuniones técnicas →](tecnica.md)

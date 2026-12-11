@@ -2,6 +2,9 @@
 
 **Etapa 4 · Demostrar en evaluaciones** · 15 clases, de lo básico a lo avanzado.
 
+<!-- navegación -->
+[▶️ Empezar: B14-C01](B14-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+
 <!-- guía: inicio -->
 
 ## De qué trata este bloque
@@ -185,4 +188,4 @@ Cada clase tiene además su propia sección de fuentes.
 
 ---
 
-[← B13](../B13/README.md) · [Malla](../README.md) · [Glosario](../../docs/GLOSARIO.md) · [B15 →](../B15/README.md)
+[← B13](../B13/README.md) · [🗺️ Malla](../README.md) · [🧭 Rutas](../../docs/RUTAS.md) · [📖 Glosario](../../docs/GLOSARIO.md) · [🏠 Portada](../../README.md) · [▶️ Empezar: B14-C01](B14-C01.md) · [B15 →](../B15/README.md)

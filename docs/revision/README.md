@@ -11,3 +11,8 @@ Contraste, hecho por asistentes de IA, entre lo que las clases atribuyen a una o
 | [B03](B03.md) | 57 | 20 | 26 | 11 | 0 |
 
 «Texto completo» puede referirse solo a los pasajes pertinentes o a una fuente secundaria abierta; cada fila lo indica. Los bloques B04–B26 no se han contrastado.
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](../README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [🏠 Portada](../../README.md)

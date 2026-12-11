@@ -15,3 +15,8 @@ python tools/validate.py
 python -m unittest discover -s 15-tests
 ```
 Los índices, `STATUS.md`, `CURRICULUM.md` y `SOURCES.md` se generan: no se editan a mano.
+
+<!-- navegación: pie -->
+---
+
+[🗺️ Malla](01-learning-path/README.md) · [🧭 Rutas](docs/RUTAS.md) · [📖 Glosario](docs/GLOSARIO.md) · [🏠 Portada](README.md)

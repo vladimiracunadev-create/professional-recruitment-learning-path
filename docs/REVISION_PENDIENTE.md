@@ -188,3 +188,8 @@ Redactadas y contrastadas por asistentes de IA el 09-12-2026, sin revisión expe
 | B17-C13, C14 | Casos y tiempos sin probar con personas; salud, sector público e inocuidad alimentaria requieren revisión experta. |
 | B18-C05, C07 | Empleos Públicos rechazó la consulta; la tabla de etapas y la comparación público-privado son síntesis del curso. |
 | B30-C11 | No se revisó la normativa sobre grabación o consentimiento en entrevistas asistidas. |
+
+<!-- navegación: pie -->
+---
+
+[📂 Documentación](README.md) · [🗺️ Malla](../01-learning-path/README.md) · [🧭 Rutas](RUTAS.md) · [📖 Glosario](GLOSARIO.md) · [🏠 Portada](../README.md)

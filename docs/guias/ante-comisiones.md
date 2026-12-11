@@ -34,6 +34,7 @@ ni nombres.
 [Escenarios ante comisiones](../atlas/escenarios/comision.md) · [reuniones con autoridades](../atlas/escenarios/autoridades.md) ·
 [la comisión](../../01-learning-path/B18/B18-C08.md) · [trato y probidad](../../01-learning-path/B18/B18-C18.md) · [entrevista por competencias](../../01-learning-path/B18/B18-C07.md).
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[← Guía rápida: antes de una entrevista](antes-de-una-entrevista.md) · [📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía de reuniones y entrevistas remotas →](reuniones-remotas.md)

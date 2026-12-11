@@ -81,6 +81,7 @@ las bases de un concurso, el protocolo de una institución ni la asesoría de es
 
 Cada clase enlazada declara las suyas, con DOI o enlace oficial.
 
+<!-- navegación: pie -->
 ---
 
-[← Guías](README.md) · [Atlas](../atlas/README.md)
+[📂 Guías de espacios, protocolo y comportamiento profesional](README.md) · [🗺️ Malla](../../01-learning-path/README.md) · [🧭 Rutas](../RUTAS.md) · [📖 Glosario](../GLOSARIO.md) · [📐 Atlas](../atlas/README.md) · [🏠 Portada](../../README.md) · [Guía rápida: antes de una entrevista →](antes-de-una-entrevista.md)
