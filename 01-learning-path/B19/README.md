@@ -3,7 +3,7 @@
 **Etapa 5 · Contextos y derechos** · 7 clases, de lo básico a lo avanzado.
 
 <!-- navegación -->
-[▶️ Empezar: B19-C01](B19-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)
+[▶️ Empezar: B19-C01](B19-C01.md) · [📋 Índice de clases](#índice-de-clases) · [🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · [⬇️ Bloque en PDF](https://github.com/vladimiracunadev-create/professional-recruitment-learning-path/raw/main/docs/pdf/B19.pdf)
 
 <!-- guía: inicio -->
 

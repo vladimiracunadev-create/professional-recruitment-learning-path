@@ -308,5 +308,9 @@
     "termino": "Fiabilidad",
     "definicion": "Consistencia de un puntaje: cuánto cambiaría por azar al repetir la medición en condiciones comparables.",
     "clase": "B13-C03"
-  }
+  },
+ {"termino": "Entrevista psicolaboral", "definicion": "Conversación con finalidad evaluativa dentro de una decisión laboral; no es atención clínica.", "clase": "B13-C07"},
+ {"termino": "Informe psicolaboral", "definicion": "Comunicación de resultados y de sus límites a un destinatario definido.", "clase": "B13-C07"},
+ {"termino": "Estándar profesional", "definicion": "Criterio de calidad y conducta de una disciplina; no es por sí mismo una ley.", "clase": "B13-C24"},
+ {"termino": "Dato sensible", "definicion": "Categoría de información personal con protección reforzada según la ley.", "clase": "B13-C24"}
 ]

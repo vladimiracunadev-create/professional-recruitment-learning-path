@@ -72,6 +72,23 @@ class Navegacion(unittest.TestCase):
             for page in linked:
                 self.assertTrue(page.exists(), f"{rel}: {page}")
 
+    def test_los_enlaces_de_descarga_apuntan_a_pdf_que_existen(self):
+        linked = set()
+        for path in [ROOT / "README.md", *ROOT.glob("14-documents/*.md"), ROOT / "docs" / "pdf" / "README.md",
+                     *PATH.glob("B*/README.md")]:
+            linked |= set(re.findall(r"/raw/main/(docs/pdf/[\w-]+\.pdf)", path.read_text(encoding="utf-8")))
+        self.assertIn("docs/pdf/programa-completo.pdf", linked)
+        self.assertEqual(linked, {p.relative_to(ROOT).as_posix() for p in (ROOT / "docs" / "pdf").glob("*.pdf")})
+
+    def test_las_paginas_de_descarga_explican_con_graficos(self):
+        page = (ROOT / "docs" / "pdf" / "README.md").read_text(encoding="utf-8")
+        images = re.findall(r"!\[[^\]]+\]\(([^)]+\.svg)\)", page)
+        self.assertGreaterEqual(len(images), 32 + 4)
+        for image in images:
+            self.assertTrue((ROOT / "docs" / "pdf" / image).exists(), image)
+        for block in sorted(PATH.glob("B*")):
+            self.assertIn(f"### {block.name} — ", page)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -9,7 +9,7 @@
 | Entender un bloque antes de entrar | su guía, desde la [malla](../01-learning-path/README.md) |
 | Elegir un recorrido | [Rutas](RUTAS.md) |
 | Buscar un término | [Glosario](GLOSARIO.md) |
-| Leer sin conexión | [PDF](pdf/) |
+| Leer sin conexión | [Descargas en PDF](pdf/README.md) |
 | Empezar | [B01-C01](../01-learning-path/B01/B01-C01.md) |
 | Ver las cifras del programa | [Estado](../STATUS.md) |
 | Revisar fuentes | [Fuentes](../SOURCES.md) |

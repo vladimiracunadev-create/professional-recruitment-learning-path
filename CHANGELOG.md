@@ -2,6 +2,13 @@
 
 ![Qué sumó cada versión](docs/img/cambios.svg)
 
+## 0.6.2
+| Área | Cambio |
+|---|---|
+| PDF | Un [archivo con todo el programa](docs/pdf/README.md) y marcadores por parte; los enlaces a PDF descargan en vez de abrir la vista previa |
+| Glosario | 930 términos, con al menos uno en cada clase |
+| Descargas | Página con gráfico y descripción por archivo y por bloque; cada PDF abre con una portada con diagrama e índice |
+
 ## 0.6.1
 | Área | Cambio |
 |---|---|

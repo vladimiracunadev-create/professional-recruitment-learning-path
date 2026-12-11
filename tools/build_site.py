@@ -40,7 +40,7 @@ PAGE = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <header><a href="{base}index.html">🎯 Reclutamiento</a><a href="{base}01-learning-path/index.html">Malla</a>
 <a href="{base}CURRICULUM.html">Clases</a><a href="{base}docs/RUTAS.html">Rutas</a><a href="{base}docs/atlas/index.html">Atlas</a>
 <a href="{base}docs/guias/index.html">Guías</a>
-<a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
+<a href="{base}09-interview-simulator/web/index.html">Simulador</a><a href="{base}docs/GLOSARIO.html">Glosario</a><a href="{base}docs/pdf/index.html">PDF</a><a href="{base}SOURCES.html">Fuentes</a><a href="{base}STATUS.html">Estado</a><a href="{repo}">GitHub</a></header><main>{body}</main>
 </body></html>"""
 
 
@@ -78,7 +78,9 @@ def convert(source):
             return f'href="{os.path.relpath(page_name(target), source.parent.resolve()).replace(os.sep, "/")}{anchor}"'
         if target.is_relative_to(ROOT / "09-interview-simulator" / "web"):
             return f'href="{os.path.relpath(target, source.parent.resolve()).replace(os.sep, "/")}"'
-        return f'href="{REPO}/blob/main/{target.relative_to(ROOT).as_posix()}"'
+        # Los PDF se descargan: la vista previa del repositorio no muestra el documento completo.
+        view = "raw" if target.suffix == ".pdf" else "blob"
+        return f'href="{REPO}/{view}/main/{target.relative_to(ROOT).as_posix()}"'
 
     return re.sub(r'href="([^"]+)"', fix, body)
 

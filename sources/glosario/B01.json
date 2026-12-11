@@ -93,5 +93,20 @@
   "termino": "Piso de negociación",
   "definicion": "Mínimo bajo el cual se prefiere no aceptar una oferta.",
   "clase": "B01-C15"
+ },
+ {
+  "termino": "Seguimiento",
+  "definicion": "Contacto breve, con un motivo y una sola petición, hecho en el plazo acordado.",
+  "clase": "B01-C11"
+ },
+ {
+  "termino": "Cierre de candidatura",
+  "definicion": "Comunicación del resultado a quien participó; informa la decisión sin que eso sea todavía retroalimentación.",
+  "clase": "B01-C11"
+ },
+ {
+  "termino": "Reserva de antecedentes",
+  "definicion": "Acuerdo para considerar a alguien más adelante, con plazo y finalidad; no promete una vacante.",
+  "clase": "B01-C11"
  }
 ]

@@ -8,8 +8,8 @@ Generado por `tools/build.py`. No editar a mano.
 |---|---|
 | Bloques en la malla | 32 |
 | Clases en la malla | 449 |
-| Palabras en las clases | 1962935 |
-| Términos en el glosario | 920 |
+| Palabras en las clases | 1962956 |
+| Términos en el glosario | 930 |
 | Rutas por situación o rol | 30 |
 | Obras registradas como fuente | 1290 |
 

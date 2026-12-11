@@ -100,6 +100,81 @@ def render_class(path, previous, following, sources):
 
 
 GUIDE = ("<!-- guía: inicio -->", "<!-- guía: fin -->")
+REPO = "https://github.com/vladimiracunadev-create/professional-recruitment-learning-path"
+COMPLETE_PDF = "programa-completo"
+
+
+def pdf_url(name):
+    """Enlace que descarga el archivo; la vista de GitHub solo muestra unas pocas páginas."""
+    return f"{REPO}/raw/main/docs/pdf/{name}.pdf"
+
+
+def block_summary(block):
+    """Las primeras frases de «De qué trata este bloque», sin enlaces."""
+    text = (PATH / block / "README.md").read_text(encoding="utf-8")
+    found = re.search(r"## De qué trata este bloque\n+(.+?)\n\n", text)
+    paragraph = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", found.group(1))
+    chosen = ""
+    for sentence in re.split(r"(?<=[.?!]) +", paragraph):
+        chosen += sentence + " "
+        if len(chosen) > 220:
+            break
+    return chosen.strip()
+
+
+def pdf_size(name):
+    """«123 páginas · 2,1 MB», según el índice que deja build_pdf.py."""
+    path = ROOT / "docs" / "pdf" / "indice.json"
+    data = json.loads(path.read_text(encoding="utf-8")).get(name) if path.exists() else None
+    if not data:
+        return ""
+    pages = f"{data['paginas']:,}".replace(",", ".")
+    megas = f"{data['mb']:.1f}".replace(".", ",")
+    return f"{pages} páginas · {megas} MB"
+
+
+def download(name, label="Descargar PDF"):
+    size = pdf_size(name)
+    return f"**[⬇️ {label}]({pdf_url(name)})**" + (f" · {size}" if size else "")
+
+
+def render_downloads(rows, names):
+    """docs/pdf/README.md: qué trae cada PDF, con su gráfico y su enlace de descarga."""
+    lines = ["# Descargas en PDF", "",
+             "Cada enlace **descarga** el archivo para leerlo completo en tu lector: la vista previa de GitHub "
+             "muestra solo una parte. Todos incluyen los diagramas del programa y llevan una portada que dice "
+             "qué hay dentro.", "",
+             "![Qué contiene cada descarga y cuál conviene bajar](../img/descargas.svg)", "",
+             "## Todo el programa en un archivo", "",
+             f"Las {len(rows)} clases con sus diagramas, las guías de bloque, las rutas, el manual de salas, el atlas, "
+             "el material de apoyo y el glosario. Los marcadores del lector permiten saltar de un bloque a otro.", "",
+             download(COMPLETE_PDF, "Descargar todo el programa"), "",
+             "## Guía y práctica de salas", "",
+             "### Guía del programa", "",
+             "Para orientarse antes de estudiar: la malla, las rutas según tu situación, cada bloque explicado "
+             "y el glosario.", "", "![El programa en 8 etapas](../img/programa.svg)", "",
+             download("00-guia-del-programa"), "",
+             "### Manual de salas y protocolo", "",
+             "Qué hacer antes, al llegar, durante y al cerrar una entrevista o reunión, presencial o remota. Incluye "
+             "las guías rápidas ante comisiones, reuniones ejecutivas, comidas profesionales y accesibilidad, más "
+             "un cuaderno de ejercicios.", "", "![El ciclo de una reunión](../img/ciclo-reunion.svg)", "",
+             download("espacios-manual"), "",
+             "### Atlas de espacios y escenarios", "",
+             "Planos de sala comentados y escenarios ficticios con objetivo, roles, problema, alternativas "
+             "razonadas, variaciones culturales, accesibilidad y rúbrica de conductas.", "",
+             "![Cómo se usa el atlas](../img/atlas-recorrido.svg)", "",
+             download("espacios-atlas"), "",
+             "## Un PDF por bloque", "",
+             "Cada uno trae la guía del bloque, su mapa y todas sus clases con diagramas, ejemplos, ejercicios "
+             "y fuentes."]
+    for stage, blocks in STAGES:
+        lines += ["", f"## Etapa {stage}"]
+        for block in blocks:
+            count = sum(cid.startswith(block + "-") for cid in rows)
+            lines += ["", f"### {block} — {names[block]}", "", block_summary(block), "",
+                      f"![Mapa del bloque {block}](../../01-learning-path/{block}/img/mapa.svg)", "",
+                      f"{count} clases · " + download(block, f"Descargar {block}")]
+    return chr(10).join(lines + [""])
 
 
 def glossary():
@@ -146,7 +221,8 @@ def render_block(block, rows, written, names, stage, sources):
     lines = [f"# {block} — {names[block]}", "",
              f"**Etapa {stage}** · {len(ids)} clases, de lo básico a lo avanzado.", "",
              TOP_NAV, f"[▶️ Empezar: {ids[0]}]({ids[0]}.md) · [📋 Índice de clases](#índice-de-clases) · "
-             "[🗺️ Malla](../README.md) · [🏠 Portada](../../README.md)", "",
+             "[🗺️ Malla](../README.md) · [🏠 Portada](../../README.md) · "
+             f"[⬇️ Bloque en PDF]({pdf_url(block)})", "",
              GUIDE[0], "", guide, "", GUIDE[1], "",
              "## Índice de clases", "", "| Clase | Tema |", "|---|---|"]
     for cid in ids:
@@ -253,6 +329,7 @@ def outputs():
     for block in names:
         out[PATH / block / "README.md"] = render_block(block, rows, written, names, stage_of[block], sources)
     out[ROOT / "docs" / "GLOSARIO.md"] = render_glossary()
+    out[ROOT / "docs" / "pdf" / "README.md"] = render_downloads(rows, names)
     routes = load_json("tools/rutas.json")
     out[ROOT / "docs" / "RUTAS.md"] = render_routes(routes, rows)
 
@@ -348,6 +425,7 @@ def pages_with_footer():
     found = set(ROOT.glob("*.md"))
     for folder in (*SERIES, "docs", "sources", "tools", "15-tests"):
         found |= set((ROOT / folder).rglob("*.md"))
+    found.add(ROOT / "docs" / "pdf" / "README.md")
     atlas = ROOT / "docs" / "atlas"
     return sorted(p for p in found if not p.is_relative_to(atlas)
                   and not (p.parent == ROOT and p.name in NO_NAV))

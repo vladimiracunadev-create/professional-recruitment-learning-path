@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="system-ui,Segoe UI,sans-serif" role="img">
+<title>Qué contiene cada descarga en PDF</title>
+<desc>El archivo con todo el programa une, en este orden, la malla y las rutas, los 32 bloques con sus clases, el manual de salas y protocolo, el atlas de espacios y los anexos con el glosario. Cada una de esas partes centrales también se descarga por separado.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="900" height="460" fill="#f8fafc"/>
+<text x="450" y="36" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="700">Qué contiene cada descarga</text>
+<text x="450" y="64" font-size="15" text-anchor="middle" fill="#475569">Todo en uno: las cinco partes seguidas, con marcadores para saltar entre ellas</text>
+<rect x="16" y="82" width="868" height="214" rx="14" fill="none" stroke="#6e40c9" stroke-width="3" stroke-dasharray="9 6"/>
+<g stroke-width="2">
+<rect x="34" y="104" width="148" height="170" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<rect x="206" y="104" width="148" height="170" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<rect x="378" y="104" width="148" height="170" rx="10" fill="#ccfbf1" stroke="#0d9488"/>
+<rect x="550" y="104" width="148" height="170" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<rect x="722" y="104" width="148" height="170" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+</g>
+<g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#f)">
+<path d="M184 189H203"/><path d="M356 189H375"/><path d="M528 189H547"/><path d="M700 189H719"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">
+<text x="108" y="140">1 · Inicio</text><text x="280" y="140">2 · Bloques</text><text x="452" y="140">3 · Manual</text><text x="624" y="140">4 · Atlas</text><text x="796" y="140">5 · Anexos</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="108" y="176">portada,</text><text x="108" y="196">malla</text><text x="108" y="216">y rutas por</text><text x="108" y="236">situación</text>
+<text x="280" y="176">B01 a B32:</text><text x="280" y="196">guía de cada</text><text x="280" y="216">bloque y sus</text><text x="280" y="236">clases</text>
+<text x="452" y="176">salas,</text><text x="452" y="196">protocolo,</text><text x="452" y="216">guías rápidas</text><text x="452" y="236">y cuaderno</text>
+<text x="624" y="176">planos de sala</text><text x="624" y="196">y escenarios</text><text x="624" y="216">con decisiones</text><text x="624" y="236">razonadas</text>
+<text x="796" y="176">material de</text><text x="796" y="196">apoyo, roles,</text><text x="796" y="216">ética y</text><text x="796" y="236">glosario</text>
+</g>
+<text x="450" y="330" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">¿Cuál conviene bajar?</text>
+<g stroke-width="2">
+<rect x="34" y="348" width="266" height="86" rx="10" fill="#ffffff" stroke="#6e40c9"/>
+<rect x="318" y="348" width="266" height="86" rx="10" fill="#ffffff" stroke="#2563eb"/>
+<rect x="602" y="348" width="266" height="86" rx="10" fill="#ffffff" stroke="#0d9488"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a" font-weight="700">
+<text x="167" y="376">Estudiar el curso entero</text><text x="451" y="376">Preparar un tema</text><text x="735" y="376">Practicar antes de una cita</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#475569">
+<text x="167" y="400">todo en uno</text><text x="167" y="420">(archivo grande)</text>
+<text x="451" y="400">el bloque que lo trata</text><text x="451" y="420">o la guía del programa</text>
+<text x="735" y="400">manual de salas</text><text x="735" y="420">y atlas de espacios</text>
+</g>
+</svg>

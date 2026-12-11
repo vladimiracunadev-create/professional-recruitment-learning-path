@@ -1,6 +1,6 @@
 # Glosario de términos
 
-920 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
+930 términos usados en el programa, con la clase donde se desarrollan. Son definiciones de trabajo para estudiar: en materia legal manda el texto oficial vigente.
 
 ![Cómo usar el glosario](img/glosario.svg)
 
@@ -19,6 +19,8 @@
 **Abstención** — No participar en una decisión específica en la que se tiene un vínculo o interés. _Ver [B31-C03](../01-learning-path/B31/B31-C03.md)._
 
 **Abstención de la herramienta** — Responder que algo no se sabe o no consta, en lugar de completarlo. _Ver [B30-C04](../01-learning-path/B30/B30-C04.md)._
+
+**Accesibilidad universal** — Condición de entornos y procesos para ser usados con seguridad, comodidad y autonomía por la mayor diversidad de personas. _Ver [B12-C17](../01-learning-path/B12/B12-C17.md)._
 
 **Acoplamiento** — Cuánto obliga un cambio en una parte a cambiar otras. _Ver [B15-C08](../01-learning-path/B15/B15-C08.md)._
 
@@ -272,7 +274,11 @@
 
 **Ciberseguridad** — Protección de sistemas y datos frente a accesos, alteraciones o interrupciones no autorizadas. _Ver [B15-C10](../01-learning-path/B15/B15-C10.md)._
 
+**Cierre de candidatura** — Comunicación del resultado a quien participó; informa la decisión sin que eso sea todavía retroalimentación. _Ver [B01-C11](../01-learning-path/B01/B01-C11.md)._
+
 **Cierre de conversación** — Fórmula explícita y respetuosa para terminar un intercambio. _Ver [B11-C20](../01-learning-path/B11/B11-C20.md)._
+
+**Cinésica** — Estudio de los gestos y movimientos del cuerpo al comunicar (también «kinésica»); no existe un diccionario fijo de significados. _Ver [B10-C03](../01-learning-path/B10/B10-C03.md)._
 
 **Circuito de estaciones** — Secuencia de encargos breves, cada uno con observador y tiempo, que todos recorren. _Ver [B32-C09](../01-learning-path/B32/B32-C09.md)._
 
@@ -504,6 +510,8 @@
 
 **Dato personal** — Información sobre una persona identificada o identificable. _Ver [B22-C02](../01-learning-path/B22/B22-C02.md)._
 
+**Dato sensible** — Categoría de información personal con protección reforzada según la ley. _Ver [B13-C24](../01-learning-path/B13/B13-C24.md)._
+
 **Datos ficticios** — Datos inventados para una demostración; no son datos reales con el nombre borrado. _Ver [B12-C08](../01-learning-path/B12/B12-C08.md)._
 
 **Debida diligencia** — Comprobar con evidencia antes de comprometerse con un proveedor y seguir comprobando después. _Ver [B30-C12](../01-learning-path/B30/B30-C12.md)._
@@ -700,6 +708,8 @@
 
 **Entrevista por competencias** — Entrevista que reúne evidencia de competencias definidas con preguntas y escala asociadas. _Ver [B18-C07](../01-learning-path/B18/B18-C07.md)._
 
+**Entrevista psicolaboral** — Conversación con finalidad evaluativa dentro de una decisión laboral; no es atención clínica. _Ver [B13-C07](../01-learning-path/B13/B13-C07.md)._
+
 **Entrevista semiestructurada** — Entrevista que combina un núcleo común de temas y escalas con una adaptación delimitada por reglas. _Ver [B08-C02](../01-learning-path/B08/B08-C02.md)._
 
 **Entrevista situacional** — Entrevista que plantea escenarios hipotéticos del puesto y pide explicar qué se haría. _Ver [B08-C05](../01-learning-path/B08/B08-C05.md)._
@@ -727,6 +737,8 @@
 **Espacio personal** — Área alrededor de una persona cuya invasión suele incomodar y que cambia según quién, dónde y cuándo. _Ver [B10-C15](../01-learning-path/B10/B10-C15.md)._
 
 **Estándar mínimo** — Nivel necesario para realizar una tarea de forma segura y aceptable. _Ver [B13-C11](../01-learning-path/B13/B13-C11.md)._
+
+**Estándar profesional** — Criterio de calidad y conducta de una disciplina; no es por sí mismo una ley. _Ver [B13-C24](../01-learning-path/B13/B13-C24.md)._
 
 **Estatus** — Respeto o estima que otras personas conceden a alguien. _Ver [B27-C14](../01-learning-path/B27/B27-C14.md)._
 
@@ -968,7 +980,7 @@
 
 **Informe de brechas** — Documento que recibe quien resulta aún no competente en una certificación de competencias, con las unidades no logradas y qué falta. _Ver [B05-C11](../01-learning-path/B05/B05-C11.md)._
 
-**Informe psicolaboral** — Comunicación de resultados y de sus límites a un destinatario definido; no es la decisión. _Ver [B13-C01](../01-learning-path/B13/B13-C01.md)._
+**Informe psicolaboral** — Comunicación de resultados y de sus límites a un destinatario definido; no es la decisión. _Ver [B13-C01](../01-learning-path/B13/B13-C01.md), [B13-C07](../01-learning-path/B13/B13-C07.md)._
 
 **Ingreso neto estimado** — Lo recibido menos retenciones y costos atribuibles al trabajo. _Ver [B21-C03](../01-learning-path/B21/B21-C03.md)._
 
@@ -1193,6 +1205,8 @@
 **Networking** — Creación y cuidado de relaciones con valor profesional, sin reducirlo a pedir trabajo. _Ver [B11-C20](../01-learning-path/B11/B11-C20.md)._
 
 **Neurodivergente** — Persona cuyo funcionamiento difiere de las normas cognitivas dominantes; suele ser autoidentificación. _Ver [B23-C05](../01-learning-path/B23/B23-C05.md)._
+
+**Neurodiversidad** — Variación en la forma de procesar información entre las personas; no es un diagnóstico. _Ver [B23-C05](../01-learning-path/B23/B23-C05.md)._
 
 **Nivel de dominio** — Descripción de cómo se ejerce una competencia en cierto grado de dificultad y autonomía. _Ver [B03-C06](../01-learning-path/B03/B03-C06.md)._
 
@@ -1564,6 +1578,8 @@
 
 **Reserva** — Decidir no entregar un detalle, sin falsear los hechos. _Ver [B26-C07](../01-learning-path/B26/B26-C07.md)._
 
+**Reserva de antecedentes** — Acuerdo para considerar a alguien más adelante, con plazo y finalidad; no promete una vacante. _Ver [B01-C11](../01-learning-path/B01/B01-C11.md)._
+
 **Reserva de derechos** — Indicación en el finiquito de que se conserva el derecho a reclamar. _Ver [B25-C14](../01-learning-path/B25/B25-C14.md)._
 
 **Residuo de atención** — Parte de la atención que sigue en la tarea anterior al pasar a otra. _Ver [B25-C16](../01-learning-path/B25/B25-C16.md)._
@@ -1597,6 +1613,8 @@
 **Retardo** — Demora entre lo que alguien dice y lo que la otra parte oye; puede confundirse con lentitud al responder. _Ver [B12-C02](../01-learning-path/B12/B12-C02.md)._
 
 **Retraducción** — Paso en que un segundo grupo reasigna los incidentes a las dimensiones de una escala. _Ver [B13-C13](../01-learning-path/B13/B13-C13.md)._
+
+**Reunión híbrida** — Reunión en la que parte del grupo comparte una sala y parte participa a distancia. _Ver [B12-C16](../01-learning-path/B12/B12-C16.md)._
 
 **Revelación parcial** — Contar la barrera o el apoyo requerido sin explicar su causa. _Ver [B26-C15](../01-learning-path/B26/B26-C15.md)._
 
@@ -1639,6 +1657,8 @@
 **Secreto comercial** — Información no divulgada, con valor por ser secreta y resguardada con medidas razonables. _Ver [B22-C05](../01-learning-path/B22/B22-C05.md)._
 
 **Segregación de funciones** — Repartir entre distintas manos autorizar, registrar, revisar y custodiar. _Ver [B16-C05](../01-learning-path/B16/B16-C05.md)._
+
+**Seguimiento** — Contacto breve, con un motivo y una sola petición, hecho en el plazo acordado. _Ver [B01-C11](../01-learning-path/B01/B01-C11.md)._
 
 **Seguridad psicológica** — Creencia compartida de que en el equipo es seguro asumir riesgos interpersonales, como admitir un error. _Ver [B02-C05](../01-learning-path/B02/B02-C05.md), [B11-C07](../01-learning-path/B11/B11-C07.md)._
 

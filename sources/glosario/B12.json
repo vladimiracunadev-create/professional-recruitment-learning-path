@@ -158,5 +158,7 @@
     "termino": "Sala de respaldo",
     "definicion": "Recinto accesible preparado de antemano por si falla el recorrido previsto.",
     "clase": "B12-C17"
-  }
+  },
+ {"termino": "Accesibilidad universal", "definicion": "Condición de entornos y procesos para ser usados con seguridad, comodidad y autonomía por la mayor diversidad de personas.", "clase": "B12-C17"},
+ {"termino": "Reunión híbrida", "definicion": "Reunión en la que parte del grupo comparte una sala y parte participa a distancia.", "clase": "B12-C16"}
 ]

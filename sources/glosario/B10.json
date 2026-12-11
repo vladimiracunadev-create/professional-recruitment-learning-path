@@ -198,5 +198,10 @@
   "termino": "Documento de sala",
   "definicion": "Hoja o muestra que se entrega durante una exposición, preparada para leerse sola y en un momento elegido.",
   "clase": "B10-C20"
+ },
+ {
+  "termino": "Cinésica",
+  "definicion": "Estudio de los gestos y movimientos del cuerpo al comunicar (también «kinésica»); no existe un diccionario fijo de significados.",
+  "clase": "B10-C03"
  }
 ]
